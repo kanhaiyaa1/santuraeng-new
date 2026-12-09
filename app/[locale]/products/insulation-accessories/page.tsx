@@ -5,6 +5,7 @@ import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { btnPrimary } from '@/lib/ui';
 import { getProduct } from '@/content/products';
+import { productName } from '@/content/product-i18n';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import ProductGallery from '@/components/products/ProductGallery';
 
@@ -103,7 +104,7 @@ export default async function InsulationAccessoriesPage({ params: { locale } }: 
     { href: '/products/mineral-wool', name: categories('items.mineral-wool.name'), text: t('relatedMineralWool') },
     { href: '/products/calcium-silicate', name: categories('items.calcium-silicate.name'), text: t('relatedCalsil') },
     { href: '/products/glass-fibre-sheets', name: categories('items.glass-fibre-sheets.name'), text: t('relatedGlassFibre') },
-    ...(SEPL04 ? [{ href: `/products/${SEPL04.slug}`, name: `${SEPL04.code} ${SEPL04.name}`, text: t('relatedSepl04') }] : []),
+    ...(SEPL04 ? [{ href: `/products/${SEPL04.slug}`, name: `${SEPL04.code} ${productName(SEPL04, locale)}`, text: t('relatedSepl04') }] : []),
     { href: '/products/fasteners', name: categories('items.fasteners.name'), text: t('relatedFasteners') }
   ];
 

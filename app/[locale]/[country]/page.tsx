@@ -6,8 +6,9 @@ import { Link } from '@/i18n/navigation';
 import { buildAlternates, buildCountryAlternates, siteUrl } from '@/lib/seo';
 import { SITE, qualityArgs } from '@/lib/site';
 import { truncate } from '@/lib/products';
-import { getProduct } from '@/content/products';
+import { getLocalizedProduct } from '@/content/product-i18n';
 import { COUNTRIES, contentFor, getCountry, localized, type Country } from '@/content/countries';
+import { PRODUCT_CATEGORIES, categoryHref } from '@/content/product-categories';
 import { btnPrimary } from '@/lib/ui';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import { SHIPPING_PHOTOS } from '@/lib/photos';
@@ -30,8 +31,8 @@ export async function generateMetadata({ params: { locale, country: slug } }: Pr
   if (!country) return {};
   const t = await getTranslations({ locale, namespace: 'countryPage' });
   const names = await getTranslations({ locale, namespace: 'countries' });
-  const title = t('metaTitle', { country: names(`names.${country.code}`) });
   const content = contentFor(country, locale);
+  const title = content.metaTitle ? localized(content.metaTitle, locale).text : t('metaTitle', { country: names(`names.${country.code}`) });
   const description = truncate(localized(content.metaDescription, locale, content.contentLang).text, 155);
   const alternates = alternatesFor(country, locale);
 
@@ -55,6 +56,7 @@ export default async function CountryPage({ params: { locale, country: slug } }:
   const common = await getTranslations({ locale, namespace: 'common' });
   const productPage = await getTranslations({ locale, namespace: 'productPage' });
   const trust = await getTranslations({ locale, namespace: 'trust' });
+  const categoryNames = await getTranslations({ locale, namespace: 'productCategories' });
   const quality = qualityArgs(locale);
 
   const titleName = names(`names.${country.code}`);
@@ -70,8 +72,14 @@ export default async function CountryPage({ params: { locale, country: slug } }:
 
   const spotlight = content.spotlight;
   const products = content.products
-    .map((p) => ({ ...p, product: getProduct(p.slug) }))
+    .map((p) => ({ ...p, product: getLocalizedProduct(p.slug, locale) }))
     .filter((p): p is typeof p & { product: NonNullable<typeof p.product> } => Boolean(p.product));
+  const h1 = content.h1 ? localized(content.h1, locale).text : t('h1', { country: name });
+  const alsoSupplied = (content.alsoSupplied ?? []).flatMap((s) => {
+    const c = PRODUCT_CATEGORIES.find((x) => x.slug === s);
+    return c ? [{ slug: s, href: categoryHref(c) }] : [];
+  });
+  const nearby = (content.nearby ?? []).map(getCountry).filter((c): c is Country => Boolean(c));
 
   const jsonLd = [
     {
@@ -100,7 +108,16 @@ export default async function CountryPage({ params: { locale, country: slug } }:
         { '@type': 'ListItem', position: 1, name: nav('home'), item: buildAlternates('/', locale).canonical },
         { '@type': 'ListItem', position: 2, name: titleName, item: pageUrl }
       ]
-    }
+    },
+    ...(content.faq
+      ? [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: content.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+          }
+        ]
+      : [])
   ];
 
   const rfqHref = { pathname: '/rfq', query: { country: country.slug } } as const;
@@ -129,7 +146,7 @@ export default async function CountryPage({ params: { locale, country: slug } }:
             <span className={`fi fi-${country.code.toLowerCase()} rounded-sm text-lg`} aria-hidden="true" />
             {t('eyebrow', { country: titleName })}
           </p>
-          <h1 className="mt-4 max-w-4xl text-3xl font-bold tracking-tight text-ink sm:text-5xl">{t('h1', { country: name })}</h1>
+          <h1 className="mt-4 max-w-4xl text-3xl font-bold tracking-tight text-ink sm:text-5xl">{h1}</h1>
           <p {...langAttrs(hero.lang)} className="mt-6 max-w-3xl text-start text-lg leading-relaxed text-ink-body">
             {hero.text}
           </p>
@@ -146,14 +163,14 @@ export default async function CountryPage({ params: { locale, country: slug } }:
       {/* Intro + verified client */}
       <section className="py-16">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-3">
-          <div className="lg:col-span-2">
+          <div className="min-w-0 lg:col-span-2">
             <p {...langAttrs(intro.lang)} className="text-start text-lg leading-relaxed text-ink-body">
               {intro.text}
             </p>
             {locale !== contentLang && <p className="mt-4 text-sm italic text-ink-muted">{t('technicalEnglish')}</p>}
           </div>
           {(content.verifiedClient || content.regionalReferences) && (
-            <div className="space-y-6">
+            <div className="min-w-0 space-y-6">
               {content.verifiedClient && (
                 <aside className="rounded-lg border border-line border-s-2 border-s-brand-500 bg-white p-6">
                   <h2 className="text-sm font-semibold uppercase tracking-wide text-brand-500">{t('clientTitle', { country: name })}</h2>
@@ -231,7 +248,21 @@ export default async function CountryPage({ params: { locale, country: slug } }:
           <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {content.industries.map((ind) => (
               <li key={ind.name} {...en} className="rounded-lg border border-line bg-white p-6 text-start">
-                <h3 className="text-lg font-bold text-ink">{ind.name}</h3>
+                <h3 className="text-lg font-bold text-ink">
+                  {/^(Oil|Refining|Petrochemicals|LNG|Gas-to-liquids|Chemicals and refining)/.test(ind.name) ? (
+                    <Link href="/industries/oil-gas" className="hover:text-brand-500">{ind.name} →</Link>
+                  ) : /^(Cement|Ciment)/.test(ind.name) ? (
+                    <Link href="/industries/cement" className="hover:text-brand-500">{ind.name} →</Link>
+                  ) : /^(Steel|Iron and steel|Electric arc|Stainless steel|Acier)/.test(ind.name) ? (
+                    <Link href="/industries/steel" className="hover:text-brand-500">{ind.name} →</Link>
+                  ) : /^(Power|Thermal power|Biomass and industrial)/.test(ind.name) ? (
+                    <Link href="/industries/power" className="hover:text-brand-500">{ind.name} →</Link>
+                  ) : /^(Energy-from-waste|Waste-to-energy)/.test(ind.name) ? (
+                    <Link href="/industries/waste-to-energy" className="hover:text-brand-500">{ind.name} →</Link>
+                  ) : (
+                    ind.name
+                  )}
+                </h3>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {ind.companies.map((c) => (
                     <li key={c} className="rounded-full border border-line bg-surface-alt px-3 py-1 text-xs font-medium text-ink">{c}</li>
@@ -285,13 +316,46 @@ export default async function CountryPage({ params: { locale, country: slug } }:
               </li>
             ))}
           </ul>
+          {(alsoSupplied.length > 0 || nearby.length > 0) && (
+            <div className="mt-10 grid gap-8 md:grid-cols-2">
+              {alsoSupplied.length > 0 && (
+                <div className="min-w-0">
+                  <h3 className="text-lg font-bold text-ink">{t('alsoSuppliedTitle', { country: name })}</h3>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {alsoSupplied.map((c) => (
+                      <li key={c.slug}>
+                        <Link href={c.href} className="inline-block rounded-full border border-line bg-surface-alt px-4 py-2 text-sm font-medium text-ink hover:border-brand-500 hover:text-brand-500">
+                          {categoryNames(`items.${c.slug}.name`)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {nearby.length > 0 && (
+                <div className="min-w-0">
+                  <h3 className="text-lg font-bold text-ink">{t('nearbyTitle')}</h3>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {nearby.map((c) => (
+                      <li key={c.slug}>
+                        <Link href={`/${c.slug}`} className="inline-flex items-center gap-2 rounded-full border border-line bg-surface-alt px-4 py-2 text-sm font-medium text-ink hover:border-brand-500 hover:text-brand-500">
+                          <span className={`fi fi-${c.code.toLowerCase()} rounded-sm`} aria-hidden="true" />
+                          {names(`names.${c.code}`)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          )}
         </div>
       </section>
 
       {/* Shipping + documents */}
       <section className="bg-surface-alt py-16">
         <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-5">
-          <div className="lg:col-span-3">
+          <div className="min-w-0 lg:col-span-3">
             <h2 className={h2}>{t('shippingTitle')}</h2>
             <p className="mt-3 text-ink-body">{t('shippingIntro')}</p>
             <div className="mt-6 overflow-x-auto rounded-lg border border-line">
@@ -323,7 +387,7 @@ export default async function CountryPage({ params: { locale, country: slug } }:
               <PhotoGrid keys={SHIPPING_PHOTOS} cols="grid-cols-2" />
             </div>
           </div>
-          <div className="lg:col-span-2">
+          <div className="min-w-0 lg:col-span-2">
             <h2 className={h2}>{t('qualityTitle')}</h2>
             <ul className="mt-6 space-y-4">
               <li className="rounded-lg border border-line bg-white p-5">
@@ -347,6 +411,26 @@ export default async function CountryPage({ params: { locale, country: slug } }:
           </div>
         </div>
       </section>
+
+      {/* FAQ (optional, content language) */}
+      {content.faq && (
+        <section className="py-16">
+          <div className="mx-auto max-w-4xl px-6">
+            <h2 className={h2}>{t('faqTitle')}</h2>
+            <div {...en} className="mt-6 divide-y divide-line rounded-lg border border-line bg-white text-start">
+              {content.faq.map((f) => (
+                <details key={f.q} className="group p-5 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-ink">
+                    {f.q}
+                    <span className="mt-0.5 shrink-0 text-brand-500 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                  </summary>
+                  <p className="mt-3 leading-relaxed text-ink-body">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* RFQ CTA */}
       <section className="py-16">

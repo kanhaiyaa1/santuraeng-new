@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Steenkrammen",
+    "sepl-02-brick-supports-consoles": "Steendragers / consoles",
+    "sepl-03-brick-claws": "Steenklauwen",
+    "sepl-04-scissor-clips": "Schaarclips",
+    "sepl-05-tie-back-anchors": "Terughoudankers",
+    "sepl-06-split-y-anchors": "Gespleten Y-ankers",
+    "sepl-07-v-anchors": "V-ankers",
+    "sepl-08-corrugated-bullhorn-anchors": "Gegolfde bullhorn-ankers",
+    "sepl-09-corrugated-h-anchors": "Gegolfde H-ankers",
+    "sepl-10-y-anchors-flat": "Y-ankers (plat)",
+    "sepl-11-flat-sectioned-anchors": "Ankers met platte doorsnede",
+    "sepl-13-corrugated-v-round-anchors": "Gegolfde ronde V-ankers",
+    "sepl-14-multipurpose-anchors": "Multifunctionele ankers",
+    "sepl-15-moveable-anchors": "Beweegbare ankers",
+    "sepl-16-shear-connectors": "Deuvels",
+    "sepl-17-round-y-anchors": "Ronde Y-ankers",
+    "sepl-18-strip-corrugated-anchors": "Gegolfde strookankers",
+    "sepl-19-miscellaneous-anchors": "Overige ankers",
+    "sepl-20-dual-pin-anchors": "Dubbele-penankers",
+    "sepl-21-v-anchor-with-nut": "V-anker met moer",
+    "sepl-22-screw-on-anchors": "Schroefankers",
+    "sepl-23-slit-stud-anchors": "Gespleten lasbouten",
+    "sepl-24-fiber-stud-anchors": "Vezellasbouten",
+    "sepl-25-threaded-studs": "Draadbouten",
+    "sepl-26-ceramic-ferrule-washers": "Keramische ferrule-ringen",
+    "sepl-27-melt-extract-needles": "Smeltextractienaalden",
+    "sepl-28-cold-drawn-needles-straight": "Koudgetrokken naalden (recht)",
+    "sepl-29-cold-drawn-needles-hooked": "Koudgetrokken naalden (met haken)",
+    "sepl-30-cold-drawn-needles-wavy": "Koudgetrokken naalden (golvend)",
+    "washers": "Ringen, platen en montageclips"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Onze vuurvaste ankers houden isolatiesteen zeer goed vast. Voor stenen met hoge dichtheid kunnen zwaardere ankers worden gebruikt." },
+      { "type": "paragraph", "text": "Op de tekeningen hieronder ziet u ankers met scherpe en met normale uiteinden. Scherpe uiteinden worden gebruikt als het anker met een hamer in de steen wordt geslagen. Normale uiteinden worden gebruikt bij stenen met voorgeboorde gaten." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering maakt vuurvaste ankers op maat volgens de eisen van de klant. Wij zorgen dat de tekeningen volledig begrepen zijn voordat de productie start. Deze onderdelen hebben veel namen, zoals consoles, steendragers, «sharks» en steunbeugels. Santura Engineering heeft jarenlange ervaring in fabricage en in het optimaliseren van de productiestroom om u het beste resultaat te bieden." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Steenklauwen verdelen de belasting gelijkmatig over de ankerkop. Ze zijn leverbaar tot 80 mm breed en 9 mm dik. In de rechte uitvoering bieden wij breedtes tot 122 mm en diktes tot 11 mm. Uiteraard produceren wij ook volgens ontwerpen van klanten." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Deze vuurvaste ankers worden gebruikt wanneer de steen vanaf de wand of het plafond wordt geplaatst." },
+      { "type": "paragraph", "text": "De tekeningen staan hieronder." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Terughoudankers zijn zeer geschikt om steenisolatie aan de bekleding op te hangen. Een stevige voet geeft het vuurvaste materiaal goede steun." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Y-ankers zijn de meest gebruikte ankersystemen en worden veel toegepast vanwege de lage kosten en de goede beschikbaarheid. Ze zijn geschikt voor lichte tot dichte vuurvaste materialen. Ze kunnen met een pistool worden gelast, wat de installatietijd sterk verkort. Bij breedtes boven 16 mm is de voet versmald." },
+      { "type": "paragraph", "text": "Y-ankers zijn meestal gegolfd voor een betere grip in het vuurvaste materiaal. Er zijn verschillende soorten golving mogelijk. Hieronder ziet u voorbeelden van deze ankers." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Dit V-vormige vuurvaste anker is een eenvoudig standaard ankersysteem. Het wordt gebruikt met lichte tot zeer dichte vuurvaste materialen. Bij toepassingen met thermische schokken wordt sterk aanbevolen roestvaststalen vezels aan het vuurvaste materiaal toe te voegen. Deze ankers zijn ontworpen voor traditionele lasmethoden." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Deze vuurvaste ankers zijn gegolfd en worden gebruikt met vuurvaste materialen van lichte en middelzware dichtheid. Ze worden vooral toegepast in de cementindustrie en in de ferro- en non-ferro-metaalindustrie. Een deel van deze ankers kan met een pistool worden gelast, de rest wordt handmatig gelast." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Deze vuurvaste ankers zijn speciaal ontworpen voor handmatig lassen en kunnen worden gebruikt met lichte tot dichte vuurvaste materialen." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Deze vuurvaste ankers hebben een platte doorsnede voor diverse toepassingen, vooral met lichte tot middelzware vuurvaste materialen. Ze kunnen met twee of drie tanden worden gemaakt. Na het lassen en installeren worden de tanden vanuit het midden naar buiten gebogen. Het wordt aanbevolen versterkingsvezels aan het vuurvaste materiaal toe te voegen." },
+      { "type": "paragraph", "text": "De ankers kunnen handmatig of met een pistool op de stalen mantel worden gelast. Na het lassen kan een isolatielaag over de tanden tot op de mantel worden geschoven. Daarna kunnen de tanden worden opengebogen, wat de krachtoverdracht van het vuurvaste beton naar de ankers verbetert." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Ankers met platte doorsnede worden gebruikt in diverse toepassingen, vooral met lichte tot middelzware vuurvaste materialen. Ze kunnen met twee of drie tanden worden gemaakt. Na het lassen en installeren worden de tanden vanuit het midden naar buiten gebogen. Het wordt aanbevolen versterkingsvezels aan het vuurvaste materiaal toe te voegen." },
+      { "type": "paragraph", "text": "De ankers kunnen handmatig of met een pistool op de stalen mantel worden gelast. Na het lassen kan een isolatielaag over de tanden tot op de mantel worden geschoven. Daarna kunnen de tanden worden opengebogen, wat de krachtoverdracht van het vuurvaste beton naar de ankers verbetert." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Deze ankers hebben een ronde doorsnede en zijn gegolfd voor meer houvast in het vuurvaste materiaal. Ze zijn geschikt voor pistoollassen en worden gebruikt met vuurvaste materialen van lichte, middelzware en hoge dichtheid." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Deze ankers zijn geschikt voor alle soorten vuurvaste materialen. Ze worden traditioneel gelast en zijn ook zeer geschikt als beweegbare ankers in draaitrommelovens. Voor bestendigheid tegen thermische schokken worden versterkingsvezels aanbevolen." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Beweegbare vuurvaste ankers worden veel gebruikt in draaitrommelovens, waar spanningen in het vuurvaste materiaal bewegingen veroorzaken. Deze ankers zitten vast tijdens de installatie, maar worden beweegbaar tijdens bedrijf. Zo bewegen ze mee met het vuurvaste materiaal wanneer dit tijdens bedrijf verschuift, wat de spanningen in het vuurvaste materiaal vermindert." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Deuvels dragen de vuurvaste keramische tegels die de pijpwanden van de oven in verbrandingsinstallaties beschermen. Santura Engineering levert deuvels in veel vormen en maten en in verschillende legeringen." },
+      { "type": "paragraph", "text": "Deuvel met aluminium vloeimiddel voor boutlassen" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Deze vuurvaste ankers zijn ontworpen voor pistoollassen op de pijpwanden van ketels. De platte vorm ondersteunt het beton beter in zones met zwaar materiaal." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "In deze rubriek vindt u een selectie van gangbare vuurvaste ankers voor diverse toepassingen." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "Het dubbele-penanker is een rond vuurvast anker voor gebruik in de isolatielaag. Het is voordelig en veelzijdig. Het kan recht of gegolfd worden gemaakt voor vuurvaste materialen van lichte tot middelzware dichtheid. Het kan handmatig worden gelast, vastgeschroefd of vastgehaakt, en met boutlassen op de plaat worden bevestigd." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Dit systeem is een vuurvast V-anker dat op een moer is gelast, zodat het op een isolerende betonlaag kan worden geschroefd. Bijna alle ankers kunnen op moeren van verschillende maten worden gelast." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Deze vuurvaste ankers heten schroefankers. Hun voordelen zijn snelle installatie, lage kosten en directe beschikbaarheid." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Gespleten lasbouten zijn zeer praktische en voordelige ankers voor licht beton en zijn geschikt voor snel booglassen." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "SEPL-24 vezellasbouten zijn de belangrijkste mechanische bevestiging voor bekledingen van keramische vezeldekens en -modules tegen de binnenzijde van ovenmantels, wanden van procesovens en vatmantels. Het anker is een cilindrische lasbout met ronde doorsnede, maatvast bij herhaalde thermische cycli, die met één boogontlading direct op de plaat wordt gelast. Geen voorboren, geen schroefdraad, geen bouten. Het resultaat is een snel, gelijkmatig en dicht ankerraster dat meerdere lagen keramische vezelisolatie stevig tegen de hete zijde houdt, zonder dat de vezel doorzakt, loskomt of wordt losgetrokken door trek- en drukschommelingen tijdens bedrijf." },
+      { "type": "paragraph", "text": "Elke SEPL-24 lasbout wordt gebruikt met een keramische ferrule-ring die op de punt van de bout wordt geklikt nadat de vezellagen zijn aangebracht. Het keramische lichaam van de ferrule onderbreekt de warmtegeleiding tussen de vezel aan de hete zijde en de metalen bout, zodat er geen koudebrug op het ankerpunt ontstaat. Zonder deze maatregel veroorzaakt die warmtebrug hete plekken op de buitenmantel en versnelt ze de corrosie ervan." },
+      { "type": "paragraph", "text": "SEPL-24 vezellasbouten worden getrokken en bewerkt uit walsdraad in de onderstaande legeringen. De keuze van de legering hangt af van de bedrijfstemperatuur van de oven, de atmosfeer aan de hete zijde (oxiderend, reducerend, carbonerend, sulfiderend) en de vereiste levensduur." },
+      { "type": "paragraph", "text": "Speciale legeringen zoals Alloy 601, Haynes 230 en andere hoogwaardige materialen zijn op aanvraag leverbaar. Stuur uw bedrijfsomstandigheden naar ons technische team voor een legeringsadvies." },
+      { "type": "paragraph", "text": "Een compleet SEPL-24 keramisch vezelbekledingssysteem wordt in deze volgorde geïnstalleerd:" },
+      { "type": "list", "items": [
+        "Voorbereiden van de mantel: de ovenmantel of stalen behuizing wordt in de ankerzones tot op het blanke metaal gereinigd. Het boutpatroon wordt uitgezet volgens de vereiste ankerdichtheid (meestal 400–900 bouten/m², afhankelijk van het dekengewicht en de bedrijfsomstandigheden).",
+        "Lassen van de bouten: elke SEPL-24 bout wordt in een boutlaspistool geplaatst. Het pistool wordt tegen de mantel gezet en afgevuurd; de bout wordt in minder dan een seconde met getrokken boog gelast. De las is volledig doorgelast: de bout wordt een deel van de mantel en is geen oppervlakkige bevestiging. Speciaal gereedschap of boren in de mantel is niet nodig.",
+        "Aanbrengen van de vezel: dekenstroken of voorgesneden keramische vezelmodules worden laag voor laag over het boutraster geprikt tot de vereiste isolatiedikte. De bout houdt de lagen uitgelijnd en voorkomt dat de deken doorzakt voordat de ferrule wordt geplaatst.",
+        "Plaatsen van de ferrule: een keramische ferrule-ring wordt over de punt van de bout geschoven en tegen de buitenzijde van de laatste vezellaag gedrukt, waardoor het hele pakket onder druk wordt vastgezet. Het keramische lichaam isoleert de metalen bout van de piektemperaturen aan de hete zijde en houdt het volledige vezelpakket mechanisch vast.",
+        "Optionele kunststof dop: tijdens transport en op de bouwplaats kan op elke bout een kunststof dop worden geplaatst om mensen en de boutpunt te beschermen voordat de vezellagen worden aangebracht."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "SEPL-25 draadbouten worden gebruikt wanneer het anker door voorgevormde keramische vezelmodules moet gaan in plaats van door losse dekens. Er zijn twee uitvoeringen van de schacht: glad, voor standaard dekenpakketten, en gegolfd, waarvan het golvende oppervlak mechanisch in de omringende vezel grijpt en het risico op uittrekken door trillingen of drukstoten verkleint." },
+      { "type": "paragraph", "text": "De gekartelde punt aan het vrije uiteinde houdt de keramische ferrule-ring beter vast en voorkomt dat deze tijdens bedrijf verschuift of losraakt. De bouten zijn leverbaar als schroefuitvoering (op een vooraf gelaste basismoer) en als lasuitvoering, en zijn dus geschikt voor nieuwbouw en voor reparaties met beperkte toegang tot de mantel." },
+      { "type": "list", "items": [
+        "Uitvoeringen: gladde schacht, gegolfde schacht, gekartelde punt",
+        "Bevestiging: geschroefd (schroefdraad M10, M12, M16) of boutgelast",
+        "Legeringen: SS304, SS310, Inconel 600",
+        "Toepassingen: keramische vezelmodules, risers van FCC-installaties, bekleding van ketelkanalen, cyclonen van cementvoorverwarmers"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Smeltextractienaalden zijn de meest gebruikte vezels in de vuurvaste industrie, omdat ze breed geaccepteerd en voordelig zijn. Ze zijn leverbaar in veel legeringen, lengtes en diameters en stromen gemakkelijk door slangen." },
+      { "type": "paragraph", "text": "Voordelen van versterkingsvezels:" },
+      { "type": "list", "items": [
+        "Hoge bestendigheid tegen thermische schokken",
+        "Beperking van scheurvorming",
+        "Hoge bestendigheid tegen afspatten",
+        "Hoge bestendigheid tegen trillingen",
+        "Hoger draagvermogen van monolithische delen"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Koudgetrokken naalden staan bekend om hun sterkte, die ontstaat door het koudtrekken. Roestvast staal kan niet door warmtebehandeling worden gehard, daarom is koudtrekken de oplossing. De naalden worden op lengte geknipt en laten zich gemakkelijk in het materiaal verwerken. Gangbare maten: lengte 25–35 mm, diameter 0,3–0,7 mm, treksterkte boven 650 MPa." },
+      { "type": "paragraph", "text": "Voordelen van versterkingsvezels:" },
+      { "type": "list", "items": [
+        "Hoge bestendigheid tegen thermische schokken",
+        "Beperking van scheurvorming",
+        "Hoge bestendigheid tegen afspatten",
+        "Hoge bestendigheid tegen trillingen",
+        "Hoger draagvermogen van monolithische delen"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Staalvezels met haakvormige uiteinden worden gemaakt van hoogwaardige staaldraad met laag koolstofgehalte, wat zorgt voor goede taaiheid tegen een lage prijs." },
+      { "type": "paragraph", "text": "Voordelen van versterkingsvezels:" },
+      { "type": "list", "items": [
+        "Hoge bestendigheid tegen thermische schokken",
+        "Beperking van scheurvorming",
+        "Hoge bestendigheid tegen afspatten",
+        "Hoge bestendigheid tegen trillingen",
+        "Hoger draagvermogen van monolithische delen"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Deze vezels hebben dezelfde eigenschappen als de rechte koudgetrokken naalden, maar zijn golvend gevormd om het vuurvaste materiaal maximale sterkte te geven." },
+      { "type": "paragraph", "text": "Voordelen van versterkingsvezels:" },
+      { "type": "list", "items": [
+        "Hoge bestendigheid tegen thermische schokken",
+        "Beperking van scheurvorming",
+        "Hoge bestendigheid tegen afspatten",
+        "Hoge bestendigheid tegen trillingen",
+        "Hoger draagvermogen van monolithische delen"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering levert veel soorten ringen, platen en clips voor vuurvaste ankers en algemene toepassingen." },
+      { "type": "paragraph", "text": "Wij maken ronde en vierkante ringen (met en zonder schroefdraad), rechthoekige ringen, rechthoekige ringen met schroefdraad en montageclips die over de bouten worden geschoven om de bekleding tijdens de installatie vast te houden." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Isolatie bij lage temperatuur, ankers aan de koude zijde",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Algemeen gebruik bij middelhoge temperatuur, niet-agressieve atmosferen",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Oxiderende atmosferen; wisselende cycli bij hoge temperatuur",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Gestookte procesovens, stralingsdelen van reformers, standaard keramische vezelinstallaties",
+    "High-temperature oxidising service with excellent creep resistance": "Oxiderend bedrijf bij hoge temperatuur met uitstekende kruipvastheid",
+    "Corrosive or mildly reducing process atmospheres": "Corrosieve of licht reducerende procesatmosferen",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Carbonerende atmosferen: petrochemische krakers, carboniseerovens",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Reformers bij hoge temperatuur, ethyleenkrakers, sterk oxiderend bedrijf",
+    "High-temperature applications with creep loading; hydrogen service": "Toepassingen bij hoge temperatuur met kruipbelasting; waterstofbedrijf"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Keramiek met hoog aluminiumoxidegehalte (Al₂O₃ ≥ 60%)"
+  }
+}

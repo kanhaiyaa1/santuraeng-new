@@ -6,7 +6,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
-import { PRODUCTS, getProduct, type Product } from '@/content/products';
+import { PRODUCTS, type Product } from '@/content/products';
+import { getLocalizedProduct, localizeProduct } from '@/content/product-i18n';
 import { alloySummary, imageAltKind, productTitle, relatedProducts, truncate } from '@/lib/products';
 import ProductGallery from '@/components/products/ProductGallery';
 import AlloyTable from '@/components/products/AlloyTable';
@@ -35,7 +36,7 @@ async function altFor(p: Product, locale: string) {
 export async function generateMetadata({ params: { locale, slug } }: Props): Promise<Metadata> {
   const category = getPlaceholderCategory(slug);
   if (category) return categoryMetadata(category, locale);
-  const product = getProduct(slug);
+  const product = getLocalizedProduct(slug, locale);
   if (!product) return {};
   const t = await getTranslations({ locale, namespace: 'productPage' });
   const products = await getTranslations({ locale, namespace: 'products' });
@@ -43,14 +44,17 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   const kind = imageAltKind(product);
   const description = truncate(t(`metaDescription.${kind}`, { title, lining: products(`linings.${product.lining}`) }));
   const alternates = buildAlternates(`/products/${slug}`, locale);
+  // Long localized names: drop 'Engineering' from the brand suffix to stay under 60 characters.
+  const fullTitle = t('metaTitle', { title });
+  const metaTitle = fullTitle.length < 60 ? fullTitle : t('metaTitleShort', { title });
 
   return {
-    title: { absolute: t('metaTitle', { title }) },
+    title: { absolute: metaTitle },
     description,
     alternates,
     robots: product.comingSoon ? { index: false, follow: true } : undefined,
     openGraph: {
-      title: t('metaTitle', { title }),
+      title: metaTitle,
       description,
       url: alternates.canonical,
       locale,
@@ -66,7 +70,7 @@ export default async function ProductPage({ params: { locale, slug } }: Props) {
     setRequestLocale(locale);
     return <CategoryPlaceholder category={category} locale={locale} />;
   }
-  const product = getProduct(slug);
+  const product = getLocalizedProduct(slug, locale);
   if (!product) notFound();
   setRequestLocale(locale);
 
@@ -78,7 +82,7 @@ export default async function ProductPage({ params: { locale, slug } }: Props) {
 
   const title = productTitle(product);
   const alt = await altFor(product, locale);
-  const related = relatedProducts(product);
+  const related = relatedProducts(product).map((r) => localizeProduct(r, locale));
   const pageUrl = buildAlternates(`/products/${slug}`, locale).canonical;
   const plainDescription = product.description
     .map((b) => (b.type === 'paragraph' ? b.text : b.items.join('; ')))
@@ -144,7 +148,7 @@ export default async function ProductPage({ params: { locale, slug } }: Props) {
       </div>
 
       <div className="mx-auto grid max-w-6xl gap-10 px-6 pt-10 lg:grid-cols-3">
-        <article className="lg:col-span-2">
+        <article className="min-w-0 lg:col-span-2">
           <header>
             {product.code && <p className="text-sm font-semibold tracking-wide text-brand-500">{product.code}</p>}
             <h1 className="mt-1 text-3xl font-bold tracking-tight text-ink sm:text-4xl">{title}</h1>
@@ -169,8 +173,7 @@ export default async function ProductPage({ params: { locale, slug } }: Props) {
           ) : (
             <section className="mt-10" aria-labelledby="description-title">
               <h2 id="description-title" className="text-xl font-bold text-ink">{t('description')}</h2>
-              {locale !== 'en' && <p className="mt-2 text-sm italic text-ink-muted">{t('technicalEnglish')}</p>}
-              <div lang="en" dir="ltr" className="mt-4 space-y-4 text-left leading-relaxed text-ink-body">
+              <div className="mt-4 space-y-4 leading-relaxed text-ink-body">
                 {product.description.map((b, i) =>
                   b.type === 'paragraph' ? (
                     <p key={i}>{b.text}</p>

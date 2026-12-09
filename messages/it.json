@@ -145,6 +145,10 @@
     "names": {
       "AE": "Emirati Arabi Uniti",
       "SA": "Arabia Saudita",
+      "KW": "Kuwait",
+      "QA": "Qatar",
+      "OM": "Oman",
+      "BH": "Bahrein",
       "DE": "Germania",
       "TR": "Turchia",
       "BR": "Brasile",
@@ -156,7 +160,13 @@
       "ES": "Spagna",
       "MX": "Messico",
       "GB": "Regno Unito",
-      "CA": "Canada"
+      "CA": "Canada",
+      "US": "Stati Uniti",
+      "AT": "Austria",
+      "CZ": "Cechia",
+      "SE": "Svezia",
+      "NO": "Norvegia",
+      "FI": "Finlandia"
     },
     "languages": {
       "en": "inglese",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} per {lining}. Prodotto su disegno da Santura Engineering, produttore di ancoraggi refrattari a Mumbai, India.",
       "fibre": "{title} per il rinforzo dei refrattari, da Santura Engineering, produttore di ancoraggi refrattari e fibre d'acciaio a Mumbai, India.",
@@ -235,7 +246,6 @@
       "ceramic": "Ceramica"
     },
     "description": "Descrizione",
-    "technicalEnglish": "Le descrizioni tecniche sono disponibili in inglese.",
     "alloys": "Leghe disponibili",
     "grade": "Lega",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Referenze verificate in Europa",
     "referencesNote": "Forniture a cementifici confermate da ciascun cliente.",
     "clientNoteConfirmed": "Fornitura confermata dal cliente.",
-    "qualityTitle": "Approvazioni di qualità"
+    "qualityTitle": "Approvazioni di qualità",
+    "faqTitle": "Domande frequenti",
+    "alsoSuppliedTitle": "Forniamo anche per {country}",
+    "nearbyTitle": "Mercati vicini"
   },
   "contactPage": {
     "metaTitle": "Contatti Santura Engineering | Produttore di ancoraggi refrattari, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "Un rapporto PMI con le percentuali misurate degli elementi, la conferma della lega rispetto alla specifica e la tracciabilità tramite numero di colata fino al certificato originale del materiale."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Ancoraggi Refrattari per Cemento e Calce | Santura",
+    "metaDescription": "Ancoraggi refrattari dal 1980 per forni da cemento, preriscaldatori, calcinatori e raffreddatori: tipi V, Y e corrugati in AISI 310. Export in 25+ paesi.",
+    "navLabel": "Industria del cemento e della calce",
+    "breadcrumb": "Cemento e calce",
+    "eyebrow": "Settori · Cemento e calce",
+    "h1": "Ancoraggi Refrattari per Forni da Cemento, Torri di Preriscaldo, Raffreddatori e Calcinatori",
+    "subheading": "I cementifici utilizzano rivestimenti in calcestruzzo refrattario ancorati dai cicloni del preriscaldatore fino alla cappa del forno e al raffreddatore del clinker. Produciamo ancoraggi a V, a Y, corrugati e supporti per mattoni per cementifici e impianti di calce, soprattutto in AISI 310 con certificati EN 10204 3.1, ed esportiamo in oltre 25 paesi dal 1980.",
+    "ctaHero": "Richiedi un'offerta per ancoraggi da cementificio",
+    "whyTitle": "Perché i cementifici hanno bisogno di ancoraggi refrattari",
+    "why": [
+      "Un forno rotante da cemento è un tubo d'acciaio rotante, tipicamente lungo 50–100 m e con diametro di 4–6 m, in cui la farina cruda viene cotta in clinker a temperature del materiale fino a circa 1.450 °C. A monte, una torre di cicloni e un calcinatore riscaldano e decarbonatano la farina; a valle, un raffreddatore a griglia recupera il calore del clinker. Ognuno di questi apparecchi ha un rivestimento refrattario che protegge il mantello d'acciaio e trattiene il calore nel processo.",
+      "I rivestimenti in mattoni si reggono per la propria geometria, i calcestruzzi refrattari monolitici no: sono fissati al mantello con ancoraggi metallici saldati alla lamiera. Il calcestruzzo refrattario si usa dove la forma è complessa o il tempo di installazione conta: cicloni, calcinatori, condotti di risalita e dell'aria terziaria, ingresso e uscita del forno, cappa del forno, pareti e tetto del raffreddatore. I combustibili alternativi, come pneumatici, CSS e biomasse, aumentano il carico chimico su questi rivestimenti, soprattutto nel calcinatore e nei cicloni inferiori.",
+      "Quando un rivestimento cede, il mantello si surriscalda, con punti caldi visibili sul forno o sull'involucro, e di solito l'impianto deve fermarsi. Progetto, lega, interasse e installazione degli ancoraggi sono tra le prime cose che gli ingegneri dei refrattari verificano dopo un guasto, ed è per questo che le specifiche dei cementifici li definiscono con precisione."
+    ],
+    "zonesTitle": "Dove si usano gli ancoraggi in un cementificio",
+    "zonesIntro": "Condizioni tipiche per zona d'impianto. Le temperature sono valori approssimativi di gas o materiale e variano con il tipo di forno, il combustibile e la produzione; la temperatura alla punta dell'ancoraggio, dentro il rivestimento, è molto più bassa. Il progetto definitivo dell'ancoraggio segue la specifica di rivestimento del fornitore di refrattari.",
+    "labels": {
+      "temp": "Temperatura tipica",
+      "lining": "Rivestimento",
+      "stress": "Sollecitazioni principali",
+      "anchor": "Tipi di ancoraggio",
+      "alloy": "Lega usuale",
+      "notes": "Note"
+    },
+    "zones": [
+      {
+        "name": "Torre di preriscaldo (stadi di ciclone 1–5)",
+        "temp": "Circa 300–900 °C, crescente dallo stadio superiore a quello inferiore",
+        "lining": "Calcestruzzi refrattari: argilla refrattaria nei cicloni superiori, qualità ricche di allumina e resistenti agli alcali più in basso",
+        "stress": "Abrasione della farina cruda, attacco di alcali e zolfo, cicli termici",
+        "anchor": "Ancoraggi a V sulle pareti dei cicloni; ancoraggi a Y sui tetti e in altre zone a soffitto",
+        "alloy": "AISI 304 negli stadi superiori più freddi; AISI 310 negli stadi inferiori e nelle zone ricche di alcali",
+        "notes": "I tetti dei cicloni sono installazioni a soffitto in cui gli ancoraggi portano il peso del calcestruzzo, quindi forma e interasse degli ancoraggi sono critici. L'interasse è fissato dal progetto del rivestimento ed è spesso compreso tra 200 e 300 mm."
+      },
+      {
+        "name": "Calcinatore e condotto di risalita",
+        "temp": "Circa 850–1.100 °C",
+        "lining": "Calcestruzzi ad alto tenore di allumina, spesso resistenti agli alcali o con carburo di silicio",
+        "stress": "Attacco di alcali, zolfo e cloro, accentuato dai combustibili alternativi; alta temperatura",
+        "anchor": "Ancoraggi a V corrugati, ancoraggi a H corrugati o ancoraggi a Y per calcestruzzi densi",
+        "alloy": "AISI 310; 253MA o leghe superiori vicino ai bruciatori se la specifica lo richiede",
+        "notes": "Il calcinatore brucia gran parte del combustibile dell'impianto, tipicamente circa il 60%. Nei calcinatori e nei condotti di risalita si preferiscono i calcestruzzi perché si installano rapidamente durante una fermata."
+      },
+      {
+        "name": "Condotto dell'aria terziaria",
+        "temp": "Circa 800–1.000 °C",
+        "lining": "Calcestruzzi resistenti all'abrasione",
+        "stress": "Forte abrasione da polvere di clinker, soprattutto in curve e serrande",
+        "anchor": "Ancoraggi a V nei tratti rettilinei; ancoraggi corrugati in curve, serrande e altre zone di usura",
+        "alloy": "AISI 310",
+        "notes": "Il condotto porta aria calda dalla cappa del forno o dal raffreddatore al calcinatore. Il carico di polvere di clinker rende la resistenza all'abrasione il criterio di scelta principale."
+      },
+      {
+        "name": "Ingresso e uscita del forno",
+        "temp": "Ingresso circa 900–1.100 °C; uscita circa 1.000–1.200 °C",
+        "lining": "Calcestruzzo al cono d'ingresso, all'uscita e all'anello di testata; mattoni lungo il forno",
+        "stress": "Cicli termici, sollecitazioni meccaniche da rotazione e ovalizzazione del mantello, attacco alcalino all'ingresso",
+        "anchor": "Ancoraggi a V o a Y nelle sezioni in calcestruzzo; ancoraggi pesanti nei segmenti densi dell'anello di testata",
+        "alloy": "AISI 310",
+        "notes": "Solo le sezioni del forno rivestite in calcestruzzo usano ancoraggi metallici. Le zone di transizione e di cottura rivestite in mattoni non sono ancorate (vedi la sezione successiva)."
+      },
+      {
+        "name": "Cappa del forno e anello di testata",
+        "temp": "Circa 1.000–1.400 °C sulla faccia calda",
+        "lining": "Calcestruzzi ad alto tenore di allumina o con carburo di silicio; mattoni in alcuni progetti",
+        "stress": "Shock termico, abrasione dal clinker in caduta e dalla polvere, attacco chimico",
+        "anchor": "Ancoraggi a Y, ancoraggi a V e a H corrugati; supporti per mattoni dove le pareti sono in mattoni",
+        "alloy": "AISI 310; leghe superiori come 253MA o Inconel 601 solo quando la specifica lo richiede",
+        "notes": "La cappa e l'anello di testata allo scarico del forno sono tra le zone più impegnative dell'impianto e spesso si rivestono con pezzi prefabbricati o sistemi ancoraggio-calcestruzzo su misura."
+      },
+      {
+        "name": "Raffreddatore del clinker",
+        "temp": "Fino a circa 1.200 °C nella sezione calda; sotto circa 400 °C nella sezione fredda",
+        "lining": "Calcestruzzi su pareti e tetto; mattoni o prefabbricati in alcuni progetti",
+        "stress": "Rapide variazioni di temperatura, shock termico, abrasione del clinker",
+        "anchor": "Ancoraggi a V sulle pareti; ancoraggi a Y sul tetto e in altre posizioni a soffitto",
+        "alloy": "AISI 310 nella sezione calda; AISI 304 utilizzabile nella sezione fredda",
+        "notes": "I tetti dei raffreddatori sono un punto frequente di cedimento: l'accumulo di polvere sul tetto e la dilatazione differenziale fra ancoraggio, mantello e calcestruzzo aumentano temperatura e sollecitazioni dell'ancoraggio. Qui lega e interasse corretti contano più che altrove."
+      }
+    ],
+    "kilnTitle": "Dentro il forno rotante: dove si usano gli ancoraggi e dove no",
+    "kilnIntro": "La maggior parte della lunghezza del forno è rivestita in mattoni. Gli ancoraggi metallici si usano solo nelle sezioni in calcestruzzo alle due estremità.",
+    "kilnCols": {
+      "zone": "Zona del forno",
+      "temp": "Temperatura tipica",
+      "lining": "Rivestimento",
+      "anchors": "Ancoraggi metallici"
+    },
+    "kiln": [
+      {
+        "zone": "Cono e zona d'ingresso",
+        "temp": "Circa 900–1.100 °C",
+        "lining": "Calcestruzzo",
+        "anchors": "Sì: ancoraggi a V o a Y"
+      },
+      {
+        "zone": "Zona di transizione superiore",
+        "temp": "Circa 1.100–1.300 °C",
+        "lining": "Mattoni",
+        "anchors": "No"
+      },
+      {
+        "zone": "Zona di cottura (sinterizzazione)",
+        "temp": "Materiale fino a circa 1.450 °C",
+        "lining": "Mattoni di magnesia o magnesia-spinello",
+        "anchors": "No: oltre il limite di qualsiasi lega per ancoraggi"
+      },
+      {
+        "zone": "Zona di transizione inferiore",
+        "temp": "Circa 1.100–1.350 °C",
+        "lining": "Mattoni",
+        "anchors": "No"
+      },
+      {
+        "zone": "Uscita e anello di testata",
+        "temp": "Circa 1.000–1.200 °C",
+        "lining": "Calcestruzzo o segmenti prefabbricati",
+        "anchors": "Sì: ancoraggi pesanti"
+      }
+    ],
+    "kilnNote": "La zona di cottura non usa ancoraggi metallici. Il suo rivestimento in mattoni è tenuto dalla geometria ad anello del mantello; gli ancoraggi metallici compaiono solo dove si installa calcestruzzo.",
+    "selectionTitle": "Come scegliere il tipo di ancoraggio",
+    "selectionCols": {
+      "type": "Tipo di ancoraggio",
+      "product": "Prodotto",
+      "bestFor": "Indicato per",
+      "alloys": "Leghe usuali",
+      "advantage": "Perché si usa"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancoraggio a V",
+        "bestFor": "Pareti dei cicloni, tratti rettilinei del condotto aria terziaria, pareti del raffreddatore",
+        "advantage": "Semplice, economico e rapido da saldare; adatto a calcestruzzi da leggeri a molto densi"
+      },
+      "corrugatedV": {
+        "type": "Ancoraggio a V tondo corrugato",
+        "bestFor": "Pareti del calcinatore, curve dei condotti, ingresso del forno",
+        "advantage": "Le gambe corrugate fanno presa nel calcestruzzo denso e resistono all'estrazione nei cicli termici; adatti alla saldatura a pistola"
+      },
+      "flatY": {
+        "type": "Ancoraggio a Y piatto",
+        "bestFor": "Tetti dei cicloni, tetti del raffreddatore e altre posizioni a soffitto",
+        "advantage": "I rebbi piatti, aperti dopo la saldatura, trattengono bene il calcestruzzo a soffitto"
+      },
+      "splitY": {
+        "type": "Ancoraggio a Y spaccato",
+        "bestFor": "Zone generali in calcestruzzo, condotti, pareti del preriscaldatore e del raffreddatore",
+        "advantage": "L'ancoraggio per calcestruzzo più usato, per refrattari da leggeri a densi; adatto alla saldatura a prigioniero e a pistola"
+      },
+      "h": {
+        "type": "Ancoraggio a H corrugato",
+        "bestFor": "Calcestruzzo denso in zone molto sollecitate come la cappa del forno",
+        "advantage": "Progettato per la saldatura manuale; la corrugazione migliora la tenuta nei calcestruzzi densi"
+      },
+      "bullhorn": {
+        "type": "Ancoraggio bullhorn corrugato",
+        "bestFor": "Calcestruzzi di densità leggera e media in condotti e carter",
+        "advantage": "Ancoraggio corrugato molto diffuso nei cementifici; alcune versioni sono adatte alla saldatura a pistola"
+      },
+      "brick": {
+        "type": "Supporti, graffe e cambrette per mattoni",
+        "bestFor": "Pareti in mattoni di preriscaldatore, cappa del forno e raffreddatore",
+        "advantage": "Sostengono e trattengono i rivestimenti in mattoni; realizzati secondo la geometria del mattone"
+      }
+    },
+    "alloyTitle": "Guida a leghe e temperature",
+    "alloyCols": {
+      "grade": "Lega",
+      "temp": "Max. approssimativa alla punta",
+      "use": "Uso tipico in cementificio"
+    },
+    "alloyUse": {
+      "304": "Cicloni superiori del preriscaldatore, sezione fredda del raffreddatore",
+      "309": "Temperature intermedie, se specificato",
+      "310": "La lega standard per ancoraggi da cementificio: cicloni inferiori, calcinatore, condotti, ingresso e uscita del forno, cappa, sezione calda del raffreddatore",
+      "601": "Solo posizioni eccezionali, quando la specifica richiede una lega di nichel",
+      "253MA": "Zone calde e ossidanti dove si cerca una resistenza all'ossidazione e allo scorrimento superiore al 310"
+    },
+    "alloyNote": "Temperature massime approssimative alla punta dell'ancoraggio in servizio continuo, secondo le linee guida pubblicate sull'ancoraggio dei refrattari. La punta lavora molto più fredda della faccia calda per il gradiente termico nel rivestimento; per questo gli ancoraggi in AISI 310 funzionano in zone la cui faccia calda supera i 927 °C. I cementifici badano ai costi e usano il 310 ovunque sia sufficiente; il calcolo termico del progettista del rivestimento stabilisce la lega definitiva.",
+    "limeTitle": "Forni da calce",
+    "lime": [
+      "I forni rotanti da calce usano lo stesso tipo di apparecchiature dei forni da cemento su scala minore: preriscaldatore o sezione d'ingresso, forno rotante, cappa e raffreddatore. Le temperature di cottura sono inferiori a quelle del clinker. Il calcestruzzo si usa all'ingresso, all'uscita e nella cappa ed è trattenuto dagli stessi ancoraggi a V e a Y, tipicamente AISI 310 nelle zone calde e AISI 304 in quelle più fredde.",
+      "I forni verticali hanno un mantello fisso, quindi i loro ancoraggi non subiscono carichi da rotazione. I loro rivestimenti multistrato usano calcestruzzo ancorato dove il progetto lo prevede, per esempio nelle transizioni e nelle aperture, e forniamo gli ancoraggi su disegno del costruttore del forno."
+    ],
+    "whyUsTitle": "Perché i cementifici lavorano con Santura",
+    "whyUs": [
+      {
+        "title": "Produciamo ancoraggi dal 1980",
+        "text": "Gli ancoraggi refrattari sono il nostro prodotto principale da oltre quarant'anni e i cementifici sono uno dei nostri mercati principali."
+      },
+      {
+        "title": "Referenze europee nel cemento",
+        "text": "Abbiamo fornito CEMEX in Croazia (forniture per revisione del forno, 2024–2026), Spagna (stabilimento di Alcanar) e Repubblica Ceca (manutenzione e rifacimento dei rivestimenti)."
+      },
+      {
+        "title": "Tutte le zone da un unico fornitore",
+        "text": "Ancoraggi a V, a Y, corrugati, a H e bullhorn, supporti per mattoni e fibre d'acciaio inox, in acciaio al carbonio, 304, 309, 310, 253MA e leghe di nichel come Inconel 601."
+      },
+      {
+        "title": "Su vostro disegno",
+        "text": "Altezze, lunghezze delle gambe, angoli dei rebbi e basi speciali per particolari cicloni, calcinatori o raffreddatori."
+      },
+      {
+        "title": "Materiale certificato",
+        "text": "Certificati originali di acciaieria EN 10204 3.1 e verifica PMI della lega su ogni ordine."
+      }
+    ],
+    "moreTitle": "Prodotti correlati",
+    "allAnchors": "Tutti gli ancoraggi refrattari",
+    "steelFibres": "Fibre d'acciaio per calcestruzzi refrattari",
+    "countriesTitle": "Mercati del cemento che serviamo",
+    "countriesText": "Pagine per paese con i produttori di cemento locali, rotte di spedizione e documentazione:",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Quali tipi di ancoraggio si usano nei cicloni del preriscaldatore di un forno da cemento?",
+        "a": "Sulle pareti dei cicloni si usano ancoraggi a V e sui tetti e altre zone a soffitto ancoraggi a Y, perché lì l'ancoraggio porta il peso del calcestruzzo. L'AISI 304 è comune negli stadi superiori più freddi, l'AISI 310 negli stadi inferiori e dove l'attacco alcalino è forte. L'interasse segue il progetto del rivestimento ed è spesso di 200–300 mm, secondo densità del calcestruzzo e spessore del rivestimento."
+      },
+      {
+        "q": "Perché nella zona di cottura del forno da cemento non ci sono ancoraggi metallici?",
+        "a": "La temperatura del materiale nella zona di cottura raggiunge circa 1.450 °C e quella della fiamma è molto più alta, oltre il limite di servizio di qualsiasi lega per ancoraggi praticabile; perfino l'Inconel 601 è limitato a circa 1.093 °C. La zona è rivestita con mattoni di magnesia o magnesia-spinello, tenuti dalla geometria ad anello del mantello. Gli ancoraggi metallici si usano solo dove c'è calcestruzzo, soprattutto all'ingresso del forno, all'uscita e all'anello di testata."
+      },
+      {
+        "q": "Che cosa causa il cedimento degli ancoraggi refrattari nei raffreddatori del clinker?",
+        "a": "Le cause più comuni sono il surriscaldamento degli ancoraggi, per esempio quando la polvere si accumula sul tetto del raffreddatore e aumenta la temperatura di rivestimento e mantello; la dilatazione differenziale fra ancoraggio, mantello e calcestruzzo; un interasse non adatto al calcestruzzo; e l'attacco chimico. Usare AISI 310 invece del 304 nella sezione calda e rispettare l'interasse del progettista prolunga la vita degli ancoraggi."
+      },
+      {
+        "q": "Quale lega usare per gli ancoraggi del calcinatore?",
+        "a": "L'AISI 310 (circa 25% di cromo e 20% di nichel) è la scelta standard, con una temperatura massima alla punta dell'ancoraggio di circa 927 °C in servizio continuo. I calcinatori lavorano a circa 850–1.100 °C e i combustibili alternativi aggiungono attacco di alcali, zolfo e cloro. Dove la specifica chiede più margine vicino ai bruciatori si usano leghe superiori come il 253MA. Si preferiscono profili corrugati perché si ancorano meglio nei calcestruzzi densi ad alto tenore di allumina usati nei calcinatori."
+      },
+      {
+        "q": "Santura fornisce ancoraggi per forni da calce?",
+        "a": "Sì. I forni rotanti da calce usano gli stessi sistemi di ancoraggi a V e a Y dei forni da cemento nelle zone di ingresso, uscita e cappa rivestite in calcestruzzo, tipicamente in AISI 310 e AISI 304, e forniamo ancoraggi per forni verticali su disegno del costruttore del forno. Ogni ordine è accompagnato da certificati EN 10204 3.1."
+      }
+    ],
+    "ctaTitle": "State pianificando una fermata del forno o un rifacimento?",
+    "ctaText": "Inviateci il disegno, la specifica del rivestimento o l'elenco degli ancoraggi e vi faremo un'offerta con materiale, quantità e consegna.",
+    "ctaRfq": "Richiedi un'offerta",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "oilGasPage": {
+    "metaTitle": "Ancoraggi Refrattari per Oil & Gas | Santura",
+    "metaDescription": "Ancoraggi refrattari dal 1980 per raffinerie, unità FCC, forni, impianti zolfo e cracker: tipi V, Y, corrugati e per fibra. Export in 25+ paesi.",
+    "navLabel": "Industria oil & gas",
+    "breadcrumb": "Oil & Gas",
+    "eyebrow": "Settori · Oil & Gas",
+    "h1": "Ancoraggi Refrattari per Raffinerie, Impianti Petrolchimici e Trattamento Gas",
+    "subheading": "Unità FCC, forni di processo, unità di recupero zolfo, reformer e cracker dipendono da rivestimenti refrattari ancorati. Produciamo ancoraggi a V, a Y, corrugati e perni per fibra, oltre a componenti per forni, secondo la specifica del vostro progetto, con certificati EN 10204 3.1 e rapporti PMI, ed esportiamo in oltre 25 paesi dal 1980.",
+    "ctaHero": "Richiedi un'offerta per ancoraggi oil & gas",
+    "whyTitle": "Perché gli impianti oil & gas hanno bisogno di ancoraggi refrattari",
+    "why": [
+      "Una raffineria, un impianto petrolchimico o un impianto di trattamento gas gestisce decine di recipienti, forni, condotti e linee di trasferimento rivestiti di refrattario. Questi rivestimenti sono esposti ad alte temperature, all'erosione di particelle di catalizzatore e coke e ad atmosfere corrosive con idrogeno e composti di zolfo. Il rivestimento protegge il mantello in acciaio e mantiene fredda la carcassa; quando cede, le conseguenze vanno da punti caldi e perdite di energia a una fermata non programmata.",
+      "I rivestimenti monolitici colati e spruzzati sono trattenuti da ancoraggi metallici saldati alla carcassa. Le coperte e i moduli in fibra ceramica dei forni di processo sono fissati con perni e prigionieri saldati. I rivestimenti in mattoni, come la faccia calda del forno di reazione di un'unità di recupero zolfo, poggiano su uno strato di calcestruzzo refrattario ancorato. Alcuni rivestimenti antierosione nelle unità FCC e nei canali delle caldaie a recupero usano hexmesh al posto degli ancoraggi singoli.",
+      "Materiale, forma, passo e saldatura degli ancoraggi sono definiti nella specifica di progetto, di solito basata su API 936 e sugli standard del proprietario o del licenziante. La maggior parte degli ancoraggi viene acquistata per fermate programmate, con date di consegna fisse, e ogni ancoraggio deve arrivare con la sua documentazione di materiale."
+    ],
+    "unitsTitle": "Dove si usano gli ancoraggi in raffinerie e impianti petrolchimici",
+    "unitsIntro": "Condizioni tipiche per unità. Le temperature sono approssimative, di processo o dei fumi, e variano con progetto ed esercizio; la temperatura in punta all'ancoraggio, all'interno del rivestimento, è molto più bassa. Il progetto finale dell'ancoraggio segue la specifica del rivestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura tipica",
+      "lining": "Rivestimento",
+      "anchors": "Ancoraggi"
+    },
+    "units": [
+      {
+        "name": "Unità di cracking catalitico a letto fluido (FCC)",
+        "intro": "L'unità FCC usa più combinazioni di refrattari di qualsiasi altra unità di raffineria. L'erosione del catalizzatore in circolazione è la causa principale di usura del rivestimento, quindi la scelta dell'ancoraggio mette al primo posto la tenuta nel calcestruzzo denso.",
+        "rows": [
+          {
+            "component": "Riser e reattore",
+            "temp": "Processo a circa 500–550 °C; il catalizzatore arriva dal rigeneratore a circa 650–760 °C",
+            "lining": "Calcestruzzo denso antierosione; strato isolante nei progetti a doppio strato",
+            "anchors": "Ancoraggi a V corrugati o hexmesh per lo strato antierosione; ancoraggi a V per lo strato isolante; AISI 304 o 310"
+          },
+          {
+            "component": "Rigeneratore",
+            "temp": "Circa 650–760 °C; di più durante l'afterburn",
+            "lining": "Calcestruzzi antierosione e isolanti",
+            "anchors": "Ancoraggi a V e a V corrugati sulle pareti; ancoraggi a Y sulla cupola e nelle zone a soffitto; AISI 310"
+          },
+          {
+            "component": "Cicloni",
+            "temp": "Circa 650–760 °C nel rigeneratore",
+            "lining": "Rivestimento antierosione sottile su superfici curve",
+            "anchors": "Di solito hexmesh; ancoraggi singoli dimensionati per piccoli raggi dove il progetto lo consente"
+          },
+          {
+            "component": "Standpipe e linee di trasferimento",
+            "temp": "Circa 500–760 °C",
+            "lining": "Calcestruzzo antierosione",
+            "anchors": "Ancoraggi a V corrugati o hexmesh; AISI 310"
+          },
+          {
+            "component": "Condotti fumi e valvole a saracinesca",
+            "temp": "Circa 300–700 °C",
+            "lining": "Calcestruzzo isolante; antierosione ad alta velocità",
+            "anchors": "Ancoraggi a V; AISI 304 nei condotti più freddi, AISI 310 vicino al rigeneratore"
+          }
+        ],
+        "notes": [
+          "L'afterburn nel rigeneratore può portare la temperatura oltre il valore di progetto, quindi la lega dell'ancoraggio deve avere margine.",
+          "Le fermate FCC sono brevi, quindi gli ancoraggi devono arrivare completi, suddivisi per zona e pienamente documentati."
+        ]
+      },
+      {
+        "name": "Forni di processo e riscaldatori",
+        "intro": "I forni di greggio, vuoto, coking, visbreaking, idrotrattamento e hydrocracking sono costruiti secondo API 560. I loro rivestimenti sono in fibra ceramica, calcestruzzo refrattario, mattoni isolanti o una combinazione.",
+        "rows": [
+          {
+            "component": "Pareti della zona radiante",
+            "temp": "Circa 800–1.100 °C sulla faccia calda",
+            "lining": "Coperta o moduli in fibra ceramica; calcestruzzo refrattario; mattoni isolanti con strato di supporto",
+            "anchors": "Perni per fibra saldati con rondelle di bloccaggio rapido, prigionieri filettati per moduli o ancoraggi a V per calcestruzzo; AISI 304 o 310"
+          },
+          {
+            "component": "Suola",
+            "temp": "Circa 800–1.000 °C",
+            "lining": "Calcestruzzo refrattario, spesso con faccia calda densa, o mattoni",
+            "anchors": "Ancoraggi a V negli strati di calcestruzzo"
+          },
+          {
+            "component": "Volta e tetto",
+            "temp": "Circa 800–1.100 °C",
+            "lining": "Moduli in fibra ceramica o calcestruzzo refrattario",
+            "anchors": "Prigionieri per moduli, o ancoraggi a Y dove il calcestruzzo è a soffitto; AISI 310 in servizio caldo"
+          },
+          {
+            "component": "Zona convettiva, condotto e camino",
+            "temp": "Circa 200–600 °C",
+            "lining": "Calcestruzzo isolante o fibra ceramica",
+            "anchors": "Ancoraggi a V o perni per fibra; AISI 304 è di solito sufficiente"
+          }
+        ],
+        "notes": [
+          "I blocchi bruciatore sono pezzi prefabbricati fissati dal progetto del bruciatore, non da ancoraggi in filo.",
+          "I forni alimentati a olio combustibile pesante producono ceneri di vanadio e sodio che attaccano sia il refrattario sia le parti metalliche ad alta temperatura.",
+          "La disposizione degli ancoraggi non deve creare ponti termici che surriscaldino la carcassa."
+        ]
+      },
+      {
+        "name": "Unità di recupero zolfo (processo Claus)",
+        "intro": "Il forno di reazione dell'unità di recupero zolfo è uno dei servizi refrattari più gravosi di una raffineria o di un impianto gas, e un cedimento del rivestimento può rilasciare acido solfidrico e anidride solforosa.",
+        "rows": [
+          {
+            "component": "Forno di reazione (reattore termico)",
+            "temp": "Oltre circa 1.100 °C; di più con arricchimento di ossigeno, anche oltre 1.500 °C",
+            "lining": "Faccia calda in mattoni ad alto tenore di allumina su uno strato di calcestruzzo isolante",
+            "anchors": "Gli ancoraggi metallici trattengono solo il calcestruzzo di supporto; la faccia calda in mattoni non è ancorata. Di solito AISI 310"
+          },
+          {
+            "component": "Canale e piastra tubiera della caldaia a recupero",
+            "temp": "Gas del forno alla piastra tubiera d'ingresso",
+            "lining": "Calcestruzzo su canale e piastra tubiera, con ferrule ceramiche nei tubi",
+            "anchors": "Ancoraggi a V o hexmesh sul canale; le ferrule ceramiche proteggono gli ingressi dei tubi"
+          },
+          {
+            "component": "Inceneritore (ossidatore termico) e camino",
+            "temp": "Circa 650–1.000 °C",
+            "lining": "Calcestruzzo refrattario, mattoni o fibra ceramica",
+            "anchors": "Ancoraggi a V e a Y per calcestruzzo, perni per coperta; AISI 310 nelle zone calde"
+          },
+          {
+            "component": "Convertitori, condensatori e tubazioni rivestite",
+            "temp": "Circa 200–350 °C",
+            "lining": "Calcestruzzo isolante dove il rivestimento è interno",
+            "anchors": "Ancoraggi a V; AISI 304"
+          }
+        ],
+        "notes": [
+          "I composti di zolfo attaccano i metalli ad alta temperatura, e le leghe ad alto tenore di nichel sono vulnerabili alla solforazione. La lega dell'ancoraggio segue la specifica del licenziante o del proprietario per ciascuna zona.",
+          "L'arricchimento di ossigeno, usato per aumentare la capacità dell'unità, alza la temperatura del forno e le sollecitazioni sull'intero sistema di rivestimento."
+        ]
+      },
+      {
+        "name": "Reformer e impianti di idrogeno",
+        "intro": "Gli steam reformer a metano e i forni di reforming della nafta combinano una grande camera di combustione con linee di gas caldo isolate internamente.",
+        "rows": [
+          {
+            "component": "Camera di combustione del reformer",
+            "temp": "Fumi a circa 900–1.000 °C",
+            "lining": "Moduli o coperta in fibra ceramica; calcestruzzo isolante o mattoni isolanti",
+            "anchors": "Perni per fibra e prigionieri per moduli; ancoraggi a V per calcestruzzo; AISI 310"
+          },
+          {
+            "component": "Collettori di uscita e linee di trasferimento verso la caldaia a recupero",
+            "temp": "Gas di processo ricco di idrogeno a circa 800–950 °C",
+            "lining": "Calcestruzzo denso, a basso tenore di silice, resistente all'idrogeno",
+            "anchors": "Ancoraggi a V o a V corrugati; AISI 310 o come da specifica"
+          },
+          {
+            "component": "Condotti fumi",
+            "temp": "Circa 300–1.000 °C",
+            "lining": "Calcestruzzo isolante o fibra ceramica",
+            "anchors": "Ancoraggi a V e perni per fibra"
+          }
+        ],
+        "notes": [
+          "Le giunzioni tra collettori, linee di trasferimento e caldaia sono soggette a dilatazioni differenziali; disposizione degli ancoraggi e giunti di dilatazione seguono i dettagli del progettista del rivestimento."
+        ]
+      },
+      {
+        "name": "Cracker di etilene e forni petrolchimici",
+        "intro": "I forni di steam cracking lavorano con alcune delle temperature di camera più alte dell'industria di processo.",
+        "rows": [
+          {
+            "component": "Camera del forno di cracking",
+            "temp": "Circa 1.000–1.200 °C",
+            "lining": "Moduli in fibra ceramica, mattoni isolanti o calcestruzzo refrattario",
+            "anchors": "Prigionieri per moduli e perni per fibra; ancoraggi a V per calcestruzzo; AISI 310"
+          },
+          {
+            "component": "Ingresso dello scambiatore sulla linea di trasferimento (TLE)",
+            "temp": "Gas di cracking a circa 800–850 °C",
+            "lining": "Calcestruzzo denso antierosione",
+            "anchors": "Ancoraggi a V o a V corrugati; AISI 310 o 253MA come da specifica"
+          },
+          {
+            "component": "Condotti e camino",
+            "temp": "Circa 200–500 °C",
+            "lining": "Calcestruzzo isolante o fibra ceramica",
+            "anchors": "Ancoraggi a V o perni per fibra; AISI 304"
+          }
+        ],
+        "notes": [
+          "Il rivestimento all'ingresso del TLE è una voce di manutenzione ricorrente, quindi un sistema di ancoraggio durevole allunga l'intervallo tra i rifacimenti."
+        ]
+      }
+    ],
+    "hexmeshNote": "L'hexmesh (hex steel) è spesso prescritto per rivestimenti antierosione sottili nei cicloni FCC e in alcune linee di trasferimento e canali di caldaia. Non produciamo hexmesh. Dove il progetto del rivestimento prevede ancoraggi singoli, forniamo ancoraggi a V corrugati e altri ancoraggi per calcestruzzo secondo disegno.",
+    "selectionTitle": "Scegliere il tipo di ancoraggio",
+    "selectionCols": {
+      "type": "Tipo di ancoraggio",
+      "product": "Prodotto",
+      "bestFor": "Indicato per",
+      "alloys": "Leghe usuali",
+      "advantage": "Perché si usa"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancoraggio a V",
+        "bestFor": "Pareti in calcestruzzo di forni, condotti e camini; strati isolanti di supporto; convertitori e tubazioni dell'unità zolfo",
+        "advantage": "L'ancoraggio per calcestruzzo più comune in raffineria; semplice, economico e rapido da saldare"
+      },
+      "corrugatedV": {
+        "type": "Ancoraggio a V tondo corrugato",
+        "bestFor": "Rivestimenti antierosione FCC, linee di trasferimento, ingressi TLE, calcestruzzo di supporto dell'unità zolfo",
+        "advantage": "Le gambe corrugate fanno presa nel calcestruzzo denso e resistono allo sfilamento con i cicli termici; adatto alla saldatura a pistola"
+      },
+      "flatY": {
+        "type": "Ancoraggio a Y piatto",
+        "bestFor": "Tetti, cupole del rigeneratore e altri rivestimenti in calcestruzzo a soffitto o di grande spessore",
+        "advantage": "Le punte piatte, aperte dopo la saldatura, assicurano una tenuta solida a soffitto"
+      },
+      "splitY": {
+        "type": "Ancoraggio a Y aperto",
+        "bestFor": "Suole e pareti di forni, condotti e calcestruzzo dei reformer",
+        "advantage": "Molto usato con calcestruzzi da leggeri a densi; adatto alla saldatura a prigioniero e a pistola"
+      },
+      "h": {
+        "type": "Ancoraggio ad H corrugato",
+        "bestFor": "Calcestruzzo denso in zone molto sollecitate",
+        "advantage": "Progettato per la saldatura manuale; la corrugazione migliora la tenuta nei calcestruzzi densi"
+      },
+      "bullhorn": {
+        "type": "Ancoraggio bullhorn corrugato",
+        "bestFor": "Casse dei forni e involucri FCC con calcestruzzi leggeri e di media densità",
+        "advantage": "Gambe corrugate con base larga; alcune versioni sono adatte alla saldatura a pistola"
+      },
+      "fibre": {
+        "type": "Perni per fibra, prigionieri filettati e rondelle",
+        "bestFor": "Rivestimenti in coperta e moduli di fibra ceramica in forni di processo, reformer e cracker",
+        "advantage": "Perni saldati con rondelle di bloccaggio rapido, prigionieri filettati e ferrule e rondelle ceramiche per le posizioni più calde"
+      },
+      "brick": {
+        "type": "Ancoraggi di ritegno e supporti per mattoni",
+        "bestFor": "Pareti in mattoni e mattoni isolanti di forni, forni zolfo e inceneritori",
+        "advantage": "Collegano le pareti in mattoni alla carcassa e ne sostengono il peso"
+      }
+    },
+    "alloyTitle": "Guida alle temperature delle leghe",
+    "alloyCols": {
+      "grade": "Lega",
+      "temp": "Max. approssimativo in punta all'ancoraggio",
+      "use": "Uso tipico nell'oil & gas"
+    },
+    "alloyUse": {
+      "304": "Camini, zone convettive, convertitori e condensatori dell'unità zolfo, strati isolanti di supporto",
+      "309": "Temperature intermedie, se prescritto",
+      "310": "La scelta usuale oltre circa 800 °C: unità FCC, zone radianti dei forni, reformer e cracker, calcestruzzo di supporto dell'unità zolfo",
+      "601": "Posizioni ossidanti eccezionali in cui la specifica richiede una lega di nichel; non è una scelta standard in servizio con zolfo",
+      "253MA": "Posizioni calde e ossidanti dove si vuole una resistenza all'ossidazione e al creep superiore al 310"
+    },
+    "alloyNote": "Temperature massime approssimative in punta all'ancoraggio in servizio continuo, da linee guida pubblicate sull'ancoraggio dei refrattari. La punta lavora molto più fredda della faccia calda per il gradiente di temperatura nel rivestimento. L'atmosfera conta quanto la temperatura: composti di zolfo, ceneri di vanadio e condizioni riducenti possono escludere una lega che sarebbe adatta in servizio pulito e ossidante. Forniamo anche 316, 321, 330 e Alloy 800 quando la specifica lo richiede.",
+    "standardsTitle": "Norme per l'ancoraggio refrattario nell'oil & gas",
+    "standardsIntro": "I progetti oil & gas definiscono gli ancoraggi attraverso un numero ridotto di norme di settore e aziendali. Produciamo secondo i disegni degli ancoraggi, i materiali e i requisiti di ispezione della specifica che ci inviate.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Controllo qualità dell'installazione refrattaria: ispezione e prove di rivestimenti e materiali refrattari monolitici, ancoraggi compresi. API certifica inoltre i singoli ispettori di refrattari secondo API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Forni di processo per servizio generale di raffineria, inclusi i requisiti di refrattario e ancoraggio delle carcasse."
+      },
+      {
+        "code": "Saudi Aramco serie SAES-N",
+        "text": "Le norme sui refrattari di Saudi Aramco: SAES-N-100 per i sistemi refrattari, con altre norme per la posa di calcestruzzi e rivestimenti ad altissima resistenza all'erosione, e disegni standard per i dettagli di ancoraggio."
+      },
+      {
+        "code": "Norme ADNOC",
+        "text": "Norme di ingegneria e specifiche di progetto del Gruppo ADNOC, che definiscono i sistemi refrattari e i materiali degli ancoraggi per gli impianti ADNOC."
+      },
+      {
+        "code": "Shell DEP e specifiche dei licenzianti",
+        "text": "Le Design and Engineering Practices di Shell e le specifiche dei licenzianti di processo per FCC, reforming e recupero zolfo fissano tipi, schemi e materiali degli ancoraggi per le unità su licenza."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: dettagli di installazione di ancoraggi e accessori refrattari, con schemi per ancoraggi a V, a Y e longhorn in funzione dello spessore del rivestimento."
+      }
+    ],
+    "standardsNote": "Citare una norma qui non significa approvazione da parte della società che la emette. L'approvazione del proprietario e dell'appaltatore avviene progetto per progetto.",
+    "accessoriesTitle": "Altri componenti per forni che produciamo",
+    "accessories": {
+      "tubeSupports": "Supporti, guide e manicotti per tubi",
+      "counterWeights": "Sistemi di contrappeso per tubi dei forni",
+      "doors": "Portelli di osservazione e spie",
+      "gaskets": "Guarnizioni e tenute in fibra ceramica",
+      "pmi": "Prove PMI su componenti in lega"
+    },
+    "whyUsTitle": "Perché raffinerie e appaltatori lavorano con Santura",
+    "whyUs": [
+      {
+        "title": "Ancoraggi dal 1980",
+        "text": "Gli ancoraggi refrattari sono il nostro prodotto principale da oltre quattro decenni, per impianti oil & gas, petrolchimici e altri impianti ad alta temperatura."
+      },
+      {
+        "title": "Referenza in raffineria",
+        "text": "Nel 2016 abbiamo fornito ancoraggi refrattari per l'isolamento di cinque forni del progetto Grassroot Refinery di KNPC in Kuwait."
+      },
+      {
+        "title": "Tutte le unità, un solo fornitore",
+        "text": "Ancoraggi per calcestruzzo, perni e prigionieri per fibra, ancoraggi di ritegno, supporti per mattoni e componenti per forni, in acciaio al carbonio, 304, 309, 310, 316, 321, 253MA e leghe di nichel."
+      },
+      {
+        "title": "Realizzati secondo la vostra specifica",
+        "text": "Altezze, lunghezze delle gambe, angoli delle punte e basi secondo il disegno di progetto, compresi modelli a piccolo raggio per cicloni e bocchelli."
+      },
+      {
+        "title": "Documentazione per ogni lotto",
+        "text": "Certificati originali EN 10204 3.1, verifica PMI della lega e rapporti di controllo dimensionale, pronti per l'ispezione di terza parte."
+      }
+    ],
+    "allAnchors": "Tutti gli ancoraggi refrattari",
+    "relatedIndustry": "Ancoraggi refrattari per cementifici e impianti di calce",
+    "countriesTitle": "Mercati oil & gas che serviamo",
+    "countriesText": "Pagine per paese con raffinerie, impianti gas, rotte di spedizione e documentazione locali:",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Quali tipi di ancoraggio si usano nei rivestimenti refrattari di un'unità FCC?",
+        "a": "Dipende dal componente. I rivestimenti antierosione di riser, reattore, standpipe e linee di trasferimento usano ancoraggi a V corrugati o hexmesh, gli strati isolanti di supporto usano ancoraggi a V, e la cupola del rigeneratore e le altre zone a soffitto usano ancoraggi a Y. I cicloni usano di solito hexmesh perché i loro rivestimenti sono sottili e le superfici molto curve. AISI 310 è la lega usuale per le parti calde dell'unità, con temperature nel rigeneratore di circa 650–760 °C e superiori durante l'afterburn."
+      },
+      {
+        "q": "Quali norme si applicano agli ancoraggi refrattari nei progetti Saudi Aramco e ADNOC?",
+        "a": "I progetti Saudi Aramco seguono la serie SAES-N, a partire da SAES-N-100 per i sistemi refrattari, insieme ai disegni standard Saudi Aramco per i dettagli di ancoraggio. Gli impianti ADNOC seguono le norme di ingegneria e le specifiche di progetto del Gruppo ADNOC. Entrambe si applicano di solito insieme ad API 936 per il controllo qualità della posa. Produciamo gli ancoraggi secondo i requisiti di disegno e materiale della specifica di progetto, con certificati EN 10204 3.1 e rapporti PMI; l'approvazione come fornitore è data dal proprietario o dall'appaltatore per ciascun progetto."
+      },
+      {
+        "q": "Perché AISI 310 è la lega usuale per gli ancoraggi in raffineria?",
+        "a": "AISI 310 (circa 25% di cromo e 20% di nichel) resiste all'ossidazione fino a una temperatura in punta all'ancoraggio di circa 927 °C, mantiene la resistenza con i cicli termici, si salda facilmente con saldatrici a prigioniero e a pistola e ha un prezzo ragionevole. Per questo è la scelta usuale oltre circa 800 °C, mentre AISI 304 si usa nel servizio più freddo. In servizio con zolfo o con olio combustibile pesante l'atmosfera può contare più della temperatura, e la specifica può richiedere una lega diversa."
+      },
+      {
+        "q": "Come si ancorano i forni di processo di raffineria?",
+        "a": "La coperta in fibra ceramica è trattenuta da perni saldati con rondelle di bloccaggio rapido, i moduli in fibra da prigionieri e dalla propria ferramenta. I rivestimenti in calcestruzzo usano ancoraggi a V su pareti e suole e ancoraggi a Y su tetti e altre posizioni a soffitto. Le pareti in mattoni sono collegate alla carcassa. AISI 304 è comune nelle zone convettive e nei camini, AISI 310 nelle zone radianti. I forni sono costruiti secondo API 560 e la disposizione degli ancoraggi non deve surriscaldare la carcassa."
+      },
+      {
+        "q": "Fornite ancoraggi per unità di recupero zolfo?",
+        "a": "Sì. Il forno di reazione dell'unità ha di solito una faccia calda in mattoni su uno strato di calcestruzzo isolante, e gli ancoraggi metallici trattengono lo strato di supporto, non i mattoni. Le temperature superano circa 1.100 °C, di più con arricchimento di ossigeno, e l'atmosfera contiene acido solfidrico e anidride solforosa, quindi la lega dell'ancoraggio segue la specifica del licenziante o del proprietario. Inceneritori, canali delle caldaie a recupero, convertitori e tubazioni rivestite usano ancoraggi a V e a Y e perni per fibra in AISI 304 o 310 secondo la temperatura."
+      }
+    ],
+    "ctaTitle": "State pianificando una fermata o una nuova unità?",
+    "ctaText": "Inviateci i disegni degli ancoraggi, la specifica del rivestimento o la distinta materiali e vi faremo un'offerta con materiale, quantità, documentazione e consegna.",
+    "ctaRfq": "Richiedi un'offerta",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "steelPage": {
+    "metaTitle": "Ancoraggi Refrattari per Siderurgia | Santura",
+    "metaDescription": "Ancoraggi refrattari dal 1980 per volte EAF, siviere, paniere, rigole d'altoforno, forni di riscaldo e cokerie: tipi V, Y e corrugati. 25+ paesi.",
+    "navLabel": "Industria siderurgica",
+    "breadcrumb": "Siderurgia",
+    "eyebrow": "Settori · Siderurgia",
+    "h1": "Ancoraggi Refrattari per la Siderurgia — Forno Elettrico ad Arco, Siviere, Paniere, Altoforno e Cokerie",
+    "subheading": "Volte dei forni elettrici ad arco, siviere, paniere, rigole d'altoforno, forni di riscaldo e porte dei forni a coke dipendono da rivestimenti ancorati in calcestruzzo refrattario, a spruzzo e in fibra ceramica. Produciamo ancoraggi a V, a Y, corrugati e perni per fibra secondo i vostri disegni, con certificati EN 10204 3.1 e rapporti PMI, ed esportiamo in oltre 25 paesi dal 1980.",
+    "ctaHero": "Richiedi un'offerta per ancoraggi siderurgici",
+    "whyTitle": "Perché le acciaierie hanno bisogno di ancoraggi refrattari",
+    "why": [
+      "La produzione dell'acciaio sottopone i refrattari a uno dei servizi più gravosi dell'industria. I forni elettrici ad arco raggiungono circa 1.800 °C, l'acciaio liquido viaggia in siviera a circa 1.550–1.700 °C e ogni colata riscalda e raffredda di nuovo i rivestimenti. La siderurgia è il maggiore consumatore di refrattari, e uno stabilimento integrato o una miniacciaieria gestisce decine di forni, recipienti, rigole e condotti rivestiti.",
+      "Non tutti i rivestimenti sono ancorati. Molti dei rivestimenti di lavoro più caldi sono in mattoni, trattenuti dalla forma del recipiente, dalle piastre di raffreddamento o dalla tessitura stessa. Gli ancoraggi metallici trattengono i rivestimenti monolitici: calcestruzzi e spruzzati nelle volte dei forni elettrici e dei forni siviera, nei sistemi fumi, nei rivestimenti di sicurezza delle siviere, nei rivestimenti permanenti delle paniere, nelle rigole d'altoforno e nelle condotte del vento caldo, nei forni di riscaldo e nelle porte dei forni a coke, oltre ai rivestimenti in fibra ceramica dei forni di riscaldo e di trattamento termico.",
+      "La maggior parte di questi rivestimenti viene rifatta a cicli fissi, da poche settimane per alcune rigole a diversi anni per le volte. Gli ancoraggi si acquistano quindi sia per i nuovi impianti sia per ogni rifacimento programmato, e devono arrivare completi, a disegno e con la documentazione di materiale prima dell'inizio della fermata."
+    ],
+    "unitsTitle": "Dove si usano gli ancoraggi in acciaieria",
+    "unitsIntro": "Condizioni tipiche per area. Le temperature sono approssimative, di processo o di faccia calda, e variano con progetto ed esercizio; la punta dell'ancoraggio si trova dietro la faccia calda ed è molto più fredda. Il progetto finale dell'ancoraggio segue la specifica del rivestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura tipica",
+      "lining": "Rivestimento",
+      "anchors": "Ancoraggi"
+    },
+    "units": [
+      {
+        "name": "Forno elettrico ad arco e forno siviera",
+        "intro": "I pannelli raffreddati ad acqua coprono gran parte delle pareti e della volta di un forno elettrico ad arco moderno, quindi il refrattario ancorato si concentra nelle zone non raffreddabili: il delta centrale della volta attorno agli elettrodi, parti del sistema fumi e la zona della porta. I forni siviera usano una volta simile con una sezione centrale refrattaria.",
+        "rows": [
+          {
+            "component": "Delta della volta del forno elettrico (sezione centrale)",
+            "temp": "Temperature del forno fino a circa 1.800 °C; irraggiamento diretto dell'arco e spruzzi",
+            "lining": "Delta prefabbricato in calcestruzzo ad alto tenore di allumina attorno ai fori degli elettrodi",
+            "anchors": "Ancoraggi a V o a Y annegati nel prefabbricato o saldati al telaio della volta; AISI 310, o 253MA se prescritto"
+          },
+          {
+            "component": "Sistema fumi: camera di calma, camera di combustione e tratti di condotto rivestiti",
+            "temp": "Circa 800–1.200 °C; gas carico di polveri",
+            "lining": "Calcestruzzo antierosione",
+            "anchors": "Ancoraggi a V o a V corrugati; AISI 310"
+          },
+          {
+            "component": "Contorno della porta scoria e altre zone in calcestruzzo del tino",
+            "temp": "Circa 1.000–1.400 °C sulla faccia calda",
+            "lining": "Calcestruzzo o spruzzato dove il progetto lo prevede",
+            "anchors": "Ancoraggi a V; AISI 310"
+          },
+          {
+            "component": "Delta della volta del forno siviera",
+            "temp": "Irraggiamento dell'arco e spruzzi di scoria di siviera",
+            "lining": "Sezione centrale prefabbricata in calcestruzzo",
+            "anchors": "Ancoraggi a V o a Y nel prefabbricato; AISI 310"
+          }
+        ],
+        "notes": [
+          "Suola e tino inferiore sono rivestiti con mattoni di magnesite e masse pigiate, che non sono trattenuti da ancoraggi in filo.",
+          "Un nuovo forno elettrico richiede un primo set completo di ancoraggi per delta, sistema fumi e rivestimenti ausiliari, poi set di ricambio a ogni rifacimento."
+        ]
+      },
+      {
+        "name": "Siviere",
+        "intro": "La siviera porta l'acciaio liquido dal forno, attraverso la metallurgia secondaria, fino alla colata continua. Il suo rivestimento ha due strati: un rivestimento di lavoro rifatto spesso e un rivestimento di sicurezza (permanente) che protegge il mantello molto più a lungo.",
+        "rows": [
+          {
+            "component": "Rivestimento di sicurezza",
+            "temp": "Dietro il rivestimento di lavoro; molto più freddo al mantello",
+            "lining": "Calcestruzzo o mattoni",
+            "anchors": "Se il rivestimento di sicurezza è in calcestruzzo, lo trattengono ancoraggi a V saldati al mantello; AISI 304, o 310 se prescritto"
+          },
+          {
+            "component": "Rivestimento di lavoro (parete e linea scoria)",
+            "temp": "Circa 1.550–1.700 °C a contatto con acciaio e scoria",
+            "lining": "Mattoni magnesia-carbonio o allumina-magnesia-carbonio",
+            "anchors": "Nessun ancoraggio in filo; il rivestimento in mattoni è autoportante e trattenuto al bordo"
+          },
+          {
+            "component": "Bordo e anello superiore della siviera",
+            "temp": "Spruzzi e contatto con la scoria",
+            "lining": "Calcestruzzo o pezzi prefabbricati",
+            "anchors": "Ancoraggi a V; AISI 304 o 310"
+          },
+          {
+            "component": "Coperchi di siviera e cappe di preriscaldo",
+            "temp": "Circa 1.000–1.200 °C durante il preriscaldo",
+            "lining": "Calcestruzzo o fibra ceramica",
+            "anchors": "Ancoraggi a Y per calcestruzzo a soffitto, perni per fibra; AISI 310"
+          }
+        ],
+        "notes": [
+          "Blocchi sede e piastre d'impatto sul fondo sono pezzi prefabbricati posati in opera, non trattenuti da ancoraggi in filo.",
+          "Il rivestimento di lavoro viene rifatto molte volte mentre quello di sicurezza e i suoi ancoraggi restano, quindi la qualità dell'ancoraggio determina la durata del rivestimento di sicurezza."
+        ]
+      },
+      {
+        "name": "Paniera e colata continua",
+        "intro": "La paniera (tundish) distribuisce l'acciaio dalla siviera alle lingottiere della colata continua. Il rivestimento permanente protegge il mantello per molte sequenze; un sottile rivestimento di lavoro viene rinnovato a ogni campagna.",
+        "rows": [
+          {
+            "component": "Rivestimento permanente",
+            "temp": "Dietro il rivestimento di lavoro; molto più freddo al mantello",
+            "lining": "Calcestruzzo, talvolta mattoni",
+            "anchors": "Ancoraggi a V saldati al mantello; AISI 304, o 310 se prescritto"
+          },
+          {
+            "component": "Rivestimento di lavoro",
+            "temp": "Circa 1.500–1.550 °C a contatto con l'acciaio",
+            "lining": "Massa a base di magnesia spruzzata o vibrata a secco",
+            "anchors": "Nessun ancoraggio; lo strato viene rimosso e rinnovato dopo ogni campagna"
+          },
+          {
+            "component": "Coperchio della paniera",
+            "temp": "Circa 800–1.200 °C sul lato inferiore",
+            "lining": "Calcestruzzo o fibra ceramica",
+            "anchors": "Ancoraggi a Y per calcestruzzo a soffitto, ancoraggi a V altrove; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "Le piastre d'impatto nella zona d'ingresso del getto di siviera sono posizionate per incastro, non con ancoraggi in filo."
+        ]
+      },
+      {
+        "name": "Campo di colata dell'altoforno e sistema vento caldo",
+        "intro": "Tino, sacca e crogiolo dell'altoforno hanno rivestimenti in mattoni e carbonio raffreddati da piastre (stave); non usano ancoraggi in filo. Gli ancoraggi si usano nel campo di colata e nei sistemi del vento caldo e del gas attorno al forno.",
+        "rows": [
+          {
+            "component": "Rigola principale e rigole della ghisa",
+            "temp": "Ghisa liquida a circa 1.400–1.500 °C",
+            "lining": "Calcestruzzo denso in una rigola d'acciaio, su un rivestimento permanente",
+            "anchors": "Ancoraggi a V o a V corrugati saldati alla rigola; AISI 310"
+          },
+          {
+            "component": "Rigole della scoria e coperture delle rigole",
+            "temp": "Scoria a circa 1.300–1.500 °C; coperture sopra il getto",
+            "lining": "Calcestruzzo denso",
+            "anchors": "Ancoraggi a V; ancoraggi a Y sul lato inferiore delle coperture; AISI 304 o 310"
+          },
+          {
+            "component": "Cowper, condotta del vento caldo e collettore anulare",
+            "temp": "Vento caldo a circa 1.100–1.300 °C",
+            "lining": "Faccia calda in mattoni con strati isolanti in calcestruzzo o spruzzati verso il mantello",
+            "anchors": "Ancoraggi a V negli strati di calcestruzzo; AISI 304 o 310 secondo la posizione"
+          },
+          {
+            "component": "Sistema gas d'altoforno: prese, discendente e sacca a polvere",
+            "temp": "Circa 200–500 °C",
+            "lining": "Calcestruzzo, spesso antierosione",
+            "anchors": "Ancoraggi a V; AISI 304"
+          }
+        ],
+        "notes": [
+          "I rivestimenti di lavoro delle rigole vengono riparati o rigettati a cicli brevi, quindi gli ancoraggi per rigole sono un acquisto ricorrente di manutenzione.",
+          "L'impilaggio dei cowper è in mattoni e non ha ancoraggi."
+        ]
+      },
+      {
+        "name": "Forni di riscaldo e di trattamento termico",
+        "intro": "I forni a longheroni mobili, a spinta e a suola rotante riscaldano bramme, blumi e billette a circa 1.100–1.300 °C per la laminazione. Le loro ampie pareti e volte sono rivestite con moduli in fibra ceramica o calcestruzzo refrattario.",
+        "rows": [
+          {
+            "component": "Volta",
+            "temp": "Circa 1.200–1.350 °C",
+            "lining": "Moduli in fibra ceramica o calcestruzzo sospeso",
+            "anchors": "Prigionieri per moduli in fibra; ancoraggi a Y per calcestruzzo a soffitto; AISI 310"
+          },
+          {
+            "component": "Pareti laterali",
+            "temp": "Circa 1.100–1.300 °C",
+            "lining": "Moduli in fibra ceramica o calcestruzzo",
+            "anchors": "Perni per fibra o ancoraggi a V per calcestruzzo; AISI 304 o 310 secondo la zona"
+          },
+          {
+            "component": "Suola (forni a suola mobile)",
+            "temp": "Circa 1.100–1.300 °C",
+            "lining": "Calcestruzzo denso o blocchi prefabbricati",
+            "anchors": "Ancoraggi a V; AISI 310"
+          },
+          {
+            "component": "Isolamento dei tubi di scorrimento e di sostegno",
+            "temp": "Atmosfera del forno a circa 1.100–1.300 °C; tubi raffreddati ad acqua",
+            "lining": "Calcestruzzo, fibra ceramica o elementi isolanti prefabbricati attorno al tubo",
+            "anchors": "Ancoraggi saldati sulla superficie del tubo; AISI 304 o 310 come da specifica"
+          },
+          {
+            "component": "Porte di carico e scarico",
+            "temp": "Variabile",
+            "lining": "Calcestruzzo o fibra ceramica",
+            "anchors": "Ancoraggi a V o perni per fibra; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "I blocchi bruciatore sono pezzi prefabbricati fissati dal progetto del bruciatore.",
+          "Forni di ricottura, normalizzazione e altri trattamenti termici, forni a pozzo e preriscaldatori di siviera usano gli stessi sistemi di ancoraggio per fibra e calcestruzzo."
+        ]
+      },
+      {
+        "name": "Forni a coke",
+        "intro": "Le pareti delle celle dei forni a coke sono in mattoni di silice e non sono ancorate. Gli ancoraggi si usano nelle apparecchiature attorno alla batteria, soprattutto nelle porte dei forni.",
+        "rows": [
+          {
+            "component": "Rivestimento delle porte",
+            "temp": "Circa 1.000–1.100 °C sul lato cella; si raffredda a ogni apertura",
+            "lining": "Tampone o rivestimento in calcestruzzo sulla porta d'acciaio",
+            "anchors": "Ancoraggi a V che fissano il calcestruzzo alla porta; AISI 310"
+          },
+          {
+            "component": "Tubi di sviluppo (ascension pipe)",
+            "temp": "Circa 400–800 °C",
+            "lining": "Calcestruzzo o mattoni",
+            "anchors": "Ancoraggi a V per rivestimenti in calcestruzzo; AISI 304"
+          },
+          {
+            "component": "Tunnel e condotti dei forni a recupero di calore",
+            "temp": "Circa 600–1.000 °C",
+            "lining": "Calcestruzzo",
+            "anchors": "Ancoraggi a V sulle pareti, ancoraggi a Y sui soffitti; AISI 304 o 310 secondo la zona"
+          }
+        ],
+        "notes": [
+          "I rivestimenti delle porte subiscono forti cicli termici perché le porte si aprono a ogni carica e sfornamento, quindi un rivestimento ben ancorato dura di più tra le riparazioni."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Dove non si usano ancoraggi in filo",
+    "notAnchored": [
+      {
+        "title": "Tino, sacca e crogiolo dell'altoforno",
+        "text": "Rivestimenti in mattoni e carbonio trattenuti e raffreddati da stave in rame o ghisa."
+      },
+      {
+        "title": "Convertitore BOF",
+        "text": "Il rivestimento in mattoni magnesia-carbonio è sostenuto dalla forma del recipiente. Il calcestruzzo ancorato compare solo in alcune zone ausiliarie."
+      },
+      {
+        "title": "Rivestimenti di lavoro di siviera e paniera",
+        "text": "Mattoni o masse spruzzate autoportanti o rinnovati a ogni campagna."
+      },
+      {
+        "title": "Pareti delle celle a coke e impilaggio dei cowper",
+        "text": "Costruzione in mattoni di silice e altri mattoni refrattari."
+      }
+    ],
+    "selectionTitle": "Scegliere il tipo di ancoraggio",
+    "selectionCols": {
+      "type": "Tipo di ancoraggio",
+      "product": "Prodotto",
+      "bestFor": "Indicato per",
+      "alloys": "Leghe usuali",
+      "advantage": "Perché si usa"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancoraggio a V",
+        "bestFor": "Rivestimenti di sicurezza di siviere e paniere, rigole, porte dei forni a coke, pareti dei forni di riscaldo, condotti fumi",
+        "advantage": "L'ancoraggio per calcestruzzo più usato in acciaieria; semplice, economico e rapido da saldare"
+      },
+      "corrugatedV": {
+        "type": "Ancoraggio a V tondo corrugato",
+        "bestFor": "Sistemi fumi dei forni elettrici, rigole della ghisa e altri calcestruzzi densi antierosione",
+        "advantage": "Le gambe corrugate fanno presa nel calcestruzzo denso e resistono allo sfilamento con i cicli termici; adatto alla saldatura a pistola"
+      },
+      "flatY": {
+        "type": "Ancoraggio a Y piatto",
+        "bestFor": "Volte dei forni di riscaldo, coperchi di siviera e paniera, coperture delle rigole e altri calcestruzzi a soffitto",
+        "advantage": "Le punte piatte, aperte dopo la saldatura, assicurano una tenuta solida a soffitto e nei rivestimenti spessi"
+      },
+      "splitY": {
+        "type": "Ancoraggio a Y aperto",
+        "bestFor": "Pareti e suole dei forni, delta delle volte e rivestimenti in calcestruzzo in genere",
+        "advantage": "Molto usato con calcestruzzi da leggeri a densi; adatto alla saldatura a prigioniero e a pistola"
+      },
+      "h": {
+        "type": "Ancoraggio ad H corrugato",
+        "bestFor": "Calcestruzzo denso in zone molto sollecitate con saldatura manuale",
+        "advantage": "Progettato per la saldatura manuale; la corrugazione migliora la tenuta nei calcestruzzi densi"
+      },
+      "fibre": {
+        "type": "Perni per fibra, prigionieri filettati e rondelle",
+        "bestFor": "Rivestimenti in fibra ceramica di forni di riscaldo e trattamento termico, preriscaldatori e coperchi di siviera",
+        "advantage": "Perni saldati con rondelle, prigionieri filettati per moduli e ferrule e rondelle ceramiche per le posizioni più calde"
+      },
+      "brick": {
+        "type": "Graffe per mattoni e ancoraggi di ritegno",
+        "bestFor": "Strati di sicurezza e isolamento in mattoni, pareti in mattoni di forni e condotti",
+        "advantage": "Tengono in posizione i corsi di mattoni e collegano le pareti alla carcassa"
+      }
+    },
+    "alloyTitle": "Guida alle temperature delle leghe",
+    "alloyCols": {
+      "grade": "Lega",
+      "temp": "Max. approssimativo in punta all'ancoraggio",
+      "use": "Uso tipico in acciaieria"
+    },
+    "alloyUse": {
+      "304": "Rivestimenti di sicurezza di siviere e paniere, gas d'altoforno e condotti più freddi, tubi di sviluppo, zone fredde dei forni",
+      "309": "Temperature intermedie, se prescritto",
+      "310": "La scelta usuale oltre circa 800 °C: volte dei forni elettrici e dei forni siviera, sistemi fumi, rigole, zone calde dei forni di riscaldo, porte dei forni a coke",
+      "601": "Solo posizioni eccezionali in cui la specifica richiede una lega di nichel; raramente necessaria in acciaieria",
+      "253MA": "Posizioni calde dove si vuole una resistenza all'ossidazione e al creep superiore al 310, come alcuni delta delle volte"
+    },
+    "alloyNote": "Temperature massime approssimative in punta all'ancoraggio in servizio continuo, da linee guida pubblicate sull'ancoraggio dei refrattari. La punta lavora molto più fredda della faccia calda per il gradiente di temperatura nel rivestimento. In acciaieria i cicli termici contano quanto la temperatura massima, quindi la lega deve lavorare con margine rispetto al suo limite. Forniamo anche 316, 321, 330 e Alloy 800 quando la specifica lo richiede.",
+    "transitionTitle": "Nuovi forni elettrici ad arco in Europa",
+    "transitionIntro": "La produzione mondiale di acciaio grezzo è stata di circa 1.849 milioni di tonnellate nel 2025, e la quota del forno elettrico ad arco è salita al 30,3% (worldsteel, World Steel in Figures 2026). In Europa diversi produttori stanno sostituendo gli altoforni con forni elettrici ad arco. Ogni progetto chiude un tipo di domanda di refrattari, i rifacimenti di altoforno e cokeria, e ne apre un altro: rivestimenti di forno elettrico, siviere e metallurgia secondaria.",
+    "transitionCols": {
+      "date": "Avvio previsto",
+      "plant": "Stabilimento",
+      "change": "Cambiamento",
+      "demand": "Domanda di ancoraggi"
+    },
+    "transition": [
+      {
+        "date": "Primo semestre 2027",
+        "plant": "voestalpine Linz (Austria)",
+        "change": "Forno elettrico ad arco, circa 1,6 milioni di tonnellate l'anno",
+        "demand": "Nuovi rivestimenti di forno elettrico, siviere e metallurgia secondaria"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Austria)",
+        "change": "Forno elettrico ad arco, circa 850.000 tonnellate l'anno",
+        "demand": "Nuovi rivestimenti di forno elettrico e siviere"
+      },
+      {
+        "date": "2° trimestre 2027",
+        "plant": "SSAB Oxelösund (Svezia)",
+        "change": "Forno elettrico ad arco da 1,2 milioni di tonnellate l'anno al posto di altoforno e cokeria",
+        "demand": "Nuovi rivestimenti di forno elettrico e siviere; finiscono i rifacimenti di altoforno e forni a coke"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Germania), SALCOS fase 1",
+        "change": "Impianto di riduzione diretta e forno elettrico ad arco da circa 1,9 milioni di tonnellate l'anno; fasi successive rinviate di circa tre anni",
+        "demand": "Nuovi rivestimenti di forno elettrico, siviere e sistema fumi"
+      },
+      {
+        "date": "Fine 2029",
+        "plant": "SSAB Luleå (Svezia)",
+        "change": "Miniacciaieria con due forni elettrici ad arco, 2,5 milioni di tonnellate l'anno",
+        "demand": "Nuovi rivestimenti di forni elettrici e siviere; finiscono i rifacimenti di altoforno"
+      }
+    ],
+    "transitionNote": "Date annunciate dalle aziende e verificate a dicembre 2026; possono cambiare. Gli ancoraggi refrattari rientrano nei codici NC 7318 e 7326, inclusi nell'ambito del meccanismo di adeguamento del carbonio alle frontiere (CBAM) dell'UE per i prodotti di ferro e acciaio.",
+    "accessoriesTitle": "Altri prodotti per acciaierie",
+    "accessories": {
+      "fibres": "Fibre d'acciaio per calcestruzzi refrattari",
+      "doors": "Portelli di osservazione e spie",
+      "gaskets": "Guarnizioni e tenute in fibra ceramica",
+      "pmi": "Prove PMI su componenti in lega"
+    },
+    "whyUsTitle": "Perché acciaierie e imprese di refrattari lavorano con Santura",
+    "whyUs": [
+      {
+        "title": "Ancoraggi dal 1980",
+        "text": "Gli ancoraggi refrattari sono il nostro prodotto principale da oltre quattro decenni, per siderurgia, cemento, oil & gas e altre industrie ad alta temperatura."
+      },
+      {
+        "title": "Tutti i rivestimenti, un solo fornitore",
+        "text": "Ancoraggi per calcestruzzo, perni per fibra, graffe per mattoni, ancoraggi di ritegno e fibre d'acciaio, in acciaio al carbonio, 304, 309, 310, 316, 321, 253MA e leghe di nichel."
+      },
+      {
+        "title": "Realizzati a disegno",
+        "text": "Altezze, lunghezze delle gambe, angoli delle punte e basi secondo il disegno del rivestimento, per mantelli di siviera, rigole, delta delle volte e altre geometrie speciali."
+      },
+      {
+        "title": "Documentazione per ogni lotto",
+        "text": "Certificati originali EN 10204 3.1, verifica PMI della lega e rapporti di controllo dimensionale, pronti per il collaudo in accettazione."
+      },
+      {
+        "title": "Consegnati per la fermata",
+        "text": "Quantità confermate dal piano di rifacimento e imballate per zona, così gli ancoraggi sono in stabilimento prima che forno, siviera o rigola vadano fuori servizio."
+      }
+    ],
+    "allAnchors": "Tutti gli ancoraggi refrattari",
+    "relatedCement": "Ancoraggi refrattari per cementifici e impianti di calce",
+    "relatedOilGas": "Ancoraggi refrattari per oil & gas",
+    "countriesTitle": "Mercati siderurgici che serviamo",
+    "countriesText": "Pagine per paese con acciaierie, rotte di spedizione e documentazione locali:",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Quali tipi di ancoraggio si usano nei rivestimenti del forno elettrico ad arco?",
+        "a": "Gran parte delle pareti e della volta di un forno elettrico moderno è raffreddata ad acqua, quindi il refrattario ancorato si concentra nelle altre zone. Il delta della volta attorno agli elettrodi è di solito un prefabbricato in calcestruzzo ad alto tenore di allumina con ancoraggi a V o a Y in AISI 310, o 253MA se prescritto. Le parti rivestite del sistema fumi, come camera di calma e camera di combustione, usano ancoraggi a V o a V corrugati in AISI 310 per calcestruzzo antierosione. Suola e tino inferiore sono in mattoni di magnesite e massa pigiata e non sono trattenuti da ancoraggi in filo."
+      },
+      {
+        "q": "Quali ancoraggi servono per il rivestimento di una siviera?",
+        "a": "Gli ancoraggi trattengono il rivestimento di sicurezza (permanente) della siviera, non quello di lavoro. Se il rivestimento di sicurezza è in calcestruzzo, lo trattengono ancoraggi a V saldati al mantello, di solito in AISI 304, per molte campagne del rivestimento di lavoro. Il rivestimento di lavoro in mattoni magnesia-carbonio o allumina-magnesia-carbonio è autoportante e trattenuto al bordo, quindi non usa ancoraggi in filo. Bordi e anelli superiori usano ancoraggi a V per il loro calcestruzzo, mentre coperchi di siviera e cappe di preriscaldo usano ancoraggi a Y o perni per fibra."
+      },
+      {
+        "q": "Negli altoforni si usano ancoraggi refrattari?",
+        "a": "Non in tino, sacca e crogiolo: i loro rivestimenti in mattoni e carbonio sono trattenuti e raffreddati dalle stave. Gli ancoraggi si usano attorno al forno. Rigole principali e rigole della ghisa usano ancoraggi a V o a V corrugati in AISI 310 saldati alla rigola d'acciaio, e i loro rivestimenti di lavoro vengono riparati a cicli brevi. Anche rigole della scoria, coperture, strati di calcestruzzo dei cowper, condotta del vento caldo, collettore anulare e sistema gas d'altoforno usano ancoraggi a V e a Y in AISI 304 o 310 secondo la temperatura."
+      },
+      {
+        "q": "Quali leghe usare per gli ancoraggi refrattari in acciaieria?",
+        "a": "AISI 304 è adatto ad ancoraggi protetti dietro un rivestimento di lavoro, come quelli di sicurezza di siviere e paniere, e a condotti sotto circa 750 °C in punta all'ancoraggio. AISI 310 (circa 25% di cromo e 20% di nichel) è la scelta usuale oltre circa 800 °C, per volte dei forni elettrici e siviera, sistemi fumi, rigole, zone calde dei forni di riscaldo e porte dei forni a coke; resiste all'ossidazione fino a una temperatura in punta di circa 927 °C. 253MA si usa dove serve maggiore resistenza all'ossidazione e al creep. I cicli termici in acciaieria sono severi, quindi la lega scelta deve lavorare con margine rispetto al suo limite."
+      },
+      {
+        "q": "Come incide il passaggio ai forni elettrici ad arco in Europa sulla domanda di ancoraggi?",
+        "a": "Sposta la domanda invece di eliminarla. voestalpine a Linz e Donawitz, SSAB a Oxelösund e Salzgitter prevedono di avviare forni elettrici ad arco nel 2027, e SSAB prevede una miniacciaieria con due forni a Luleå entro la fine del 2029. Ogni nuovo forno elettrico richiede un primo set di ancoraggi per delta, sistema fumi, siviere e rivestimenti ausiliari, poi set di ricambio a ogni rifacimento, mentre finiscono i rifacimenti di altoforni e forni a coke. La quota mondiale del forno elettrico nella produzione di acciaio grezzo è salita al 30,3% nel 2025."
+      }
+    ],
+    "ctaTitle": "State pianificando un rifacimento o un nuovo forno?",
+    "ctaText": "Inviateci i disegni degli ancoraggi, la specifica del rivestimento o la distinta materiali e vi faremo un'offerta con materiale, quantità, documentazione e consegna.",
+    "ctaRfq": "Richiedi un'offerta",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "powerPage": {
+    "metaTitle": "Ancoraggi refrattari per centrali elettriche | Santura",
+    "metaDescription": "Ancoraggi refrattari dal 1980 per caldaie CFB, cicloni, carbone polverizzato, biomassa e condotti HRSG: per pareti tubiere, V, Y e fibra. 25+ paesi.",
+    "navLabel": "Settore della produzione di energia",
+    "breadcrumb": "Produzione di energia",
+    "eyebrow": "Settori · Produzione di energia",
+    "h1": "Ancoraggi refrattari per la produzione di energia — caldaie CFB, carbone polverizzato, biomassa e condotti HRSG",
+    "subheading": "Pareti tubiere delle caldaie, cicloni e sifoni delle CFB, gole dei bruciatori, forni a griglia e condotti HRSG dipendono da refrattario o isolamento trattenuto da ancoraggi. Produciamo ancoraggi per pareti tubiere, ancoraggi a V e a Y, ancoraggi corrugati e perni per fibra secondo i vostri disegni, con certificati EN 10204 3.1 e rapporti PMI, ed esportiamo in oltre 25 paesi dal 1980.",
+    "ctaHero": "Richiedi un'offerta di ancoraggi per centrali",
+    "whyTitle": "Perché le centrali elettriche hanno bisogno di ancoraggi refrattari",
+    "why": [
+      "Una caldaia è in gran parte acciaio raffreddato ad acqua, quindi il refrattario si usa dove i tubi vanno protetti o dove i tubi non ci sono. Nelle caldaie a letto fluido circolante (CFB) ciò significa grandi superfici: la parte bassa del focolare, i cicloni, i sifoni di ritorno (loop seal) e le gambe di ritorno, tutti esposti a un flusso rapido di materiale del letto. Nelle caldaie a carbone polverizzato riguarda gole dei bruciatori, aperture, tenute e condotti. Le caldaie a biomassa e a rifiuti aggiungono l'attacco chimico di alcali e cloro presenti nel combustibile.",
+      "Si usano due sistemi di ancoraggio molto diversi. Sulle pareti tubiere raffreddate, uno strato sottile di refrattario è trattenuto da una fitta maglia di perni o ancoraggi piatti saldati ai tubi e alla membrana; questa saldatura è un lavoro su parti in pressione secondo il codice caldaie. Sui mantelli in acciaio non raffreddati, come cicloni, sifoni e condotti, un rivestimento spesso a due strati è trattenuto da ancoraggi a V o a Y saldati al mantello. Le centrali a ciclo combinato usano un terzo sistema: isolamento in fibra ceramica dietro lamiere di rivestimento nei condotti HRSG, trattenuto da perni e rondelle.",
+      "Erosione, cicli termici e cambi di combustibile consumano questi rivestimenti a intervalli regolari. Le riparazioni di cicloni, sifoni e bruciatori sono pianificate nelle fermate della caldaia, per cui gli ancoraggi si acquistano sia per caldaie nuove sia per ogni fermata programmata, e devono arrivare completi, conformi al disegno e con i documenti di materiale prima che la caldaia venga fermata."
+    ],
+    "compareTitle": "CFB, carbone polverizzato, biomassa e HRSG a confronto",
+    "compareIntro": "Dove si usa il refrattario e che cosa lo consuma dipende dal tipo di caldaia. Le temperature sono indicative, del gas o del letto.",
+    "compareCols": {
+      "type": "Tipo di caldaia",
+      "temp": "Temperatura tipica",
+      "threat": "Principale minaccia per il rivestimento",
+      "linings": "Dove si trovano i rivestimenti ancorati",
+      "anchors": "Ancoraggio tipico"
+    },
+    "compare": [
+      {
+        "type": "Letto fluido circolante (CFB)",
+        "temp": "Letto a circa 850–900 °C",
+        "threat": "Erosione dal materiale del letto circolante; cicli termici",
+        "linings": "Pareti tubiere del focolare inferiore, cicloni, sifoni, gambe di ritorno, condotti",
+        "anchors": "Perni o ancoraggi piatti sulle pareti tubiere; V corrugati, V e Y sui mantelli"
+      },
+      {
+        "type": "Carbone polverizzato (PC)",
+        "temp": "Gas di focolare ben oltre 1.000 °C",
+        "threat": "Fiamma, scoria ed erosione da ceneri alle aperture",
+        "linings": "Gole e blocchi dei bruciatori, aperture di parete, tenute, tramogge ceneri, condotti",
+        "anchors": "Ancoraggi per pareti tubiere alle aperture; ancoraggi a V e perni per fibra altrove"
+      },
+      {
+        "type": "Griglia per biomassa e termovalorizzazione",
+        "temp": "Almeno 850 °C nell'incenerimento dei rifiuti",
+        "threat": "Attacco di alcali e cloro, scorificazione, abrasione",
+        "linings": "Pareti laterali della griglia, pareti tubiere del primo giro, volte, tramogge ceneri",
+        "anchors": "Connettori a taglio per piastrelle; ancoraggi a V e a Y in 310 o leghe superiori"
+      },
+      {
+        "type": "HRSG (ciclo combinato)",
+        "temp": "Scarico turbina a gas a circa 540–650 °C; più caldo con bruciatori di post-combustione",
+        "threat": "Cicli di carico, alta velocità del gas",
+        "linings": "Condotti di ingresso e di transizione, zona di post-combustione, mantello",
+        "anchors": "Perni, perni filettati e rondelle che trattengono fibra e lamiere di rivestimento"
+      }
+    ],
+    "unitsTitle": "Dove si usano gli ancoraggi nelle caldaie delle centrali",
+    "unitsIntro": "Condizioni tipiche per zona. Le temperature sono indicative e variano con progetto, combustibile ed esercizio; la punta dell'ancoraggio si trova dietro la faccia calda e lavora molto più fredda. Il progetto finale dell'ancoraggio segue la specifica della caldaia e del rivestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura tipica",
+      "lining": "Rivestimento",
+      "anchors": "Ancoraggi"
+    },
+    "units": [
+      {
+        "name": "Caldaie a letto fluido circolante (CFB)",
+        "intro": "Le caldaie CFB bruciano carbone, lignite, coke di petrolio o biomassa in un letto di solidi circolanti a circa 850–900 °C, il che mantiene basse le emissioni ma fa passare una grande massa di particelle abrasive nel focolare, nei cicloni e nel sistema di ritorno. Contengono più refrattario di qualsiasi altro tipo di caldaia, e la causa principale di cedimento del rivestimento è l'erosione, non la temperatura.",
+        "rows": [
+          {
+            "component": "Focolare inferiore (sotto gli ugelli dell'aria secondaria)",
+            "temp": "Letto a circa 850–900 °C; atmosfera riducente",
+            "lining": "Calcestruzzo o massa plastica densa e resistente all'erosione, in strato sottile sulle pareti tubiere",
+            "anchors": "Fitta maglia di perni o ancoraggi piatti saldati a tubi e membrana, secondo la procedura di saldatura del costruttore della caldaia; lega secondo la specifica della caldaia"
+          },
+          {
+            "component": "Condotto di ingresso al ciclone e parete d'urto",
+            "temp": "Circa 850–950 °C con forte carico di solidi",
+            "lining": "Calcestruzzo denso resistente all'erosione su calcestruzzo isolante",
+            "anchors": "Ancoraggi a V corrugati o a H corrugati sul mantello; AISI 310, 253MA se specificato; fibre d'acciaio nel calcestruzzo"
+          },
+          {
+            "component": "Corpo, cono e tetto del ciclone",
+            "temp": "Circa 850–950 °C",
+            "lining": "Calcestruzzo denso resistente all'erosione su calcestruzzo isolante",
+            "anchors": "Ancoraggi a V su pareti e cono, ancoraggi a Y nel tetto; AISI 310"
+          },
+          {
+            "component": "Sifone e gamba di ritorno",
+            "temp": "Solidi di ritorno a circa 800–900 °C",
+            "lining": "Calcestruzzo denso su calcestruzzo isolante",
+            "anchors": "Ancoraggi a V o a Y sul mantello; AISI 304 o 310"
+          },
+          {
+            "component": "Aperture del focolare: alimentazione combustibile, ugelli dell'aria secondaria, bruciatori di avviamento",
+            "temp": "Condizioni di letto e di fiamma",
+            "lining": "Calcestruzzo o massa plastica densa intorno alle aperture",
+            "anchors": "Ancoraggi per pareti tubiere alle aperture dei tubi, ancoraggi a V sulle parti non raffreddate; AISI 310"
+          }
+        ],
+        "notes": [
+          "Alcuni progetti CFB usano cicloni raffreddati ad acqua o a vapore. Questi hanno un rivestimento sottile su tubi chiodati, ancorato come il focolare inferiore, invece di un rivestimento spesso su un mantello in acciaio.",
+          "Il rifacimento dei rivestimenti di cicloni e sifoni è un lavoro ricorrente di fermata, per cui le centrali CFB acquistano ancoraggi per le fermate programmate oltre che per le caldaie nuove."
+        ]
+      },
+      {
+        "name": "Caldaie a carbone polverizzato",
+        "intro": "Le caldaie a carbone polverizzato sono il tipo di caldaia a carbone più diffuso. Le moderne pareti a membrana richiedono poco refrattario, che si concentra su bruciatori, aperture di parete, tenute e condotti.",
+        "rows": [
+          {
+            "component": "Gole e blocchi dei bruciatori",
+            "temp": "Contatto con la fiamma",
+            "lining": "Calcestruzzo denso o refrattario plastico",
+            "anchors": "Ancoraggi per pareti tubiere dove la gola è formata da tubi curvati; ancoraggi a V nelle parti non raffreddate del bruciatore; AISI 310"
+          },
+          {
+            "component": "Focolare inferiore delle caldaie a fondo umido (scoria fusa) e a focolare a ciclone",
+            "temp": "Scoria fusa",
+            "lining": "Massa pigiata su tubi chiodati",
+            "anchors": "Perni saldati ai tubi, secondo la specifica del costruttore della caldaia"
+          },
+          {
+            "component": "Passaggi a parete, tenute del penthouse e del tetto",
+            "temp": "Variabile secondo la posizione",
+            "lining": "Calcestruzzo, massa plastica o tenute in fibra ceramica",
+            "anchors": "Ancoraggi a V o perni per fibra; AISI 304 o 310"
+          },
+          {
+            "component": "Cassa d'aria, preriscaldatore d'aria e condotti fumi",
+            "temp": "Per lo più sotto circa 400 °C",
+            "lining": "Calcestruzzo isolante dove rivestito internamente",
+            "anchors": "Ancoraggi a V o perni a fessura; acciaio al carbonio o AISI 304"
+          },
+          {
+            "component": "Tramogge ceneri",
+            "temp": "Ceneri calde",
+            "lining": "Calcestruzzo resistente all'abrasione",
+            "anchors": "Ancoraggi a V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Le caldaie più vecchie senza pareti a membrana e quelle convertite ad altri combustibili richiedono di solito più refrattario delle moderne unità a pareti a membrana."
+        ]
+      },
+      {
+        "name": "Caldaie a griglia per biomassa e termovalorizzazione dei rifiuti",
+        "intro": "Le caldaie a griglia bruciano cippato, pellet, residui agricoli o rifiuti. Le loro ceneri sono ricche di potassio, sodio e cloro, che attaccano sia il refrattario sia il metallo, per cui materiali di rivestimento e leghe degli ancoraggi si scelgono per resistenza chimica oltre che per temperatura.",
+        "rows": [
+          {
+            "component": "Pareti laterali della griglia e camera di combustione",
+            "temp": "Almeno 850 °C per due secondi nell'incenerimento dei rifiuti nell'UE; spesso di più",
+            "lining": "Calcestruzzo o mattoni in carburo di silicio",
+            "anchors": "Ancoraggi a V; AISI 310, 253MA o leghe di nichel secondo specifica"
+          },
+          {
+            "component": "Pareti tubiere del primo giro",
+            "temp": "Fumi con depositi corrosivi",
+            "lining": "Piastrelle o calcestruzzo in carburo di silicio sui tubi; alcuni gestori usano invece il riporto di saldatura",
+            "anchors": "Connettori a taglio per le piastrelle, o ancoraggi per pareti tubiere per il calcestruzzo"
+          },
+          {
+            "component": "Volte di accensione e di burnout, tetto del focolare",
+            "temp": "Vicina alla temperatura di focolare",
+            "lining": "Calcestruzzo denso",
+            "anchors": "Ancoraggi a Y; AISI 310 o superiore"
+          },
+          {
+            "component": "Tramogge ceneri, scivoli e condotti",
+            "temp": "Temperatura più bassa, ceneri abrasive",
+            "lining": "Calcestruzzo resistente all'abrasione o isolante",
+            "anchors": "Ancoraggi a V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Gli alcali della biomassa penetrano nei pori del refrattario, indeboliscono il legame e causano espansione e sfaldamento; maglie di ancoraggio più fitte e leghe adatte aiutano il rivestimento a restare in sede.",
+          "Convertire una caldaia a carbone in biomassa significa rivedere il refrattario e spesso rifare il rivestimento con materiali resistenti agli alcali e nuovi ancoraggi."
+        ]
+      },
+      {
+        "name": "Condotti HRSG nelle centrali a ciclo combinato",
+        "intro": "Il generatore di vapore a recupero (HRSG) sfrutta il calore dei gas di scarico della turbina a gas. I condotti di ingresso e il mantello sono di solito isolati internamente: materassino in fibra ceramica dietro lamiere di rivestimento flottanti, trattenute da perni saldati al mantello con rondelle e dadi, così che il rivestimento possa dilatarsi liberamente.",
+        "rows": [
+          {
+            "component": "Condotti di ingresso e di transizione",
+            "temp": "Scarico turbina a gas a circa 540–650 °C ad alta velocità",
+            "lining": "Fibra ceramica dietro lamiere di rivestimento flottanti",
+            "anchors": "Perni, perni filettati, rondelle e dadi; AISI 304 o secondo specifica"
+          },
+          {
+            "component": "Zona dei bruciatori di post-combustione",
+            "temp": "Più alta, con post-combustione",
+            "lining": "Materiali di fibra e di rivestimento di qualità superiore",
+            "anchors": "Perni e rondelle in leghe superiori, spesso AISI 310; ferrule ceramiche se specificate"
+          },
+          {
+            "component": "Pareti e tetto del mantello intorno ai moduli di scambio",
+            "temp": "Diminuisce lungo la caldaia",
+            "lining": "Isolamento in fibra ceramica o minerale dietro lamiere di rivestimento",
+            "anchors": "Perni e rondelle; AISI 304 o acciaio al carbonio nelle zone più fredde"
+          },
+          {
+            "component": "Sezioni catalizzatore, condotto di uscita e camino",
+            "temp": "Temperature più basse",
+            "lining": "Isolamento dietro lamiere di rivestimento",
+            "anchors": "Perni e rondelle; acciaio al carbonio o AISI 304"
+          }
+        ],
+        "notes": [
+          "Le centrali a ciclo combinato che si avviano e si fermano ogni giorno sottopongono lamiere, perni e rondelle a cicli ripetuti di dilatazione, per cui materiale dei perni e qualità della saldatura sono importanti.",
+          "Forniamo perni, perni filettati e rondelle secondo il vostro disegno del rivestimento."
+        ]
+      }
+    ],
+    "tubeTitle": "Pareti tubiere e mantelli si ancorano in modo diverso",
+    "tube": [
+      {
+        "title": "Pareti tubiere raffreddate ad acqua",
+        "text": "Focolari inferiori CFB, aperture dei bruciatori, focolari a scoria fusa e pareti del primo giro hanno un rivestimento sottile trattenuto da una fitta maglia di perni, ancoraggi piatti o connettori a taglio saldati ai tubi e alla membrana. È saldatura su parti in pressione, per cui ancoraggio, lega e procedura seguono la specifica del costruttore della caldaia."
+      },
+      {
+        "title": "Mantelli e condotti non raffreddati",
+        "text": "Cicloni, sifoni, gambe di ritorno, bruciatori e condotti fumi hanno un rivestimento spesso, di solito a due strati, trattenuto da ancoraggi a V, a Y o corrugati saldati al mantello in acciaio. Qui la lega dell'ancoraggio si sceglie in base alla temperatura alla sua punta."
+      }
+    ],
+    "selectionTitle": "Scelta del tipo di ancoraggio",
+    "selectionCols": {
+      "type": "Tipo di ancoraggio",
+      "product": "Prodotto",
+      "bestFor": "Ideale per",
+      "alloys": "Leghe comuni",
+      "advantage": "Perché si usa"
+    },
+    "selection": {
+      "strip": {
+        "type": "Ancoraggio piatto corrugato",
+        "bestFor": "Pareti tubiere: focolare inferiore CFB, aperture dei bruciatori e altre zone chiodate",
+        "advantage": "Progettato per la saldatura a pistola sulle pareti tubiere delle caldaie; la sezione piatta sostiene rivestimenti densi e pesanti"
+      },
+      "slit": {
+        "type": "Perno a fessura",
+        "bestFor": "Calcestruzzi isolanti e leggeri in condotti, casse d'aria e mantelli",
+        "advantage": "Perno economico per la saldatura Rapid Arc"
+      },
+      "shear": {
+        "type": "Connettore a taglio",
+        "bestFor": "Piastrelle in carburo di silicio sulle pareti tubiere di caldaie a rifiuti e a biomassa",
+        "advantage": "Supporto saldato a perno per la protezione con piastrelle delle pareti tubiere"
+      },
+      "corrugatedV": {
+        "type": "Ancoraggio a V tondo corrugato",
+        "bestFor": "Ingressi e pareti d'urto dei cicloni CFB, condotti di collegamento e altre zone ad alta erosione",
+        "advantage": "Le gambe corrugate fanno presa nel calcestruzzo denso resistente all'erosione e resistono allo sfilamento durante i cicli"
+      },
+      "v": {
+        "type": "Ancoraggio a V",
+        "bestFor": "Corpi e coni dei cicloni, sifoni, gambe di ritorno, bruciatori, tramogge ceneri e condotti",
+        "advantage": "L'ancoraggio da mantello più comune; semplice, economico e rapido da saldare"
+      },
+      "y": {
+        "type": "Ancoraggio a Y",
+        "bestFor": "Tetti dei cicloni, volte, tetti dei condotti e altri rivestimenti a soffitto o spessi",
+        "advantage": "Trattiene in sicurezza il calcestruzzo a soffitto e i rivestimenti spessi"
+      },
+      "h": {
+        "type": "Ancoraggio a H corrugato",
+        "bestFor": "Calcestruzzo denso in zone del ciclone molto sollecitate con saldatura manuale",
+        "advantage": "Progettato per la saldatura manuale; le corrugazioni migliorano la presa nei calcestruzzi densi"
+      },
+      "fibre": {
+        "type": "Perni per fibra, perni filettati e rondelle",
+        "bestFor": "Isolamento e lamiere di rivestimento dei condotti HRSG, tenute in fibra ceramica e mantelli di caldaia",
+        "advantage": "Perni saldati o imbullonati con rondelle e ferrule ceramiche per trattenere fibra e rivestimenti"
+      }
+    },
+    "alloyTitle": "Guida alle temperature delle leghe",
+    "alloyCols": {
+      "grade": "Lega",
+      "temp": "Temperatura max. indicativa alla punta dell'ancoraggio",
+      "use": "Impiego tipico nelle centrali"
+    },
+    "alloyUse": {
+      "304": "Perni HRSG, condotti, casse d'aria, tramogge ceneri, strati di supporto dei sifoni",
+      "309": "Temperature intermedie e combustione di solo carbone, se specificato",
+      "310": "La scelta abituale in cicloni e sifoni CFB, gole dei bruciatori e focolari a biomassa",
+      "601": "Solo dove la specifica richiede una lega di nichel, come in alcune zone di griglia dell'incenerimento dei rifiuti",
+      "253MA": "Ingressi dei cicloni, pareti d'urto e zone a biomassa o rifiuti dove si richiede maggiore resistenza all'ossidazione e allo scorrimento viscoso"
+    },
+    "alloyNote": "Temperature massime indicative alla punta dell'ancoraggio in servizio continuo, secondo le guide pubblicate sugli ancoraggi refrattari. La punta lavora molto più fredda della faccia calda per il gradiente di temperatura nel rivestimento. Il combustibile incide sulla scelta: biomassa e combustibili derivati dai rifiuti giustificano di solito 310, 253MA o superiore. Forniamo anche 316, 321, 330 e Alloy 800 quando la specifica lo richiede.",
+    "marketTitle": "Caldaie CFB in Polonia e conversioni a biomassa nel Regno Unito",
+    "marketIntro": "Nel 2025 sono stati aggiunti nel mondo 97,4 GW di capacità a carbone, il valore più alto degli ultimi dieci anni, di cui 78,1 GW in Cina e 10 GW in India (Global Energy Monitor, Boom and Bust Coal 2026). In Europa la domanda riguarda le caldaie esistenti: unità CFB che richiedono periodici rifacimenti di cicloni e sifoni, e unità a carbone convertite a biomassa. Gli impianti seguenti sono esempi di settore per ciascun caso.",
+    "marketCols": {
+      "plant": "Impianto",
+      "boiler": "Caldaie",
+      "detail": "Dettaglio",
+      "demand": "Domanda di ancoraggi"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polonia)",
+        "boiler": "Sei unità CFB a lignite",
+        "detail": "Tre unità da 235 MW ricostruite con caldaie CFB e tre unità Compact CFB da 261,6 MW, progetto Foster Wheeler",
+        "demand": "Rifacimento di cicloni, sifoni e focolare inferiore"
+      },
+      {
+        "plant": "Łagisza (Polonia)",
+        "boiler": "Unità CFB da 460 MWe",
+        "detail": "La prima caldaia CFB supercritica al mondo, in esercizio dal 2009",
+        "demand": "Rifacimento di cicloni, sifoni e focolare inferiore"
+      },
+      {
+        "plant": "Drax (Regno Unito)",
+        "boiler": "Quattro unità a carbone polverizzato convertite a biomassa",
+        "detail": "Convertite dal carbone tra il 2013 e il 2018, circa 2,6 GW a pellet di legno",
+        "demand": "Refrattario per bruciatori e focolare con combustione di biomassa"
+      },
+      {
+        "plant": "Lynemouth (Regno Unito)",
+        "boiler": "Ex centrale a carbone da 420 MW",
+        "detail": "Interamente convertita a biomassa nel 2018",
+        "demand": "Refrattario per bruciatori e focolare con combustione di biomassa"
+      }
+    ],
+    "marketNote": "Gli impianti sono citati come esempi di settore da informazioni pubbliche, verificate a dicembre 2026; non sono presentati come clienti di Santura. Gli ancoraggi refrattari rientrano nei codici NC 7318 e 7326, tra i prodotti in ferro e acciaio coperti dal Meccanismo di adeguamento del carbonio alle frontiere dell'UE (CBAM).",
+    "accessoriesTitle": "Altri prodotti per centrali elettriche",
+    "accessories": {
+      "fibres": "Fibre d'acciaio per calcestruzzi resistenti all'erosione",
+      "doors": "Portelli di osservazione e ispezione",
+      "gaskets": "Guarnizioni e tenute in fibra ceramica",
+      "pmi": "Prove PMI di componenti in lega"
+    },
+    "whyUsTitle": "Perché costruttori di caldaie e centrali lavorano con Santura",
+    "whyUs": [
+      {
+        "title": "Ancoraggi dal 1980",
+        "text": "Gli ancoraggi refrattari sono il nostro prodotto principale da oltre quarant'anni, per energia, cemento, acciaio, petrolio e gas e altre industrie ad alta temperatura."
+      },
+      {
+        "title": "Ancoraggi per tubi e mantelli",
+        "text": "Ancoraggi piatti e perni a fessura per pareti tubiere, connettori a taglio per piastrelle, ancoraggi a V, a Y e corrugati per mantelli e perni per fibra per condotti HRSG, da un unico fornitore."
+      },
+      {
+        "title": "Realizzati sul vostro disegno",
+        "text": "Altezze, lunghezze delle gambe, angoli di punta e basi secondo il disegno della caldaia o del rivestimento, compresi progetti speciali per caldaie specifiche."
+      },
+      {
+        "title": "Documenti per ogni lotto",
+        "text": "Certificati EN 10204 3.1 originali, verifica PMI della lega e rapporti dimensionali, pronti per il controllo in accettazione."
+      },
+      {
+        "title": "Consegna in base alla fermata",
+        "text": "Le quantità sono confermate dal piano della fermata e imballate per zona, così che gli ancoraggi siano in cantiere prima che la caldaia venga fermata."
+      }
+    ],
+    "allAnchors": "Tutti gli ancoraggi refrattari",
+    "relatedCement": "Ancoraggi refrattari per cementerie e impianti di calce",
+    "relatedOilGas": "Ancoraggi refrattari per petrolio e gas",
+    "relatedSteel": "Ancoraggi refrattari per siderurgia",
+    "countriesTitle": "Mercati dell'energia che serviamo",
+    "countriesText": "Pagine paese con centrali locali, rotte di spedizione e documenti:",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Quali ancoraggi refrattari si usano nei cicloni delle caldaie CFB?",
+        "a": "In un ciclone con mantello in acciaio, il rivestimento è un calcestruzzo denso resistente all'erosione su uno strato isolante, trattenuto da ancoraggi saldati al mantello. Il condotto di ingresso e la parete d'urto subiscono il maggiore impatto delle particelle e usano di solito ancoraggi a V corrugati o a H corrugati in AISI 310, o 253MA se specificato, spesso con fibre d'acciaio nel calcestruzzo. Corpo e cono usano ancoraggi a V in AISI 310 e il tetto ancoraggi a Y per il rivestimento a soffitto. I cicloni raffreddati ad acqua o a vapore sono diversi: hanno un rivestimento sottile su perni saldati ai tubi."
+      },
+      {
+        "q": "Quali ancoraggi si usano per l'isolamento dei condotti HRSG?",
+        "a": "I condotti di ingresso e il mantello dell'HRSG sono di solito isolati internamente con materassino in fibra ceramica dietro lamiere di rivestimento flottanti. Perni saldati al mantello attraversano isolamento e rivestimento, e rondelle e dadi trattengono la lamiera lasciandola dilatare. I perni sono di solito in AISI 304 nel condotto principale, con leghe superiori come AISI 310 nella zona di post-combustione, dove la temperatura del gas sale. Le ferrule ceramiche si usano quando la specifica le richiede."
+      },
+      {
+        "q": "Qual è la differenza tra ancoraggi per pareti tubiere e ancoraggi da mantello?",
+        "a": "Sulle pareti tubiere raffreddate ad acqua, come il focolare inferiore di una caldaia CFB, le aperture dei bruciatori o i focolari a scoria fusa, uno strato sottile di refrattario è trattenuto da una fitta maglia di perni, ancoraggi piatti o connettori a taglio saldati ai tubi e alla membrana. È saldatura su parti in pressione e segue la specifica del costruttore della caldaia. Sui mantelli non raffreddati, come cicloni, sifoni e condotti, un rivestimento spesso a due strati è trattenuto da ancoraggi a V, a Y o corrugati saldati al mantello in acciaio, con la lega scelta in base alla temperatura alla punta dell'ancoraggio."
+      },
+      {
+        "q": "Quali leghe usare per gli ancoraggi refrattari nelle centrali?",
+        "a": "L'AISI 304 è adatto a perni HRSG, condotti, casse d'aria e tramogge ceneri, dove la punta dell'ancoraggio resta sotto circa 750 °C. L'AISI 310 (circa 25% di cromo e 20% di nichel) è la scelta abituale per cicloni e sifoni CFB, gole dei bruciatori e focolari a biomassa, e resiste all'ossidazione fino a circa 927 °C alla punta. Il 253MA si usa agli ingressi dei cicloni, sulle pareti d'urto e nelle zone a biomassa o rifiuti che richiedono maggiore resistenza all'ossidazione e allo scorrimento viscoso. Il combustibile conta quanto la temperatura: alcali e cloro di biomassa e rifiuti giustificano di solito 310, 253MA o una lega di nichel."
+      },
+      {
+        "q": "Fornite ancoraggi per la conversione di caldaie a carbone in biomassa?",
+        "a": "Sì. Convertire una caldaia a carbone in biomassa cambia le condizioni del refrattario: la cenere di biomassa è ricca di potassio e sodio, che penetrano nei pori, indeboliscono il legame e causano sfaldamento. Le conversioni comportano quindi di solito la revisione del rivestimento e il rifacimento di bruciatori e zone del focolare con materiali resistenti agli alcali e nuovi ancoraggi. Produciamo ancoraggi a V, a Y, per pareti tubiere e perni per fibra per questi progetti, nelle leghe che la specifica della caldaia indica per il nuovo combustibile, di solito AISI 310 o 253MA nel focolare e AISI 304 nei condotti più freddi."
+      }
+    ],
+    "ctaTitle": "State pianificando una fermata o una nuova unità?",
+    "ctaText": "Inviateci i disegni degli ancoraggi, la specifica del rivestimento o la distinta materiali e vi quoteremo materiale, quantità, documenti e tempi di consegna.",
+    "ctaRfq": "Richiedi un'offerta",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "wtePage": {
+    "metaTitle": "Ancoraggi refrattari per termovalorizzatori | Santura",
+    "metaDescription": "Ancoraggi refrattari dal 1980 per caldaie a griglia, pareti tubiere, forni rotativi e condotti fumi dei termovalorizzatori: V, Y, perni. 25+ paesi.",
+    "navLabel": "Settore della termovalorizzazione",
+    "breadcrumb": "Termovalorizzazione",
+    "eyebrow": "Settori · Termovalorizzazione",
+    "h1": "Ancoraggi refrattari per la termovalorizzazione — caldaie a griglia, protezione delle pareti tubiere e trattamento fumi",
+    "subheading": "I termovalorizzatori bruciano il combustibile più corrosivo del settore energetico. Pareti laterali della griglia, volte del forno, pareti tubiere del primo giro, forni rotativi e condotti fumi dipendono tutti da refrattari trattenuti da ancoraggi che devono resistere all'attacco di cloro, zolfo e alcali. Produciamo ancoraggi a V, a Y e corrugati, ancoraggi per pareti tubiere, supporti per piastrelle e perni per fibra su vostro disegno, con certificati EN 10204 3.1 e rapporti PMI, ed esportiamo in oltre 25 paesi dal 1980.",
+    "ctaHero": "Richiedi un preventivo di ancoraggi per termovalorizzatori",
+    "whyTitle": "Perché i termovalorizzatori hanno bisogno di ancoraggi refrattari",
+    "why": [
+      "Un termovalorizzatore brucia rifiuti urbani o speciali misti su una griglia mobile e recupera il calore in una caldaia a tubi d'acqua. Le norme UE richiedono che i fumi restino sopra 850 °C per almeno due secondi dopo l'ultima immissione d'aria, e sopra 1.100 °C quando si inceneriscono rifiuti pericolosi con più dell'1 % di sostanze organiche alogenate. Forno, primo giro della caldaia e sistemi delle scorie sono quindi esposti contemporaneamente ad alta temperatura, ceneri abrasive e scorie.",
+      "Il problema maggiore è il combustibile. I rifiuti contengono plastiche come il PVC, sale, zolfo, metalli alcalini e metalli pesanti, che formano acido cloridrico, depositi di cloruri e solfati e sali bassofondenti. Questi attaccano allo stesso modo i tubi di caldaia e il refrattario. Le caldaie dei termovalorizzatori producono di solito vapore a condizioni più basse delle centrali a carbone, comunemente intorno a 400 °C e 40 bar, per tenere sotto controllo la corrosione dei tubi, e la parte bassa del forno e il primo giro sono protetti da refrattario o da riporto di saldatura.",
+      "Gli ancoraggi tengono in posizione questo refrattario e, in una caldaia di termovalorizzazione, si trovano dietro il rivestimento in un ambiente corrosivo. La scelta della lega, lo schema di ancoraggio e la qualità della saldatura determinano la durata del rivestimento. La maggior parte degli impianti rifà parti del forno a ogni fermata programmata, quindi gli ancoraggi vengono acquistati per ogni fermata oltre che per le nuove linee, e devono arrivare completi, conformi al disegno e con i documenti dei materiali prima che la linea si fermi."
+    ],
+    "corrosionTitle": "Perché cloro e zolfo attaccano le caldaie dei termovalorizzatori",
+    "corrosion": [
+      {
+        "title": "Cloro",
+        "text": "Il PVC è costituito da cloro per più della metà del suo peso, e i rifiuti contengono anche sale proveniente da alimenti e altre fonti. La combustione libera acido cloridrico e cloruri alcalini e di metalli pesanti, che si depositano sulle pareti tubiere e penetrano nei giunti e nelle fessure del refrattario fino agli ancoraggi retrostanti."
+      },
+      {
+        "title": "Zolfo",
+        "text": "L'anidride solforosa reagisce con i depositi di cloruri formando solfati e liberando cloro proprio sulla superficie del tubo. Più a valle nel percorso fumi, acido solforico e cloridrico condensano ovunque condotti e rivestimenti scendano sotto il punto di rugiada acida."
+      },
+      {
+        "title": "Alcali e metalli pesanti",
+        "text": "Potassio, sodio, zinco e piombo formano sali bassofondenti e depositi appiccicosi. Si infiltrano nel refrattario, ne indeboliscono il legame e causano espansione e sfaldamento, per cui i rivestimenti dei termovalorizzatori richiedono materiali adatti e un ancoraggio ben progettato."
+      }
+    ],
+    "protectTitle": "Tre modi per proteggere le pareti tubiere dei termovalorizzatori",
+    "protectIntro": "La parte bassa del forno e il primo giro di una caldaia di termovalorizzazione sono protetti da uno di tre sistemi, spesso combinati nella stessa caldaia. Solo due di essi usano ancoraggi.",
+    "protectCols": {
+      "system": "Sistema",
+      "where": "Dove si usa",
+      "how": "Come funziona",
+      "anchoring": "Ancoraggio",
+      "supply": "Cosa forniamo"
+    },
+    "protect": [
+      {
+        "system": "Piastrelle in carburo di silicio",
+        "where": "Pareti della parte bassa del forno e del primo giro, molto diffuse negli impianti europei",
+        "how": "Piastrelle in carburo di silicio a legame nitrurico appese davanti alla parete tubiera, con riempimento di malta o intercapedine ventilata",
+        "anchoring": "Perni o ancoraggi saldati sulla parete membranata, secondo il progetto del fornitore delle piastrelle",
+        "supply": "Connettori saldati a perno per sostenere le piastrelle, prodotti su disegno del fornitore delle piastrelle. Non forniamo le piastrelle."
+      },
+      {
+        "system": "Riporto in lega di nichel (Inconel 625)",
+        "where": "Pareti della parte bassa del forno e del primo giro, talvolta tubi del surriscaldatore",
+        "how": "Uno strato di lega di nichel resistente alla corrosione saldato direttamente su tubi e alette",
+        "anchoring": "Nessuno: il riporto sostituisce il refrattario dove viene applicato",
+        "supply": "Non è un nostro prodotto. Il riporto riduce la superficie rivestita, ma volte, aperture, pareti della griglia e condotti restano rivestiti."
+      },
+      {
+        "system": "Calcestruzzo refrattario su ancoraggi per pareti tubiere",
+        "where": "Pareti e volte del forno, aperture, primo giro nelle soluzioni in calcestruzzo",
+        "how": "Calcestruzzo al carburo di silicio o all'allumina su una fitta maglia di ancoraggi saldati su tubi e alette",
+        "anchoring": "Ancoraggi piatti, perni, ancoraggi a V e a Y",
+        "supply": "Il nostro prodotto principale, su vostro disegno e specifica di lega"
+      }
+    ],
+    "unitsTitle": "Dove si usano gli ancoraggi nei termovalorizzatori",
+    "unitsIntro": "Condizioni tipiche per zona. Le temperature sono indicative e variano secondo progetto, rifiuto ed esercizio; la punta dell'ancoraggio si trova dietro la faccia calda e lavora molto più fredda. Il progetto finale dell'ancoraggio segue la specifica della caldaia, delle piastrelle e del rivestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Condizioni tipiche",
+      "lining": "Rivestimento",
+      "anchors": "Ancoraggi"
+    },
+    "units": [
+      {
+        "name": "Forno a griglia mobile e primo giro",
+        "intro": "L'incenerimento su griglia mobile è la tecnologia dominante della termovalorizzazione. Il rifiuto attraversa sulla griglia le zone di essiccazione, accensione, combustione ed esaurimento mentre l'aria viene soffiata dal basso e dall'alto. Le pareti del forno, la volta e il primo giro della caldaia portano la maggior parte del refrattario dell'impianto.",
+        "rows": [
+          {
+            "component": "Gola della tramoggia e scivolo di alimentazione",
+            "temp": "Urti e abrasione dei rifiuti; calore dal forno",
+            "lining": "Calcestruzzo denso resistente all'abrasione o lamiere antiusura",
+            "anchors": "Ancoraggi a V o a V corrugati; AISI 310"
+          },
+          {
+            "component": "Pareti laterali della griglia",
+            "temp": "Rifiuti in combustione, scorie e abrasione al bordo della griglia",
+            "lining": "Blocchi in carburo di silicio, mattoni o calcestruzzo; alcune soluzioni raffreddate ad aria o ad acqua",
+            "anchors": "Ancoraggi a V nelle zone in calcestruzzo; AISI 310, 253MA o leghe di nichel secondo specifica"
+          },
+          {
+            "component": "Volta del forno, parete frontale, volte di accensione ed esaurimento",
+            "temp": "Calore radiante del letto in combustione; spesso il refrattario più caldo dell'impianto",
+            "lining": "Calcestruzzo denso o al carburo di silicio",
+            "anchors": "Ancoraggi a Y in volta e archi, a V sulle pareti; AISI 310 o 253MA"
+          },
+          {
+            "component": "Pareti tubiere della parte bassa del forno e del primo giro",
+            "temp": "Fumi a 850 °C o più, con depositi di cloruri",
+            "lining": "Piastrelle in carburo di silicio, calcestruzzo al carburo di silicio o riporto in lega di nichel",
+            "anchors": "Connettori per le piastrelle; ancoraggi piatti o perni per il calcestruzzo; secondo specifica del costruttore della caldaia o del fornitore delle piastrelle"
+          },
+          {
+            "component": "Ugelli dell'aria secondaria, bruciatori ausiliari e portelli",
+            "temp": "Condizioni di fiamma e di forno",
+            "lining": "Calcestruzzo denso attorno alle aperture",
+            "anchors": "Ancoraggi per pareti tubiere alle aperture, a V sulle parti non raffreddate; AISI 310"
+          },
+          {
+            "component": "Estrattore delle scorie e scivoli",
+            "temp": "Scorie calde, umide e abrasive",
+            "lining": "Calcestruzzo resistente all'abrasione o lamiere antiusura",
+            "anchors": "Ancoraggi a V; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "L'altezza della protezione nel primo giro è stabilita dal costruttore della caldaia, in base alla temperatura dei fumi e alla corrosione osservata in esercizio.",
+          "Le volte del forno sono un punto critico: se il calcestruzzo in volta cede, cade sulla griglia e la linea deve fermarsi."
+        ]
+      },
+      {
+        "name": "Surriscaldatori e giri convettivi",
+        "intro": "I surriscaldatori subiscono la corrosione da cloruri più grave in una caldaia di termovalorizzazione perché hanno il metallo dei tubi più caldo. Gli impianti la controllano con condizioni di vapore moderate, facendo passare i fumi in giri radianti vuoti perché arrivino più freddi ai surriscaldatori, e proteggendo i tubi stessi.",
+        "rows": [
+          {
+            "component": "Giri radianti vuoti (secondo e terzo giro)",
+            "temp": "Raffreddamento dei fumi prima dei surriscaldatori",
+            "lining": "Pareti tubiere nude, con piastrelle, calcestruzzo o riporto nelle parti basse secondo specifica",
+            "anchors": "Ancoraggi per pareti tubiere o connettori dove rivestite"
+          },
+          {
+            "component": "Fasci tubieri del surriscaldatore",
+            "temp": "Metallo dei tubi più caldo della caldaia",
+            "lining": "Senza refrattario: protetti da gusci paratubi, riporto in lega di nichel o tubi più legati",
+            "anchors": "Nessuno"
+          },
+          {
+            "component": "Pareti, deflettori e supporti attorno ai surriscaldatori",
+            "temp": "Fumi con ceneri corrosive",
+            "lining": "Calcestruzzo secondo specifica",
+            "anchors": "Ancoraggi a V; AISI 310"
+          },
+          {
+            "component": "Tetto caldaia, tenute del penthouse e portelli d'ispezione",
+            "temp": "Variabile secondo la posizione",
+            "lining": "Calcestruzzo o guarnizioni in fibra ceramica",
+            "anchors": "Ancoraggi a V o perni per fibra; AISI 304 o 310"
+          },
+          {
+            "component": "Tramogge ceneri dell'economizzatore e della caldaia",
+            "temp": "Temperatura più bassa, ceneri volanti abrasive",
+            "lining": "Calcestruzzo dove rivestite internamente",
+            "anchors": "Ancoraggi a V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Il refrattario non protegge direttamente i tubi del surriscaldatore; il suo ruolo è nel forno e nel primo giro, a monte dei surriscaldatori."
+        ]
+      },
+      {
+        "name": "Forni rotativi e camere di post-combustione per rifiuti pericolosi",
+        "intro": "I rifiuti pericolosi e industriali vengono spesso bruciati in un forno rotativo seguito da una camera di post-combustione fissa. Le scorie di questi rifiuti sono molto aggressive e i rivestimenti si consumano più rapidamente che negli impianti a griglia.",
+        "rows": [
+          {
+            "component": "Testata del forno e zona di alimentazione",
+            "temp": "Fiamma del bruciatore, shock termico dovuto al carico freddo",
+            "lining": "Calcestruzzo denso",
+            "anchors": "Ancoraggi a V sulle pareti, a Y in volta; AISI 310"
+          },
+          {
+            "component": "Virola del forno",
+            "temp": "Zona calda sopra 1.000 °C con scorie fuse",
+            "lining": "Di solito mattoni ad alto tenore di allumina o cromo-allumina; calcestruzzo in alcune soluzioni",
+            "anchors": "Ancoraggi a V sulla virola solo con calcestruzzo; AISI 310 o 253MA"
+          },
+          {
+            "component": "Uscita del forno e anello di testa",
+            "temp": "Fumi caldi e scorie alla transizione verso la camera fissa",
+            "lining": "Calcestruzzo denso",
+            "anchors": "Ancoraggi a V o a V corrugati; AISI 310 o 253MA"
+          },
+          {
+            "component": "Camera di post-combustione",
+            "temp": "Almeno 1.100 °C dove si applica la norma UE per i rifiuti alogenati",
+            "lining": "Calcestruzzo denso o mattoni",
+            "anchors": "Ancoraggi a V sulle pareti, a Y in volta; AISI 310 o 253MA"
+          },
+          {
+            "component": "Scarico scorie e spegnimento",
+            "temp": "Scorie e acqua",
+            "lining": "Calcestruzzo resistente all'abrasione",
+            "anchors": "Ancoraggi a V; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "La rotazione del forno sollecita continuamente le saldature degli ancoraggi, quindi la qualità della saldatura conta quanto la lega."
+        ]
+      },
+      {
+        "name": "Trattamento fumi e condotti",
+        "intro": "Dopo la caldaia, i fumi passano per la depolverazione, il trattamento dei gas acidi e, in molti impianti, la riduzione catalitica degli NOx. I fumi sono più freddi ma restano corrosivi, e il rischio principale diventa la condensa acida.",
+        "rows": [
+          {
+            "component": "Condotti di uscita caldaia ed economizzatore",
+            "temp": "Temperatura moderata, fumi carichi di polveri",
+            "lining": "Calcestruzzo isolante o fibra ceramica dove rivestiti internamente",
+            "anchors": "Ancoraggi a V o perni per fibra; AISI 304"
+          },
+          {
+            "component": "Condotti del catalizzatore SCR",
+            "temp": "Fumi mantenuti nel campo di lavoro del catalizzatore",
+            "lining": "Fibra ceramica o isolamento esterno",
+            "anchors": "Perni per fibra, prigionieri filettati e rondelle; AISI 304"
+          },
+          {
+            "component": "Condotti di quench e di ingresso allo scrubber",
+            "temp": "Fumi umidi, al punto di rugiada acida o sotto",
+            "lining": "Rivestimento antiacido",
+            "anchors": "Ancoraggi a V o perni; AISI 316 o superiore, secondo specifica"
+          },
+          {
+            "component": "Corpi dei filtri a maniche e condotti di uscita",
+            "temp": "Mantenuti sopra il punto di rugiada acida",
+            "lining": "Prevalentemente isolamento esterno",
+            "anchors": "Perni d'isolamento e rondelle; acciaio al carbonio o AISI 304"
+          },
+          {
+            "component": "Camino",
+            "temp": "Bassa temperatura, condensa acida",
+            "lining": "Rivestimento antiacido dove presente",
+            "anchors": "AISI 316 o superiore, secondo specifica"
+          }
+        ],
+        "notes": [
+          "Sotto il punto di rugiada acida, acido cloridrico e solforico condensano sulle pareti dei condotti; un buon isolamento e leghe di ancoraggio resistenti agli acidi proteggono l'involucro."
+        ]
+      }
+    ],
+    "selectionTitle": "Scelta del tipo di ancoraggio",
+    "selectionCols": {
+      "type": "Tipo di ancoraggio",
+      "product": "Prodotto",
+      "bestFor": "Ideale per",
+      "alloys": "Leghe comuni",
+      "advantage": "Perché si usa"
+    },
+    "selection": {
+      "shear": {
+        "type": "Connettore",
+        "bestFor": "Sostegno delle piastrelle in carburo di silicio sulle pareti tubiere della parte bassa del forno e del primo giro",
+        "advantage": "Supporto per piastrelle saldato a perno, prodotto su disegno del fornitore delle piastrelle"
+      },
+      "strip": {
+        "type": "Ancoraggio piatto corrugato",
+        "bestFor": "Calcestruzzo su pareti tubiere: parte bassa del forno, primo giro e aperture",
+        "advantage": "Progettato per la saldatura a pistola sulle pareti tubiere della caldaia; la sezione piatta sostiene rivestimenti pesanti e densi"
+      },
+      "v": {
+        "type": "Ancoraggio a V",
+        "bestFor": "Pareti laterali della griglia, pareti del forno, testate dei forni rotativi, camere di post-combustione, tramogge ceneri e condotti",
+        "advantage": "L'ancoraggio per calcestruzzo più comune; semplice, economico e rapido da saldare"
+      },
+      "corrugatedV": {
+        "type": "Ancoraggio a V tondo corrugato",
+        "bestFor": "Scivoli di alimentazione, anelli di testa dei forni e altre zone soggette a urti o forte erosione",
+        "advantage": "Le gambe corrugate fanno presa nel calcestruzzo denso e resistono allo sfilamento sotto urti e cicli termici"
+      },
+      "y": {
+        "type": "Ancoraggio a Y",
+        "bestFor": "Volte del forno, volte di accensione ed esaurimento, volte delle camere di post-combustione e dei condotti",
+        "advantage": "Trattiene con sicurezza il calcestruzzo in volta e di grande spessore, dove un cedimento del rivestimento fermerebbe la linea"
+      },
+      "h": {
+        "type": "Ancoraggio ad H corrugato",
+        "bestFor": "Calcestruzzo denso in zone molto sollecitate del forno e del forno rotativo con saldatura manuale",
+        "advantage": "Progettato per la saldatura manuale; le corrugazioni migliorano la presa nei calcestruzzi densi"
+      },
+      "fibre": {
+        "type": "Perni per fibra, prigionieri filettati e rondelle",
+        "bestFor": "Guarnizioni in fibra ceramica, condotti SCR, corpi filtro e isolamento dei condotti",
+        "advantage": "Perni saldati o imbullonati con rondelle e boccole ceramiche per fissare fibra e isolamento"
+      }
+    },
+    "alloyTitle": "Guida alle temperature delle leghe",
+    "alloyCols": {
+      "grade": "Lega",
+      "temp": "Temp. max indicativa in punta all'ancoraggio",
+      "use": "Uso tipico nei termovalorizzatori"
+    },
+    "alloyUse": {
+      "304": "Condotti di economizzatore e filtri, tramogge ceneri e altre zone senza forte esposizione ai cloruri",
+      "309": "Temperature intermedie, secondo specifica",
+      "310": "Il minimo abituale per gli ancoraggi di forno, primo giro, forno rotativo e camera di post-combustione",
+      "601": "Pareti laterali della griglia e altre zone a forte attacco da cloruri, quando la specifica richiede una lega di nichel",
+      "253MA": "Volte del forno, archi e zone del forno rotativo che richiedono resistenza all'ossidazione e allo scorrimento migliore del 310"
+    },
+    "alloyNote": "Temperature massime indicative in punta all'ancoraggio in servizio continuo, secondo le guide pubblicate sull'ancoraggio dei refrattari. Nei termovalorizzatori l'attacco da cloruri limita spesso la durata dell'ancoraggio prima della temperatura, per cui molte specifiche richiedono una lega superiore a quella che basterebbe per la sola temperatura. Forniamo anche 316 per le zone di condensa acida, e 321, 330 e Alloy 800 quando la specifica li richiede.",
+    "marketTitle": "La termovalorizzazione in Europa",
+    "marketIntro": "Nel 2023 l'Europa contava 499 termovalorizzatori, che hanno trattato 101 milioni di tonnellate di rifiuti residui, esclusi gli inceneritori di rifiuti pericolosi (CEWEP). I mercati maggiori per tonnellaggio sono Germania, Regno Unito e Francia; Svezia, Danimarca e Paesi Bassi trattano così una quota elevata dei loro rifiuti. Ogni impianto rifà parti del forno e della caldaia nelle fermate periodiche.",
+    "marketCols": {
+      "country": "Paese",
+      "plants": "Impianti",
+      "tonnes": "Milioni di tonnellate trattate"
+    },
+    "marketNote": "Fonte: CEWEP, Waste-to-Energy in Europe in 2023, dati dei membri CEWEP e di fonti nazionali; esclusi gli inceneritori di rifiuti pericolosi. Gli ancoraggi refrattari rientrano nei codici NC 7318 e 7326, tra i prodotti siderurgici coperti dal meccanismo di adeguamento del carbonio alle frontiere dell'UE (CBAM).",
+    "accessoriesTitle": "Altri prodotti per termovalorizzatori",
+    "accessories": {
+      "fibres": "Fibre d'acciaio per calcestruzzi refrattari",
+      "doors": "Spie e portelli d'ispezione",
+      "gaskets": "Guarnizioni e tenute in fibra ceramica",
+      "pmi": "Prove PMI dei componenti in lega"
+    },
+    "whyUsTitle": "Perché gestori di termovalorizzatori e imprese di refrattari lavorano con Santura",
+    "whyUs": [
+      {
+        "title": "Ancoraggi dal 1980",
+        "text": "Gli ancoraggi refrattari sono il nostro prodotto principale da oltre quarant'anni, per termovalorizzazione, energia, cemento, siderurgia, petrolio e gas e altre industrie ad alta temperatura."
+      },
+      {
+        "title": "Leghe per ambienti con cloruri",
+        "text": "Ancoraggi in 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 e Inconel 601, perché la lega segua le condizioni di corrosione e non solo la temperatura."
+      },
+      {
+        "title": "Su vostro disegno",
+        "text": "Altezze degli ancoraggi, lunghezze delle gambe, angoli di punta, supporti per piastrelle e basi secondo il disegno della caldaia, delle piastrelle o del rivestimento."
+      },
+      {
+        "title": "Documenti per ogni lotto",
+        "text": "Certificati EN 10204 3.1 originali, verifica PMI della lega e rapporti dimensionali, pronti per il controllo in accettazione."
+      },
+      {
+        "title": "Consegna per la fermata",
+        "text": "Le quantità vengono confermate in base al programma della fermata e imballate per zona, così gli ancoraggi sono in cantiere prima che la linea si fermi."
+      }
+    ],
+    "allAnchors": "Tutti gli ancoraggi refrattari",
+    "relatedCement": "Ancoraggi refrattari per cementifici e calcifici",
+    "relatedOilGas": "Ancoraggi refrattari per oil & gas",
+    "relatedSteel": "Ancoraggi refrattari per la siderurgia",
+    "relatedPower": "Ancoraggi refrattari per la produzione di energia",
+    "countriesTitle": "Mercati della termovalorizzazione che serviamo",
+    "countriesText": "Pagine paese con impianti locali, rotte di spedizione e documenti:",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Quali ancoraggi refrattari si usano nelle caldaie a griglia dei termovalorizzatori?",
+        "a": "Le pareti laterali della griglia e le pareti del forno usano ancoraggi a V in calcestruzzo denso o al carburo di silicio, di solito in AISI 310, 253MA o in lega di nichel dove l'attacco da cloruri è grave. La volta del forno e le volte di accensione ed esaurimento usano ancoraggi a Y per trattenere il calcestruzzo in volta, perché un cedimento della volta fa cadere il refrattario sulla griglia. Il calcestruzzo sulle pareti tubiere della parte bassa del forno e del primo giro è trattenuto da ancoraggi piatti o perni saldati su tubi e alette, e le piastrelle in carburo di silicio sono appese a supporti saldati a perno come i connettori. Tramogge ceneri e condotti usano ancoraggi a V in AISI 304."
+      },
+      {
+        "q": "Perché la corrosione è così grave nelle caldaie dei termovalorizzatori?",
+        "a": "I rifiuti contengono PVC, costituito da cloro per più della metà del suo peso, oltre a sale, zolfo, metalli alcalini e metalli pesanti. La combustione li trasforma in acido cloridrico, depositi di cloruri e solfati e sali bassofondenti che attaccano tubi e refrattario, e i cloruri penetrano attraverso i giunti fino agli ancoraggi. L'anidride solforosa, reagendo con i depositi di cloruri, libera cloro proprio sulla superficie del tubo. Per questo le caldaie dei termovalorizzatori lavorano di solito a condizioni di vapore più basse delle centrali a carbone, comunemente intorno a 400 °C e 40 bar, e le leghe degli ancoraggi si scelgono in base alla corrosione oltre che alla temperatura."
+      },
+      {
+        "q": "Fornite ancoraggi per sistemi a piastrelle in carburo di silicio e riporto in Inconel 625?",
+        "a": "Per i sistemi a piastrelle in carburo di silicio forniamo connettori saldati a perno che sostengono le piastrelle, prodotti su disegno del fornitore delle piastrelle; piastrelle e progetto del sistema sono del fornitore delle piastrelle. Il riporto in Inconel 625 è una tecnologia diversa: uno strato di lega di nichel saldato direttamente sui tubi, che sostituisce il refrattario dove viene applicato, quindi non richiede ancoraggi e non è un nostro prodotto. Il riporto riduce la superficie rivestita, ma volte del forno, pareti laterali della griglia, aperture, rivestimenti dei forni rotativi e condotti richiedono comunque refrattario ancorato."
+      },
+      {
+        "q": "Quali leghe si consigliano per gli ancoraggi nei termovalorizzatori?",
+        "a": "L'AISI 310 è il minimo abituale per gli ancoraggi di forno, primo giro, forno rotativo e camera di post-combustione. Il 253MA si usa nelle volte del forno, negli archi e nelle zone del forno rotativo che richiedono migliore resistenza all'ossidazione e allo scorrimento, e le leghe di nichel come l'Inconel 601 dove la specifica le richiede nelle zone a forte attacco da cloruri, come le pareti laterali della griglia. L'AISI 304 è adatto per condotti di economizzatore, corpi filtro e tramogge ceneri senza forte esposizione ai cloruri, e l'AISI 316 si usa dove l'acido può condensare, come nei condotti di quench e scrubber e nei camini."
+      },
+      {
+        "q": "Fornite ancoraggi per forni rotativi di incenerimento di rifiuti pericolosi?",
+        "a": "Sì. Negli inceneritori a forno rotativo la virola è di solito rivestita con mattoni ad alto tenore di allumina o cromo-allumina, mentre testata, zona di alimentazione, uscita, anello di testa e camera di post-combustione fissa sono rivestiti con calcestruzzo denso su ancoraggi. Forniamo ancoraggi a V, a V corrugati, a Y e ad H corrugati per queste zone, tipicamente in AISI 310 o 253MA, anche per forni con calcestruzzo nella virola. La rotazione del forno e l'aggressività delle scorie rendono particolarmente importanti la qualità della saldatura e la scelta della lega."
+      }
+    ],
+    "ctaTitle": "State pianificando una fermata o una nuova linea di termovalorizzazione?",
+    "ctaText": "Inviate i disegni degli ancoraggi, la specifica del rivestimento o delle piastrelle o la distinta materiali, e vi quoteremo materiale, quantità, documenti e tempi di consegna.",
+    "ctaRfq": "Richiedi un preventivo",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Calcolatore peso ancoraggi refrattari | Santura",
+    "metaDescription": "Calcolatore gratuito del peso di ancoraggi V, Y, bullhorn, H e perni in 16 leghe. Santura, produttore di ancoraggi dal 1980, esporta in oltre 25 paesi.",
+    "navLabel": "Calcolatore peso ancoraggi",
+    "breadcrumb": "Calcolatore di peso",
+    "eyebrow": "Strumenti · Ancoraggi refrattari",
+    "h1": "Calcolatore del peso degli ancoraggi refrattari",
+    "subheading": "Calcolate il peso degli ancoraggi refrattari metallici in base a tipo di ancoraggio, lega e dimensioni. I risultati si aggiornano durante la digitazione, per pezzo e per la quantità ordinata, in unità metriche o imperiali, per ancoraggi V, Y, Y divisi, bullhorn, V corrugati, H e perni.",
+    "calc": {
+      "title": "Calcolatore di peso",
+      "unitSystem": "Sistema di unità",
+      "metric": "Metrico (mm, kg)",
+      "imperial": "Imperiale (in, lb)",
+      "anchorType": "Tipo di ancoraggio",
+      "alloy": "Lega",
+      "group": {
+        "carbon": "Acciaio al carbonio",
+        "stainless": "Acciai inossidabili",
+        "nickel": "Leghe di nichel"
+      },
+      "carbonSteel": "Acciaio al carbonio (CS)",
+      "onRequest": "su richiesta",
+      "quantity": "Quantità",
+      "pcs": "pz",
+      "wireDia": "Diametro del filo",
+      "wireDiaHint": "Misure comuni: 5, 6, 8, 10 e 12 mm",
+      "width": "Larghezza del nastro",
+      "widthHint": "Larghezze comuni: 20, 25, 30 e 40 mm",
+      "thickness": "Spessore del nastro",
+      "thicknessHint": "Spessori comuni: 2, 3, 4, 5 e 6 mm",
+      "armLength": "Lunghezza del braccio",
+      "armLengthHint": "Lunghezza di ciascun braccio annegato nel refrattario",
+      "weldLeg": "Lunghezza del piede di saldatura",
+      "weldLegHint": "Lunghezza sotto la piega saldata alla lamiera",
+      "legs": "Numero di bracci",
+      "legsOption": {
+        "1": "1 (perno)",
+        "2": "2 (tipo V)",
+        "3": "3 (tipo Y)",
+        "4": "4 (tipo H o bullhorn)"
+      },
+      "results": "Risultati",
+      "unitWeight": "Peso per ancoraggio",
+      "totalWeight": "Totale per {qty} pz",
+      "wireLength": "Materiale per ancoraggio",
+      "volume": "Volume",
+      "density": "Densità della lega",
+      "formulaLength": "braccio × bracci + piede di saldatura",
+      "viewProduct": "Vedi la pagina prodotto {code}",
+      "disclaimer": "I pesi calcolati sono teorici, basati su dimensioni nominali e densità pubblicate. I pesi reali variano di circa ±5 % in base a raggio di piega, corrugatura, apporto di saldatura e tolleranze di produzione. Per pesi e prezzi esatti, <link>contattate Santura Engineering</link> con il vostro disegno."
+    },
+    "types": {
+      "vRound": "Ancoraggio V (filo tondo)",
+      "yRound": "Ancoraggio Y (filo tondo)",
+      "yFlat": "Ancoraggio Y (sezione piatta)",
+      "splitY": "Ancoraggio Y diviso (sezione piatta)",
+      "bullhorn": "Ancoraggio bullhorn (filo tondo)",
+      "corrugatedV": "Ancoraggio V corrugato (filo tondo)",
+      "hAnchor": "Ancoraggio H corrugato (sezione piatta)",
+      "stud": "Perno (barra tonda)",
+      "customRound": "Su misura, filo tondo",
+      "customFlat": "Su misura, sezione piatta"
+    },
+    "noscript": "Questo calcolatore richiede JavaScript. Attivatelo, oppure contattateci e vi invieremo i pesi degli ancoraggi per il vostro disegno.",
+    "densityTitle": "Riferimento di densità e temperatura delle leghe",
+    "densityIntro": "Densità da ASTM e schede tecniche dei produttori. La colonna temperatura indica la temperatura massima approssimativa alla punta dell'ancoraggio in servizio continuo, secondo le linee guida pubblicate sull'ancoraggio dei refrattari; la punta è più fredda della faccia calda del rivestimento.",
+    "densityCols": {
+      "grade": "Lega",
+      "uns": "UNS",
+      "gcm3": "Densità (g/cm³)",
+      "kgm3": "Densità (kg/m³)",
+      "lbin3": "Densità (lb/in³)",
+      "maxTemp": "Temp. max. alla punta dell'ancoraggio"
+    },
+    "densityNote": "Un trattino indica che le linee guida usate qui non riportano un valore; chiedeteci il limite della lega nelle vostre condizioni. Il 253MA è indicato alla temperatura massima di servizio in aria dichiarata dal produttore. Le leghe indicate su richiesta non sono standard di catalogo e sono fornite su ordinazione.",
+    "methodTitle": "Come si calcola il peso di un ancoraggio refrattario",
+    "methodIntro": "Il peso di un ancoraggio refrattario metallico dipende da tre fattori: la sezione del filo o del nastro, la lunghezza totale del materiale nell'ancoraggio e la densità della lega. Il calcolatore moltiplica i tre valori.",
+    "methodWireTitle": "Ancoraggi in filo tondo (V, Y, bullhorn, V corrugato)",
+    "methodWireText": "La sezione del filo tondo è π × (d/2)², dove d è il diametro del filo. La lunghezza del materiale è la lunghezza del braccio moltiplicata per il numero di bracci, più il piede di saldatura sotto la piega. Peso = π × (d/2)² × (braccio × bracci + piede di saldatura) × densità.",
+    "methodFlatTitle": "Ancoraggi a sezione piatta (Y piatto, Y diviso, H)",
+    "methodFlatText": "Per gli ancoraggi tagliati o formati da nastro, la sezione è la larghezza per lo spessore. Peso = larghezza × spessore × (braccio × bracci + piede di saldatura) × densità. La corrugatura aggiunge un po' di materiale che questo calcolo a lunghezza rettilinea non considera.",
+    "methodStudTitle": "Perni",
+    "methodStudText": "Un perno è una singola barra tonda, quindi il calcolatore usa un braccio: peso = π × (d/2)² × lunghezza × densità. Rondelle, ghiere ceramiche e collari di saldatura non sono inclusi.",
+    "methodExample": "Esempio: un ancoraggio V in filo SS 304 da 6 mm con due bracci da 75 mm e un piede di saldatura da 30 mm usa 180 mm di filo, ha un volume di circa 5,09 cm³ e pesa circa 40 g. In Inconel 601 lo stesso ancoraggio pesa circa 41 g.",
+    "typesTitle": "Tipi di ancoraggio nel calcolatore",
+    "typesIntro": "Ogni tipo rimanda alla pagina prodotto Santura con disegni, misure e leghe disponibili.",
+    "typeUse": {
+      "vRound": "L'ancoraggio più usato per rivestimenti in calcestruzzo refrattario monostrato su pareti e lavori generali di forni.",
+      "yRound": "Tre bracci per una maggiore resistenza all'estrazione in calcestruzzi più spessi e rivestimenti a soffitto.",
+      "yFlat": "Ancoraggio Y a sezione piatta per rivestimenti in calcestruzzo più pesanti e volte.",
+      "splitY": "Ancoraggio Y piatto diviso alla base per una superficie di saldatura più ampia.",
+      "bullhorn": "Ancoraggio pesante con bracci corrugati per rivestimenti spessi e pesanti.",
+      "corrugatedV": "Ancoraggio V in filo tondo con bracci corrugati per una presa migliore nel calcestruzzo denso.",
+      "hAnchor": "Ancoraggio H piatto corrugato per calcestruzzo denso, progettato per la saldatura manuale.",
+      "stud": "Perni tondi per materassini in fibra ceramica, isolamento e calcestruzzo leggero."
+    },
+    "relatedTitle": "Guide e prodotti correlati",
+    "related": {
+      "alloy": "Guida al confronto delle leghe",
+      "selection": "Guida alla scelta degli ancoraggi",
+      "anchors": "Tutti gli ancoraggi refrattari",
+      "fibres": "Fibre d'acciaio per calcestruzzi",
+      "rfq": "Richiedi un preventivo"
+    },
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Come si calcola il peso di un ancoraggio refrattario?",
+        "a": "Moltiplicate la sezione del filo o del nastro per la lunghezza totale del materiale nell'ancoraggio e per la densità della lega. Per gli ancoraggi in filo tondo come i tipi V e Y la formula è peso = π × (d/2)² × lunghezza totale × densità, dove la lunghezza totale è la lunghezza del braccio per il numero di bracci più il piede di saldatura. Il calcolatore di questa pagina lo fa per tutti i tipi di ancoraggio e le leghe più comuni."
+      },
+      {
+        "q": "Qual è la densità dell'SS 304 usato negli ancoraggi refrattari?",
+        "a": "L'SS 304 ha una densità di 7,93 g/cm³, cioè 7.930 kg/m³ o 0,286 lb/in³. È la lega più usata per gli ancoraggi refrattari, con una temperatura massima approssimativa alla punta dell'ancoraggio di 816 °C (1.500 °F) in servizio continuo."
+      },
+      {
+        "q": "Qual è la lega più pesante per gli ancoraggi refrattari?",
+        "a": "Tra le leghe di questo calcolatore, l'Inconel 600 (8,47 g/cm³) e l'Inconel 625 (8,44 g/cm³) sono le più dense: lo stesso ancoraggio pesa circa il 7 % e il 6 % in più che in SS 304 (7,93 g/cm³). Il 253MA (7,80 g/cm³) e l'SS 314 (7,72 g/cm³) sono gli inossidabili più leggeri dell'elenco."
+      },
+      {
+        "q": "Quanto pesa un ancoraggio V?",
+        "a": "Un ancoraggio V in filo SS 304 da 6 mm con due bracci da 75 mm e un piede di saldatura da 30 mm usa 180 mm di filo e pesa circa 40 g. Un ancoraggio della stessa forma in filo da 8 mm pesa circa 72 g. Il peso dipende da diametro del filo, lunghezza dei bracci, piede di saldatura e lega; usate il calcolatore per le vostre dimensioni esatte."
+      },
+      {
+        "q": "Qual è la differenza tra peso teorico e peso reale di un ancoraggio?",
+        "a": "Il peso teorico è calcolato dalle dimensioni nominali e dalla densità pubblicata della lega. Il peso reale può differire di circa ±5 % per le tolleranze di produzione, il raggio di piega, la corrugatura e la saldatura alla base. Per acquisti e trasporto, confermate i pesi con il produttore."
+      }
+    ],
+    "ctaTitle": "Vi servono i pesi degli ancoraggi per una distinta completa?",
+    "ctaText": "Inviate i disegni degli ancoraggi o la distinta materiali e confermeremo pesi, leghe, quantità, documenti e tempi di consegna.",
+    "ctaRfq": "Richiedi un preventivo",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Confronto leghe per ancoraggi refrattari | Santura",
+    "metaDescription": "Confronta SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 e 625 per ancoraggi refrattari. Santura, produttore dal 1980, esporta in oltre 25 paesi.",
+    "navLabel": "Confronto leghe per ancoraggi",
+    "breadcrumb": "Confronto leghe",
+    "eyebrow": "Guide · Ancoraggi refrattari",
+    "h1": "Guida al confronto delle leghe per ancoraggi refrattari",
+    "subheading": "Un confronto affiancato di nove leghe usate per gli ancoraggi refrattari metallici. Confrontate composizione chimica, densità, temperatura massima alla punta dell'ancoraggio, resistenza alla corrosione, costo relativo e applicazioni tipiche per scegliere la lega giusta per il vostro rivestimento.",
+    "tableTitle": "Confrontate le leghe per ancoraggi",
+    "tableIntro": "Selezionate le leghe da confrontare e fate clic su una proprietà per evidenziarla nella tabella. Sugli schermi piccoli la tabella scorre lateralmente con i nomi delle proprietà fissi.",
+    "table": {
+      "filter": "Leghe da confrontare",
+      "filterHint": "Mantenete selezionate almeno due leghe.",
+      "property": "Proprietà",
+      "onRequest": "Su richiesta",
+      "bal": "Resto",
+      "costAria": "Costo relativo {n} su 5",
+      "rows": {
+        "uns": "Numero UNS",
+        "cr": "Cromo, %",
+        "ni": "Nichel, %",
+        "fe": "Ferro, %",
+        "mo": "Molibdeno, %",
+        "c": "Carbonio, % max.",
+        "other": "Altre aggiunte, %",
+        "density": "Densità, g/cm³",
+        "maxTemp": "Temp. max. alla punta dell'ancoraggio",
+        "corrosion": "Resistenza alla corrosione",
+        "cost": "Costo relativo",
+        "applications": "Applicazioni tipiche degli ancoraggi"
+      },
+      "corrosion": {
+        "ss304": "Buona resistenza generale a corrosione e ossidazione",
+        "ss304l": "Come il 304, con migliore resistenza alla corrosione dopo la saldatura",
+        "ss310s": "Eccellente resistenza all'ossidazione e alla scagliatura",
+        "ss316": "Buona, con migliore resistenza a cloruri e vaiolatura",
+        "ss321": "Buona; stabilizzato contro la sensibilizzazione",
+        "ss347": "Buona; stabilizzato contro la sensibilizzazione",
+        "incoloy800": "Buona resistenza all'ossidazione e alla carburazione",
+        "inconel601": "Eccellente resistenza all'ossidazione e alla solforazione",
+        "inconel625": "Eccellente resistenza alla corrosione in ogni ambiente"
+      },
+      "applications": {
+        "ss304": "Ancoraggi di uso generale per preriscaldatori, raffreddatori, involucri di caldaie e zone di forno meno calde",
+        "ss304l": "Gruppi di ancoraggi saldati dove preoccupa la corrosione dopo la saldatura",
+        "ss310s": "Zone calde di forni da cemento, forni di riscaldo per acciaio, forni di processo e inceneritori",
+        "ss316": "Condotti, camini e unità di processo con cloruri o condensa acida",
+        "ss321": "Gruppi saldati in riscaldamento ciclico, come forni di raffineria e condotti di centrali",
+        "ss347": "Gruppi saldati in centrali e petrolchimica che richiedono maggiore resistenza allo scorrimento",
+        "incoloy800": "Forni petrolchimici, reformer e altre atmosfere carburanti",
+        "inconel601": "Le zone di ancoraggio più calde di forni da cemento, forni siderurgici e inceneritori",
+        "inconel625": "Cloruri combinati con alta temperatura, come nei termovalorizzatori"
+      },
+      "note": "Composizioni in % in peso: ASTM A240 per gli acciai inossidabili e schede tecniche dei produttori per le leghe di nichel. I valori singoli sono massimi. Le temperature massime alla punta dell'ancoraggio sono limiti approssimativi in servizio continuo secondo le linee guida pubblicate sull'ancoraggio dei refrattari; la punta è più fredda della faccia calda. Il costo è solo relativo. Le leghe indicate su richiesta non sono standard di catalogo e sono fornite su ordinazione."
+    },
+    "chooseTitle": "Come scegliere la lega giusta per gli ancoraggi refrattari",
+    "chooseIntro": "Partite dalla temperatura alla punta dell'ancoraggio, che il progettista del rivestimento calcola dalla temperatura della faccia calda e dalla stratigrafia del rivestimento. Verificate poi l'atmosfera e l'eventuale condensa corrosiva, e scegliete la lega più economica che soddisfi entrambe le condizioni.",
+    "byTempTitle": "Per temperatura",
+    "byTemp": [
+      "Fino a 816 °C (1.500 °F): l'SS 304 è la scelta più economica; l'SS 304L è adatto ai gruppi saldati, l'SS 316 agli ambienti con cloruri, l'SS 321 o SS 347 al servizio ciclico e l'Incoloy 800 alle atmosfere carburanti.",
+      "Fino a 871 °C (1.600 °F): SS 309S.",
+      "Fino a 927 °C (1.700 °F): SS 310S.",
+      "Fino a 982 °C (1.800 °F): Inconel 625.",
+      "Fino a 1.093 °C (2.000 °F): Inconel 601.",
+      "Il 253MA, non incluso nella tabella di confronto, è indicato dal produttore per servizio in aria fino a 1.150 °C ed è usato come alternativa più economica alle leghe di nichel in alcuni servizi ossidanti."
+    ],
+    "byEnvTitle": "Per ambiente",
+    "byEnv": [
+      "Atmosfere ossidanti generiche: SS 304 o SS 304L.",
+      "Cloruri o condensa acida: SS 316 o Inconel 625.",
+      "Atmosfere solforanti: Inconel 601.",
+      "Atmosfere carburanti: Incoloy 800.",
+      "Alta temperatura combinata con corrosione: Inconel 625."
+    ],
+    "byCostTitle": "Per costo",
+    "byCost": [
+      "La maggior parte delle applicazioni: SS 304.",
+      "Temperatura più alta o migliore resistenza alla corrosione: SS 310S o SS 316.",
+      "Condizioni severe: Inconel 601 o Inconel 625."
+    ],
+    "profilesTitle": "Profili delle leghe",
+    "profiles": {
+      "ss304": {
+        "text": "La lega standard per gli ancoraggi refrattari. L'SS 304 offre una buona resistenza all'ossidazione fino a una temperatura alla punta dell'ancoraggio di circa 816 °C, al costo più basso tra gli inossidabili austenitici, e si forma facilmente in ancoraggi di forma complessa.",
+        "points": [
+          "Lega austenitica più economica",
+          "Buona formabilità e saldabilità",
+          "Per preriscaldatori, raffreddatori, involucri di caldaie e zone di forno meno calde"
+        ]
+      },
+      "ss304l": {
+        "text": "La versione a basso carbonio del 304. Il limite di carbonio dello 0,03 % invece dello 0,08 % riduce la sensibilizzazione e il rischio di corrosione intergranulare nella zona termicamente alterata dopo la saldatura.",
+        "points": [
+          "Minor rischio di corrosione dopo la saldatura",
+          "Stesso limite di temperatura dell'SS 304",
+          "Per gruppi saldati esposti a condensa corrosiva"
+        ]
+      },
+      "ss310s": {
+        "text": "Una lega ad alto tenore di cromo e nichel per temperature elevate. Con il 24–26 % di cromo e il 19–22 % di nichel resiste all'ossidazione e alla scagliatura fino a una temperatura alla punta dell'ancoraggio di circa 927 °C.",
+        "points": [
+          "La lega inossidabile abituale per le zone calde",
+          "Eccellente resistenza alla scagliatura",
+          "Per forni da cemento, forni di riscaldo, forni di processo e inceneritori"
+        ]
+      },
+      "ss316": {
+        "text": "Una lega al molibdeno (2–3 % Mo) con migliore resistenza a cloruri e vaiolatura rispetto al 304. Il limite di temperatura è lo stesso del 304, quindi si sceglie per la corrosione, non per il calore.",
+        "points": [
+          "Migliore resistenza a cloruri e vaiolatura rispetto all'SS 304",
+          "Stesso limite di 816 °C dell'SS 304",
+          "Dove l'acido condensa in condotti, camini e unità di processo"
+        ]
+      },
+      "ss321": {
+        "text": "Una lega stabilizzata al titanio. Il titanio lega il carbonio, così durante la saldatura o in servizio nell'intervallo di sensibilizzazione di circa 425–860 °C non si formano carburi di cromo ai bordi di grano.",
+        "points": [
+          "Adatta al riscaldamento ciclico",
+          "Resiste alla sensibilizzazione tra 425 e 860 °C",
+          "Per gruppi saldati in forni di raffineria e condotti di centrali"
+        ]
+      },
+      "ss347": {
+        "text": "Una lega stabilizzata al niobio, simile al 321 ma stabilizzata con niobio invece che con titanio, con migliore resistenza allo scorrimento a temperatura elevata.",
+        "points": [
+          "Migliore resistenza allo scorrimento rispetto all'SS 321",
+          "Resiste alla sensibilizzazione",
+          "Per gruppi saldati in centrali e petrolchimica"
+        ]
+      },
+      "incoloy800": {
+        "text": "Una lega nichel-ferro-cromo con il 30–35 % di nichel e il 19–23 % di cromo. Resiste alla carburazione e all'ossidazione e mantiene una struttura stabile nei lunghi servizi ad alta temperatura.",
+        "points": [
+          "Eccellente resistenza alla carburazione",
+          "Buone proprietà di scorrimento e rottura",
+          "Per forni petrolchimici, reformer e forni di cracking dell'etilene"
+        ]
+      },
+      "inconel601": {
+        "text": "Una lega ad alto nichel (almeno il 58 %) con aggiunta di alluminio per resistere all'ossidazione a temperature molto elevate. Il suo limite alla punta di circa 1.093 °C è il più alto tra le leghe di questo confronto.",
+        "points": [
+          "Limite alla punta più alto di questo confronto",
+          "Eccellente resistenza alla solforazione",
+          "Per le zone più calde di forni da cemento, forni siderurgici e inceneritori"
+        ]
+      },
+      "inconel625": {
+        "text": "Una lega nichel-cromo-molibdeno-niobio con la migliore resistenza generale alla corrosione tra le leghe qui presentate. Unisce alta resistenza meccanica a resistenza a vaiolatura, corrosione interstiziale e tensocorrosione.",
+        "points": [
+          "Migliore resistenza generale alla corrosione di questo confronto",
+          "Efficace con cloruri combinati ad alta temperatura",
+          "Per termovalorizzatori e desolforazione dei fumi"
+        ]
+      }
+    },
+    "industriesLabel": "Settori:",
+    "catalogueLink": "Ancoraggi in questa lega",
+    "onRequestLink": "Richiedi ancoraggi in questa lega",
+    "onRequestNote": "Fornitura su richiesta",
+    "relatedTitle": "Strumenti e guide correlati",
+    "related": {
+      "calculator": "Calcolatore peso ancoraggi",
+      "selection": "Guida alla scelta degli ancoraggi",
+      "anchors": "Tutti gli ancoraggi refrattari",
+      "rfq": "Richiedi un preventivo"
+    },
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Qual è la lega migliore per gli ancoraggi refrattari?",
+        "a": "L'SS 304 è la lega più usata per gli ancoraggi refrattari ed è adatta fino a una temperatura alla punta dell'ancoraggio di circa 816 °C (1.500 °F). Per temperature più alte si usa l'SS 310S fino a circa 927 °C e l'Inconel 601 fino a circa 1.093 °C. In presenza di cloruri o condensa acida si sceglie l'SS 316 o l'Inconel 625. La lega migliore è la più economica che soddisfa sia la temperatura sia l'atmosfera."
+      },
+      {
+        "q": "Qual è la temperatura massima per gli ancoraggi refrattari in SS 304?",
+        "a": "La temperatura massima approssimativa alla punta dell'ancoraggio per l'SS 304 in servizio continuo è di 816 °C (1.500 °F). Oltre, la lega si ossida più rapidamente e perde resistenza. Per punte più calde valutate l'SS 310S (circa 927 °C), l'Inconel 625 (circa 982 °C) o l'Inconel 601 (circa 1.093 °C)."
+      },
+      {
+        "q": "Che differenza c'è tra SS 304 e SS 310S per gli ancoraggi refrattari?",
+        "a": "L'SS 310S contiene più cromo (24–26 % contro 18–20 %) e più nichel (19–22 % contro 8–10,5 %) dell'SS 304. Ciò gli conferisce migliore resistenza all'ossidazione e una temperatura massima alla punta più alta, circa 927 °C contro 816 °C. Costa di più, quindi si usa dove la temperatura lo richiede, come nei forni da cemento e nei forni di riscaldo per acciaio."
+      },
+      {
+        "q": "Quando usare l'Inconel 601 invece degli ancoraggi in acciaio inossidabile?",
+        "a": "Usate l'Inconel 601 quando la temperatura alla punta dell'ancoraggio supera il limite dell'SS 310S, circa 927 °C, o in atmosfere solforanti che attaccano gli inossidabili. Le applicazioni tipiche sono le zone più calde dei forni da cemento, come l'anello di uscita e la zona del bruciatore. Il 253MA, un inossidabile indicato dal produttore per servizio in aria fino a 1.150 °C, è un'alternativa più economica in alcuni servizi ossidanti; deve decidere il calcolo termico del progettista del rivestimento."
+      },
+      {
+        "q": "L'SS 316 è migliore dell'SS 304 per gli ancoraggi refrattari?",
+        "a": "L'SS 316 è migliore dell'SS 304 solo dove cloruri, condensa acida o vaiolatura rappresentano un rischio, grazie al 2–3 % di molibdeno. Per l'ossidazione ad alta temperatura entrambe hanno lo stesso limite di circa 816 °C. L'SS 316 costa di più, quindi si preferisce l'SS 304 salvo rischio di corrosione da cloruri o acidi."
+      }
+    ],
+    "ctaTitle": "Non sapete quale lega serve al vostro rivestimento?",
+    "ctaText": "Inviate la temperatura della faccia calda, la stratigrafia del rivestimento e l'atmosfera; vi consiglieremo una lega e quoteremo ancoraggi con certificati EN 10204 3.1 e rapporti PMI.",
+    "ctaRfq": "Richiedi un preventivo",
+    "ctaContact": "Contatta il nostro team"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Guida alla scelta degli ancoraggi refrattari | Santura",
+    "metaDescription": "Scegliete l'ancoraggio refrattario per applicazione, temperatura e rivestimento: V, Y, H, bullhorn, perni e mattoni. Santura, dal 1980, in oltre 25 paesi.",
+    "navLabel": "Guida alla scelta degli ancoraggi",
+    "breadcrumb": "Scelta degli ancoraggi",
+    "eyebrow": "Guide · Ancoraggi refrattari",
+    "h1": "Guida alla scelta degli ancoraggi refrattari",
+    "subheading": "Rispondete a quattro domande sulla vostra applicazione per ottenere una raccomandazione su tipo di ancoraggio, lega, altezza e interasse. La guida copre ancoraggi V, Y, H corrugati, bullhorn, perni, mobili, per pareti tubiere e per mattoni, per rivestimenti in calcestruzzo, bistrato, fibra ceramica e mattoni.",
+    "wizardTitle": "Trovate l'ancoraggio giusto",
+    "wizard": {
+      "stepOf": "Domanda {n} di {total}",
+      "back": "Indietro",
+      "startOver": "Ricomincia",
+      "q": {
+        "app": "Quale tipo di impianto va ancorato?",
+        "temp": "Qual è la temperatura massima della faccia calda?",
+        "lining": "Quale tipo di rivestimento refrattario?",
+        "thick": "Qual è lo spessore totale del rivestimento?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Forno (pareti e volta)",
+          "boiler": "Caldaia o scambiatore",
+          "ladle": "Siviera, paniera o recipiente",
+          "duct": "Condotto, canale fumi o camino",
+          "rotaryKiln": "Forno rotante",
+          "fibre": "Isolamento in fibra ceramica"
+        },
+        "temp": {
+          "t800": "Fino a 800 °C (1.472 °F)",
+          "t1000": "800–1.000 °C (1.472–1.832 °F)",
+          "t1200": "1.000–1.200 °C (1.832–2.192 °F)",
+          "t1400": "1.200–1.400 °C (2.192–2.552 °F)",
+          "t1400plus": "Oltre 1.400 °C (2.552 °F)"
+        },
+        "lining": {
+          "castable": "Calcestruzzo o gunite (monostrato)",
+          "twoComponent": "Calcestruzzo con strato isolante (bistrato)",
+          "plastic": "Plastico o pigiata",
+          "fibre": "Materassini o moduli in fibra ceramica",
+          "brick": "Rivestimento in mattoni"
+        },
+        "thick": {
+          "lt50": "Meno di 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Oltre 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Sistema di ancoraggio consigliato",
+      "primary": "Raccomandazione principale",
+      "alternative": "Alternativa",
+      "whenToUse": "Quando usarlo:",
+      "alloy": "Lega",
+      "maxTip": "punta max. circa {c} °C",
+      "height": "Altezza dell'ancoraggio",
+      "heightValue": "Per un rivestimento di {t} mm: {range} mm",
+      "heightThin": "Tenete la punta ad almeno 25 mm dalla faccia calda; per rivestimenti sottili chiedeteci",
+      "spacing": "Interasse (schema quadrato)",
+      "walls": "Pareti",
+      "roof": "Volta",
+      "spacingValue": "{mm} mm, circa {n} ancoraggi per m²",
+      "spacingNone": "non coperto dalla tabella standard; chiedeteci",
+      "calcWeight": "Calcola il peso degli ancoraggi",
+      "notes": "Note",
+      "contact": "Richiedi una consulenza tecnica",
+      "types": {
+        "v": "Ancoraggio V",
+        "y": "Ancoraggio Y",
+        "h": "Ancoraggio H corrugato",
+        "bullhorn": "Ancoraggio bullhorn",
+        "stud": "Perni per fibra e perni filettati",
+        "brick": "Graffe, mensole e artigli per mattoni",
+        "tieBack": "Ancoraggi di ritegno",
+        "moveable": "Ancoraggi mobili",
+        "strip": "Ancoraggi a nastro corrugato"
+      },
+      "reasons": {
+        "tieBack": "per vincolare una parete in mattoni alla lamiera.",
+        "moveable": "dove i movimenti della lamiera e i cicli termici romperebbero un rivestimento ancorato in modo rigido.",
+        "yMedium": "per rivestimenti di spessore medio e volte di recipienti.",
+        "yRoof": "nei soffitti dei condotti e in altre zone a soffitto, dove tre bracci sostengono il rivestimento contro la gravità.",
+        "hDense": "nel calcestruzzo denso che richiede maggiore aggrappaggio meccanico; progettato per la saldatura manuale.",
+        "bullhornThick": "per rivestimenti molto spessi e pesanti.",
+        "stripTube": "per calcestruzzo su pareti tubiere di caldaie; progettato per la saldatura a pistola sui tubi."
+      },
+      "noteText": {
+        "tip1200": "A questa temperatura della faccia calda l'SS 310S di solito basta perché la punta è più fredda; se la temperatura calcolata alla punta supera circa 927 °C, usate l'Inconel 601.",
+        "tipHigh": "A questa temperatura della faccia calda la temperatura alla punta va verificata con un calcolo termico; l'Inconel 601 è limitato a circa 1.093 °C alla punta.",
+        "fibre": "I perni trattengono materassini e moduli con rondelle o clip; lo schema segue il piano di posa del fornitore della fibra e il peso del materassino.",
+        "brick": "Tipo e schema degli ancoraggi per mattoni dipendono dal formato dei mattoni e dal progetto della parete.",
+        "kiln": "I forni rotanti richiedono di solito almeno SS 310S. Le punte sono spesso rivestite, ad esempio con bitume o cappucci in plastica, per assorbire la dilatazione.",
+        "ladle": "Le lamiere di siviere e recipienti lavorano a temperature moderate, quindi all'ancoraggio basta di solito SS 304 o SS 310S.",
+        "duct": "Ancoraggi V sulle pareti e Y nei soffitti. Dove può condensare acido, scegliete SS 316.",
+        "plastic": "Plastici e pigiate sono qui ancorati come calcestruzzi; confermate il tipo di ancoraggio con il fornitore del rivestimento.",
+        "twoComponent": "Gli ancoraggi attraversano lo strato isolante e penetrano per il 75–85 % nello strato denso.",
+        "roofY": "Ancoraggi Y nella volta e nelle altre zone a soffitto.",
+        "boiler": "I rivestimenti di lamiera e involucro seguono le regole dei calcestruzzi; le pareti tubiere usano ancoraggi saldati ai tubi secondo la specifica del costruttore della caldaia.",
+        "alloy": "La lega si basa sulla temperatura della faccia calda come indicazione prudente; la scelta finale segue la temperatura alla punta dal calcolo termico del progettista del rivestimento.",
+        "consult": "Per specifiche esatte, inviateci il progetto del rivestimento per una consulenza tecnica."
+      }
+    },
+    "typesTitle": "Tipi di ancoraggio a colpo d'occhio",
+    "typesIntro": "Tutte le famiglie di ancoraggi Santura e il loro impiego migliore. Ogni scheda rimanda alle pagine prodotto con disegni, misure e leghe.",
+    "typeCards": {
+      "v": {
+        "name": "Ancoraggi V",
+        "text": "Ancoraggio in filo tondo con due bracci a V. L'ancoraggio refrattario più usato, per calcestruzzo monostrato su pareti e lavori generali di forni."
+      },
+      "yRound": {
+        "name": "Ancoraggi Y tondi",
+        "text": "Ancoraggio in filo tondo con gambo e due bracci. Maggiore resistenza all'estrazione per calcestruzzi più spessi e rivestimenti a soffitto."
+      },
+      "yFlat": {
+        "name": "Ancoraggi Y piatti",
+        "text": "Ancoraggi Y a sezione piatta per calcestruzzo spesso oltre 150 mm, volte e rivestimenti bistrato."
+      },
+      "splitY": {
+        "name": "Ancoraggi Y divisi",
+        "text": "Ancoraggio Y piatto diviso alla base per una superficie di saldatura più ampia nei calcestruzzi pesanti."
+      },
+      "corrugatedV": {
+        "name": "Ancoraggi V corrugati",
+        "text": "Ancoraggio V con bracci corrugati che fanno presa sul calcestruzzo denso e resistono all'estrazione sotto urti e cicli termici."
+      },
+      "h": {
+        "name": "Ancoraggi H corrugati",
+        "text": "Ancoraggio piatto corrugato per calcestruzzo denso che richiede maggiore aggrappaggio meccanico; progettato per la saldatura manuale."
+      },
+      "bullhorn": {
+        "name": "Ancoraggi bullhorn",
+        "text": "Ancoraggio pesante con bracci corrugati per rivestimenti molto spessi e pesanti, come in siviere e recipienti."
+      },
+      "strip": {
+        "name": "Ancoraggi a nastro corrugato",
+        "text": "Ancoraggi piatti a nastro per saldatura a pistola su pareti tubiere di caldaie sotto calcestruzzo denso."
+      },
+      "moveable": {
+        "name": "Ancoraggi mobili",
+        "text": "Ancoraggi che consentono il movimento tra lamiera e rivestimento, per forni rotanti e impianti con forti cicli termici."
+      },
+      "studs": {
+        "name": "Perni",
+        "text": "Perni per fibra, perni filettati e perni a fessura per materassini e moduli in fibra ceramica, isolamento e calcestruzzo leggero."
+      },
+      "brick": {
+        "name": "Ancoraggi per mattoni",
+        "text": "Graffe, mensole, artigli, clip a forbice e ancoraggi di ritegno per fissare i rivestimenti in mattoni all'involucro."
+      },
+      "other": {
+        "name": "Altri ancoraggi",
+        "text": "Ancoraggi a sezione piatta, multiuso, a doppio perno, a vite e vari, e connettori a taglio, per progetti di rivestimento particolari."
+      }
+    },
+    "allAnchors": "Tutti gli ancoraggi refrattari",
+    "sizingTitle": "Altezza e interasse degli ancoraggi",
+    "sizingIntro": "Altezza e interasse degli ancoraggi determinano quanto bene è trattenuto il rivestimento. Queste sono le regole standard per i rivestimenti in calcestruzzo; il progettista può adattarle a materiale, forma dell'impianto e condizioni di esercizio.",
+    "sizingRules": [
+      "L'altezza dell'ancoraggio è il 75–85 % dello spessore del rivestimento principale.",
+      "La punta deve trovarsi ad almeno 25 mm (1 in) dalla faccia calda, per non surriscaldarsi.",
+      "Per rivestimenti oltre 175 mm (7 in), tenete la punta a non più di 50 mm (2 in) dalla faccia calda, così la parte esterna del rivestimento resta sostenuta."
+    ],
+    "diagram": {
+      "hotFace": "Faccia calda",
+      "shell": "Lamiera in acciaio",
+      "lining": "Spessore del rivestimento",
+      "height": "Altezza ancoraggio 75–85 %",
+      "tip": "Punta ad almeno 25 mm dalla faccia calda"
+    },
+    "spacingTitle": "Interassi consigliati degli ancoraggi",
+    "spacingCols": {
+      "location": "Zona",
+      "thickness": "Spessore del rivestimento",
+      "spacing": "Interasse",
+      "perM2": "Ancoraggi per m²"
+    },
+    "locations": {
+      "walls": "Pareti",
+      "roof": "Volta",
+      "floor": "Suola"
+    },
+    "spacingNote": "Schema quadrato; ancoraggi per m² arrotondati. Le volte richiedono interassi più stretti delle pareti perché il rivestimento è appeso agli ancoraggi; le suole ammettono interassi più ampi.",
+    "alloyTitle": "Scelta della lega",
+    "alloyIntro": "La lega si sceglie in base alla temperatura alla punta dell'ancoraggio e all'atmosfera. Temperature massime approssimative alla punta in servizio continuo:",
+    "alloyList": [
+      "Fino a 816 °C (1.500 °F): SS 304, la lega più economica; SS 316 in presenza di cloruri o condensa acida.",
+      "Fino a 927 °C (1.700 °F): SS 310S.",
+      "Fino a 1.093 °C (2.000 °F): Inconel 601.",
+      "Cloruri ad alta temperatura: Inconel 625, fornito su richiesta."
+    ],
+    "alloyLink": "Confronto completo delle leghe",
+    "relatedTitle": "Strumenti e settori correlati",
+    "related": {
+      "calculator": "Calcolatore peso ancoraggi",
+      "alloy": "Guida al confronto delle leghe",
+      "fibres": "Fibre d'acciaio per calcestruzzi",
+      "rfq": "Richiedi un preventivo"
+    },
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Come si sceglie il tipo di ancoraggio refrattario giusto?",
+        "a": "Scegliete in base a quattro fattori: impianto, temperatura massima, tipo di rivestimento e spessore. Per calcestruzzo monostrato fino a 150 mm, gli ancoraggi V sono la scelta standard. Per calcestruzzi più spessi, gli ancoraggi Y sostengono meglio. Gli ancoraggi H corrugati sono adatti al calcestruzzo denso, i bullhorn ai rivestimenti pesanti di siviere e recipienti, i perni trattengono l'isolamento in fibra ceramica, e graffe e artigli ancorano i rivestimenti in mattoni."
+      },
+      {
+        "q": "Che differenza c'è tra ancoraggi V e ancoraggi Y?",
+        "a": "Gli ancoraggi V hanno due bracci piegati a V e sono il tipo più comune per i rivestimenti in calcestruzzo standard. Gli ancoraggi Y hanno un gambo e due bracci, che danno maggiore resistenza all'estrazione; sono quindi preferiti per rivestimenti oltre 150 mm, volte e altre zone a soffitto, e rivestimenti bistrato."
+      },
+      {
+        "q": "Come si determina l'altezza di un ancoraggio refrattario?",
+        "a": "L'altezza dell'ancoraggio deve essere il 75–85 % dello spessore del rivestimento principale. La punta deve trovarsi ad almeno 25 mm (1 in) dalla faccia calda per non surriscaldarsi. Per rivestimenti oltre 175 mm, tenete la punta a non più di 50 mm dalla faccia calda, così la parte esterna del rivestimento resta sostenuta."
+      },
+      {
+        "q": "Quale interasse usare per i rivestimenti refrattari?",
+        "a": "L'interasse dipende dallo spessore del rivestimento e dalla zona. Per le pareti: 150 mm per rivestimenti di 50–100 mm, 225 mm per 100–200 mm e 300 mm per 200–300 mm. Le volte richiedono interassi più stretti: 175 mm per 100–200 mm e 250 mm oltre 200 mm. Le suole ammettono interassi più ampi, da 300 a 500 mm secondo lo spessore."
+      },
+      {
+        "q": "Quale tipo di ancoraggio è il migliore per l'isolamento in fibra ceramica?",
+        "a": "I perni sono la scelta standard per materassini e moduli in fibra ceramica. Sono saldati alla lamiera, la fibra viene infilata su di essi e trattenuta con rondelle o clip. La lega dipende dalla temperatura al perno: SS 304 fino a circa 816 °C, SS 310S fino a circa 927 °C e Inconel 601 oltre."
+      }
+    ],
+    "ctaTitle": "Volete che verifichiamo il vostro progetto di ancoraggio?",
+    "ctaText": "Inviate il progetto del rivestimento, le temperature e i disegni; vi consiglieremo tipo di ancoraggio, lega e schema e quoteremo con certificati EN 10204 3.1 e rapporti PMI.",
+    "ctaRfq": "Richiedi un preventivo",
+    "ctaContact": "Contatta il nostro team"
   },
   "swPage": {
     "metaTitle": "Saldatura di prigionieri per ancoraggi refrattari | Santura Engineering",

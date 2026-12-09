@@ -7,6 +7,14 @@ export default function Footer() {
   const t = useTranslations('footer');
   const nav = useTranslations('nav');
   const common = useTranslations('common');
+  const cement = useTranslations('cementPage');
+  const oilGas = useTranslations('oilGasPage');
+  const steel = useTranslations('steelPage');
+  const power = useTranslations('powerPage');
+  const wte = useTranslations('wtePage');
+  const calcPage = useTranslations('weightCalcPage');
+  const alloyGuide = useTranslations('alloyGuidePage');
+  const selectionGuide = useTranslations('selectionGuidePage');
   const year = new Date().getFullYear();
 
   return (
@@ -105,6 +113,46 @@ export default function Footer() {
             <li>
               <Link href="/quality" className="hover:text-brand-500">
                 {nav('quality')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/industries/cement" className="hover:text-brand-500">
+                {cement('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/industries/oil-gas" className="hover:text-brand-500">
+                {oilGas('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/industries/steel" className="hover:text-brand-500">
+                {steel('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/industries/power" className="hover:text-brand-500">
+                {power('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/industries/waste-to-energy" className="hover:text-brand-500">
+                {wte('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/tools/anchor-weight-calculator" className="hover:text-brand-500">
+                {calcPage('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/guides/alloy-comparison" className="hover:text-brand-500">
+                {alloyGuide('navLabel')}
+              </Link>
+            </li>
+            <li>
+              <Link href="/guides/anchor-selection" className="hover:text-brand-500">
+                {selectionGuide('navLabel')}
               </Link>
             </li>
             <li>

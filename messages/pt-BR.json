@@ -145,6 +145,10 @@
     "names": {
       "AE": "Emirados Árabes Unidos",
       "SA": "Arábia Saudita",
+      "KW": "Kuwait",
+      "QA": "Catar",
+      "OM": "Omã",
+      "BH": "Bahrein",
       "DE": "Alemanha",
       "TR": "Turquia",
       "BR": "Brasil",
@@ -156,7 +160,13 @@
       "ES": "Espanha",
       "MX": "México",
       "GB": "Reino Unido",
-      "CA": "Canadá"
+      "CA": "Canadá",
+      "US": "Estados Unidos",
+      "AT": "Áustria",
+      "CZ": "Tchéquia",
+      "SE": "Suécia",
+      "NO": "Noruega",
+      "FI": "Finlândia"
     },
     "languages": {
       "en": "inglês",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} para {lining}. Fabricado conforme desenho pela Santura Engineering, fabricante de âncoras refratárias em Mumbai, Índia.",
       "fibre": "{title} para reforço de refratários, da Santura Engineering, fabricante de âncoras refratárias e fibras de aço em Mumbai, Índia.",
@@ -235,7 +246,6 @@
       "ceramic": "Cerâmica"
     },
     "description": "Descrição",
-    "technicalEnglish": "As descrições técnicas estão disponíveis em inglês.",
     "alloys": "Ligas disponíveis",
     "grade": "Liga",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Referências verificadas na Europa",
     "referencesNote": "Fornecimento a fábricas de cimento confirmado por cada cliente.",
     "clientNoteConfirmed": "Fornecimento confirmado pelo cliente.",
-    "qualityTitle": "Aprovações de qualidade"
+    "qualityTitle": "Aprovações de qualidade",
+    "faqTitle": "Perguntas frequentes",
+    "alsoSuppliedTitle": "Também fornecemos para {country}",
+    "nearbyTitle": "Mercados vizinhos"
   },
   "contactPage": {
     "metaTitle": "Contato Santura Engineering | Fabricante de ancoragens refratárias, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "Um relatório de PMI com as porcentagens medidas dos elementos, a confirmação da liga em relação à especificação e a rastreabilidade pelo número da corrida até o certificado de usina original."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Ancoragens Refratárias para Cimento e Cal | Santura",
+    "metaDescription": "Ancoragens refratárias desde 1980 para fornos de cimento, pré-aquecedores, calcinadores e resfriadores: tipos V, Y e corrugado em AISI 310. 25+ países.",
+    "navLabel": "Indústria de cimento e cal",
+    "breadcrumb": "Cimento e cal",
+    "eyebrow": "Indústrias · Cimento e cal",
+    "h1": "Ancoragens Refratárias para Fornos de Cimento, Torres de Pré-Aquecimento, Resfriadores e Calcinadores",
+    "subheading": "As fábricas de cimento usam revestimentos de concreto refratário ancorados desde os ciclones do pré-aquecedor até a coifa do forno e o resfriador de clínquer. Fabricamos ancoragens V, Y, corrugadas e suportes para tijolos para fábricas de cimento e cal, principalmente em AISI 310 com certificados EN 10204 3.1, e exportamos para mais de 25 países desde 1980.",
+    "ctaHero": "Solicitar cotação de ancoragens para cimenteiras",
+    "whyTitle": "Por que as fábricas de cimento precisam de ancoragens refratárias",
+    "why": [
+      "Um forno rotativo de cimento é um tubo de aço giratório, normalmente com 50–100 m de comprimento e 4–6 m de diâmetro, no qual a farinha crua é queimada até virar clínquer a temperaturas de material de até cerca de 1.450 °C. Antes dele, uma torre de ciclones e um calcinador aquecem e descarbonatam a farinha; depois dele, um resfriador de grelha recupera o calor do clínquer. Cada um desses equipamentos tem um revestimento refratário que protege a carcaça de aço e mantém o calor no processo.",
+      "Os revestimentos de tijolo se sustentam pela própria geometria, mas os concretos refratários monolíticos não: eles são presos à carcaça por ancoragens metálicas soldadas na chapa. O concreto refratário é usado onde a forma é complexa ou o tempo de instalação importa: ciclones, calcinadores, dutos ascendentes e de ar terciário, entrada e saída do forno, coifa do forno e paredes e teto do resfriador. Combustíveis alternativos como pneus, combustível derivado de resíduos e biomassa aumentam a carga química sobre esses revestimentos, principalmente no calcinador e nos ciclones inferiores.",
+      "Quando um revestimento falha, a carcaça superaquece, o que aparece como pontos quentes no forno ou no invólucro, e normalmente a fábrica precisa parar. O projeto, a liga, o espaçamento e a instalação das ancoragens estão entre os primeiros itens que os engenheiros de refratários verificam após uma falha, e por isso as especificações das cimenteiras os definem com rigor."
+    ],
+    "zonesTitle": "Onde as ancoragens são usadas numa fábrica de cimento",
+    "zonesIntro": "Condições típicas por zona de equipamento. As temperaturas são valores aproximados de gás ou material e variam com o projeto do forno, o combustível e a produção; a temperatura na ponta da ancoragem, dentro do revestimento, é bem menor. O projeto final da ancoragem segue a especificação de revestimento do fornecedor de refratários.",
+    "labels": {
+      "temp": "Temperatura típica",
+      "lining": "Revestimento",
+      "stress": "Principais solicitações",
+      "anchor": "Tipos de ancoragem",
+      "alloy": "Liga usual",
+      "notes": "Observações"
+    },
+    "zones": [
+      {
+        "name": "Torre de pré-aquecimento (estágios de ciclone 1–5)",
+        "temp": "Cerca de 300–900 °C, subindo do estágio superior para o inferior",
+        "lining": "Concretos refratários: argila refratária nos ciclones superiores, qualidades ricas em alumina e resistentes a álcalis mais abaixo",
+        "stress": "Abrasão pela farinha crua, ataque de álcalis e enxofre, ciclos térmicos",
+        "anchor": "Ancoragens V nas paredes dos ciclones; ancoragens Y nos tetos e outras áreas suspensas",
+        "alloy": "AISI 304 nos estágios superiores, mais frios; AISI 310 nos estágios inferiores e áreas com muitos álcalis",
+        "notes": "Os tetos dos ciclones são instalações suspensas em que as ancoragens sustentam o peso do concreto, por isso o formato e o espaçamento das ancoragens são críticos. O espaçamento é definido pelo projeto do revestimento e costuma ficar entre 200 e 300 mm."
+      },
+      {
+        "name": "Calcinador e duto ascendente",
+        "temp": "Cerca de 850–1.100 °C",
+        "lining": "Concretos de alta alumina, muitas vezes resistentes a álcalis ou com carbeto de silício",
+        "stress": "Ataque de álcalis, enxofre e cloro, maior com combustíveis alternativos; alta temperatura",
+        "anchor": "Ancoragens V corrugadas, ancoragens H corrugadas ou ancoragens Y para concretos densos",
+        "alloy": "AISI 310; 253MA ou ligas superiores perto dos queimadores quando a especificação exige",
+        "notes": "O calcinador queima grande parte do combustível da fábrica, normalmente cerca de 60%. Revestimentos de concreto são preferidos em calcinadores e dutos ascendentes porque podem ser instalados rapidamente durante uma parada."
+      },
+      {
+        "name": "Duto de ar terciário",
+        "temp": "Cerca de 800–1.000 °C",
+        "lining": "Concretos resistentes à abrasão",
+        "stress": "Abrasão severa pelo pó de clínquer, principalmente em curvas e registros",
+        "anchor": "Ancoragens V em trechos retos; ancoragens corrugadas em curvas, registros e outras áreas de desgaste",
+        "alloy": "AISI 310",
+        "notes": "O duto leva ar quente da coifa do forno ou do resfriador até o calcinador. A carga de pó de clínquer faz da resistência à abrasão o principal critério de escolha."
+      },
+      {
+        "name": "Entrada e saída do forno",
+        "temp": "Entrada cerca de 900–1.100 °C; saída cerca de 1.000–1.200 °C",
+        "lining": "Concreto no cone de entrada, na saída e no anel de bocal; tijolo ao longo do forno",
+        "stress": "Ciclos térmicos, esforço mecânico pela rotação e ovalização da carcaça, ataque de álcalis na entrada",
+        "anchor": "Ancoragens V ou Y nas seções de concreto; ancoragens pesadas em segmentos densos do anel de bocal",
+        "alloy": "AISI 310",
+        "notes": "Somente as seções do forno revestidas com concreto usam ancoragens metálicas. As zonas de transição e de clinquerização revestidas com tijolo não são ancoradas (veja a próxima seção)."
+      },
+      {
+        "name": "Coifa do forno e anel de bocal",
+        "temp": "Cerca de 1.000–1.400 °C na face quente",
+        "lining": "Concretos de alta alumina ou com carbeto de silício; tijolo em alguns projetos",
+        "stress": "Choque térmico, abrasão pela queda de clínquer e pó, ataque químico",
+        "anchor": "Ancoragens Y, ancoragens V e H corrugadas; suportes de tijolo onde as paredes são de tijolo",
+        "alloy": "AISI 310; ligas superiores como 253MA ou Inconel 601 apenas quando a especificação exige",
+        "notes": "A coifa e o anel de bocal na descarga do forno estão entre as áreas mais exigentes da fábrica e muitas vezes recebem peças pré-moldadas ou sistemas sob medida de ancoragem e concreto."
+      },
+      {
+        "name": "Resfriador de clínquer",
+        "temp": "Até cerca de 1.200 °C na seção quente; abaixo de cerca de 400 °C na seção fria",
+        "lining": "Concretos em paredes e teto; tijolo ou peças pré-moldadas em alguns projetos",
+        "stress": "Variações rápidas de temperatura, choque térmico, abrasão pelo clínquer",
+        "anchor": "Ancoragens V nas paredes; ancoragens Y no teto e em outras posições suspensas",
+        "alloy": "AISI 310 na seção quente; AISI 304 pode ser usado na seção fria",
+        "notes": "Os tetos do resfriador são um ponto comum de falha: o acúmulo de pó sobre o teto e a dilatação diferencial entre ancoragem, carcaça e concreto elevam a temperatura e as tensões na ancoragem. Aqui, a liga e o espaçamento corretos são o mais importante."
+      }
+    ],
+    "kilnTitle": "Dentro do forno rotativo: onde as ancoragens são usadas e onde não são",
+    "kilnIntro": "A maior parte do comprimento do forno é revestida com tijolo. As ancoragens metálicas só são usadas nas seções de concreto em cada extremidade.",
+    "kilnCols": {
+      "zone": "Zona do forno",
+      "temp": "Temperatura típica",
+      "lining": "Revestimento",
+      "anchors": "Ancoragens metálicas"
+    },
+    "kiln": [
+      {
+        "zone": "Cone e zona de entrada",
+        "temp": "Cerca de 900–1.100 °C",
+        "lining": "Concreto",
+        "anchors": "Sim: ancoragens V ou Y"
+      },
+      {
+        "zone": "Zona de transição superior",
+        "temp": "Cerca de 1.100–1.300 °C",
+        "lining": "Tijolo",
+        "anchors": "Não"
+      },
+      {
+        "zone": "Zona de clinquerização",
+        "temp": "Material até cerca de 1.450 °C",
+        "lining": "Tijolo de magnésia ou magnésia-espinélio",
+        "anchors": "Não: acima do limite de qualquer liga de ancoragem"
+      },
+      {
+        "zone": "Zona de transição inferior",
+        "temp": "Cerca de 1.100–1.350 °C",
+        "lining": "Tijolo",
+        "anchors": "Não"
+      },
+      {
+        "zone": "Saída e anel de bocal",
+        "temp": "Cerca de 1.000–1.200 °C",
+        "lining": "Concreto ou segmentos pré-moldados",
+        "anchors": "Sim: ancoragens pesadas"
+      }
+    ],
+    "kilnNote": "A zona de clinquerização não usa ancoragens metálicas. Seu revestimento de tijolo é sustentado pela geometria anular da carcaça do forno; as ancoragens metálicas só aparecem onde há concreto.",
+    "selectionTitle": "Como escolher o tipo de ancoragem",
+    "selectionCols": {
+      "type": "Tipo de ancoragem",
+      "product": "Produto",
+      "bestFor": "Indicada para",
+      "alloys": "Ligas usuais",
+      "advantage": "Por que é usada"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancoragem V",
+        "bestFor": "Paredes de ciclones, trechos retos do duto de ar terciário, paredes do resfriador",
+        "advantage": "Simples, econômica e rápida de soldar; serve para concretos leves a muito densos"
+      },
+      "corrugatedV": {
+        "type": "Ancoragem V redonda corrugada",
+        "bestFor": "Paredes do calcinador, curvas de dutos, entrada do forno",
+        "advantage": "As pernas corrugadas agarram o concreto denso e resistem ao arrancamento nos ciclos térmicos; adequadas para solda com pistola"
+      },
+      "flatY": {
+        "type": "Ancoragem Y chata",
+        "bestFor": "Tetos de ciclones, tetos do resfriador e outras posições suspensas",
+        "advantage": "As pontas chatas, abertas após a soldagem, seguram bem o concreto em posição suspensa"
+      },
+      "splitY": {
+        "type": "Ancoragem Y bipartida",
+        "bestFor": "Áreas gerais de concreto, dutos, paredes do pré-aquecedor e do resfriador",
+        "advantage": "A ancoragem para concreto mais usada, para refratários leves a densos; adequada para solda de pinos e com pistola"
+      },
+      "h": {
+        "type": "Ancoragem H corrugada",
+        "bestFor": "Concreto denso em áreas de alta solicitação, como a coifa do forno",
+        "advantage": "Projetada para solda manual; a corrugação melhora a retenção em concretos densos"
+      },
+      "bullhorn": {
+        "type": "Ancoragem bullhorn corrugada",
+        "bestFor": "Concretos de densidade leve e média em dutos e carcaças",
+        "advantage": "Ancoragem corrugada muito usada em cimenteiras; algumas versões aceitam solda com pistola"
+      },
+      "brick": {
+        "type": "Suportes, garras e grampos para tijolo",
+        "bestFor": "Paredes de tijolo no pré-aquecedor, na coifa do forno e no resfriador",
+        "advantage": "Sustentam e retêm revestimentos de tijolo; feitos conforme a geometria do tijolo"
+      }
+    },
+    "alloyTitle": "Guia de ligas e temperaturas",
+    "alloyCols": {
+      "grade": "Liga",
+      "temp": "Máx. aprox. na ponta da ancoragem",
+      "use": "Uso típico em cimenteiras"
+    },
+    "alloyUse": {
+      "304": "Ciclones superiores do pré-aquecedor, seção fria do resfriador",
+      "309": "Temperaturas intermediárias, quando especificado",
+      "310": "A liga padrão para ancoragens em cimenteiras: ciclones inferiores, calcinador, dutos, entrada e saída do forno, coifa, seção quente do resfriador",
+      "601": "Apenas posições excepcionais, quando a especificação exige uma liga de níquel",
+      "253MA": "Zonas quentes e oxidantes em que se deseja mais resistência à oxidação e à fluência do que a do 310"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas na ponta da ancoragem em serviço contínuo, segundo guias publicados de ancoragem refratária. A ponta trabalha bem mais fria que a face quente por causa do gradiente de temperatura no revestimento; por isso ancoragens de AISI 310 servem em zonas cuja face quente passa de 927 °C. As cimenteiras são atentas a custos e usam 310 sempre que ele basta; o cálculo térmico do projetista do revestimento define a liga final.",
+    "limeTitle": "Fornos de cal",
+    "lime": [
+      "Os fornos rotativos de cal usam o mesmo tipo de equipamento dos fornos de cimento em escala menor: pré-aquecedor ou seção de entrada, forno rotativo, coifa e resfriador. As temperaturas de queima são menores que as do clínquer. O concreto é usado na entrada, na saída e na coifa, preso pelas mesmas ancoragens V e Y, normalmente AISI 310 nas áreas quentes e AISI 304 nas mais frias.",
+      "Os fornos verticais têm carcaça fixa, então suas ancoragens não recebem carga da rotação. Seus revestimentos em várias camadas usam concreto ancorado onde o projeto prevê, por exemplo em transições e aberturas, e fornecemos as ancoragens conforme o desenho do fabricante do forno."
+    ],
+    "whyUsTitle": "Por que as cimenteiras trabalham com a Santura",
+    "whyUs": [
+      {
+        "title": "Fabricamos ancoragens desde 1980",
+        "text": "As ancoragens refratárias são nosso produto principal há mais de quatro décadas, e as fábricas de cimento estão entre nossos principais mercados."
+      },
+      {
+        "title": "Referências em cimento na Europa",
+        "text": "Fornecemos para a CEMEX na Croácia (fornecimento para revisão de forno, 2024–2026), na Espanha (fábrica de Alcanar) e na República Tcheca (manutenção e revestimento da fábrica)."
+      },
+      {
+        "title": "Todas as zonas, um só fornecedor",
+        "text": "Ancoragens V, Y, corrugadas, H e bullhorn, suportes para tijolo e fibras de aço inoxidável, em aço carbono, 304, 309, 310, 253MA e ligas de níquel como Inconel 601."
+      },
+      {
+        "title": "Feitas conforme o seu desenho",
+        "text": "Alturas, comprimentos de perna, ângulos de ponta e bases especiais para projetos específicos de ciclone, calcinador ou resfriador."
+      },
+      {
+        "title": "Material certificado",
+        "text": "Certificados originais de usina EN 10204 3.1 e verificação PMI da liga em todos os pedidos."
+      }
+    ],
+    "moreTitle": "Produtos relacionados",
+    "allAnchors": "Todas as ancoragens refratárias",
+    "steelFibres": "Fibras de aço para concretos refratários",
+    "countriesTitle": "Mercados de cimento que atendemos",
+    "countriesText": "Páginas por país com os fabricantes de cimento locais, rotas de embarque e documentação:",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quais tipos de ancoragem são usados nos ciclones do pré-aquecedor de um forno de cimento?",
+        "a": "Nas paredes dos ciclones usam-se ancoragens V e, nos tetos e outras áreas suspensas, ancoragens Y, porque ali a ancoragem sustenta o peso do concreto. AISI 304 é comum nos estágios superiores, mais frios, e AISI 310 nos inferiores e em áreas com forte ataque de álcalis. O espaçamento segue o projeto do revestimento e costuma ser de 200–300 mm, conforme a densidade do concreto e a espessura do revestimento."
+      },
+      {
+        "q": "Por que não há ancoragens metálicas na zona de clinquerização do forno?",
+        "a": "A temperatura do material na zona de clinquerização chega a cerca de 1.450 °C e a da chama é muito maior, acima do limite de serviço de qualquer liga de ancoragem prática; até o Inconel 601 é limitado a cerca de 1.093 °C. A zona é revestida com tijolo de magnésia ou magnésia-espinélio, sustentado pela geometria anular da carcaça. As ancoragens metálicas só são usadas onde há concreto, principalmente na entrada do forno, na saída e no anel de bocal."
+      },
+      {
+        "q": "O que causa falhas de ancoragens refratárias nos resfriadores de clínquer?",
+        "a": "As causas mais comuns são o superaquecimento das ancoragens, por exemplo quando o pó se acumula sobre o teto do resfriador e eleva a temperatura do revestimento e da carcaça; a dilatação diferencial entre ancoragem, carcaça e concreto; um espaçamento inadequado para o concreto; e o ataque químico. Usar AISI 310 em vez de 304 na seção quente e seguir o espaçamento do projetista do revestimento prolonga a vida das ancoragens."
+      },
+      {
+        "q": "Qual liga deve ser usada nas ancoragens do calcinador?",
+        "a": "O AISI 310 (cerca de 25% de cromo e 20% de níquel) é a escolha padrão, com temperatura máxima na ponta da ancoragem de cerca de 927 °C em serviço contínuo. Os calcinadores operam a cerca de 850–1.100 °C, e os combustíveis alternativos acrescentam ataque de álcalis, enxofre e cloro. Quando a especificação pede mais margem perto dos queimadores, usam-se ligas superiores como o 253MA. Perfis corrugados são preferidos porque se travam melhor nos concretos densos de alta alumina usados nos calcinadores."
+      },
+      {
+        "q": "A Santura fornece ancoragens para fornos de cal?",
+        "a": "Sim. Os fornos rotativos de cal usam os mesmos sistemas de ancoragens V e Y dos fornos de cimento nas áreas de entrada, saída e coifa revestidas com concreto, normalmente em AISI 310 e AISI 304, e fornecemos ancoragens para fornos verticais conforme o desenho do fabricante do forno. Todo pedido acompanha certificados EN 10204 3.1."
+      }
+    ],
+    "ctaTitle": "Planejando uma parada de forno ou um novo revestimento?",
+    "ctaText": "Envie seu desenho, a especificação do revestimento ou a lista de ancoragens e cotaremos as ancoragens com material, quantidades e prazo de entrega.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Falar com nossa equipe"
+  },
+  "oilGasPage": {
+    "metaTitle": "Ancoragens Refratárias para Óleo e Gás | Santura",
+    "metaDescription": "Ancoragens refratárias desde 1980 para refinarias, FCC, fornos, unidades de enxofre e crackers: tipos V, Y, corrugados e para fibra. 25+ países.",
+    "navLabel": "Indústria de óleo e gás",
+    "breadcrumb": "Óleo e gás",
+    "eyebrow": "Indústrias · Óleo e gás",
+    "h1": "Ancoragens Refratárias para Refinarias, Plantas Petroquímicas e Processamento de Gás",
+    "subheading": "Unidades FCC, fornos de processo, unidades de recuperação de enxofre, reformadores e crackers dependem de revestimentos refratários ancorados. Fabricamos ancoragens V, Y, corrugadas e pinos para fibra, além de peças para fornos, conforme a especificação do seu projeto, com certificados EN 10204 3.1 e relatórios PMI, e exportamos para mais de 25 países desde 1980.",
+    "ctaHero": "Solicitar cotação de ancoragens para óleo e gás",
+    "whyTitle": "Por que plantas de óleo e gás precisam de ancoragens refratárias",
+    "why": [
+      "Uma refinaria, planta petroquímica ou unidade de processamento de gás opera dezenas de vasos, fornos, dutos e linhas de transferência com revestimento refratário. Esses revestimentos enfrentam altas temperaturas, erosão por partículas de catalisador e coque e atmosferas corrosivas com hidrogênio e compostos de enxofre. O revestimento protege o costado de aço e mantém a carcaça fria; quando falha, as consequências vão de pontos quentes e perda de energia a uma parada não programada.",
+      "Revestimentos monolíticos moldados e projetados são presos ao costado por ancoragens metálicas soldadas à carcaça. Mantas e módulos de fibra cerâmica em fornos de processo são fixados com pinos e prisioneiros soldados. Revestimentos de tijolo, como a face quente do forno de reação de uma unidade de recuperação de enxofre, apoiam-se sobre uma camada de concreto refratário ancorada. Alguns revestimentos antierosão em unidades FCC e canais de caldeiras de recuperação usam hexmesh em vez de ancoragens individuais.",
+      "Material, formato, espaçamento e soldagem das ancoragens são definidos na especificação do projeto, normalmente com base na API 936 e nas normas do proprietário ou do licenciador. A maioria das ancoragens é comprada para paradas programadas, com datas de entrega fixas, e cada ancoragem precisa chegar com sua documentação de material."
+    ],
+    "unitsTitle": "Onde as ancoragens são usadas em refinarias e plantas petroquímicas",
+    "unitsIntro": "Condições típicas por unidade. As temperaturas são aproximadas, de processo ou de gases de combustão, e variam com o projeto e a operação; a temperatura na ponta da ancoragem, dentro do revestimento, é bem menor. O projeto final da ancoragem segue a especificação do revestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura típica",
+      "lining": "Revestimento",
+      "anchors": "Ancoragens"
+    },
+    "units": [
+      {
+        "name": "Unidade de craqueamento catalítico fluido (FCC)",
+        "intro": "A unidade FCC usa mais combinações de refratários do que qualquer outra unidade de refinaria. A erosão pelo catalisador circulante é a principal causa de desgaste do revestimento, por isso a escolha da ancoragem prioriza a retenção no concreto denso.",
+        "rows": [
+          {
+            "component": "Riser e reator",
+            "temp": "Processo a cerca de 500–550 °C; o catalisador vem do regenerador a cerca de 650–760 °C",
+            "lining": "Concreto denso antierosão; camada isolante em projetos de dupla camada",
+            "anchors": "Ancoragens V corrugadas ou hexmesh na camada antierosão; ancoragens V na camada isolante; AISI 304 ou 310"
+          },
+          {
+            "component": "Regenerador",
+            "temp": "Cerca de 650–760 °C; mais durante o afterburn",
+            "lining": "Concretos antierosão e isolantes",
+            "anchors": "Ancoragens V e V corrugadas nas paredes; ancoragens Y no domo e em áreas superiores; AISI 310"
+          },
+          {
+            "component": "Ciclones",
+            "temp": "Cerca de 650–760 °C no regenerador",
+            "lining": "Revestimento antierosão fino em superfícies curvas",
+            "anchors": "Normalmente hexmesh; ancoragens individuais dimensionadas para raios pequenos quando o projeto permite"
+          },
+          {
+            "component": "Standpipes e linhas de transferência",
+            "temp": "Cerca de 500–760 °C",
+            "lining": "Concreto antierosão",
+            "anchors": "Ancoragens V corrugadas ou hexmesh; AISI 310"
+          },
+          {
+            "component": "Dutos de gases e válvulas gaveta",
+            "temp": "Cerca de 300–700 °C",
+            "lining": "Concreto isolante; antierosão em alta velocidade",
+            "anchors": "Ancoragens V; AISI 304 em dutos mais frios, AISI 310 perto do regenerador"
+          }
+        ],
+        "notes": [
+          "O afterburn no regenerador pode elevar a temperatura acima do valor de projeto, então a liga da ancoragem precisa de margem.",
+          "As paradas de FCC são curtas, então as ancoragens devem chegar completas, separadas por área e totalmente documentadas."
+        ]
+      },
+      {
+        "name": "Fornos de processo e aquecedores",
+        "intro": "Fornos de cru, vácuo, coqueamento, viscorredução, hidrotratamento e hidrocraqueamento são construídos conforme a API 560. Seus revestimentos são de fibra cerâmica, concreto refratário, tijolo isolante ou uma combinação.",
+        "rows": [
+          {
+            "component": "Paredes da radiação",
+            "temp": "Cerca de 800–1.100 °C na face quente",
+            "lining": "Manta ou módulos de fibra cerâmica; concreto refratário; tijolo isolante com camada de apoio",
+            "anchors": "Pinos para fibra soldados com arruelas de travamento rápido, prisioneiros roscados para módulos ou ancoragens V para concreto; AISI 304 ou 310"
+          },
+          {
+            "component": "Piso",
+            "temp": "Cerca de 800–1.000 °C",
+            "lining": "Concreto refratário, muitas vezes com face quente densa, ou tijolo",
+            "anchors": "Ancoragens V nas camadas de concreto"
+          },
+          {
+            "component": "Teto e abóbada",
+            "temp": "Cerca de 800–1.100 °C",
+            "lining": "Módulos de fibra cerâmica ou concreto refratário",
+            "anchors": "Prisioneiros de módulo, ou ancoragens Y onde há concreto suspenso; AISI 310 em serviço quente"
+          },
+          {
+            "component": "Seção de convecção, duto e chaminé",
+            "temp": "Cerca de 200–600 °C",
+            "lining": "Concreto isolante ou fibra cerâmica",
+            "anchors": "Ancoragens V ou pinos para fibra; AISI 304 costuma ser suficiente"
+          }
+        ],
+        "notes": [
+          "Os blocos de queimador são peças pré-moldadas fixadas pelo projeto do queimador, não por ancoragens de arame.",
+          "Fornos que queimam óleo combustível pesado geram cinzas de vanádio e sódio que atacam o refratário e as peças metálicas em alta temperatura.",
+          "A disposição das ancoragens não deve criar pontes térmicas que superaqueçam a carcaça."
+        ]
+      },
+      {
+        "name": "Unidade de recuperação de enxofre (processo Claus)",
+        "intro": "O forno de reação da unidade de recuperação de enxofre é um dos serviços refratários mais exigentes de uma refinaria ou planta de gás, e uma falha no revestimento pode liberar sulfeto de hidrogênio e dióxido de enxofre.",
+        "rows": [
+          {
+            "component": "Forno de reação (reator térmico)",
+            "temp": "Acima de cerca de 1.100 °C; mais com enriquecimento de oxigênio, podendo passar de 1.500 °C",
+            "lining": "Face quente de tijolo de alta alumina sobre camada de concreto isolante",
+            "anchors": "As ancoragens metálicas seguram apenas o concreto de apoio; a face quente de tijolo não é ancorada. O usual é AISI 310"
+          },
+          {
+            "component": "Canal e espelho da caldeira de recuperação",
+            "temp": "Gás do forno no espelho de entrada",
+            "lining": "Concreto no canal e no espelho, com férulas cerâmicas nos tubos",
+            "anchors": "Ancoragens V ou hexmesh no canal; férulas cerâmicas protegem as entradas dos tubos"
+          },
+          {
+            "component": "Incinerador (oxidador térmico) e chaminé",
+            "temp": "Cerca de 650–1.000 °C",
+            "lining": "Concreto refratário, tijolo ou fibra cerâmica",
+            "anchors": "Ancoragens V e Y para concreto, pinos para manta; AISI 310 nas zonas quentes"
+          },
+          {
+            "component": "Conversores, condensadores e tubulações revestidas",
+            "temp": "Cerca de 200–350 °C",
+            "lining": "Concreto isolante onde há revestimento interno",
+            "anchors": "Ancoragens V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Compostos de enxofre atacam metais em alta temperatura, e ligas com alto teor de níquel são vulneráveis à sulfetação. A liga da ancoragem segue a especificação do licenciador ou do proprietário para cada zona.",
+          "O enriquecimento de oxigênio, usado para aumentar a capacidade da unidade, eleva a temperatura do forno e as exigências sobre todo o sistema de revestimento."
+        ]
+      },
+      {
+        "name": "Reformadores e plantas de hidrogênio",
+        "intro": "Reformadores a vapor de metano e fornos de reforma de nafta combinam uma grande câmara de combustão com linhas de gás quente isoladas internamente.",
+        "rows": [
+          {
+            "component": "Câmara de combustão do reformador",
+            "temp": "Gases de combustão a cerca de 900–1.000 °C",
+            "lining": "Módulos ou manta de fibra cerâmica; concreto isolante ou tijolo isolante",
+            "anchors": "Pinos para fibra e prisioneiros de módulo; ancoragens V para concreto; AISI 310"
+          },
+          {
+            "component": "Coletores de saída e linhas de transferência para a caldeira de recuperação",
+            "temp": "Gás de processo rico em hidrogênio a cerca de 800–950 °C",
+            "lining": "Concreto denso, com baixo teor de sílica, resistente ao hidrogênio",
+            "anchors": "Ancoragens V ou V corrugadas; AISI 310 ou conforme especificação"
+          },
+          {
+            "component": "Dutos de gases",
+            "temp": "Cerca de 300–1.000 °C",
+            "lining": "Concreto isolante ou fibra cerâmica",
+            "anchors": "Ancoragens V e pinos para fibra"
+          }
+        ],
+        "notes": [
+          "As junções entre coletores, linhas de transferência e caldeira sofrem dilatação diferencial; a disposição das ancoragens e as juntas de dilatação seguem os detalhes do projetista do revestimento."
+        ]
+      },
+      {
+        "name": "Crackers de eteno e fornos petroquímicos",
+        "intro": "Os fornos de pirólise a vapor operam com algumas das maiores temperaturas de câmara da indústria de processo.",
+        "rows": [
+          {
+            "component": "Câmara do forno de pirólise",
+            "temp": "Cerca de 1.000–1.200 °C",
+            "lining": "Módulos de fibra cerâmica, tijolo isolante ou concreto refratário",
+            "anchors": "Prisioneiros de módulo e pinos para fibra; ancoragens V para concreto; AISI 310"
+          },
+          {
+            "component": "Entrada do trocador de linha de transferência (TLE)",
+            "temp": "Gás craqueado a cerca de 800–850 °C",
+            "lining": "Concreto denso antierosão",
+            "anchors": "Ancoragens V ou V corrugadas; AISI 310 ou 253MA conforme especificação"
+          },
+          {
+            "component": "Dutos e chaminé",
+            "temp": "Cerca de 200–500 °C",
+            "lining": "Concreto isolante ou fibra cerâmica",
+            "anchors": "Ancoragens V ou pinos para fibra; AISI 304"
+          }
+        ],
+        "notes": [
+          "O revestimento da entrada do TLE é um item de manutenção rotineiro, então um sistema de ancoragem durável aumenta o intervalo entre reparos."
+        ]
+      }
+    ],
+    "hexmeshNote": "O hexmesh (hex steel) é muito especificado para revestimentos antierosão finos em ciclones de FCC e em algumas linhas de transferência e canais de caldeiras. Não fabricamos hexmesh. Quando o projeto do revestimento usa ancoragens individuais, fornecemos ancoragens V corrugadas e outras ancoragens para concreto conforme desenho.",
+    "selectionTitle": "Como escolher o tipo de ancoragem",
+    "selectionCols": {
+      "type": "Tipo de ancoragem",
+      "product": "Produto",
+      "bestFor": "Indicada para",
+      "alloys": "Ligas usuais",
+      "advantage": "Por que é usada"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancoragem V",
+        "bestFor": "Paredes de concreto de fornos, dutos e chaminés; camadas isolantes de apoio; conversores e tubulações da unidade de enxofre",
+        "advantage": "A ancoragem para concreto mais comum em refinarias; simples, econômica e rápida de soldar"
+      },
+      "corrugatedV": {
+        "type": "Ancoragem V redonda corrugada",
+        "bestFor": "Revestimentos antierosão de FCC, linhas de transferência, entradas de TLE, concreto de apoio da unidade de enxofre",
+        "advantage": "As pernas corrugadas aderem ao concreto denso e resistem ao arrancamento com ciclos térmicos; adequada para soldagem com pistola"
+      },
+      "flatY": {
+        "type": "Ancoragem Y chata",
+        "bestFor": "Tetos, domos de regenerador e outros revestimentos de concreto suspensos ou espessos",
+        "advantage": "As pontas chatas, abertas após a soldagem, garantem retenção firme em posição suspensa"
+      },
+      "splitY": {
+        "type": "Ancoragem Y bipartida",
+        "bestFor": "Pisos e paredes de fornos, dutos e concreto de reformadores",
+        "advantage": "Muito usada em concretos leves a densos; adequada para soldagem de pinos e com pistola"
+      },
+      "h": {
+        "type": "Ancoragem H corrugada",
+        "bestFor": "Concreto denso em áreas de alta solicitação",
+        "advantage": "Projetada para soldagem manual; a corrugação melhora a retenção em concretos densos"
+      },
+      "bullhorn": {
+        "type": "Ancoragem bullhorn corrugada",
+        "bestFor": "Caixas de fornos e carcaças de FCC com concretos leves e médios",
+        "advantage": "Pernas corrugadas com base larga; algumas versões servem para soldagem com pistola"
+      },
+      "fibre": {
+        "type": "Pinos para fibra, prisioneiros roscados e arruelas",
+        "bestFor": "Revestimentos de manta e módulos de fibra cerâmica em fornos de processo, reformadores e crackers",
+        "advantage": "Pinos soldados com arruelas de travamento rápido, prisioneiros roscados e férulas e arruelas cerâmicas para as posições mais quentes"
+      },
+      "brick": {
+        "type": "Ancoragens de amarração e suportes de tijolo",
+        "bestFor": "Paredes de tijolo e tijolo isolante em fornos, fornos de enxofre e incineradores",
+        "advantage": "Amarram as paredes de tijolo à carcaça e sustentam seu peso"
+      }
+    },
+    "alloyTitle": "Guia de temperatura por liga",
+    "alloyCols": {
+      "grade": "Liga",
+      "temp": "Máx. aprox. na ponta da ancoragem",
+      "use": "Uso típico em óleo e gás"
+    },
+    "alloyUse": {
+      "304": "Chaminés, seções de convecção, conversores e condensadores da unidade de enxofre, camadas isolantes de apoio",
+      "309": "Temperaturas intermediárias, quando especificada",
+      "310": "A escolha usual acima de cerca de 800 °C: unidades FCC, seções de radiação, reformadores e crackers, concreto de apoio da unidade de enxofre",
+      "601": "Posições oxidantes excepcionais em que a especificação exige uma liga de níquel; não é escolha padrão em serviço com enxofre",
+      "253MA": "Posições quentes e oxidantes em que se deseja maior resistência à oxidação e à fluência do que a do 310"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas na ponta da ancoragem em serviço contínuo, segundo guias publicados de ancoragem refratária. A ponta trabalha bem mais fria que a face quente devido ao gradiente de temperatura no revestimento. A atmosfera importa tanto quanto a temperatura: compostos de enxofre, cinzas de vanádio e condições redutoras podem descartar uma liga que seria adequada em serviço limpo e oxidante. Também fornecemos 316, 321, 330 e Alloy 800 quando a especificação exige.",
+    "standardsTitle": "Normas de ancoragem refratária em óleo e gás",
+    "standardsIntro": "Projetos de óleo e gás definem as ancoragens por meio de poucas normas setoriais e corporativas. Fabricamos conforme os desenhos de ancoragem, materiais e requisitos de inspeção da especificação que você nos enviar.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Controle de qualidade da instalação refratária: inspeção e ensaio de revestimentos e materiais refratários monolíticos, incluindo ancoragens. A API também certifica inspetores de refratários pela API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Fornos de processo para serviço geral em refinarias, incluindo requisitos de refratário e ancoragem das carcaças."
+      },
+      {
+        "code": "Saudi Aramco série SAES-N",
+        "text": "Normas de refratários da Saudi Aramco: SAES-N-100 para sistemas refratários, com outras normas para instalação de concretos e revestimentos de altíssima resistência à erosão, e desenhos padrão para detalhes de ancoragem."
+      },
+      {
+        "code": "Normas da ADNOC",
+        "text": "Normas de engenharia e especificações de projeto do Grupo ADNOC, que definem sistemas refratários e materiais de ancoragem para as instalações da ADNOC."
+      },
+      {
+        "code": "Shell DEP e especificações de licenciadores",
+        "text": "As Design and Engineering Practices da Shell e as especificações dos licenciadores de processos FCC, reforma e recuperação de enxofre definem tipos, padrões e materiais de ancoragem para unidades licenciadas."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: detalhes de instalação de ancoragens e acessórios refratários, com padrões para ancoragens V, Y e longhorn conforme a espessura do revestimento."
+      }
+    ],
+    "standardsNote": "Citar uma norma aqui não significa aprovação pela empresa que a emite. A aprovação do proprietário e do contratante é dada por projeto.",
+    "accessoriesTitle": "Outras peças para fornos que fabricamos",
+    "accessories": {
+      "tubeSupports": "Suportes, guias e luvas de tubos",
+      "counterWeights": "Sistemas de contrapeso para tubos de fornos",
+      "doors": "Portas de observação e visores",
+      "gaskets": "Juntas e vedações de fibra cerâmica",
+      "pmi": "Ensaios PMI de peças de liga"
+    },
+    "whyUsTitle": "Por que refinarias e contratantes trabalham com a Santura",
+    "whyUs": [
+      {
+        "title": "Fabricando ancoragens desde 1980",
+        "text": "As ancoragens refratárias são nosso principal produto há mais de quatro décadas, para plantas de óleo e gás, petroquímicas e outras instalações de alta temperatura."
+      },
+      {
+        "title": "Referência em refinaria",
+        "text": "Em 2016 fornecemos ancoragens refratárias para o isolamento de cinco fornos do projeto Grassroot Refinery da KNPC, no Kuwait."
+      },
+      {
+        "title": "Todas as unidades, um só fornecedor",
+        "text": "Ancoragens para concreto, pinos e prisioneiros para fibra, amarrações, suportes de tijolo e peças para fornos, em aço carbono, 304, 309, 310, 316, 321, 253MA e ligas de níquel."
+      },
+      {
+        "title": "Feitas conforme sua especificação",
+        "text": "Alturas, comprimentos de perna, ângulos de ponta e bases conforme o desenho do projeto, incluindo modelos de raio pequeno para ciclones e bocais."
+      },
+      {
+        "title": "Documentação para cada lote",
+        "text": "Certificados originais EN 10204 3.1, verificação PMI da liga e relatórios de inspeção dimensional, prontos para inspeção de terceiros."
+      }
+    ],
+    "allAnchors": "Todas as ancoragens refratárias",
+    "relatedIndustry": "Ancoragens refratárias para plantas de cimento e cal",
+    "countriesTitle": "Mercados de óleo e gás que atendemos",
+    "countriesText": "Páginas por país com refinarias, plantas de gás, rotas de envio e documentação locais:",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quais tipos de ancoragem são usados nos revestimentos refratários de uma unidade FCC?",
+        "a": "Depende do componente. Revestimentos antierosão do riser, do reator, dos standpipes e das linhas de transferência usam ancoragens V corrugadas ou hexmesh; camadas isolantes de apoio usam ancoragens V; e o domo do regenerador e outras áreas superiores usam ancoragens Y. Os ciclones normalmente usam hexmesh porque seus revestimentos são finos e suas superfícies muito curvas. AISI 310 é a liga usual nas partes quentes da unidade, com temperaturas no regenerador de cerca de 650–760 °C e maiores durante o afterburn."
+      },
+      {
+        "q": "Quais normas se aplicam às ancoragens refratárias em projetos da Saudi Aramco e da ADNOC?",
+        "a": "Os projetos da Saudi Aramco seguem a série SAES-N, começando pela SAES-N-100 para sistemas refratários, junto com os desenhos padrão da Saudi Aramco para detalhes de ancoragem. As instalações da ADNOC seguem as normas de engenharia e as especificações de projeto do Grupo ADNOC. Ambas costumam ser aplicadas junto com a API 936 para controle de qualidade da instalação. Fabricamos as ancoragens conforme os requisitos de desenho e material da especificação do projeto, com certificados EN 10204 3.1 e relatórios PMI; a aprovação como fornecedor é dada pelo proprietário ou pelo contratante em cada projeto."
+      },
+      {
+        "q": "Por que o AISI 310 é a liga usual de ancoragem em refinarias?",
+        "a": "O AISI 310 (cerca de 25% de cromo e 20% de níquel) resiste à oxidação até uma temperatura na ponta da ancoragem de cerca de 927 °C, mantém a resistência com ciclos térmicos, solda facilmente com equipamentos de soldagem de pinos e com pistola e tem preço razoável. Por isso é a escolha usual acima de cerca de 800 °C, com o AISI 304 usado em serviço mais frio. Em serviço com enxofre ou óleo combustível pesado, a atmosfera pode importar mais que a temperatura, e a especificação pode exigir outra liga."
+      },
+      {
+        "q": "Como os fornos de processo de refinaria são ancorados?",
+        "a": "A manta de fibra cerâmica é presa com pinos soldados e arruelas de travamento rápido, e os módulos de fibra com prisioneiros e suas próprias ferragens. Revestimentos de concreto usam ancoragens V em paredes e pisos e ancoragens Y em tetos e outras posições suspensas. Paredes de tijolo são amarradas à carcaça. O AISI 304 é comum em seções de convecção e chaminés, e o AISI 310 em seções de radiação. Os fornos são construídos conforme a API 560, e a disposição das ancoragens não deve superaquecer a carcaça."
+      },
+      {
+        "q": "Vocês fornecem ancoragens para unidades de recuperação de enxofre?",
+        "a": "Sim. O forno de reação da unidade costuma ter uma face quente de tijolo sobre uma camada de concreto isolante, e as ancoragens metálicas seguram a camada de apoio, não o tijolo. As temperaturas passam de cerca de 1.100 °C, mais com enriquecimento de oxigênio, e a atmosfera contém sulfeto de hidrogênio e dióxido de enxofre, por isso a liga da ancoragem segue a especificação do licenciador ou do proprietário. Incineradores, canais de caldeiras de recuperação, conversores e tubulações revestidas usam ancoragens V e Y e pinos para fibra em AISI 304 ou 310 conforme a temperatura."
+      }
+    ],
+    "ctaTitle": "Planejando uma parada ou uma nova unidade?",
+    "ctaText": "Envie seus desenhos de ancoragem, a especificação do revestimento ou a lista de materiais e enviaremos uma cotação com material, quantidades, documentação e prazo de entrega.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Falar com nossa equipe"
+  },
+  "steelPage": {
+    "metaTitle": "Ancoragens Refratárias para Siderurgia | Santura",
+    "metaDescription": "Ancoragens refratárias desde 1980 para FEA, panelas, distribuidores, canais de alto-forno, fornos de reaquecimento e coque: V, Y, corrugadas. 25+ países.",
+    "navLabel": "Indústria siderúrgica",
+    "breadcrumb": "Siderurgia",
+    "eyebrow": "Indústrias · Siderurgia",
+    "h1": "Ancoragens Refratárias para Siderurgia — Forno Elétrico a Arco, Panelas, Distribuidores, Alto-Forno e Fornos de Coque",
+    "subheading": "Abóbadas de fornos elétricos a arco, panelas, distribuidores, canais de alto-forno, fornos de reaquecimento e portas de fornos de coque dependem de revestimentos ancorados de concreto refratário, projetados e de fibra cerâmica. Fabricamos ancoragens V, Y, corrugadas e pinos para fibra conforme seus desenhos, com certificados EN 10204 3.1 e relatórios PMI, e exportamos para mais de 25 países desde 1980.",
+    "ctaHero": "Solicitar cotação de ancoragens para siderurgia",
+    "whyTitle": "Por que usinas siderúrgicas precisam de ancoragens refratárias",
+    "why": [
+      "A produção de aço submete os refratários a um dos serviços mais severos da indústria. Fornos elétricos a arco chegam a cerca de 1.800 °C, o aço líquido é transportado em panelas a cerca de 1.550–1.700 °C, e cada corrida aquece e resfria os revestimentos novamente. A siderurgia é a maior consumidora de refratários, e uma usina integrada ou semi-integrada opera dezenas de fornos, vasos, canais e dutos revestidos.",
+      "Nem todo revestimento é ancorado. Muitos dos revestimentos de trabalho mais quentes são de tijolo, sustentados pelo formato do vaso, por staves ou pela própria amarração dos tijolos. As ancoragens metálicas seguram os revestimentos monolíticos: concretos e projetados em abóbadas de fornos elétricos e de panela, sistemas de gases, revestimentos de segurança de panelas, revestimentos permanentes de distribuidores, canais de alto-forno e linhas de ar quente, fornos de reaquecimento e portas de fornos de coque, além dos revestimentos de fibra cerâmica em fornos de reaquecimento e de tratamento térmico.",
+      "A maioria desses revestimentos é renovada em ciclos fixos, de poucas semanas em alguns canais a vários anos em abóbadas. Por isso as ancoragens são compradas tanto para instalações novas quanto para cada reforma programada, e precisam chegar completas, conforme desenho e com a documentação de material antes do início da parada."
+    ],
+    "unitsTitle": "Onde as ancoragens são usadas em uma usina siderúrgica",
+    "unitsIntro": "Condições típicas por área. As temperaturas são aproximadas, de processo ou de face quente, e variam com o projeto e a operação; a ponta da ancoragem fica atrás da face quente e trabalha bem mais fria. O projeto final da ancoragem segue a especificação do revestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura típica",
+      "lining": "Revestimento",
+      "anchors": "Ancoragens"
+    },
+    "units": [
+      {
+        "name": "Forno elétrico a arco e forno panela",
+        "intro": "Painéis refrigerados a água cobrem a maior parte das paredes e da abóbada de um forno elétrico a arco moderno, por isso o refratário ancorado se concentra nas zonas que não podem ser refrigeradas: o delta central da abóbada em torno dos eletrodos, partes do sistema de gases e a região da porta. Fornos panela usam uma abóbada semelhante com seção central refratária.",
+        "rows": [
+          {
+            "component": "Delta da abóbada do forno elétrico (seção central)",
+            "temp": "Temperaturas do forno de até cerca de 1.800 °C; radiação direta do arco e respingos",
+            "lining": "Delta pré-moldado de concreto de alta alumina em torno das passagens dos eletrodos",
+            "anchors": "Ancoragens V ou Y embutidas na peça pré-moldada ou soldadas à estrutura da abóbada; AISI 310, ou 253MA conforme especificação"
+          },
+          {
+            "component": "Sistema de gases: câmara de decantação, câmara de combustão e trechos de duto revestidos",
+            "temp": "Cerca de 800–1.200 °C; gás carregado de pó",
+            "lining": "Concreto antierosão",
+            "anchors": "Ancoragens V ou V corrugadas; AISI 310"
+          },
+          {
+            "component": "Contorno da porta de escória e outras áreas de concreto da carcaça",
+            "temp": "Cerca de 1.000–1.400 °C na face quente",
+            "lining": "Concreto ou projetado onde o projeto prevê",
+            "anchors": "Ancoragens V; AISI 310"
+          },
+          {
+            "component": "Delta da abóbada do forno panela",
+            "temp": "Radiação do arco e respingos de escória de panela",
+            "lining": "Seção central pré-moldada de concreto",
+            "anchors": "Ancoragens V ou Y na peça pré-moldada; AISI 310"
+          }
+        ],
+        "notes": [
+          "A soleira e a carcaça inferior são revestidas com tijolos de magnésia e massas socadas, que não são presos por ancoragens de arame.",
+          "Um forno elétrico novo precisa de um primeiro jogo completo de ancoragens para o delta, o sistema de gases e os revestimentos auxiliares, e depois de jogos de reposição a cada reforma."
+        ]
+      },
+      {
+        "name": "Panelas de aço",
+        "intro": "A panela leva o aço líquido do forno, passando pela metalurgia secundária, até o lingotamento contínuo. Seu revestimento tem duas camadas: um revestimento de trabalho renovado com frequência e um revestimento de segurança (permanente) que protege a carcaça por muito mais tempo.",
+        "rows": [
+          {
+            "component": "Revestimento de segurança",
+            "temp": "Atrás do revestimento de trabalho; bem mais frio na carcaça",
+            "lining": "Concreto ou tijolo",
+            "anchors": "Quando o revestimento de segurança é de concreto, ancoragens V soldadas à carcaça o sustentam; AISI 304, ou 310 conforme especificação"
+          },
+          {
+            "component": "Revestimento de trabalho (parede e linha de escória)",
+            "temp": "Cerca de 1.550–1.700 °C em contato com aço e escória",
+            "lining": "Tijolos de magnésia-carbono ou alumina-magnésia-carbono",
+            "anchors": "Sem ancoragens de arame; o revestimento de tijolos é autoportante e retido na borda"
+          },
+          {
+            "component": "Bico e anel superior da panela",
+            "temp": "Respingos e contato com escória",
+            "lining": "Concreto ou peças pré-moldadas",
+            "anchors": "Ancoragens V; AISI 304 ou 310"
+          },
+          {
+            "component": "Tampas de panela e campânulas de pré-aquecimento",
+            "temp": "Cerca de 1.000–1.200 °C no pré-aquecimento",
+            "lining": "Concreto ou fibra cerâmica",
+            "anchors": "Ancoragens Y para concreto suspenso, pinos para fibra; AISI 310"
+          }
+        ],
+        "notes": [
+          "Blocos de assentamento e placas de impacto no fundo da panela são peças pré-moldadas colocadas no lugar, não presas por ancoragens de arame.",
+          "O revestimento de trabalho é renovado muitas vezes enquanto o de segurança e suas ancoragens permanecem, por isso a qualidade da ancoragem define a vida do revestimento de segurança."
+        ]
+      },
+      {
+        "name": "Distribuidor e lingotamento contínuo",
+        "intro": "O distribuidor (tundish) distribui o aço da panela para os moldes do lingotamento contínuo. Seu revestimento permanente protege a carcaça por muitas sequências; um revestimento de trabalho fino é renovado a cada campanha.",
+        "rows": [
+          {
+            "component": "Revestimento permanente",
+            "temp": "Atrás do revestimento de trabalho; bem mais frio na carcaça",
+            "lining": "Concreto, às vezes tijolo",
+            "anchors": "Ancoragens V soldadas à carcaça; AISI 304, ou 310 conforme especificação"
+          },
+          {
+            "component": "Revestimento de trabalho",
+            "temp": "Cerca de 1.500–1.550 °C em contato com o aço",
+            "lining": "Massa projetada ou vibrada a seco à base de magnésia",
+            "anchors": "Sem ancoragens; a camada é removida e renovada após cada campanha"
+          },
+          {
+            "component": "Tampa do distribuidor",
+            "temp": "Cerca de 800–1.200 °C na face inferior",
+            "lining": "Concreto ou fibra cerâmica",
+            "anchors": "Ancoragens Y para concreto suspenso, ancoragens V nas demais áreas; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "As placas de impacto na entrada do jato da panela são posicionadas por encaixe, não por ancoragens de arame."
+        ]
+      },
+      {
+        "name": "Casa de corrida do alto-forno e sistema de ar quente",
+        "intro": "A cuba, a rampa e o cadinho do alto-forno têm revestimentos de tijolo e carbono refrigerados por staves; não usam ancoragens de arame. As ancoragens são usadas na casa de corrida e nos sistemas de ar quente e de gás em torno do forno.",
+        "rows": [
+          {
+            "component": "Canal principal e canais de gusa",
+            "temp": "Gusa líquido a cerca de 1.400–1.500 °C",
+            "lining": "Concreto denso em canal de aço, sobre revestimento permanente",
+            "anchors": "Ancoragens V ou V corrugadas soldadas ao canal; AISI 310"
+          },
+          {
+            "component": "Canais de escória e tampas de canal",
+            "temp": "Escória a cerca de 1.300–1.500 °C; tampas acima do jato",
+            "lining": "Concreto denso",
+            "anchors": "Ancoragens V; ancoragens Y na face inferior das tampas; AISI 304 ou 310"
+          },
+          {
+            "component": "Regeneradores (cowpers), linha de ar quente e anel de vento",
+            "temp": "Ar quente a cerca de 1.100–1.300 °C",
+            "lining": "Face quente de tijolo com camadas isolantes de concreto ou projetado junto à carcaça",
+            "anchors": "Ancoragens V nas camadas de concreto; AISI 304 ou 310 conforme a posição"
+          },
+          {
+            "component": "Sistema de gás de topo: tomadas, downcomer e coletor de pó",
+            "temp": "Cerca de 200–500 °C",
+            "lining": "Concreto, muitas vezes antierosão",
+            "anchors": "Ancoragens V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Os revestimentos de trabalho dos canais são reparados ou remoldados em ciclos curtos, por isso as ancoragens para canais são uma compra regular de manutenção.",
+          "O empilhamento dos regeneradores é de tijolo e não leva ancoragens."
+        ]
+      },
+      {
+        "name": "Fornos de reaquecimento e de tratamento térmico",
+        "intro": "Fornos de vigas móveis, de empurrar e de soleira rotativa aquecem placas, blocos e tarugos a cerca de 1.100–1.300 °C para a laminação. Suas grandes paredes e tetos são revestidos com módulos de fibra cerâmica ou concreto refratário.",
+        "rows": [
+          {
+            "component": "Teto",
+            "temp": "Cerca de 1.200–1.350 °C",
+            "lining": "Módulos de fibra cerâmica ou concreto suspenso",
+            "anchors": "Prisioneiros de módulo para fibra; ancoragens Y para concreto suspenso; AISI 310"
+          },
+          {
+            "component": "Paredes laterais",
+            "temp": "Cerca de 1.100–1.300 °C",
+            "lining": "Módulos de fibra cerâmica ou concreto",
+            "anchors": "Pinos para fibra ou ancoragens V para concreto; AISI 304 ou 310 conforme a zona"
+          },
+          {
+            "component": "Soleira (fornos de soleira móvel)",
+            "temp": "Cerca de 1.100–1.300 °C",
+            "lining": "Concreto denso ou blocos pré-moldados",
+            "anchors": "Ancoragens V; AISI 310"
+          },
+          {
+            "component": "Isolamento de tubos de skid e de suporte",
+            "temp": "Atmosfera do forno a cerca de 1.100–1.300 °C; tubos refrigerados a água",
+            "lining": "Concreto, fibra cerâmica ou peças isolantes pré-fabricadas em torno do tubo",
+            "anchors": "Ancoragens soldadas à superfície do tubo; AISI 304 ou 310 conforme especificação"
+          },
+          {
+            "component": "Portas de carga e descarga",
+            "temp": "Variável",
+            "lining": "Concreto ou fibra cerâmica",
+            "anchors": "Ancoragens V ou pinos para fibra; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "Os blocos de queimador são peças pré-moldadas fixadas pelo projeto do queimador.",
+          "Fornos de recozimento, normalização e outros tratamentos térmicos, fornos poço e pré-aquecedores de panela usam os mesmos sistemas de ancoragem para fibra e concreto."
+        ]
+      },
+      {
+        "name": "Fornos de coque",
+        "intro": "As paredes das câmaras dos fornos de coque são de tijolo de sílica e não são ancoradas. As ancoragens são usadas nos equipamentos ao redor da bateria, principalmente nas portas dos fornos.",
+        "rows": [
+          {
+            "component": "Revestimento das portas",
+            "temp": "Cerca de 1.000–1.100 °C no lado da câmara; resfria a cada abertura da porta",
+            "lining": "Tampão ou revestimento de concreto na porta de aço",
+            "anchors": "Ancoragens V que prendem o concreto à porta; AISI 310"
+          },
+          {
+            "component": "Tubos de ascensão",
+            "temp": "Cerca de 400–800 °C",
+            "lining": "Concreto ou tijolo",
+            "anchors": "Ancoragens V para revestimentos de concreto; AISI 304"
+          },
+          {
+            "component": "Túneis e dutos de fornos com recuperação de calor",
+            "temp": "Cerca de 600–1.000 °C",
+            "lining": "Concreto",
+            "anchors": "Ancoragens V nas paredes, ancoragens Y nos tetos; AISI 304 ou 310 conforme a zona"
+          }
+        ],
+        "notes": [
+          "Os revestimentos das portas sofrem fortes ciclos térmicos porque as portas são abertas a cada carregamento e desenfornamento, por isso um revestimento bem ancorado dura mais entre reparos."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Onde ancoragens de arame não são usadas",
+    "notAnchored": [
+      {
+        "title": "Cuba, rampa e cadinho do alto-forno",
+        "text": "Revestimentos de tijolo e carbono retidos e refrigerados por staves de cobre ou ferro fundido."
+      },
+      {
+        "title": "Convertedor BOF",
+        "text": "O revestimento de tijolos de magnésia-carbono é sustentado pelo formato do vaso. Concreto ancorado aparece apenas em algumas áreas auxiliares."
+      },
+      {
+        "title": "Revestimentos de trabalho de panela e distribuidor",
+        "text": "Tijolos ou massas projetadas autoportantes ou renovados a cada campanha."
+      },
+      {
+        "title": "Paredes das câmaras de coque e empilhamento dos regeneradores",
+        "text": "Construção em tijolos de sílica e outros tijolos refratários."
+      }
+    ],
+    "selectionTitle": "Como escolher o tipo de ancoragem",
+    "selectionCols": {
+      "type": "Tipo de ancoragem",
+      "product": "Produto",
+      "bestFor": "Indicada para",
+      "alloys": "Ligas usuais",
+      "advantage": "Por que é usada"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancoragem V",
+        "bestFor": "Revestimentos de segurança de panelas e distribuidores, canais, portas de fornos de coque, paredes de fornos de reaquecimento, dutos de gases",
+        "advantage": "A ancoragem para concreto mais usada em siderúrgicas; simples, econômica e rápida de soldar"
+      },
+      "corrugatedV": {
+        "type": "Ancoragem V redonda corrugada",
+        "bestFor": "Sistemas de gases de fornos elétricos, canais de gusa e outros concretos densos antierosão",
+        "advantage": "As pernas corrugadas aderem ao concreto denso e resistem ao arrancamento com ciclos térmicos; adequada para soldagem com pistola"
+      },
+      "flatY": {
+        "type": "Ancoragem Y chata",
+        "bestFor": "Tetos de fornos de reaquecimento, tampas de panela e distribuidor, tampas de canal e outros concretos suspensos",
+        "advantage": "As pontas chatas, abertas após a soldagem, garantem retenção firme em posição suspensa e em revestimentos espessos"
+      },
+      "splitY": {
+        "type": "Ancoragem Y bipartida",
+        "bestFor": "Paredes e soleiras de fornos, deltas de abóbada e revestimentos de concreto em geral",
+        "advantage": "Muito usada em concretos leves a densos; adequada para soldagem de pinos e com pistola"
+      },
+      "h": {
+        "type": "Ancoragem H corrugada",
+        "bestFor": "Concreto denso em áreas de alta solicitação com soldagem manual",
+        "advantage": "Projetada para soldagem manual; a corrugação melhora a retenção em concretos densos"
+      },
+      "fibre": {
+        "type": "Pinos para fibra, prisioneiros roscados e arruelas",
+        "bestFor": "Revestimentos de fibra cerâmica em fornos de reaquecimento e tratamento térmico, pré-aquecedores e tampas de panela",
+        "advantage": "Pinos soldados com arruelas, prisioneiros roscados para módulos e férulas e arruelas cerâmicas para as posições mais quentes"
+      },
+      "brick": {
+        "type": "Grampos para tijolo e ancoragens de amarração",
+        "bestFor": "Camadas de segurança e isolamento de tijolo, paredes de tijolo em fornos e dutos",
+        "advantage": "Mantêm as fiadas no lugar e amarram as paredes de tijolo à carcaça"
+      }
+    },
+    "alloyTitle": "Guia de temperatura por liga",
+    "alloyCols": {
+      "grade": "Liga",
+      "temp": "Máx. aprox. na ponta da ancoragem",
+      "use": "Uso típico em siderúrgicas"
+    },
+    "alloyUse": {
+      "304": "Revestimentos de segurança de panelas e distribuidores, gás de topo e dutos mais frios, tubos de ascensão, zonas frias de fornos",
+      "309": "Temperaturas intermediárias, quando especificada",
+      "310": "A escolha usual acima de cerca de 800 °C: abóbadas de fornos elétricos e de panela, sistemas de gases, canais, zonas quentes de fornos de reaquecimento, portas de fornos de coque",
+      "601": "Somente posições excepcionais em que a especificação exige liga de níquel; raramente necessária em siderúrgicas",
+      "253MA": "Posições quentes em que se deseja maior resistência à oxidação e à fluência do que a do 310, como alguns deltas de abóbada"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas na ponta da ancoragem em serviço contínuo, segundo guias publicados de ancoragem refratária. A ponta trabalha bem mais fria que a face quente devido ao gradiente de temperatura no revestimento. Em siderúrgicas os ciclos térmicos importam tanto quanto a temperatura máxima, por isso a liga deve trabalhar com margem em relação ao seu limite. Também fornecemos 316, 321, 330 e Alloy 800 quando a especificação exige.",
+    "transitionTitle": "Novos fornos elétricos a arco na Europa",
+    "transitionIntro": "A produção mundial de aço bruto foi de cerca de 1.849 milhões de toneladas em 2025, e a participação do forno elétrico a arco subiu para 30,3% (worldsteel, World Steel in Figures 2026). Na Europa, vários produtores estão substituindo altos-fornos por fornos elétricos a arco. Cada projeto encerra um tipo de demanda refratária, as reformas de alto-forno e coqueria, e inicia outro: revestimentos de forno elétrico, panelas e metalurgia secundária.",
+    "transitionCols": {
+      "date": "Início previsto",
+      "plant": "Usina",
+      "change": "Mudança",
+      "demand": "Demanda de ancoragens"
+    },
+    "transition": [
+      {
+        "date": "Primeiro semestre de 2027",
+        "plant": "voestalpine Linz (Áustria)",
+        "change": "Forno elétrico a arco, cerca de 1,6 milhão de toneladas por ano",
+        "demand": "Novos revestimentos de forno elétrico, panelas e metalurgia secundária"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Áustria)",
+        "change": "Forno elétrico a arco, cerca de 850 mil toneladas por ano",
+        "demand": "Novos revestimentos de forno elétrico e panelas"
+      },
+      {
+        "date": "2º trimestre de 2027",
+        "plant": "SSAB Oxelösund (Suécia)",
+        "change": "Forno elétrico a arco de 1,2 milhão de toneladas por ano, substituindo o alto-forno e a coqueria",
+        "demand": "Novos revestimentos de forno elétrico e panelas; terminam as reformas de alto-forno e fornos de coque"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Alemanha), SALCOS etapa 1",
+        "change": "Planta de redução direta e forno elétrico a arco de cerca de 1,9 milhão de toneladas por ano; etapas seguintes adiadas em cerca de três anos",
+        "demand": "Novos revestimentos de forno elétrico, panelas e sistema de gases"
+      },
+      {
+        "date": "Fim de 2029",
+        "plant": "SSAB Luleå (Suécia)",
+        "change": "Usina com dois fornos elétricos a arco, 2,5 milhões de toneladas por ano",
+        "demand": "Novos revestimentos de fornos elétricos e panelas; terminam as reformas de alto-forno"
+      }
+    ],
+    "transitionNote": "Datas anunciadas pelas empresas e verificadas em dezembro de 2026; podem mudar. As ancoragens refratárias são classificadas nos códigos NC 7318 e 7326, que estão no escopo do Mecanismo de Ajuste de Carbono na Fronteira (CBAM) da UE para produtos de ferro e aço.",
+    "accessoriesTitle": "Outros produtos para siderúrgicas",
+    "accessories": {
+      "fibres": "Fibras de aço para concretos refratários",
+      "doors": "Portas de observação e visores",
+      "gaskets": "Juntas e vedações de fibra cerâmica",
+      "pmi": "Ensaios PMI de peças de liga"
+    },
+    "whyUsTitle": "Por que siderúrgicas e empreiteiras de refratários trabalham com a Santura",
+    "whyUs": [
+      {
+        "title": "Fabricando ancoragens desde 1980",
+        "text": "As ancoragens refratárias são nosso principal produto há mais de quatro décadas, para siderurgia, cimento, óleo e gás e outras indústrias de alta temperatura."
+      },
+      {
+        "title": "Todos os revestimentos, um só fornecedor",
+        "text": "Ancoragens para concreto, pinos para fibra, grampos para tijolo, amarrações e fibras de aço, em aço carbono, 304, 309, 310, 316, 321, 253MA e ligas de níquel."
+      },
+      {
+        "title": "Feitas conforme seu desenho",
+        "text": "Alturas, comprimentos de perna, ângulos de ponta e bases conforme o desenho do revestimento, para carcaças de panela, canais, deltas de abóbada e outras geometrias especiais."
+      },
+      {
+        "title": "Documentação para cada lote",
+        "text": "Certificados originais EN 10204 3.1, verificação PMI da liga e relatórios de inspeção dimensional, prontos para a inspeção de recebimento."
+      },
+      {
+        "title": "Entregues para a parada",
+        "text": "Quantidades confirmadas pelo plano de reforma e embaladas por área, para que as ancoragens estejam na usina antes de o forno, a panela ou o canal sair de operação."
+      }
+    ],
+    "allAnchors": "Todas as ancoragens refratárias",
+    "relatedCement": "Ancoragens refratárias para plantas de cimento e cal",
+    "relatedOilGas": "Ancoragens refratárias para óleo e gás",
+    "countriesTitle": "Mercados siderúrgicos que atendemos",
+    "countriesText": "Páginas por país com usinas siderúrgicas, rotas de envio e documentação locais:",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quais tipos de ancoragem são usados nos revestimentos do forno elétrico a arco?",
+        "a": "A maior parte das paredes e da abóbada de um forno elétrico moderno é refrigerada a água, por isso o refratário ancorado se concentra nas demais zonas. O delta da abóbada em torno dos eletrodos costuma ser uma peça pré-moldada de concreto de alta alumina com ancoragens V ou Y em AISI 310, ou 253MA conforme especificação. As partes revestidas do sistema de gases, como a câmara de decantação e a câmara de combustão, usam ancoragens V ou V corrugadas em AISI 310 para concreto antierosão. A soleira e a carcaça inferior são de tijolos de magnésia e massa socada e não são presas por ancoragens de arame."
+      },
+      {
+        "q": "Quais ancoragens o revestimento de uma panela de aço precisa?",
+        "a": "As ancoragens seguram o revestimento de segurança (permanente) da panela, não o de trabalho. Quando o revestimento de segurança é de concreto, ancoragens V soldadas à carcaça, normalmente em AISI 304, o mantêm no lugar por muitas campanhas do revestimento de trabalho. O revestimento de trabalho de tijolos de magnésia-carbono ou alumina-magnésia-carbono é autoportante e retido na borda, por isso não usa ancoragens de arame. Bicos e anéis superiores usam ancoragens V para o concreto, e tampas de panela e campânulas de pré-aquecimento usam ancoragens Y ou pinos para fibra."
+      },
+      {
+        "q": "Altos-fornos usam ancoragens refratárias?",
+        "a": "Não na cuba, na rampa nem no cadinho: seus revestimentos de tijolo e carbono são retidos e refrigerados por staves. As ancoragens são usadas em torno do forno. Canais principais e canais de gusa usam ancoragens V ou V corrugadas em AISI 310 soldadas ao canal de aço, e seus revestimentos de trabalho são reparados em ciclos curtos. Canais de escória, tampas de canal, as camadas de concreto dos regeneradores, a linha de ar quente, o anel de vento e o sistema de gás de topo também usam ancoragens V e Y em AISI 304 ou 310 conforme a temperatura."
+      },
+      {
+        "q": "Quais ligas devem ser usadas em ancoragens refratárias na siderurgia?",
+        "a": "O AISI 304 é adequado para ancoragens protegidas atrás de um revestimento de trabalho, como nos revestimentos de segurança de panelas e distribuidores, e para dutos abaixo de cerca de 750 °C na ponta da ancoragem. O AISI 310 (cerca de 25% de cromo e 20% de níquel) é a escolha usual acima de cerca de 800 °C, em abóbadas de fornos elétricos e de panela, sistemas de gases, canais, zonas quentes de fornos de reaquecimento e portas de fornos de coque; resiste à oxidação até uma temperatura na ponta de cerca de 927 °C. O 253MA é usado onde se deseja maior resistência à oxidação e à fluência. Os ciclos térmicos são severos nas siderúrgicas, por isso a liga escolhida deve trabalhar com margem em relação ao seu limite."
+      },
+      {
+        "q": "Como a mudança para fornos elétricos a arco na Europa afeta a demanda de ancoragens?",
+        "a": "Ela desloca a demanda em vez de eliminá-la. A voestalpine em Linz e Donawitz, a SSAB em Oxelösund e a Salzgitter planejam iniciar fornos elétricos a arco em 2027, e a SSAB planeja uma usina com dois fornos em Luleå até o fim de 2029. Cada forno elétrico novo precisa de um primeiro jogo de ancoragens para o delta, o sistema de gases, as panelas e os revestimentos auxiliares, e depois de jogos de reposição a cada reforma, enquanto terminam as reformas de altos-fornos e fornos de coque. A participação mundial do forno elétrico na produção de aço bruto subiu para 30,3% em 2025."
+      }
+    ],
+    "ctaTitle": "Planejando uma reforma ou um forno novo?",
+    "ctaText": "Envie seus desenhos de ancoragem, a especificação do revestimento ou a lista de materiais e enviaremos uma cotação com material, quantidades, documentação e prazo de entrega.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Falar com nossa equipe"
+  },
+  "powerPage": {
+    "metaTitle": "Ancoragens refratárias para usinas de energia | Santura",
+    "metaDescription": "Ancoragens refratárias desde 1980 para caldeiras CFB, ciclones, carvão pulverizado, biomassa e dutos HRSG: de parede de tubos, V, Y e fibra. 25+ países.",
+    "navLabel": "Setor de geração de energia",
+    "breadcrumb": "Geração de energia",
+    "eyebrow": "Setores · Geração de energia",
+    "h1": "Ancoragens refratárias para geração de energia — caldeiras CFB, carvão pulverizado, biomassa e dutos HRSG",
+    "subheading": "Paredes de tubos de caldeiras, ciclones e selos de retorno de CFB, gargantas de queimadores, fornalhas de grelha e dutos HRSG dependem de refratário ou isolamento fixado por ancoragens. Fabricamos ancoragens para parede de tubos, ancoragens V e Y, ancoragens corrugadas e pinos para fibra conforme seus desenhos, com certificados EN 10204 3.1 e relatórios PMI, e exportamos para mais de 25 países desde 1980.",
+    "ctaHero": "Solicite cotação de ancoragens para usinas",
+    "whyTitle": "Por que as usinas de energia precisam de ancoragens refratárias",
+    "why": [
+      "Uma caldeira é em grande parte aço resfriado a água, então o refratário é usado onde os tubos precisam de proteção ou onde não há tubos. Em caldeiras de leito fluidizado circulante (CFB) isso significa grandes áreas: a fornalha inferior, os ciclones, os selos de retorno (loop seals) e as pernas de retorno, todos expostos a um fluxo rápido de material do leito. Em caldeiras de carvão pulverizado, afeta gargantas de queimadores, aberturas, vedações e dutos. Caldeiras de biomassa e de resíduos acrescentam o ataque químico de álcalis e cloro do combustível.",
+      "São usados dois sistemas de ancoragem muito diferentes. Nas paredes de tubos resfriadas, uma camada fina de refratário é fixada por um padrão denso de pinos ou ancoragens de chapa soldados aos tubos e à membrana; essa soldagem é trabalho em partes pressurizadas, conforme o código de caldeiras. Nas carcaças de aço não resfriadas, como ciclones, selos de retorno e dutos, um revestimento espesso de duas camadas é fixado por ancoragens V ou Y soldadas à carcaça. As usinas de ciclo combinado usam um terceiro sistema: isolamento de fibra cerâmica atrás de chapas de revestimento nos dutos HRSG, fixado por pinos e arruelas.",
+      "Erosão, ciclos térmicos e mudanças de combustível desgastam esses revestimentos em ciclos regulares. Reparos de ciclones, selos de retorno e queimadores são planejados nas paradas da caldeira, por isso as ancoragens são compradas para caldeiras novas e para cada parada programada, e precisam chegar completas, conforme o desenho e com documentação de material antes de a caldeira sair de operação."
+    ],
+    "compareTitle": "CFB, carvão pulverizado, biomassa e HRSG comparados",
+    "compareIntro": "Onde se usa refratário e o que o desgasta depende do tipo de caldeira. As temperaturas são aproximadas, de gás ou de leito.",
+    "compareCols": {
+      "type": "Tipo de caldeira",
+      "temp": "Temperatura típica",
+      "threat": "Principal ameaça ao revestimento",
+      "linings": "Onde ficam os revestimentos ancorados",
+      "anchors": "Ancoragem típica"
+    },
+    "compare": [
+      {
+        "type": "Leito fluidizado circulante (CFB)",
+        "temp": "Leito a cerca de 850–900 °C",
+        "threat": "Erosão pelo material do leito circulante; ciclos térmicos",
+        "linings": "Paredes de tubos da fornalha inferior, ciclones, selos de retorno, pernas de retorno, dutos",
+        "anchors": "Pinos ou ancoragens de chapa nas paredes de tubos; V corrugadas, V e Y nas carcaças"
+      },
+      {
+        "type": "Carvão pulverizado (PC)",
+        "temp": "Gás da fornalha bem acima de 1.000 °C",
+        "threat": "Chama, escória e erosão por cinzas nas aberturas",
+        "linings": "Gargantas e blocos de queimador, aberturas de parede, vedações, tremonhas de cinzas, dutos",
+        "anchors": "Ancoragens de parede de tubos nas aberturas; ancoragens V e pinos para fibra no restante"
+      },
+      {
+        "type": "Grelha para biomassa e recuperação energética de resíduos",
+        "temp": "No mínimo 850 °C na incineração de resíduos",
+        "threat": "Ataque de álcalis e cloro, escorificação, abrasão",
+        "linings": "Paredes laterais da grelha, paredes de tubos do primeiro passe, abóbadas, tremonhas de cinzas",
+        "anchors": "Conectores de cisalhamento para placas; ancoragens V e Y em 310 ou ligas superiores"
+      },
+      {
+        "type": "HRSG (ciclo combinado)",
+        "temp": "Exaustão da turbina a gás a cerca de 540–650 °C; mais quente com queima suplementar",
+        "threat": "Ciclos de carga, alta velocidade do gás",
+        "linings": "Dutos de entrada e de transição, zona de queima suplementar, carcaça",
+        "anchors": "Pinos, pinos roscados e arruelas que fixam fibra e chapas de revestimento"
+      }
+    ],
+    "unitsTitle": "Onde as ancoragens são usadas em caldeiras de usinas",
+    "unitsIntro": "Condições típicas por zona. As temperaturas são aproximadas e variam com o projeto, o combustível e a operação; a ponta da ancoragem fica atrás da face quente e trabalha muito mais fria. O projeto final da ancoragem segue a especificação da caldeira e do revestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura típica",
+      "lining": "Revestimento",
+      "anchors": "Ancoragens"
+    },
+    "units": [
+      {
+        "name": "Caldeiras de leito fluidizado circulante (CFB)",
+        "intro": "As caldeiras CFB queimam carvão, linhito, coque de petróleo ou biomassa em um leito de sólidos circulantes a cerca de 850–900 °C, o que mantém as emissões baixas, mas faz passar uma grande massa de partículas abrasivas pela fornalha, pelos ciclones e pelo sistema de retorno. Elas têm mais refratário que qualquer outro tipo de caldeira, e a principal causa de falha do revestimento é a erosão, não a temperatura.",
+        "rows": [
+          {
+            "component": "Fornalha inferior (abaixo dos bocais de ar secundário)",
+            "temp": "Leito a cerca de 850–900 °C; atmosfera redutora",
+            "lining": "Concreto ou massa plástica densa e resistente à erosão, em camada fina sobre as paredes de tubos",
+            "anchors": "Padrão denso de pinos ou ancoragens de chapa soldados aos tubos e à membrana, conforme o procedimento de soldagem do fabricante da caldeira; liga conforme especificação da caldeira"
+          },
+          {
+            "component": "Duto de entrada do ciclone e parede de impacto",
+            "temp": "Cerca de 850–950 °C com alta carga de sólidos",
+            "lining": "Concreto denso resistente à erosão sobre concreto isolante",
+            "anchors": "Ancoragens V corrugadas ou H corrugadas na carcaça; AISI 310, 253MA conforme especificação; fibras de aço no concreto"
+          },
+          {
+            "component": "Corpo, cone e teto do ciclone",
+            "temp": "Cerca de 850–950 °C",
+            "lining": "Concreto denso resistente à erosão sobre concreto isolante",
+            "anchors": "Ancoragens V nas paredes e no cone, ancoragens Y no teto; AISI 310"
+          },
+          {
+            "component": "Selo de retorno e perna de retorno",
+            "temp": "Sólidos de retorno a cerca de 800–900 °C",
+            "lining": "Concreto denso sobre concreto isolante",
+            "anchors": "Ancoragens V ou Y na carcaça; AISI 304 ou 310"
+          },
+          {
+            "component": "Aberturas da fornalha: alimentação de combustível, bocais de ar secundário, queimadores de partida",
+            "temp": "Condições de leito e de chama",
+            "lining": "Concreto ou massa plástica densa ao redor das aberturas",
+            "anchors": "Ancoragens de parede de tubos nas aberturas de tubos, ancoragens V nas partes não resfriadas; AISI 310"
+          }
+        ],
+        "notes": [
+          "Alguns projetos CFB usam ciclones resfriados a água ou vapor. Eles têm um revestimento fino sobre tubos com pinos, ancorado como a fornalha inferior, em vez de um revestimento espesso sobre carcaça de aço.",
+          "O re-revestimento de ciclones e selos de retorno é um serviço rotineiro de parada, por isso as usinas CFB compram ancoragens para paradas programadas além de caldeiras novas."
+        ]
+      },
+      {
+        "name": "Caldeiras de carvão pulverizado",
+        "intro": "As caldeiras de carvão pulverizado são o projeto a carvão mais comum. As paredes de membrana modernas precisam de pouco refratário, que se concentra em queimadores, aberturas de parede, vedações e dutos.",
+        "rows": [
+          {
+            "component": "Gargantas e blocos de queimador",
+            "temp": "Contato com a chama",
+            "lining": "Concreto denso ou refratário plástico",
+            "anchors": "Ancoragens de parede de tubos onde a garganta é formada por tubos curvados; ancoragens V nas partes não resfriadas do queimador; AISI 310"
+          },
+          {
+            "component": "Fornalha inferior de caldeiras de fundo úmido (escória líquida) e de fornalha ciclônica",
+            "temp": "Escória fundida",
+            "lining": "Massa socada sobre tubos com pinos",
+            "anchors": "Pinos soldados aos tubos, conforme especificação do fabricante da caldeira"
+          },
+          {
+            "component": "Passagens de parede, vedações do penthouse e do teto",
+            "temp": "Varia conforme a posição",
+            "lining": "Concreto, massa plástica ou vedações de fibra cerâmica",
+            "anchors": "Ancoragens V ou pinos para fibra; AISI 304 ou 310"
+          },
+          {
+            "component": "Caixa de ar, pré-aquecedor de ar e dutos de gases",
+            "temp": "Em geral abaixo de cerca de 400 °C",
+            "lining": "Concreto isolante onde há revestimento interno",
+            "anchors": "Ancoragens V ou pinos fendidos; aço carbono ou AISI 304"
+          },
+          {
+            "component": "Tremonhas de cinzas",
+            "temp": "Cinza quente",
+            "lining": "Concreto resistente à abrasão",
+            "anchors": "Ancoragens V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Caldeiras antigas sem paredes de membrana e caldeiras convertidas para outros combustíveis geralmente precisam de mais refratário que as unidades modernas de paredes de membrana."
+        ]
+      },
+      {
+        "name": "Caldeiras de grelha para biomassa e recuperação energética de resíduos",
+        "intro": "As caldeiras de grelha queimam cavacos, pellets, resíduos agrícolas ou resíduos urbanos. Suas cinzas são ricas em potássio, sódio e cloro, que atacam tanto o refratário quanto o metal, por isso os materiais de revestimento e as ligas das ancoragens são escolhidos pela resistência química além da temperatura.",
+        "rows": [
+          {
+            "component": "Paredes laterais da grelha e câmara de combustão",
+            "temp": "No mínimo 850 °C por dois segundos na incineração de resíduos da UE; muitas vezes mais",
+            "lining": "Concreto ou tijolos de carbeto de silício",
+            "anchors": "Ancoragens V; AISI 310, 253MA ou ligas de níquel conforme especificação"
+          },
+          {
+            "component": "Paredes de tubos do primeiro passe",
+            "temp": "Gases com depósitos corrosivos",
+            "lining": "Placas ou concreto de carbeto de silício sobre os tubos; alguns operadores usam revestimento por solda no lugar",
+            "anchors": "Conectores de cisalhamento para placas, ou ancoragens de parede de tubos para concreto"
+          },
+          {
+            "component": "Abóbadas de ignição e de queima final, teto da fornalha",
+            "temp": "Próxima à temperatura da fornalha",
+            "lining": "Concreto denso",
+            "anchors": "Ancoragens Y; AISI 310 ou superior"
+          },
+          {
+            "component": "Tremonhas de cinzas, calhas e dutos",
+            "temp": "Temperatura menor, cinza abrasiva",
+            "lining": "Concreto resistente à abrasão ou isolante",
+            "anchors": "Ancoragens V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Os álcalis da biomassa penetram nos poros do refratário, enfraquecem a ligação e causam expansão e lascamento; padrões de ancoragem mais densos e ligas adequadas ajudam o revestimento a permanecer no lugar.",
+          "Converter uma caldeira a carvão para biomassa significa revisar o refratário e, muitas vezes, re-revestir com materiais resistentes a álcalis e ancoragens novas."
+        ]
+      },
+      {
+        "name": "Dutos HRSG em usinas de ciclo combinado",
+        "intro": "A caldeira de recuperação de calor (HRSG) aproveita o calor da exaustão da turbina a gás. Seus dutos de entrada e sua carcaça costumam ser isolados internamente: manta de fibra cerâmica atrás de chapas de revestimento flutuantes, fixadas por pinos soldados à carcaça com arruelas e porcas, para que o revestimento possa dilatar livremente.",
+        "rows": [
+          {
+            "component": "Dutos de entrada e de transição",
+            "temp": "Exaustão da turbina a gás a cerca de 540–650 °C e alta velocidade",
+            "lining": "Fibra cerâmica atrás de chapas de revestimento flutuantes",
+            "anchors": "Pinos, pinos roscados, arruelas e porcas; AISI 304 ou conforme especificação"
+          },
+          {
+            "component": "Zona dos queimadores de queima suplementar",
+            "temp": "Mais alta, com queima suplementar",
+            "lining": "Materiais de fibra e de revestimento de melhor qualidade",
+            "anchors": "Pinos e arruelas em ligas superiores, muitas vezes AISI 310; ferrules cerâmicos conforme especificação"
+          },
+          {
+            "component": "Paredes e teto da carcaça em torno dos módulos de troca térmica",
+            "temp": "Cai ao longo da caldeira",
+            "lining": "Isolamento de fibra cerâmica ou mineral atrás de chapas de revestimento",
+            "anchors": "Pinos e arruelas; AISI 304 ou aço carbono nas zonas mais frias"
+          },
+          {
+            "component": "Seções de catalisador, duto de saída e chaminé",
+            "temp": "Temperaturas mais baixas",
+            "lining": "Isolamento atrás de chapas de revestimento",
+            "anchors": "Pinos e arruelas; aço carbono ou AISI 304"
+          }
+        ],
+        "notes": [
+          "Usinas de ciclo combinado que partem e param diariamente submetem chapas de revestimento, pinos e arruelas a ciclos repetidos de dilatação, por isso o material do pino e a qualidade da solda são importantes.",
+          "Fornecemos pinos, pinos roscados e arruelas conforme o seu desenho de revestimento."
+        ]
+      }
+    ],
+    "tubeTitle": "Paredes de tubos e carcaças são ancoradas de forma diferente",
+    "tube": [
+      {
+        "title": "Paredes de tubos resfriadas a água",
+        "text": "Fornalhas inferiores CFB, aberturas de queimador, fornalhas de escória líquida e paredes do primeiro passe têm um revestimento fino fixado por um padrão denso de pinos, ancoragens de chapa ou conectores de cisalhamento soldados aos tubos e à membrana. É soldagem em partes pressurizadas, por isso a ancoragem, a liga e o procedimento seguem a especificação do fabricante da caldeira."
+      },
+      {
+        "title": "Carcaças e dutos não resfriados",
+        "text": "Ciclones, selos de retorno, pernas de retorno, queimadores e dutos de gases têm um revestimento espesso, geralmente de duas camadas, fixado por ancoragens V, Y ou corrugadas soldadas à carcaça de aço. Aqui a liga da ancoragem é escolhida pela temperatura na sua ponta."
+      }
+    ],
+    "selectionTitle": "Escolha do tipo de ancoragem",
+    "selectionCols": {
+      "type": "Tipo de ancoragem",
+      "product": "Produto",
+      "bestFor": "Melhor para",
+      "alloys": "Ligas comuns",
+      "advantage": "Por que é usada"
+    },
+    "selection": {
+      "strip": {
+        "type": "Ancoragem de chapa corrugada",
+        "bestFor": "Paredes de tubos: fornalha inferior CFB, aberturas de queimador e outras áreas com pinos",
+        "advantage": "Projetada para soldagem com pistola em paredes de tubos de caldeira; a seção plana sustenta revestimentos densos e pesados"
+      },
+      "slit": {
+        "type": "Pino fendido",
+        "bestFor": "Concretos isolantes e leves em dutos, caixas de ar e carcaças",
+        "advantage": "Pino econômico para soldagem Rapid Arc"
+      },
+      "shear": {
+        "type": "Conector de cisalhamento",
+        "bestFor": "Placas de carbeto de silício em paredes de tubos de caldeiras de resíduos e biomassa",
+        "advantage": "Suporte soldado por pino para a proteção com placas das paredes de tubos"
+      },
+      "corrugatedV": {
+        "type": "Ancoragem V redonda corrugada",
+        "bestFor": "Entradas e paredes de impacto de ciclones CFB, dutos de ligação e outras zonas de alta erosão",
+        "advantage": "As pernas corrugadas agarram o concreto denso resistente à erosão e resistem ao arrancamento durante os ciclos"
+      },
+      "v": {
+        "type": "Ancoragem V",
+        "bestFor": "Corpos e cones de ciclone, selos de retorno, pernas de retorno, queimadores, tremonhas de cinzas e dutos",
+        "advantage": "A ancoragem de carcaça mais comum; simples, econômica e rápida de soldar"
+      },
+      "y": {
+        "type": "Ancoragem Y",
+        "bestFor": "Tetos de ciclone, abóbadas, tetos de dutos e outros revestimentos de teto ou espessos",
+        "advantage": "Fixa com segurança o concreto de teto e os revestimentos espessos"
+      },
+      "h": {
+        "type": "Ancoragem H corrugada",
+        "bestFor": "Concreto denso em zonas de ciclone muito solicitadas com soldagem manual",
+        "advantage": "Projetada para soldagem manual; as corrugações melhoram a aderência em concretos densos"
+      },
+      "fibre": {
+        "type": "Pinos para fibra, pinos roscados e arruelas",
+        "bestFor": "Isolamento e chapas de revestimento de dutos HRSG, vedações de fibra cerâmica e carcaças de caldeira",
+        "advantage": "Pinos soldados ou parafusados com arruelas e ferrules cerâmicos para fixar fibra e revestimentos"
+      }
+    },
+    "alloyTitle": "Guia de temperatura das ligas",
+    "alloyCols": {
+      "grade": "Liga",
+      "temp": "Temperatura máx. aprox. na ponta da ancoragem",
+      "use": "Uso típico em usinas de energia"
+    },
+    "alloyUse": {
+      "304": "Pinos HRSG, dutos, caixas de ar, tremonhas de cinzas, camadas de apoio dos selos de retorno",
+      "309": "Temperaturas intermediárias e queima apenas de carvão, quando especificado",
+      "310": "A escolha usual em ciclones e selos de retorno CFB, gargantas de queimador e fornalhas de biomassa",
+      "601": "Apenas quando a especificação exige liga de níquel, como em algumas zonas de grelha de incineração de resíduos",
+      "253MA": "Entradas de ciclone, paredes de impacto e zonas de biomassa ou resíduos onde se busca melhor resistência à oxidação e à fluência"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas na ponta da ancoragem em serviço contínuo, segundo guias publicados de ancoragem refratária. A ponta trabalha muito mais fria que a face quente por causa do gradiente de temperatura no revestimento. O combustível influencia a escolha: biomassa e combustíveis derivados de resíduos geralmente justificam 310, 253MA ou superior. Também fornecemos 316, 321, 330 e Alloy 800 quando a especificação exige.",
+    "marketTitle": "Caldeiras CFB na Polônia e conversões para biomassa no Reino Unido",
+    "marketIntro": "Em 2025 foram adicionados no mundo 97,4 GW de capacidade a carvão, o maior volume em dez anos, sendo 78,1 GW na China e 10 GW na Índia (Global Energy Monitor, Boom and Bust Coal 2026). Na Europa a demanda está nas caldeiras existentes: unidades CFB que precisam re-revestir periodicamente ciclones e selos de retorno, e unidades a carvão convertidas para biomassa. As usinas abaixo são exemplos do setor para cada caso.",
+    "marketCols": {
+      "plant": "Usina",
+      "boiler": "Caldeiras",
+      "detail": "Detalhe",
+      "demand": "Demanda de ancoragens"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polônia)",
+        "boiler": "Seis unidades CFB a linhito",
+        "detail": "Três unidades de 235 MW reconstruídas com caldeiras CFB e três unidades Compact CFB de 261,6 MW, projeto Foster Wheeler",
+        "demand": "Re-revestimento de ciclones, selos de retorno e fornalha inferior"
+      },
+      {
+        "plant": "Łagisza (Polônia)",
+        "boiler": "Unidade CFB de 460 MWe",
+        "detail": "A primeira caldeira CFB supercrítica do mundo, em operação desde 2009",
+        "demand": "Re-revestimento de ciclones, selos de retorno e fornalha inferior"
+      },
+      {
+        "plant": "Drax (Reino Unido)",
+        "boiler": "Quatro unidades de carvão pulverizado convertidas para biomassa",
+        "detail": "Convertidas do carvão entre 2013 e 2018, cerca de 2,6 GW com pellets de madeira",
+        "demand": "Refratário de queimadores e fornalha para queima de biomassa"
+      },
+      {
+        "plant": "Lynemouth (Reino Unido)",
+        "boiler": "Antiga usina a carvão de 420 MW",
+        "detail": "Totalmente convertida para biomassa em 2018",
+        "demand": "Refratário de queimadores e fornalha para queima de biomassa"
+      }
+    ],
+    "marketNote": "As usinas são citadas como exemplos do setor com base em informações públicas, verificadas em dezembro de 2026; não são apresentadas como clientes da Santura. As ancoragens refratárias são classificadas nas posições NC 7318 e 7326, entre os produtos de ferro e aço abrangidos pelo Mecanismo de Ajuste de Carbono na Fronteira da UE (CBAM).",
+    "accessoriesTitle": "Outros produtos para usinas de energia",
+    "accessories": {
+      "fibres": "Fibras de aço para concretos resistentes à erosão",
+      "doors": "Portas de observação e inspeção",
+      "gaskets": "Juntas e vedações de fibra cerâmica",
+      "pmi": "Ensaio PMI de peças em liga"
+    },
+    "whyUsTitle": "Por que fabricantes de caldeiras e usinas trabalham com a Santura",
+    "whyUs": [
+      {
+        "title": "Ancoragens desde 1980",
+        "text": "As ancoragens refratárias são nosso produto principal há mais de quarenta anos, para geração de energia, cimento, aço, petróleo e gás e outras indústrias de alta temperatura."
+      },
+      {
+        "title": "Ancoragens para tubos e carcaças",
+        "text": "Ancoragens de chapa e pinos fendidos para paredes de tubos, conectores de cisalhamento para placas, ancoragens V, Y e corrugadas para carcaças e pinos para fibra em dutos HRSG, de um único fornecedor."
+      },
+      {
+        "title": "Fabricadas conforme seu desenho",
+        "text": "Alturas de ancoragem, comprimentos de perna, ângulos de ponta e bases conforme o desenho da caldeira ou do revestimento, incluindo projetos especiais para caldeiras específicas."
+      },
+      {
+        "title": "Documentação para cada lote",
+        "text": "Certificados EN 10204 3.1 originais, verificação PMI da liga e relatórios dimensionais, prontos para a inspeção de recebimento."
+      },
+      {
+        "title": "Entrega conforme a parada",
+        "text": "As quantidades são confirmadas a partir do escopo da parada e embaladas por zona, para que as ancoragens estejam no local antes de a caldeira sair de operação."
+      }
+    ],
+    "allAnchors": "Todas as ancoragens refratárias",
+    "relatedCement": "Ancoragens refratárias para fábricas de cimento e cal",
+    "relatedOilGas": "Ancoragens refratárias para petróleo e gás",
+    "relatedSteel": "Ancoragens refratárias para ferro e aço",
+    "countriesTitle": "Mercados de geração que atendemos",
+    "countriesText": "Páginas de países com usinas locais, rotas de envio e documentação:",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quais ancoragens refratárias são usadas em ciclones de caldeiras CFB?",
+        "a": "Em um ciclone com carcaça de aço, o revestimento é um concreto denso resistente à erosão sobre uma camada isolante, fixado por ancoragens soldadas à carcaça. O duto de entrada e a parede de impacto recebem o maior impacto de partículas e geralmente usam ancoragens V corrugadas ou H corrugadas em AISI 310, ou 253MA conforme especificação, muitas vezes com fibras de aço no concreto. O corpo e o cone usam ancoragens V em AISI 310 e o teto usa ancoragens Y para o revestimento de teto. Ciclones resfriados a água ou vapor são diferentes: têm um revestimento fino sobre pinos soldados aos tubos."
+      },
+      {
+        "q": "Quais ancoragens são usadas no isolamento de dutos HRSG?",
+        "a": "Os dutos de entrada e a carcaça da HRSG costumam ser isolados internamente com manta de fibra cerâmica atrás de chapas de revestimento flutuantes. Pinos soldados à carcaça atravessam o isolamento e o revestimento, e arruelas e porcas prendem o revestimento deixando-o dilatar. Os pinos geralmente são de AISI 304 no duto principal, com ligas superiores como AISI 310 na zona de queima suplementar, onde a temperatura do gás sobe. Ferrules cerâmicos são usados quando a especificação os exige."
+      },
+      {
+        "q": "Qual a diferença entre ancoragens de parede de tubos e ancoragens de carcaça?",
+        "a": "Nas paredes de tubos resfriadas a água, como a fornalha inferior de uma caldeira CFB, as aberturas de queimador ou as fornalhas de escória líquida, uma camada fina de refratário é fixada por um padrão denso de pinos, ancoragens de chapa ou conectores de cisalhamento soldados aos tubos e à membrana. É soldagem em partes pressurizadas e segue a especificação do fabricante da caldeira. Nas carcaças não resfriadas, como ciclones, selos de retorno e dutos, um revestimento espesso de duas camadas é fixado por ancoragens V, Y ou corrugadas soldadas à carcaça de aço, com a liga escolhida pela temperatura na ponta da ancoragem."
+      },
+      {
+        "q": "Quais ligas devem ser usadas em ancoragens refratárias de usinas de energia?",
+        "a": "O AISI 304 atende pinos HRSG, dutos, caixas de ar e tremonhas de cinzas, onde a ponta da ancoragem fica abaixo de cerca de 750 °C. O AISI 310 (cerca de 25% de cromo e 20% de níquel) é a escolha usual para ciclones e selos de retorno CFB, gargantas de queimador e fornalhas de biomassa, e resiste à oxidação até cerca de 927 °C na ponta da ancoragem. O 253MA é usado em entradas de ciclone, paredes de impacto e zonas de biomassa ou resíduos que exigem melhor resistência à oxidação e à fluência. O combustível importa tanto quanto a temperatura: álcalis e cloro da biomassa e dos resíduos geralmente justificam 310, 253MA ou uma liga de níquel."
+      },
+      {
+        "q": "Vocês fornecem ancoragens para conversões de caldeiras a carvão para biomassa?",
+        "a": "Sim. Converter uma caldeira a carvão para biomassa muda as condições do refratário: a cinza da biomassa é rica em potássio e sódio, que penetram nos poros, enfraquecem a ligação e causam lascamento. Por isso as conversões geralmente envolvem revisar o revestimento e re-revestir queimadores e zonas da fornalha com materiais resistentes a álcalis e ancoragens novas. Fabricamos ancoragens V, Y e de parede de tubos e pinos para fibra para esses projetos, nas ligas que a especificação da caldeira define para o novo combustível, geralmente AISI 310 ou 253MA na fornalha e AISI 304 nos dutos mais frios."
+      }
+    ],
+    "ctaTitle": "Planejando uma parada de caldeira ou uma nova unidade?",
+    "ctaText": "Envie seus desenhos de ancoragem, a especificação do revestimento ou a lista de materiais e cotaremos material, quantidades, documentação e prazo de entrega.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Fale com nossa equipe"
+  },
+  "wtePage": {
+    "metaTitle": "Ancoragens refratárias para usinas de resíduos | Santura",
+    "metaDescription": "Ancoragens refratárias desde 1980 para caldeiras de grelha, paredes de tubos, fornos rotativos e dutos em usinas de resíduos: V, Y, pinos. 25+ países.",
+    "navLabel": "Setor de recuperação energética de resíduos",
+    "breadcrumb": "Recuperação energética de resíduos",
+    "eyebrow": "Setores · Recuperação energética",
+    "h1": "Ancoragens refratárias para recuperação energética de resíduos — caldeiras de grelha, proteção de paredes de tubos e sistemas de gases",
+    "subheading": "As usinas de recuperação energética de resíduos queimam o combustível mais corrosivo do setor de energia. Paredes laterais da grelha, abóbadas da fornalha, paredes de tubos do primeiro passe, fornos rotativos e dutos de gases dependem de refratários presos por ancoragens que precisam resistir ao ataque de cloro, enxofre e álcalis. Fabricamos ancoragens em V, em Y e corrugadas, ancoragens para paredes de tubos, suportes de placas e pinos para fibra conforme seus desenhos, com certificados EN 10204 3.1 e relatórios PMI, e exportamos para mais de 25 países desde 1980.",
+    "ctaHero": "Solicitar cotação de ancoragens para usinas de resíduos",
+    "whyTitle": "Por que usinas de recuperação energética precisam de ancoragens refratárias",
+    "why": [
+      "Uma usina de recuperação energética queima resíduos urbanos ou comerciais misturados em uma grelha móvel e recupera o calor em uma caldeira aquatubular. As regras da UE exigem que os gases permaneçam acima de 850 °C por pelo menos dois segundos após a última injeção de ar, e acima de 1.100 °C quando se incineram resíduos perigosos com mais de 1 % de substâncias orgânicas halogenadas. A fornalha, o primeiro passe da caldeira e os sistemas de escória ficam, portanto, expostos ao mesmo tempo a alta temperatura, cinzas abrasivas e escória.",
+      "O problema maior é o combustível. Os resíduos contêm plásticos como o PVC, sal, enxofre, metais alcalinos e metais pesados, que formam cloreto de hidrogênio, depósitos de cloretos e sulfatos e sais de baixo ponto de fusão. Eles atacam igualmente os tubos da caldeira e o refratário. As caldeiras de usinas de resíduos geralmente produzem vapor em condições mais baixas que as usinas a carvão, comumente em torno de 400 °C e 40 bar, para controlar a corrosão dos tubos, e a parte inferior da fornalha e o primeiro passe são protegidos por refratário ou revestimento por soldagem.",
+      "As ancoragens mantêm esse refratário no lugar e, em uma caldeira de resíduos, ficam atrás do revestimento em um ambiente corrosivo. A escolha da liga, o padrão de ancoragem e a qualidade da solda determinam a vida útil do revestimento. A maioria das usinas reforma partes da fornalha a cada parada programada, por isso as ancoragens são compradas para cada parada além das novas linhas, e precisam chegar completas, conforme o desenho e com os documentos de material antes que a linha pare."
+    ],
+    "corrosionTitle": "Por que cloro e enxofre atacam caldeiras de resíduos",
+    "corrosion": [
+      {
+        "title": "Cloro",
+        "text": "Mais da metade do peso do PVC é cloro, e os resíduos contêm também sal de alimentos e outras fontes. A combustão libera cloreto de hidrogênio e cloretos alcalinos e de metais pesados, que se depositam nas paredes de tubos e penetram pelas juntas e trincas do refratário até as ancoragens atrás dele."
+      },
+      {
+        "title": "Enxofre",
+        "text": "O dióxido de enxofre reage com os depósitos de cloretos formando sulfatos e liberando cloro diretamente na superfície do tubo. Mais adiante no percurso dos gases, os ácidos sulfúrico e clorídrico condensam onde quer que dutos e revestimentos fiquem abaixo do ponto de orvalho ácido."
+      },
+      {
+        "title": "Álcalis e metais pesados",
+        "text": "Potássio, sódio, zinco e chumbo formam sais de baixo ponto de fusão e depósitos pegajosos. Eles se infiltram no refratário, enfraquecem sua ligação e causam expansão e lascamento, por isso revestimentos de usinas de resíduos exigem materiais adequados e uma ancoragem bem projetada."
+      }
+    ],
+    "protectTitle": "Três formas de proteger paredes de tubos em usinas de resíduos",
+    "protectIntro": "A parte inferior da fornalha e o primeiro passe de uma caldeira de resíduos são protegidos por um de três sistemas, muitas vezes combinados na mesma caldeira. Apenas dois deles usam ancoragens.",
+    "protectCols": {
+      "system": "Sistema",
+      "where": "Onde é usado",
+      "how": "Como funciona",
+      "anchoring": "Ancoragem",
+      "supply": "O que fornecemos"
+    },
+    "protect": [
+      {
+        "system": "Placas de carbeto de silício",
+        "where": "Paredes da parte inferior da fornalha e do primeiro passe, muito usadas em usinas europeias",
+        "how": "Placas de carbeto de silício ligado a nitreto penduradas diante da parede de tubos, com enchimento de argamassa ou fresta ventilada atrás",
+        "anchoring": "Pinos ou ancoragens soldados à parede membrana, conforme o projeto do fornecedor das placas",
+        "supply": "Conectores soldados por pino para sustentar as placas, fabricados conforme o desenho do fornecedor das placas. Não fornecemos as placas."
+      },
+      {
+        "system": "Revestimento por soldagem com liga de níquel (Inconel 625)",
+        "where": "Paredes da parte inferior da fornalha e do primeiro passe, às vezes tubos do superaquecedor",
+        "how": "Uma camada de liga de níquel resistente à corrosão soldada diretamente sobre tubos e aletas",
+        "anchoring": "Nenhuma: o revestimento substitui o refratário onde é aplicado",
+        "supply": "Não é nosso produto. O revestimento reduz a área revestida, mas abóbadas, aberturas, paredes da grelha e dutos continuam revestidos."
+      },
+      {
+        "system": "Concreto refratário sobre ancoragens de parede de tubos",
+        "where": "Paredes e abóbadas da fornalha, aberturas, primeiro passe em projetos com concreto",
+        "how": "Concreto de carbeto de silício ou alumina sobre um padrão denso de ancoragens soldadas a tubos e aletas",
+        "anchoring": "Ancoragens de chapa, pinos, ancoragens em V e em Y",
+        "supply": "Nosso produto principal, conforme seu desenho e especificação de liga"
+      }
+    ],
+    "unitsTitle": "Onde as ancoragens são usadas em usinas de recuperação energética",
+    "unitsIntro": "Condições típicas por zona. As temperaturas são aproximadas e variam com o projeto, o resíduo e a operação; a ponta da ancoragem fica atrás da face quente e trabalha muito mais fria. O projeto final da ancoragem segue a especificação da caldeira, das placas e do revestimento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Condições típicas",
+      "lining": "Revestimento",
+      "anchors": "Ancoragens"
+    },
+    "units": [
+      {
+        "name": "Fornalha de grelha móvel e primeiro passe",
+        "intro": "A incineração em grelha móvel é a tecnologia dominante na recuperação energética de resíduos. O resíduo passa na grelha pelas zonas de secagem, ignição, combustão e queima final enquanto o ar é soprado por baixo e por cima. As paredes da fornalha, a abóbada e o primeiro passe da caldeira concentram a maior parte do refratário da usina.",
+        "rows": [
+          {
+            "component": "Garganta da tremonha e calha de alimentação",
+            "temp": "Impacto e abrasão dos resíduos; calor da fornalha",
+            "lining": "Concreto denso resistente à abrasão ou chapas de desgaste",
+            "anchors": "Ancoragens em V ou em V corrugadas; AISI 310"
+          },
+          {
+            "component": "Paredes laterais da grelha",
+            "temp": "Resíduos em combustão, escória e abrasão na borda da grelha",
+            "lining": "Blocos de carbeto de silício, tijolos ou concreto; alguns projetos refrigerados a ar ou a água",
+            "anchors": "Ancoragens em V nas zonas de concreto; AISI 310, 253MA ou ligas de níquel conforme especificação"
+          },
+          {
+            "component": "Abóbada da fornalha, parede frontal, abóbadas de ignição e queima final",
+            "temp": "Calor radiante do leito em combustão; muitas vezes o refratário mais quente da usina",
+            "lining": "Concreto denso ou concreto de carbeto de silício",
+            "anchors": "Ancoragens em Y na abóbada e arcos, em V nas paredes; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Paredes de tubos da parte inferior da fornalha e do primeiro passe",
+            "temp": "Gases a 850 °C ou mais, com depósitos de cloretos",
+            "lining": "Placas de carbeto de silício, concreto de carbeto de silício ou revestimento com liga de níquel",
+            "anchors": "Conectores para placas; ancoragens de chapa ou pinos para concreto; conforme especificação do fabricante da caldeira ou do fornecedor das placas"
+          },
+          {
+            "component": "Bicos de ar secundário, queimadores auxiliares e portas",
+            "temp": "Condições de chama e de fornalha",
+            "lining": "Concreto denso ao redor das aberturas",
+            "anchors": "Ancoragens de parede de tubos nas aberturas, em V nas partes não refrigeradas; AISI 310"
+          },
+          {
+            "component": "Extrator de escória e calhas",
+            "temp": "Escória quente, úmida e abrasiva",
+            "lining": "Concreto resistente à abrasão ou chapas de desgaste",
+            "anchors": "Ancoragens em V; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "A altura da proteção no primeiro passe é definida pelo fabricante da caldeira, com base na temperatura dos gases e na corrosão observada em operação.",
+          "As abóbadas da fornalha são um ponto crítico: se o concreto da abóbada falhar, ele cai sobre a grelha e a linha precisa parar."
+        ]
+      },
+      {
+        "name": "Superaquecedores e passes de convecção",
+        "intro": "Os superaquecedores sofrem a corrosão por cloretos mais severa em uma caldeira de resíduos porque têm o metal de tubo mais quente. As usinas a controlam com condições de vapor moderadas, fazendo os gases passarem por passes de radiação vazios para chegarem mais frios aos superaquecedores, e protegendo os próprios tubos.",
+        "rows": [
+          {
+            "component": "Passes de radiação vazios (segundo e terceiro passe)",
+            "temp": "Resfriamento dos gases antes dos superaquecedores",
+            "lining": "Paredes de tubos nuas, com placas, concreto ou revestimento por soldagem nas partes inferiores conforme especificação",
+            "anchors": "Ancoragens de parede de tubos ou conectores onde há revestimento"
+          },
+          {
+            "component": "Feixes de tubos do superaquecedor",
+            "temp": "Metal de tubo mais quente da caldeira",
+            "lining": "Sem refratário: protegidos por escudos de tubo, revestimento com liga de níquel ou tubos de liga mais alta",
+            "anchors": "Nenhuma"
+          },
+          {
+            "component": "Paredes, defletores e suportes ao redor dos superaquecedores",
+            "temp": "Gases com cinzas corrosivas",
+            "lining": "Concreto conforme especificação",
+            "anchors": "Ancoragens em V; AISI 310"
+          },
+          {
+            "component": "Teto da caldeira, vedações do penthouse e portas de inspeção",
+            "temp": "Varia conforme a posição",
+            "lining": "Concreto ou vedações de fibra cerâmica",
+            "anchors": "Ancoragens em V ou pinos para fibra; AISI 304 ou 310"
+          },
+          {
+            "component": "Tremonhas de cinzas do economizador e da caldeira",
+            "temp": "Temperatura mais baixa, cinzas volantes abrasivas",
+            "lining": "Concreto onde há revestimento interno",
+            "anchors": "Ancoragens em V; AISI 304"
+          }
+        ],
+        "notes": [
+          "O refratário não protege diretamente os tubos do superaquecedor; seu papel está na fornalha e no primeiro passe, antes dos superaquecedores."
+        ]
+      },
+      {
+        "name": "Fornos rotativos e câmaras de pós-combustão para resíduos perigosos",
+        "intro": "Resíduos perigosos e industriais são frequentemente queimados em um forno rotativo seguido de uma câmara de pós-combustão fixa. A escória desses resíduos é muito agressiva, e os revestimentos se desgastam mais rápido do que em usinas de grelha.",
+        "rows": [
+          {
+            "component": "Parede frontal do forno e zona de alimentação",
+            "temp": "Chama do queimador, choque térmico pela carga fria",
+            "lining": "Concreto denso",
+            "anchors": "Ancoragens em V nas paredes, em Y no teto; AISI 310"
+          },
+          {
+            "component": "Virola do forno",
+            "temp": "Zona quente acima de 1.000 °C com escória fundida",
+            "lining": "Geralmente tijolos de alta alumina ou cromo-alumina; concreto em alguns projetos",
+            "anchors": "Ancoragens em V na carcaça somente onde se usa concreto; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Saída do forno e anel de bico",
+            "temp": "Gases quentes e escória na transição para a câmara fixa",
+            "lining": "Concreto denso",
+            "anchors": "Ancoragens em V ou em V corrugadas; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Câmara de pós-combustão",
+            "temp": "No mínimo 1.100 °C onde se aplica a regra da UE para resíduos halogenados",
+            "lining": "Concreto denso ou tijolos",
+            "anchors": "Ancoragens em V nas paredes, em Y no teto; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Descarga de escória e resfriamento",
+            "temp": "Escória e água",
+            "lining": "Concreto resistente à abrasão",
+            "anchors": "Ancoragens em V; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "A rotação do forno carrega continuamente as soldas das ancoragens, por isso a qualidade da solda importa tanto quanto a liga."
+        ]
+      },
+      {
+        "name": "Tratamento de gases e dutos",
+        "intro": "Após a caldeira, os gases passam pela remoção de pó, pela limpeza de gases ácidos e, em muitas usinas, pela redução catalítica de NOx. Os gases estão mais frios, mas continuam corrosivos, e o principal risco passa a ser a condensação ácida.",
+        "rows": [
+          {
+            "component": "Dutos de saída da caldeira e do economizador",
+            "temp": "Temperatura moderada, gases carregados de pó",
+            "lining": "Concreto isolante ou fibra cerâmica onde há revestimento interno",
+            "anchors": "Ancoragens em V ou pinos para fibra; AISI 304"
+          },
+          {
+            "component": "Dutos do catalisador SCR",
+            "temp": "Gases mantidos na faixa de trabalho do catalisador",
+            "lining": "Fibra cerâmica ou isolamento externo",
+            "anchors": "Pinos para fibra, prisioneiros roscados e arruelas; AISI 304"
+          },
+          {
+            "component": "Dutos de quench e de entrada do lavador",
+            "temp": "Gases úmidos, no ponto de orvalho ácido ou abaixo",
+            "lining": "Revestimento antiácido",
+            "anchors": "Ancoragens em V ou pinos; AISI 316 ou superior, conforme especificação"
+          },
+          {
+            "component": "Carcaças de filtros de mangas e dutos de saída",
+            "temp": "Mantidos acima do ponto de orvalho ácido",
+            "lining": "Principalmente isolamento externo",
+            "anchors": "Pinos de isolamento e arruelas; aço-carbono ou AISI 304"
+          },
+          {
+            "component": "Chaminé",
+            "temp": "Baixa temperatura, condensado ácido",
+            "lining": "Revestimento antiácido onde usado",
+            "anchors": "AISI 316 ou superior, conforme especificação"
+          }
+        ],
+        "notes": [
+          "Abaixo do ponto de orvalho ácido, os ácidos clorídrico e sulfúrico condensam nas paredes dos dutos; bom isolamento e ligas de ancoragem resistentes a ácidos protegem a carcaça."
+        ]
+      }
+    ],
+    "selectionTitle": "Escolha do tipo de ancoragem",
+    "selectionCols": {
+      "type": "Tipo de ancoragem",
+      "product": "Produto",
+      "bestFor": "Indicada para",
+      "alloys": "Ligas comuns",
+      "advantage": "Por que é usada"
+    },
+    "selection": {
+      "shear": {
+        "type": "Conector",
+        "bestFor": "Sustentação de placas de carbeto de silício nas paredes de tubos da parte inferior da fornalha e do primeiro passe",
+        "advantage": "Suporte de placas soldado por pino, fabricado conforme o desenho do fornecedor das placas"
+      },
+      "strip": {
+        "type": "Ancoragem de chapa corrugada",
+        "bestFor": "Concreto sobre paredes de tubos: parte inferior da fornalha, primeiro passe e aberturas",
+        "advantage": "Projetada para soldagem com pistola em paredes de tubos de caldeira; a seção plana suporta revestimentos pesados e densos"
+      },
+      "v": {
+        "type": "Ancoragem em V",
+        "bestFor": "Paredes laterais da grelha, paredes da fornalha, extremidades de fornos, câmaras de pós-combustão, tremonhas de cinzas e dutos",
+        "advantage": "A ancoragem para concreto mais comum; simples, econômica e rápida de soldar"
+      },
+      "corrugatedV": {
+        "type": "Ancoragem em V redonda corrugada",
+        "bestFor": "Calhas de alimentação, anéis de bico de fornos e outras zonas de impacto ou alta erosão",
+        "advantage": "As pernas corrugadas agarram o concreto denso e resistem ao arrancamento sob impacto e ciclos térmicos"
+      },
+      "y": {
+        "type": "Ancoragem em Y",
+        "bestFor": "Abóbadas da fornalha, abóbadas de ignição e queima final, tetos de câmaras de pós-combustão e de dutos",
+        "advantage": "Segura com firmeza o concreto suspenso e espesso, onde uma falha do revestimento pararia a linha"
+      },
+      "h": {
+        "type": "Ancoragem em H corrugada",
+        "bestFor": "Concreto denso em zonas muito solicitadas da fornalha e do forno, com soldagem manual",
+        "advantage": "Projetada para soldagem manual; as corrugações melhoram a aderência em concretos densos"
+      },
+      "fibre": {
+        "type": "Pinos para fibra, prisioneiros roscados e arruelas",
+        "bestFor": "Vedações de fibra cerâmica, dutos SCR, carcaças de filtros e isolamento de dutos",
+        "advantage": "Pinos soldados ou parafusados com arruelas e anéis cerâmicos para fixar fibra e isolamento"
+      }
+    },
+    "alloyTitle": "Guia de temperaturas das ligas",
+    "alloyCols": {
+      "grade": "Liga",
+      "temp": "Temp. máx. aprox. na ponta da ancoragem",
+      "use": "Uso típico em usinas de resíduos"
+    },
+    "alloyUse": {
+      "304": "Dutos de economizador e de filtros, tremonhas de cinzas e outras zonas sem forte exposição a cloretos",
+      "309": "Temperaturas intermediárias, conforme especificação",
+      "310": "O mínimo usual para ancoragens da fornalha, primeiro passe, forno rotativo e câmara de pós-combustão",
+      "601": "Paredes laterais da grelha e outras zonas de forte ataque por cloretos, quando a especificação exige uma liga de níquel",
+      "253MA": "Abóbadas da fornalha, arcos e zonas do forno que exigem melhor resistência à oxidação e à fluência que o 310"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas na ponta da ancoragem em serviço contínuo, segundo guias publicados de ancoragem de refratários. Em usinas de resíduos, o ataque por cloretos muitas vezes limita a vida da ancoragem antes da temperatura, por isso muitas especificações exigem uma liga superior à que a temperatura sozinha exigiria. Também fornecemos 316 para zonas de condensação ácida, e 321, 330 e Alloy 800 quando a especificação pede.",
+    "marketTitle": "Recuperação energética de resíduos na Europa",
+    "marketIntro": "A Europa tinha 499 usinas de recuperação energética de resíduos em 2023, que trataram 101 milhões de toneladas de resíduos residuais, sem contar incineradores de resíduos perigosos (CEWEP). Os maiores mercados em tonelagem são Alemanha, Reino Unido e França; Suécia, Dinamarca e Países Baixos tratam dessa forma uma parcela elevada de seus resíduos. Cada usina reforma partes da fornalha e da caldeira em paradas regulares.",
+    "marketCols": {
+      "country": "País",
+      "plants": "Usinas",
+      "tonnes": "Milhões de toneladas tratadas"
+    },
+    "marketNote": "Fonte: CEWEP, Waste-to-Energy in Europe in 2023, dados de membros da CEWEP e fontes nacionais; incineradores de resíduos perigosos não incluídos. As ancoragens refratárias são classificadas nos códigos NC 7318 e 7326, entre os produtos de ferro e aço abrangidos pelo Mecanismo de Ajuste de Carbono na Fronteira da UE (CBAM).",
+    "accessoriesTitle": "Outros produtos para usinas de resíduos",
+    "accessories": {
+      "fibres": "Fibras de aço para concretos refratários",
+      "doors": "Visores e portas de inspeção",
+      "gaskets": "Juntas e vedações de fibra cerâmica",
+      "pmi": "Ensaio PMI de peças em liga"
+    },
+    "whyUsTitle": "Por que operadores e empreiteiras de refratários trabalham com a Santura",
+    "whyUs": [
+      {
+        "title": "Ancoragens desde 1980",
+        "text": "As ancoragens refratárias são nosso produto principal há mais de quarenta anos, para recuperação energética de resíduos, geração de energia, cimento, siderurgia, petróleo e gás e outras indústrias de alta temperatura."
+      },
+      {
+        "title": "Ligas para serviço com cloretos",
+        "text": "Ancoragens em 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 e Inconel 601, para que a liga acompanhe as condições de corrosão e não apenas a temperatura."
+      },
+      {
+        "title": "Conforme seu desenho",
+        "text": "Alturas de ancoragem, comprimentos de perna, ângulos de ponta, suportes de placas e bases conforme o desenho da caldeira, das placas ou do revestimento."
+      },
+      {
+        "title": "Documentos para cada lote",
+        "text": "Certificados EN 10204 3.1 originais, verificação PMI da liga e relatórios dimensionais, prontos para a inspeção de recebimento."
+      },
+      {
+        "title": "Entrega para a parada",
+        "text": "As quantidades são confirmadas pelo escopo da parada e embaladas por zona, para que as ancoragens estejam no local antes de a linha parar."
+      }
+    ],
+    "allAnchors": "Todas as ancoragens refratárias",
+    "relatedCement": "Ancoragens refratárias para fábricas de cimento e cal",
+    "relatedOilGas": "Ancoragens refratárias para petróleo e gás",
+    "relatedSteel": "Ancoragens refratárias para siderurgia",
+    "relatedPower": "Ancoragens refratárias para geração de energia",
+    "countriesTitle": "Mercados de recuperação energética que atendemos",
+    "countriesText": "Páginas de países com usinas locais, rotas de embarque e documentos:",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quais ancoragens refratárias são usadas em caldeiras de grelha de usinas de resíduos?",
+        "a": "As paredes laterais da grelha e as paredes da fornalha usam ancoragens em V em concreto denso ou de carbeto de silício, geralmente em AISI 310, 253MA ou liga de níquel quando o ataque por cloretos é severo. A abóbada da fornalha e as abóbadas de ignição e queima final usam ancoragens em Y para segurar o concreto suspenso, porque uma falha da abóbada derruba refratário sobre a grelha. O concreto das paredes de tubos da parte inferior da fornalha e do primeiro passe é preso por ancoragens de chapa ou pinos soldados a tubos e aletas, e as placas de carbeto de silício ficam penduradas em suportes soldados por pino, como os conectores. Tremonhas de cinzas e dutos usam ancoragens em V em AISI 304."
+      },
+      {
+        "q": "Por que a corrosão é tão severa em caldeiras de resíduos?",
+        "a": "Os resíduos contêm PVC, que tem mais da metade do peso em cloro, além de sal, enxofre, metais alcalinos e metais pesados. A combustão os transforma em cloreto de hidrogênio, depósitos de cloretos e sulfatos e sais de baixo ponto de fusão que atacam tubos e refratário, e os cloretos penetram pelas juntas até as ancoragens. O dióxido de enxofre, ao reagir com os depósitos de cloretos, libera cloro diretamente na superfície do tubo. Por isso as caldeiras de resíduos costumam operar em condições de vapor mais baixas que as usinas a carvão, comumente em torno de 400 °C e 40 bar, e as ligas das ancoragens são escolhidas pela corrosão além da temperatura."
+      },
+      {
+        "q": "Vocês fornecem ancoragens para sistemas de placas de carbeto de silício e revestimento de Inconel 625?",
+        "a": "Para sistemas de placas de carbeto de silício fornecemos conectores soldados por pino que sustentam as placas, fabricados conforme o desenho do fornecedor das placas; as placas e o projeto do sistema vêm do fornecedor das placas. O revestimento por soldagem com Inconel 625 é outra tecnologia: uma camada de liga de níquel soldada diretamente sobre os tubos, que substitui o refratário onde é aplicada, portanto não precisa de ancoragens e não é nosso produto. O revestimento reduz a área revestida, mas abóbadas da fornalha, paredes laterais da grelha, aberturas, revestimentos de fornos e dutos continuam precisando de refratário ancorado."
+      },
+      {
+        "q": "Quais ligas são recomendadas para ancoragens em usinas de resíduos?",
+        "a": "O AISI 310 é o mínimo usual para ancoragens da fornalha, primeiro passe, forno rotativo e câmara de pós-combustão. O 253MA é usado em abóbadas da fornalha, arcos e zonas do forno que exigem melhor resistência à oxidação e à fluência, e ligas de níquel como o Inconel 601 onde a especificação as exige em zonas de forte ataque por cloretos, como as paredes laterais da grelha. O AISI 304 serve para dutos de economizador, carcaças de filtros e tremonhas de cinzas sem forte exposição a cloretos, e o AISI 316 é usado onde pode haver condensação ácida, como em dutos de quench e lavador e chaminés."
+      },
+      {
+        "q": "Vocês fornecem ancoragens para fornos rotativos de incineração de resíduos perigosos?",
+        "a": "Sim. Nos incineradores de forno rotativo, a virola geralmente é revestida com tijolos de alta alumina ou cromo-alumina, enquanto a parede frontal, a zona de alimentação, a saída, o anel de bico e a câmara de pós-combustão fixa são revestidos com concreto denso sobre ancoragens. Fornecemos ancoragens em V, em V corrugadas, em Y e em H corrugadas para essas zonas, normalmente em AISI 310 ou 253MA, inclusive para fornos com concreto na virola. A rotação do forno e a escória agressiva tornam a qualidade da solda e a escolha da liga especialmente importantes."
+      }
+    ],
+    "ctaTitle": "Planejando uma parada ou uma nova linha de recuperação energética?",
+    "ctaText": "Envie seus desenhos de ancoragens, a especificação do revestimento ou das placas ou a lista de materiais, e cotaremos material, quantidades, documentos e prazo.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Fale com nossa equipe"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Calculadora de peso de ancoragens refratárias | Santura",
+    "metaDescription": "Calculadora grátis do peso de ancoragens V, Y, bullhorn, H e pinos em 16 ligas. Santura, fabricante de ancoragens desde 1980, exporta para 25+ países.",
+    "navLabel": "Calculadora de peso de ancoragens",
+    "breadcrumb": "Calculadora de peso",
+    "eyebrow": "Ferramentas · Ancoragens refratárias",
+    "h1": "Calculadora de peso de ancoragens refratárias",
+    "subheading": "Calcule o peso de ancoragens refratárias metálicas a partir do tipo de ancoragem, da liga e das dimensões. Os resultados são atualizados enquanto você digita, por peça e para a quantidade do pedido, em unidades métricas ou imperiais, para ancoragens V, Y, Y bipartida, bullhorn, V corrugada, H e pinos.",
+    "calc": {
+      "title": "Calculadora de peso",
+      "unitSystem": "Sistema de unidades",
+      "metric": "Métrico (mm, kg)",
+      "imperial": "Imperial (in, lb)",
+      "anchorType": "Tipo de ancoragem",
+      "alloy": "Liga",
+      "group": {
+        "carbon": "Aço carbono",
+        "stainless": "Aços inoxidáveis",
+        "nickel": "Ligas de níquel"
+      },
+      "carbonSteel": "Aço carbono (CS)",
+      "onRequest": "sob consulta",
+      "quantity": "Quantidade",
+      "pcs": "pç",
+      "wireDia": "Diâmetro do arame",
+      "wireDiaHint": "Tamanhos comuns: 5, 6, 8, 10 e 12 mm",
+      "width": "Largura da fita",
+      "widthHint": "Larguras comuns: 20, 25, 30 e 40 mm",
+      "thickness": "Espessura da fita",
+      "thicknessHint": "Espessuras comuns: 2, 3, 4, 5 e 6 mm",
+      "armLength": "Comprimento do braço",
+      "armLengthHint": "Comprimento de cada braço embutido no refratário",
+      "weldLeg": "Comprimento da perna de solda",
+      "weldLegHint": "Comprimento abaixo da dobra que é soldado na chapa",
+      "legs": "Número de braços",
+      "legsOption": {
+        "1": "1 (pino)",
+        "2": "2 (tipo V)",
+        "3": "3 (tipo Y)",
+        "4": "4 (tipo H ou bullhorn)"
+      },
+      "results": "Resultados",
+      "unitWeight": "Peso por ancoragem",
+      "totalWeight": "Total para {qty} pç",
+      "wireLength": "Material por ancoragem",
+      "volume": "Volume",
+      "density": "Densidade da liga",
+      "formulaLength": "braço × braços + perna de solda",
+      "viewProduct": "Ver a página do produto {code}",
+      "disclaimer": "Os pesos calculados são teóricos, baseados em dimensões nominais e densidades publicadas. Os pesos reais variam cerca de ±5 % conforme o raio de dobra, a corrugação, o depósito de solda e as tolerâncias de fabricação. Para pesos e preços exatos, <link>entre em contato com a Santura Engineering</link> com seu desenho."
+    },
+    "types": {
+      "vRound": "Ancoragem V (arame redondo)",
+      "yRound": "Ancoragem Y (arame redondo)",
+      "yFlat": "Ancoragem Y (seção plana)",
+      "splitY": "Ancoragem Y bipartida (seção plana)",
+      "bullhorn": "Ancoragem bullhorn (arame redondo)",
+      "corrugatedV": "Ancoragem V corrugada (arame redondo)",
+      "hAnchor": "Ancoragem H corrugada (seção plana)",
+      "stud": "Pino (barra redonda)",
+      "customRound": "Sob medida, arame redondo",
+      "customFlat": "Sob medida, seção plana"
+    },
+    "noscript": "Esta calculadora precisa de JavaScript. Ative-o, ou fale conosco e enviaremos os pesos das ancoragens para o seu desenho.",
+    "densityTitle": "Referência de densidade e temperatura das ligas",
+    "densityIntro": "Densidades da ASTM e de fichas técnicas dos produtores. A coluna de temperatura indica a temperatura máxima aproximada na ponta da ancoragem em serviço contínuo, segundo as orientações publicadas de ancoragem refratária; a ponta fica mais fria que a face quente do revestimento.",
+    "densityCols": {
+      "grade": "Liga",
+      "uns": "UNS",
+      "gcm3": "Densidade (g/cm³)",
+      "kgm3": "Densidade (kg/m³)",
+      "lbin3": "Densidade (lb/in³)",
+      "maxTemp": "Temp. máx. na ponta da ancoragem"
+    },
+    "densityNote": "Um traço indica que as orientações usadas aqui não dão um valor; consulte-nos sobre o limite da liga nas suas condições. A 253MA é mostrada na temperatura máxima de serviço ao ar informada pelo produtor. As ligas marcadas sob consulta não são padrão de catálogo e são fornecidas sob encomenda.",
+    "methodTitle": "Como se calcula o peso de uma ancoragem refratária",
+    "methodIntro": "O peso de uma ancoragem refratária metálica depende de três fatores: a seção do arame ou da fita, o comprimento total de material na ancoragem e a densidade da liga. A calculadora multiplica os três.",
+    "methodWireTitle": "Ancoragens de arame redondo (V, Y, bullhorn, V corrugada)",
+    "methodWireText": "A seção do arame redondo é π × (d/2)², onde d é o diâmetro do arame. O comprimento de material é o comprimento do braço multiplicado pelo número de braços, mais a perna de solda abaixo da dobra. Peso = π × (d/2)² × (braço × braços + perna de solda) × densidade.",
+    "methodFlatTitle": "Ancoragens de seção plana (Y plana, Y bipartida, H)",
+    "methodFlatText": "Nas ancoragens cortadas ou conformadas a partir de fita, a seção é a largura multiplicada pela espessura. Peso = largura × espessura × (braço × braços + perna de solda) × densidade. A corrugação acrescenta um pouco de material que este cálculo por comprimento reto não conta.",
+    "methodStudTitle": "Pinos",
+    "methodStudText": "Um pino é uma única barra redonda, então a calculadora usa um braço: peso = π × (d/2)² × comprimento × densidade. Arruelas, férulas e colares de solda não estão incluídos.",
+    "methodExample": "Exemplo: uma ancoragem V em arame SS 304 de 6 mm com dois braços de 75 mm e perna de solda de 30 mm usa 180 mm de arame, tem volume de cerca de 5,09 cm³ e pesa cerca de 40 g. Em Inconel 601 a mesma ancoragem pesa cerca de 41 g.",
+    "typesTitle": "Tipos de ancoragem na calculadora",
+    "typesIntro": "Cada tipo leva à página do produto Santura com desenhos, tamanhos e ligas disponíveis.",
+    "typeUse": {
+      "vRound": "A ancoragem mais usada para revestimentos de concreto refratário monocamada em paredes e trabalhos gerais de fornos.",
+      "yRound": "Três braços para maior resistência ao arrancamento em concretos mais espessos e revestimentos de teto.",
+      "yFlat": "Ancoragem Y de seção plana para revestimentos de concreto mais pesados e abóbadas.",
+      "splitY": "Ancoragem Y plana bipartida na base para uma área de solda mais larga.",
+      "bullhorn": "Ancoragem pesada com braços corrugados para revestimentos espessos e pesados.",
+      "corrugatedV": "Ancoragem V de arame redondo com braços corrugados para mais aderência em concreto denso.",
+      "hAnchor": "Ancoragem H plana corrugada para concreto denso, projetada para soldagem manual.",
+      "stud": "Pinos redondos para manta de fibra cerâmica, isolamento e concreto leve."
+    },
+    "relatedTitle": "Guias e produtos relacionados",
+    "related": {
+      "alloy": "Guia comparativo de ligas",
+      "selection": "Guia de seleção de ancoragens",
+      "anchors": "Todas as ancoragens refratárias",
+      "fibres": "Fibras de aço para concretos",
+      "rfq": "Solicitar cotação"
+    },
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Como calcular o peso de uma ancoragem refratária?",
+        "a": "Multiplique a seção do arame ou da fita pelo comprimento total de material na ancoragem e pela densidade da liga. Para ancoragens de arame redondo como os tipos V e Y, a fórmula é peso = π × (d/2)² × comprimento total × densidade, em que o comprimento total é o comprimento do braço vezes o número de braços mais a perna de solda. A calculadora desta página faz isso para todos os tipos de ancoragem e ligas comuns."
+      },
+      {
+        "q": "Qual é a densidade do SS 304 usado em ancoragens refratárias?",
+        "a": "O SS 304 tem densidade de 7,93 g/cm³, ou seja, 7.930 kg/m³ ou 0,286 lb/in³. É a liga mais usada em ancoragens refratárias, com temperatura máxima aproximada na ponta da ancoragem de 816 °C (1.500 °F) em serviço contínuo."
+      },
+      {
+        "q": "Qual liga é a mais pesada para ancoragens refratárias?",
+        "a": "Entre as ligas desta calculadora, o Inconel 600 (8,47 g/cm³) e o Inconel 625 (8,44 g/cm³) são as mais densas, então a mesma ancoragem pesa cerca de 7 % e 6 % a mais do que em SS 304 (7,93 g/cm³). A 253MA (7,80 g/cm³) e o SS 314 (7,72 g/cm³) são os inoxidáveis mais leves da lista."
+      },
+      {
+        "q": "Quanto pesa uma ancoragem V?",
+        "a": "Uma ancoragem V em arame SS 304 de 6 mm com dois braços de 75 mm e perna de solda de 30 mm usa 180 mm de arame e pesa cerca de 40 g. Uma ancoragem do mesmo formato em arame de 8 mm pesa cerca de 72 g. O peso depende do diâmetro do arame, do comprimento dos braços, da perna de solda e da liga; use a calculadora para suas dimensões exatas."
+      },
+      {
+        "q": "Qual é a diferença entre o peso teórico e o peso real de uma ancoragem?",
+        "a": "O peso teórico é calculado a partir das dimensões nominais e da densidade publicada da liga. O peso real pode diferir cerca de ±5 % devido às tolerâncias de fabricação, ao raio de dobra, à corrugação e à solda na base. Para compras e frete, confirme os pesos com o fabricante."
+      }
+    ],
+    "ctaTitle": "Precisa dos pesos das ancoragens para uma lista de materiais completa?",
+    "ctaText": "Envie seus desenhos de ancoragens ou sua lista de materiais e confirmaremos pesos, ligas, quantidades, documentos e prazo de entrega.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Fale com nossa equipe"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Comparativo de ligas para ancoragens refratárias | Santura",
+    "metaDescription": "Compare SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 e 625 para ancoragens refratárias. Santura, fabricante desde 1980, exporta a 25+ países.",
+    "navLabel": "Comparativo de ligas para ancoragens",
+    "breadcrumb": "Comparativo de ligas",
+    "eyebrow": "Guias · Ancoragens refratárias",
+    "h1": "Guia comparativo de ligas para ancoragens refratárias",
+    "subheading": "Uma comparação lado a lado de nove ligas usadas em ancoragens refratárias metálicas. Compare composição química, densidade, temperatura máxima na ponta da ancoragem, resistência à corrosão, custo relativo e aplicações típicas para escolher a liga certa para o seu revestimento.",
+    "tableTitle": "Compare as ligas para ancoragens lado a lado",
+    "tableIntro": "Selecione as ligas que deseja comparar e clique em uma propriedade para destacá-la na tabela. Em telas pequenas a tabela rola lateralmente com os nomes das propriedades fixos.",
+    "table": {
+      "filter": "Ligas a comparar",
+      "filterHint": "Mantenha pelo menos duas ligas selecionadas.",
+      "property": "Propriedade",
+      "onRequest": "Sob consulta",
+      "bal": "Restante",
+      "costAria": "Custo relativo {n} de 5",
+      "rows": {
+        "uns": "Número UNS",
+        "cr": "Cromo, %",
+        "ni": "Níquel, %",
+        "fe": "Ferro, %",
+        "mo": "Molibdênio, %",
+        "c": "Carbono, % máx.",
+        "other": "Outras adições, %",
+        "density": "Densidade, g/cm³",
+        "maxTemp": "Temp. máx. na ponta da ancoragem",
+        "corrosion": "Resistência à corrosão",
+        "cost": "Custo relativo",
+        "applications": "Aplicações típicas de ancoragens"
+      },
+      "corrosion": {
+        "ss304": "Boa resistência geral à corrosão e à oxidação",
+        "ss304l": "Como o 304, com melhor resistência à corrosão após a soldagem",
+        "ss310s": "Excelente resistência à oxidação e à carepa",
+        "ss316": "Boa, com melhor resistência a cloretos e pites",
+        "ss321": "Boa; estabilizado contra sensitização",
+        "ss347": "Boa; estabilizado contra sensitização",
+        "incoloy800": "Boa resistência à oxidação e à carburização",
+        "inconel601": "Excelente resistência à oxidação e à sulfetação",
+        "inconel625": "Excelente resistência à corrosão em todos os meios"
+      },
+      "applications": {
+        "ss304": "Ancoragens de uso geral para pré-aquecedores, resfriadores, carcaças de caldeiras e zonas de forno menos quentes",
+        "ss304l": "Conjuntos de ancoragens soldados onde a corrosão após a soldagem é uma preocupação",
+        "ss310s": "Zonas quentes de fornos de cimento, fornos de reaquecimento de aço, fornos de processo e incineradores",
+        "ss316": "Dutos, chaminés e unidades de processo com cloretos ou condensação ácida",
+        "ss321": "Conjuntos soldados com aquecimento cíclico, como fornos de refinaria e dutos de usinas",
+        "ss347": "Conjuntos soldados em usinas de energia e petroquímica que exigem maior resistência à fluência",
+        "incoloy800": "Fornos petroquímicos, reformadores e outras atmosferas carburizantes",
+        "inconel601": "As zonas de ancoragem mais quentes de fornos de cimento, fornos siderúrgicos e incineradores",
+        "inconel625": "Cloretos combinados com alta temperatura, como em usinas de resíduos para energia"
+      },
+      "note": "Composições em % em massa: ASTM A240 para os aços inoxidáveis e fichas técnicas dos produtores para as ligas de níquel. Valores únicos são máximos. As temperaturas máximas na ponta da ancoragem são limites aproximados em serviço contínuo, segundo orientações publicadas de ancoragem refratária; a ponta fica mais fria que a face quente. O custo é apenas relativo. As ligas marcadas sob consulta não são padrão de catálogo e são fornecidas sob encomenda."
+    },
+    "chooseTitle": "Como escolher a liga certa para ancoragens refratárias",
+    "chooseIntro": "Parta da temperatura na ponta da ancoragem, que o projetista do revestimento calcula a partir da temperatura da face quente e da composição do revestimento. Depois verifique a atmosfera e qualquer condensado corrosivo, e escolha a liga mais econômica que atenda às duas condições.",
+    "byTempTitle": "Por temperatura",
+    "byTemp": [
+      "Até 816 °C (1.500 °F): o SS 304 é a opção mais econômica; o SS 304L atende conjuntos soldados, o SS 316 ambientes com cloretos, o SS 321 ou SS 347 serviço cíclico e o Incoloy 800 atmosferas carburizantes.",
+      "Até 871 °C (1.600 °F): SS 309S.",
+      "Até 927 °C (1.700 °F): SS 310S.",
+      "Até 982 °C (1.800 °F): Inconel 625.",
+      "Até 1.093 °C (2.000 °F): Inconel 601.",
+      "A 253MA, que não consta da tabela comparativa, é indicada pelo produtor para serviço ao ar até 1.150 °C e é usada como alternativa mais barata às ligas de níquel em alguns serviços oxidantes."
+    ],
+    "byEnvTitle": "Por ambiente",
+    "byEnv": [
+      "Atmosferas oxidantes em geral: SS 304 ou SS 304L.",
+      "Cloretos ou condensação ácida: SS 316 ou Inconel 625.",
+      "Atmosferas sulfetantes: Inconel 601.",
+      "Atmosferas carburizantes: Incoloy 800.",
+      "Alta temperatura combinada com corrosão: Inconel 625."
+    ],
+    "byCostTitle": "Por custo",
+    "byCost": [
+      "A maioria das aplicações: SS 304.",
+      "Temperatura mais alta ou melhor resistência à corrosão: SS 310S ou SS 316.",
+      "Condições severas: Inconel 601 ou Inconel 625."
+    ],
+    "profilesTitle": "Perfis das ligas",
+    "profiles": {
+      "ss304": {
+        "text": "A liga padrão para ancoragens refratárias. O SS 304 oferece boa resistência à oxidação até uma temperatura na ponta da ancoragem de cerca de 816 °C, com o menor custo entre os inoxidáveis austeníticos, e é fácil de conformar em ancoragens de formatos complexos.",
+        "points": [
+          "Liga austenítica mais econômica",
+          "Boa conformabilidade e soldabilidade",
+          "Para pré-aquecedores, resfriadores, carcaças de caldeiras e zonas de forno menos quentes"
+        ]
+      },
+      "ss304l": {
+        "text": "A versão de baixo carbono do 304. Seu limite de carbono de 0,03 % em vez de 0,08 % reduz a sensitização e o risco de corrosão intergranular na zona termicamente afetada após a soldagem.",
+        "points": [
+          "Menor risco de corrosão após a soldagem",
+          "Mesmo limite de temperatura do SS 304",
+          "Para conjuntos soldados expostos a condensado corrosivo"
+        ]
+      },
+      "ss310s": {
+        "text": "Uma liga com alto teor de cromo e níquel para temperaturas elevadas. Com 24–26 % de cromo e 19–22 % de níquel, resiste à oxidação e à carepa até uma temperatura na ponta da ancoragem de cerca de 927 °C.",
+        "points": [
+          "A liga inoxidável usual para zonas quentes",
+          "Excelente resistência à carepa",
+          "Para fornos de cimento, fornos de reaquecimento, fornos de processo e incineradores"
+        ]
+      },
+      "ss316": {
+        "text": "Uma liga com molibdênio (2–3 % Mo) com melhor resistência a cloretos e pites que o 304. Seu limite de temperatura é o mesmo do 304, por isso é escolhida pela corrosão, não pelo calor.",
+        "points": [
+          "Melhor resistência a cloretos e pites que o SS 304",
+          "Mesmo limite de 816 °C do SS 304",
+          "Onde há condensação ácida em dutos, chaminés e unidades de processo"
+        ]
+      },
+      "ss321": {
+        "text": "Uma liga estabilizada ao titânio. O titânio fixa o carbono, de modo que carbonetos de cromo não se formam nos contornos de grão durante a soldagem ou em serviço na faixa de sensitização de cerca de 425–860 °C.",
+        "points": [
+          "Adequada para aquecimento cíclico",
+          "Resiste à sensitização entre 425 e 860 °C",
+          "Para conjuntos soldados em fornos de refinaria e dutos de usinas"
+        ]
+      },
+      "ss347": {
+        "text": "Uma liga estabilizada ao nióbio, semelhante ao 321 mas estabilizada com nióbio em vez de titânio, com melhor resistência à fluência em temperatura elevada.",
+        "points": [
+          "Melhor resistência à fluência que o SS 321",
+          "Resiste à sensitização",
+          "Para conjuntos soldados em usinas de energia e petroquímica"
+        ]
+      },
+      "incoloy800": {
+        "text": "Uma liga de níquel-ferro-cromo com 30–35 % de níquel e 19–23 % de cromo. Resiste à carburização e à oxidação e mantém uma estrutura estável em longos serviços a alta temperatura.",
+        "points": [
+          "Excelente resistência à carburização",
+          "Boas propriedades de fluência e ruptura",
+          "Para fornos petroquímicos, reformadores e fornos de craqueamento de etileno"
+        ]
+      },
+      "inconel601": {
+        "text": "Uma liga de alto níquel (mínimo de 58 %) com adição de alumínio para resistir à oxidação em temperaturas muito altas. Seu limite na ponta da ancoragem de cerca de 1.093 °C é o mais alto entre as ligas deste comparativo.",
+        "points": [
+          "Maior limite na ponta deste comparativo",
+          "Excelente resistência à sulfetação",
+          "Para as zonas mais quentes de fornos de cimento, fornos siderúrgicos e incineradores"
+        ]
+      },
+      "inconel625": {
+        "text": "Uma liga de níquel-cromo-molibdênio-nióbio com a melhor resistência geral à corrosão entre as ligas apresentadas. Combina alta resistência mecânica com resistência a pites, corrosão em frestas e corrosão sob tensão.",
+        "points": [
+          "Melhor resistência geral à corrosão deste comparativo",
+          "Forte em condições combinadas de cloretos e alta temperatura",
+          "Para usinas de resíduos para energia e dessulfuração de gases"
+        ]
+      }
+    },
+    "industriesLabel": "Indústrias:",
+    "catalogueLink": "Ancoragens nesta liga",
+    "onRequestLink": "Solicitar ancoragens nesta liga",
+    "onRequestNote": "Fornecida sob consulta",
+    "relatedTitle": "Ferramentas e guias relacionados",
+    "related": {
+      "calculator": "Calculadora de peso de ancoragens",
+      "selection": "Guia de seleção de ancoragens",
+      "anchors": "Todas as ancoragens refratárias",
+      "rfq": "Solicitar cotação"
+    },
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Qual é a melhor liga para ancoragens refratárias?",
+        "a": "O SS 304 é a liga mais usada em ancoragens refratárias e atende temperaturas na ponta da ancoragem de até cerca de 816 °C (1.500 °F). Para temperaturas mais altas, usa-se o SS 310S até cerca de 927 °C e o Inconel 601 até cerca de 1.093 °C. Com cloretos ou condensado ácido, escolhe-se o SS 316 ou o Inconel 625. A melhor liga é a mais econômica que atende tanto à temperatura quanto à atmosfera."
+      },
+      {
+        "q": "Qual é a temperatura máxima das ancoragens refratárias de SS 304?",
+        "a": "A temperatura máxima aproximada na ponta da ancoragem para o SS 304 em serviço contínuo é de 816 °C (1.500 °F). Acima disso, a liga forma carepa mais rápido e perde resistência. Para pontas mais quentes, considere o SS 310S (cerca de 927 °C), o Inconel 625 (cerca de 982 °C) ou o Inconel 601 (cerca de 1.093 °C)."
+      },
+      {
+        "q": "Qual é a diferença entre o SS 304 e o SS 310S para ancoragens refratárias?",
+        "a": "O SS 310S contém mais cromo (24–26 % contra 18–20 %) e mais níquel (19–22 % contra 8–10,5 %) que o SS 304. Isso lhe dá melhor resistência à oxidação e uma temperatura máxima na ponta mais alta, cerca de 927 °C contra 816 °C. Custa mais, por isso é usado onde a temperatura exige, como em fornos de cimento e fornos de reaquecimento de aço."
+      },
+      {
+        "q": "Quando usar Inconel 601 em vez de ancoragens de aço inoxidável?",
+        "a": "Use Inconel 601 quando a temperatura na ponta da ancoragem ultrapassar o limite do SS 310S, cerca de 927 °C, ou em atmosferas sulfetantes que atacam os inoxidáveis. As aplicações típicas são as zonas mais quentes dos fornos de cimento, como o anel de saída e a região do queimador. A 253MA, um inoxidável indicado pelo produtor para serviço ao ar até 1.150 °C, é uma alternativa mais barata em alguns serviços oxidantes; a decisão deve vir do cálculo térmico do projetista do revestimento."
+      },
+      {
+        "q": "O SS 316 é melhor que o SS 304 para ancoragens refratárias?",
+        "a": "O SS 316 só é melhor que o SS 304 onde cloretos, condensação ácida ou pites representam risco, graças aos seus 2–3 % de molibdênio. Para a oxidação em alta temperatura, as duas ligas têm o mesmo limite de cerca de 816 °C. O SS 316 custa mais, por isso o SS 304 é preferido, a menos que haja preocupação com corrosão por cloretos ou ácidos."
+      }
+    ],
+    "ctaTitle": "Não sabe qual liga o seu revestimento precisa?",
+    "ctaText": "Envie a temperatura da face quente, a composição do revestimento e a atmosfera; recomendaremos uma liga e cotaremos ancoragens com certificados EN 10204 3.1 e relatórios PMI.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Fale com nossa equipe"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Guia de seleção de ancoragens refratárias | Santura",
+    "metaDescription": "Escolha a ancoragem refratária por aplicação, temperatura e revestimento: V, Y, H, bullhorn, pinos e tijolos. Santura, desde 1980, em mais de 25 países.",
+    "navLabel": "Guia de seleção de ancoragens",
+    "breadcrumb": "Seleção de ancoragens",
+    "eyebrow": "Guias · Ancoragens refratárias",
+    "h1": "Guia de seleção de ancoragens refratárias",
+    "subheading": "Responda quatro perguntas sobre a sua aplicação e receba uma recomendação de tipo de ancoragem, liga, altura e espaçamento. O guia cobre ancoragens V, Y, H corrugadas, bullhorn, pinos, móveis, para paredes de tubos e para tijolos, em revestimentos de concreto, bicamada, fibra cerâmica e tijolos.",
+    "wizardTitle": "Encontre a ancoragem certa",
+    "wizard": {
+      "stepOf": "Pergunta {n} de {total}",
+      "back": "Voltar",
+      "startOver": "Recomeçar",
+      "q": {
+        "app": "Que tipo de equipamento precisa de ancoragem?",
+        "temp": "Qual é a temperatura máxima da face quente?",
+        "lining": "Que tipo de revestimento refratário?",
+        "thick": "Qual é a espessura total do revestimento?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Forno (paredes e abóbada)",
+          "boiler": "Caldeira ou trocador de calor",
+          "ladle": "Panela, distribuidor ou vaso",
+          "duct": "Duto, conduto de fumos ou chaminé",
+          "rotaryKiln": "Forno rotativo",
+          "fibre": "Isolamento de fibra cerâmica"
+        },
+        "temp": {
+          "t800": "Até 800 °C (1.472 °F)",
+          "t1000": "800–1.000 °C (1.472–1.832 °F)",
+          "t1200": "1.000–1.200 °C (1.832–2.192 °F)",
+          "t1400": "1.200–1.400 °C (2.192–2.552 °F)",
+          "t1400plus": "Acima de 1.400 °C (2.552 °F)"
+        },
+        "lining": {
+          "castable": "Concreto ou massa projetada (monocamada)",
+          "twoComponent": "Concreto com camada isolante (bicamada)",
+          "plastic": "Plástico ou massa de socar",
+          "fibre": "Manta ou módulos de fibra cerâmica",
+          "brick": "Revestimento de tijolos"
+        },
+        "thick": {
+          "lt50": "Menos de 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Mais de 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Sistema de ancoragem recomendado",
+      "primary": "Recomendação principal",
+      "alternative": "Alternativa",
+      "whenToUse": "Quando usar:",
+      "alloy": "Liga",
+      "maxTip": "ponta máx. cerca de {c} °C",
+      "height": "Altura da ancoragem",
+      "heightValue": "Para um revestimento de {t} mm: {range} mm",
+      "heightThin": "Mantenha a ponta a pelo menos 25 mm da face quente; consulte-nos para revestimentos finos",
+      "spacing": "Espaçamento (malha quadrada)",
+      "walls": "Paredes",
+      "roof": "Abóbada",
+      "spacingValue": "{mm} mm, cerca de {n} ancoragens por m²",
+      "spacingNone": "não coberto pela tabela padrão; consulte-nos",
+      "calcWeight": "Calcular o peso das ancoragens",
+      "notes": "Observações",
+      "contact": "Solicitar uma consultoria técnica",
+      "types": {
+        "v": "Ancoragem V",
+        "y": "Ancoragem Y",
+        "h": "Ancoragem H corrugada",
+        "bullhorn": "Ancoragem bullhorn",
+        "stud": "Pinos para fibra e pinos roscados",
+        "brick": "Grampos, consoles e garras para tijolos",
+        "tieBack": "Ancoragens de amarração",
+        "moveable": "Ancoragens móveis",
+        "strip": "Ancoragens de fita corrugada"
+      },
+      "reasons": {
+        "tieBack": "para amarrar uma parede de tijolos à carcaça de aço.",
+        "moveable": "onde o movimento da carcaça e os ciclos térmicos trincariam um revestimento ancorado de forma rígida.",
+        "yMedium": "para revestimentos de espessura média e abóbadas de vasos.",
+        "yRoof": "em tetos de dutos e outras áreas suspensas, onde três braços seguram o revestimento contra a gravidade.",
+        "hDense": "em concreto denso que precisa de mais travamento mecânico; projetada para soldagem manual.",
+        "bullhornThick": "para revestimentos muito espessos e pesados.",
+        "stripTube": "para concreto sobre paredes de tubos de caldeiras; projetada para soldagem com pistola nos tubos."
+      },
+      "noteText": {
+        "tip1200": "Nesta temperatura de face quente o SS 310S costuma bastar porque a ponta fica mais fria; se a temperatura calculada na ponta passar de cerca de 927 °C, use Inconel 601.",
+        "tipHigh": "Nesta temperatura de face quente a temperatura na ponta da ancoragem deve ser verificada por cálculo térmico; o Inconel 601 é limitado a cerca de 1.093 °C na ponta.",
+        "fibre": "Os pinos seguram manta e módulos com arruelas ou clipes; a malha segue o plano de montagem do fornecedor da fibra e o peso da manta.",
+        "brick": "O tipo e a malha das ancoragens para tijolos dependem do tamanho do tijolo e do projeto da parede.",
+        "kiln": "Fornos rotativos geralmente precisam de pelo menos SS 310S. As pontas costumam ser revestidas, por exemplo com betume ou capas plásticas, para absorver a dilatação.",
+        "ladle": "As carcaças de panelas e vasos trabalham em temperaturas moderadas, então SS 304 ou SS 310S costuma bastar na ancoragem.",
+        "duct": "Use ancoragens V nas paredes e Y nos tetos. Onde houver condensação ácida, escolha SS 316.",
+        "plastic": "Plásticos e massas de socar são ancorados aqui como concretos; confirme o tipo de ancoragem com o fornecedor do revestimento.",
+        "twoComponent": "As ancoragens atravessam a camada isolante e penetram 75–85 % na camada densa.",
+        "roofY": "Use ancoragens Y na abóbada e em outras áreas suspensas.",
+        "boiler": "Os revestimentos de carcaça seguem as regras dos concretos; as paredes de tubos usam ancoragens soldadas aos tubos conforme a especificação do fabricante da caldeira.",
+        "alloy": "A liga é baseada na temperatura da face quente como orientação conservadora; a escolha final segue a temperatura na ponta calculada pelo projetista do revestimento.",
+        "consult": "Para especificações exatas, envie o projeto do seu revestimento para uma consultoria técnica."
+      }
+    },
+    "typesTitle": "Tipos de ancoragem em resumo",
+    "typesIntro": "Todas as famílias de ancoragens Santura e seu melhor uso. Cada cartão leva às páginas de produto com desenhos, tamanhos e ligas.",
+    "typeCards": {
+      "v": {
+        "name": "Ancoragens V",
+        "text": "Ancoragem de arame redondo com dois braços em V. A ancoragem refratária mais usada, para concreto monocamada em paredes e trabalhos gerais de fornos."
+      },
+      "yRound": {
+        "name": "Ancoragens Y redondas",
+        "text": "Ancoragem de arame redondo com haste e dois braços. Maior resistência ao arrancamento para concretos mais espessos e revestimentos suspensos."
+      },
+      "yFlat": {
+        "name": "Ancoragens Y planas",
+        "text": "Ancoragens Y de seção plana para concreto espesso acima de 150 mm, abóbadas e revestimentos bicamada."
+      },
+      "splitY": {
+        "name": "Ancoragens Y bipartidas",
+        "text": "Ancoragem Y plana bipartida na base para uma área de solda mais larga em concretos pesados."
+      },
+      "corrugatedV": {
+        "name": "Ancoragens V corrugadas",
+        "text": "Ancoragem V com braços corrugados que agarram o concreto denso e resistem ao arrancamento sob impacto e ciclos térmicos."
+      },
+      "h": {
+        "name": "Ancoragens H corrugadas",
+        "text": "Ancoragem plana corrugada para concreto denso que precisa de mais travamento mecânico; projetada para soldagem manual."
+      },
+      "bullhorn": {
+        "name": "Ancoragens bullhorn",
+        "text": "Ancoragem pesada com braços corrugados para revestimentos muito espessos e pesados, como em panelas e vasos."
+      },
+      "strip": {
+        "name": "Ancoragens de fita corrugada",
+        "text": "Ancoragens planas de fita para soldagem com pistola em paredes de tubos de caldeiras sob concreto denso."
+      },
+      "moveable": {
+        "name": "Ancoragens móveis",
+        "text": "Ancoragens que permitem movimento entre carcaça e revestimento, para fornos rotativos e equipamentos com fortes ciclos térmicos."
+      },
+      "studs": {
+        "name": "Pinos",
+        "text": "Pinos para fibra, pinos roscados e pinos fendidos para manta e módulos de fibra cerâmica, isolamento e concreto leve."
+      },
+      "brick": {
+        "name": "Ancoragens para tijolos",
+        "text": "Grampos, consoles, garras, clipes tesoura e ancoragens de amarração para fixar revestimentos de tijolos à carcaça."
+      },
+      "other": {
+        "name": "Outras ancoragens",
+        "text": "Ancoragens de seção plana, multiuso, de pino duplo, rosqueadas e diversas, e conectores de cisalhamento, para projetos de revestimento especiais."
+      }
+    },
+    "allAnchors": "Todas as ancoragens refratárias",
+    "sizingTitle": "Altura e espaçamento das ancoragens",
+    "sizingIntro": "A altura e o espaçamento das ancoragens determinam o quão bem o revestimento é sustentado. Estas são as regras padrão para revestimentos de concreto; o projetista pode ajustá-las ao material, ao formato do equipamento e às condições de operação.",
+    "sizingRules": [
+      "A altura da ancoragem é de 75–85 % da espessura do revestimento principal.",
+      "A ponta deve ficar a pelo menos 25 mm (1 in) da face quente, para não superaquecer.",
+      "Em revestimentos acima de 175 mm (7 in), mantenha a ponta a no máximo 50 mm (2 in) da face quente, para que a parte externa do revestimento continue sustentada."
+    ],
+    "diagram": {
+      "hotFace": "Face quente",
+      "shell": "Carcaça de aço",
+      "lining": "Espessura do revestimento",
+      "height": "Altura da ancoragem 75–85 %",
+      "tip": "Ponta a pelo menos 25 mm da face quente"
+    },
+    "spacingTitle": "Espaçamento recomendado das ancoragens",
+    "spacingCols": {
+      "location": "Local",
+      "thickness": "Espessura do revestimento",
+      "spacing": "Espaçamento",
+      "perM2": "Ancoragens por m²"
+    },
+    "locations": {
+      "walls": "Paredes",
+      "roof": "Abóbada",
+      "floor": "Soleira"
+    },
+    "spacingNote": "Malha quadrada; ancoragens por m² arredondadas. Abóbadas precisam de espaçamento menor que paredes porque o revestimento fica pendurado nas ancoragens; soleiras admitem espaçamento maior.",
+    "alloyTitle": "Escolha da liga",
+    "alloyIntro": "A liga é escolhida pela temperatura na ponta da ancoragem e pela atmosfera. Temperaturas máximas aproximadas na ponta em serviço contínuo:",
+    "alloyList": [
+      "Até 816 °C (1.500 °F): SS 304, a liga mais econômica; SS 316 se houver cloretos ou condensado ácido.",
+      "Até 927 °C (1.700 °F): SS 310S.",
+      "Até 1.093 °C (2.000 °F): Inconel 601.",
+      "Cloretos com alta temperatura: Inconel 625, fornecido sob consulta."
+    ],
+    "alloyLink": "Comparativo completo de ligas",
+    "relatedTitle": "Ferramentas e indústrias relacionadas",
+    "related": {
+      "calculator": "Calculadora de peso de ancoragens",
+      "alloy": "Guia comparativo de ligas",
+      "fibres": "Fibras de aço para concretos",
+      "rfq": "Solicitar cotação"
+    },
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Como escolher o tipo certo de ancoragem refratária?",
+        "a": "Escolha por quatro fatores: o equipamento, a temperatura máxima, o tipo de revestimento e a espessura. Para concreto monocamada de até 150 mm, as ancoragens V são a escolha padrão. Para concretos mais espessos, as ancoragens Y sustentam melhor. As ancoragens H corrugadas servem para concreto denso, as bullhorn para revestimentos pesados em panelas e vasos, os pinos seguram o isolamento de fibra cerâmica, e grampos e garras ancoram revestimentos de tijolos."
+      },
+      {
+        "q": "Qual é a diferença entre ancoragens V e ancoragens Y?",
+        "a": "As ancoragens V têm dois braços dobrados em V e são o tipo mais comum para revestimentos de concreto padrão. As ancoragens Y têm uma haste e dois braços, o que dá maior resistência ao arrancamento; por isso são preferidas para revestimentos acima de 150 mm, abóbadas e outras áreas suspensas, e revestimentos bicamada."
+      },
+      {
+        "q": "Como determinar a altura de uma ancoragem refratária?",
+        "a": "A altura da ancoragem deve ser de 75–85 % da espessura do revestimento principal. A ponta deve ficar a pelo menos 25 mm (1 in) da face quente para não superaquecer. Em revestimentos acima de 175 mm, mantenha a ponta a no máximo 50 mm da face quente para que a parte externa do revestimento continue sustentada."
+      },
+      {
+        "q": "Que espaçamento de ancoragens devo usar em revestimentos refratários?",
+        "a": "O espaçamento depende da espessura do revestimento e do local. Nas paredes: 150 mm para revestimentos de 50–100 mm, 225 mm para 100–200 mm e 300 mm para 200–300 mm. Abóbadas precisam de espaçamento menor: 175 mm para 100–200 mm e 250 mm acima de 200 mm. Soleiras admitem espaçamento maior, de 300 a 500 mm conforme a espessura."
+      },
+      {
+        "q": "Qual tipo de ancoragem é o melhor para isolamento de fibra cerâmica?",
+        "a": "Os pinos são a escolha padrão para manta e módulos de fibra cerâmica. Eles são soldados à carcaça, a fibra é espetada neles e presa com arruelas ou clipes. A liga depende da temperatura no pino: SS 304 até cerca de 816 °C, SS 310S até cerca de 927 °C e Inconel 601 acima disso."
+      }
+    ],
+    "ctaTitle": "Quer que revisemos seu projeto de ancoragem?",
+    "ctaText": "Envie o projeto do revestimento, as temperaturas e os desenhos; recomendaremos tipo de ancoragem, liga e malha, e cotaremos com certificados EN 10204 3.1 e relatórios PMI.",
+    "ctaRfq": "Solicitar cotação",
+    "ctaContact": "Fale com nossa equipe"
   },
   "swPage": {
     "metaTitle": "Soldagem de pinos para ancoragens refratárias | Santura Engineering",

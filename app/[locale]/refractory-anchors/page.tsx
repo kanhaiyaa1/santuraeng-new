@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import { Link } from '@/i18n/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { buildAlternates } from '@/lib/seo';
-import { LINING_ORDER, PRODUCTS } from '@/content/products';
+import { LINING_ORDER } from '@/content/products';
+import { localizedProducts } from '@/content/product-i18n';
 import { LINING_ANCHOR } from '@/lib/products';
 import ProductCard from '@/components/products/ProductCard';
 import ProductFilter, { type FilterGroup } from '@/components/products/ProductFilter';
@@ -31,10 +32,13 @@ export default async function RefractoryAnchorsPage({ params: { locale } }: Prop
   const categories = await getTranslations({ locale, namespace: 'categories' });
   const nav = await getTranslations({ locale, namespace: 'nav' });
   const cat = await getTranslations({ locale, namespace: 'productCategories' });
+  const calcPage = await getTranslations({ locale, namespace: 'weightCalcPage' });
+  const alloyGuide = await getTranslations({ locale, namespace: 'alloyGuidePage' });
+  const selectionGuide = await getTranslations({ locale, namespace: 'selectionGuidePage' });
   const pageName = cat('items.refractory-anchors.name');
 
   const groups: FilterGroup[] = LINING_ORDER.map((lining) => {
-    const items = PRODUCTS.filter((p) => p.lining === lining);
+    const items = localizedProducts(locale).filter((p) => p.lining === lining);
     const intro =
       lining === 'washers' || lining === 'fibres'
         ? t(`liningIntro.${lining}`)
@@ -85,6 +89,11 @@ export default async function RefractoryAnchorsPage({ params: { locale } }: Prop
           <p className="text-sm font-semibold uppercase tracking-wider text-brand-500">{t('eyebrow')}</p>
           <h1 className="mt-2 text-4xl font-bold tracking-tight text-ink sm:text-5xl">{t('title')}</h1>
           <p className="mt-4 max-w-2xl text-lg text-ink-body">{t('intro')}</p>
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+            <Link href="/guides/anchor-selection" className="text-sm font-semibold text-brand-500 hover:text-brand-600">{selectionGuide('navLabel')} →</Link>
+            <Link href="/tools/anchor-weight-calculator" className="text-sm font-semibold text-brand-500 hover:text-brand-600">{calcPage('navLabel')} →</Link>
+            <Link href="/guides/alloy-comparison" className="text-sm font-semibold text-brand-500 hover:text-brand-600">{alloyGuide('navLabel')} →</Link>
+          </div>
         </div>
       </div>
       <div className="mx-auto max-w-6xl px-6 pt-10">

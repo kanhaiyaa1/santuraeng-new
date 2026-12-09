@@ -80,7 +80,7 @@ These terms appear across multiple countries and should be separate product/comp
 7. Images: alt text includes product name + "refractory anchor" + alloy if applicable
 8. No hidden text, no keyword stuffing, no fake reviews, no unverified star ratings
 9. Country pages: unique content per country (industries, regions, ports, terminology), NOT name-swapped copies
-10. English technical content for Category A countries, local language only for nav/CTA/intro/footer
+10. Product pages are fully localized in every site locale: name, description, applications and alloy-table notes come from content/product-i18n/<locale>.json (English source in content/products.ts). SEPL codes, alloy grades and slugs stay the same in all languages. Country pages for Category A countries keep English technical blocks.
 
 ## Content NOT to Carry Over from Old Site
 

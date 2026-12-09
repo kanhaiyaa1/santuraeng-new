@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Steinklammern",
+    "sepl-02-brick-supports-consoles": "Steinträger / Konsolen",
+    "sepl-03-brick-claws": "Steinkrallen",
+    "sepl-04-scissor-clips": "Scherenklammern",
+    "sepl-05-tie-back-anchors": "Rückverankerungen",
+    "sepl-06-split-y-anchors": "Split-Y-Anker",
+    "sepl-07-v-anchors": "V-Anker",
+    "sepl-08-corrugated-bullhorn-anchors": "Gewellte Bullhorn-Anker",
+    "sepl-09-corrugated-h-anchors": "Gewellte H-Anker",
+    "sepl-10-y-anchors-flat": "Y-Anker (flach)",
+    "sepl-11-flat-sectioned-anchors": "Flachprofilanker",
+    "sepl-13-corrugated-v-round-anchors": "Gewellte runde V-Anker",
+    "sepl-14-multipurpose-anchors": "Mehrzweckanker",
+    "sepl-15-moveable-anchors": "Bewegliche Anker",
+    "sepl-16-shear-connectors": "Kopfbolzen",
+    "sepl-17-round-y-anchors": "Runde Y-Anker",
+    "sepl-18-strip-corrugated-anchors": "Gewellte Bandanker",
+    "sepl-19-miscellaneous-anchors": "Weitere Anker",
+    "sepl-20-dual-pin-anchors": "Doppelstiftanker",
+    "sepl-21-v-anchor-with-nut": "V-Anker mit Mutter",
+    "sepl-22-screw-on-anchors": "Schraubanker",
+    "sepl-23-slit-stud-anchors": "Schlitzbolzenanker",
+    "sepl-24-fiber-stud-anchors": "Faserbolzenanker",
+    "sepl-25-threaded-studs": "Gewindebolzen",
+    "sepl-26-ceramic-ferrule-washers": "Keramische Ferrulscheiben",
+    "sepl-27-melt-extract-needles": "Schmelzextraktionsnadeln",
+    "sepl-28-cold-drawn-needles-straight": "Kaltgezogene Nadeln (gerade)",
+    "sepl-29-cold-drawn-needles-hooked": "Kaltgezogene Nadeln (mit Endhaken)",
+    "sepl-30-cold-drawn-needles-wavy": "Kaltgezogene Nadeln (gewellt)",
+    "washers": "Scheiben, Platten und Halteclips"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Unsere Feuerfestanker halten Isoliersteine zuverlässig fest. Für Steine mit hoher Dichte können schwerere Anker eingesetzt werden." },
+      { "type": "paragraph", "text": "Die Zeichnungen unten zeigen Anker mit spitzen und mit normalen Enden. Spitze Enden werden verwendet, wenn der Anker zur Befestigung in den Stein eingeschlagen wird. Normale Enden werden bei Steinen mit vorgefertigten Bohrungen verwendet." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering fertigt Feuerfestanker nach den Anforderungen unserer Kunden. Wir stellen sicher, dass die Zeichnungen vollständig verstanden sind, bevor die Fertigung beginnt. Diese Teile sind unter vielen Namen bekannt, etwa Konsolen, Steinträger, Sharks und Tragwinkel. Santura Engineering verfügt über langjährige Erfahrung in der Fertigung und in der Optimierung der Produktionsabläufe, um Ihnen das beste Ergebnis zu liefern." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Steinkrallen verteilen die Last gleichmäßig über den Kopf des Ankers. Sie sind bis 80 mm Breite und 9 mm Dicke erhältlich. In gerader Ausführung bieten wir Breiten bis 122 mm und Dicken bis 11 mm an. Selbstverständlich fertigen wir auch nach den Zeichnungen unserer Kunden." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Diese Feuerfestanker werden verwendet, wenn der Stein von der Wand oder der Decke aus positioniert wird." },
+      { "type": "paragraph", "text": "Die Zeichnungen finden Sie unten." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Rückverankerungen eignen sich sehr gut, um Isoliersteine an der Auskleidung aufzuhängen. Ein kräftiger Fuß gibt dem Feuerfestmaterial festen Halt." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Y-Anker sind die gebräuchlichsten Verankerungssysteme und werden wegen ihrer geringen Kosten und guten Verfügbarkeit häufig eingesetzt. Sie eignen sich für leichte bis dichte Feuerfestmassen. Sie können bolzengeschweißt werden, was die Montagezeit deutlich verkürzt. Bei Breiten über 16 mm ist der Fuß verjüngt." },
+      { "type": "paragraph", "text": "Y-Anker sind meist gewellt, um besser in der Feuerfestmasse zu halten. Es sind verschiedene Wellungsformen möglich. Beispiele dieser Anker sehen Sie unten." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Der V-förmige Feuerfestanker ist ein einfaches Standard-Verankerungssystem. Er wird für leichte bis sehr dichte Feuerfestmassen verwendet. Bei Temperaturwechselbeanspruchung wird dringend empfohlen, der Feuerfestmasse Edelstahlfasern beizumischen. Diese Anker sind für herkömmliche Schweißverfahren ausgelegt." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Diese Feuerfestanker sind gewellt und werden für leichte und mittelschwere Feuerfestmassen verwendet. Typische Einsatzgebiete sind die Zementindustrie sowie die Eisen- und Nichteisenmetallindustrie. Einige dieser Anker eignen sich für das Bolzenschweißen, die übrigen werden von Hand geschweißt." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Diese Feuerfestanker sind speziell für das Handschweißen ausgelegt und können für leichte bis dichte Feuerfestmassen verwendet werden." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Diese Feuerfestanker haben ein Flachprofil für verschiedene Anwendungen, überwiegend für leichte bis mittelschwere Feuerfestmassen. Sie sind zwei- oder dreizinkig erhältlich. Nach dem Schweißen und der Montage werden die Zinken von der Mitte nach außen gebogen. Es wird empfohlen, der Feuerfestmasse Verstärkungsfasern beizumischen." },
+      { "type": "paragraph", "text": "Die Anker können von Hand oder mit der Bolzenschweißpistole auf das Stahlgehäuse geschweißt werden. Nach dem Schweißen kann eine Dämmschicht über die Zinken auf das Stahlgehäuse geschoben werden. Werden die Zinken anschließend aufgebogen, verbessert das die Kraftübertragung vom Feuerbeton auf die Anker." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Flachprofilanker werden für verschiedene Anwendungen eingesetzt, überwiegend für leichte bis mittelschwere Feuerfestmassen. Sie sind zwei- oder dreizinkig erhältlich. Nach dem Schweißen und der Montage werden die Zinken von der Mitte nach außen gebogen. Es wird empfohlen, der Feuerfestmasse Verstärkungsfasern beizumischen." },
+      { "type": "paragraph", "text": "Die Anker können von Hand oder mit der Bolzenschweißpistole auf das Stahlgehäuse geschweißt werden. Nach dem Schweißen kann eine Dämmschicht über die Zinken auf das Stahlgehäuse geschoben werden. Werden die Zinken anschließend aufgebogen, verbessert das die Kraftübertragung vom Feuerbeton auf die Anker." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Diese Anker haben einen runden Querschnitt und sind gewellt, um die Haltekraft in der Feuerfestmasse zu erhöhen. Sie eignen sich für das Bolzenschweißen und werden in leichten, mittelschweren und dichten Feuerfestmassen eingesetzt." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Diese Anker eignen sich für alle Arten von Feuerfestmassen. Sie können herkömmlich geschweißt werden und sind auch als bewegliche Anker in Drehrohröfen ideal. Für eine gute Temperaturwechselbeständigkeit werden Verstärkungsfasern empfohlen." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Bewegliche Feuerfestanker werden häufig in Drehrohröfen eingesetzt, in denen Spannungen in der Feuerfestauskleidung zu Bewegungen führen. Die Anker sind bei der Montage fixiert, werden im Betrieb jedoch beweglich. So können sie sich mit dem Feuerfestmaterial mitbewegen, wenn sich dieses im Betrieb verschiebt, und die Spannungen im Feuerfestmaterial werden verringert." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Kopfbolzen tragen in Verbrennungsanlagen feuerfeste Keramikplatten, die die Rohrwände des Feuerraums schützen. Santura Engineering bietet Kopfbolzen in vielen Formen und Größen und in verschiedenen Legierungen an." },
+      { "type": "paragraph", "text": "Kopfbolzen mit Aluminium-Flussmittel für das Bolzenschweißen" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Diese Feuerfestanker sind für das Bolzenschweißen auf Kesselrohrwände ausgelegt. Die flache Form gibt dem Feuerbeton in Bereichen mit schwerem Material besseren Halt." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "Dieser Bereich enthält eine Auswahl gängiger Feuerfestanker für verschiedene Anwendungen." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "Der Doppelstiftanker ist ein runder Feuerfestanker für Anwendungen in der Dämmschicht. Er ist kostengünstig und vielseitig. Er kann gerade oder gewellt für leichte bis mittelschwere Feuerfestmassen gefertigt werden. Er kann von Hand geschweißt, verschraubt oder eingehängt und auf die Platte bolzengeschweißt werden." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Bei diesem System ist ein V-förmiger Feuerfestanker auf eine Mutter geschweißt, sodass er auf eine Dämmbetonschicht aufgeschraubt werden kann. Nahezu alle Anker können auf Muttern verschiedener Größen geschweißt werden." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Diese Feuerfestanker werden als Schraubanker bezeichnet. Ihre Vorteile sind schnelle Montage, geringe Kosten und kurze Lieferzeiten." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Schlitzbolzen sind sehr praktische und kostengünstige Anker für Leichtbeton und eignen sich für das Hubzündungs-Bolzenschweißen." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "SEPL-24 Faserbolzenanker sind die wichtigste mechanische Befestigung für Keramikfasermatten und -module an der Innenseite von Ofenmänteln, Wänden befeuerter Erhitzer und Gehäusen von Prozessbehältern. Der Anker ist ein zylindrischer Bolzen mit rundem Querschnitt, der auch bei wiederholten Temperaturwechseln formstabil bleibt. Er wird in einem einzigen Lichtbogen direkt auf das Mantelblech bolzengeschweißt, ohne Vorbohren, Gewinde oder Schrauben. Das Ergebnis ist ein schnell gesetztes, gleichmäßiges und dichtes Ankerraster, das mehrere Lagen Keramikfaserdämmung fest an der Heißseite hält, ohne dass die Faser durchhängt, sich ablöst oder durch Zug- und Druckschwankungen im Betrieb abgetragen wird." },
+      { "type": "paragraph", "text": "Jeder SEPL-24-Bolzen wird mit einer keramischen Ferrulscheibe verwendet, die nach dem Aufstecken der Faserlagen auf die freie Bolzenspitze geklemmt wird. Der Keramikkörper unterbricht die Wärmeleitung zwischen der heißseitigen Faser und dem Metallbolzen und verhindert so Wärmebrücken am Ankerpunkt. Unbehandelt verursachen solche Wärmebrücken örtliche Heißstellen am Außenmantel und beschleunigen die Mantelkorrosion." },
+      { "type": "paragraph", "text": "SEPL-24 Faserbolzenanker werden aus Walzdraht in den folgenden Legierungen gezogen und bearbeitet. Die Wahl der Legierung hängt von der Betriebstemperatur des Ofens, der Atmosphäre an der Heißseite (oxidierend, reduzierend, aufkohlend, sulfidierend) und der geforderten Standzeit ab." },
+      { "type": "paragraph", "text": "Sonderlegierungen wie Alloy 601, Haynes 230 und andere Hochleistungswerkstoffe sind auf Anfrage erhältlich. Senden Sie unserem technischen Team Ihre Betriebsbedingungen, und wir empfehlen Ihnen eine Legierung." },
+      { "type": "paragraph", "text": "Ein vollständiges SEPL-24-Keramikfasersystem wird in folgender Reihenfolge montiert:" },
+      { "type": "list", "items": [
+        "Vorbereitung des Mantels: Der Ofenmantel oder das Stahlgehäuse wird in den Ankerbereichen metallisch blank gereinigt. Das Bolzenraster wird entsprechend der erforderlichen Ankerdichte angezeichnet (typischerweise 400–900 Bolzen/m², abhängig vom Mattengewicht und den Betriebsbedingungen).",
+        "Bolzenschweißen: Jeder SEPL-24-Bolzen wird in eine Bolzenschweißpistole eingesetzt. Die Pistole wird am Mantel angesetzt und ausgelöst; der Bolzen wird in weniger als einer Sekunde mit Hubzündung verschweißt. Die Schweißung ist vollständig durchgeschweißt, sodass der Bolzen fester Bestandteil des Mantels wird und nicht nur oberflächlich befestigt ist. Spezialwerkzeug oder Durchbrüche im Mantel sind nicht nötig.",
+        "Aufstecken der Faser: Keramikfaserstreifen oder vorgeschnittene Module werden Lage für Lage auf das Bolzenraster gesteckt, bis die erforderliche Dämmdicke erreicht ist. Der Bolzen hält die Lagen in Position und verhindert, dass die Matte durchhängt, bevor die Ferrulscheibe aufgesetzt wird.",
+        "Aufsetzen der Ferrulscheibe: Eine keramische Ferrulscheibe wird über die Bolzenspitze geschoben und an der Außenseite der letzten Faserlage angelegt, sodass das gesamte Paket unter Druck fixiert ist. Der Keramikkörper schützt den Metallbolzen vor den Spitzentemperaturen der Heißseite und hält den gesamten Faseraufbau mechanisch fest.",
+        "Optionale Kunststoffkappe: Während Transport und Bauphase kann auf jeden Bolzen eine Kunststoffkappe gesetzt werden, um Personen und die Bolzenspitze zu schützen, bevor die Faserlagen montiert werden."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "SEPL-25 Gewindebolzen werden eingesetzt, wenn der Anker durch vorgefertigte Keramikfasermodule statt durch lose Matten geführt werden muss. Es gibt zwei Schaftvarianten: Bolzen mit glattem Schaft für normale Mattenpakete und Bolzen mit gewelltem Schaft, deren Oberfläche sich mit der umgebenden Faser verzahnt und so das Risiko des Herausziehens bei Vibrationen oder Druckstößen verringert." },
+      { "type": "paragraph", "text": "Die gerändelte Spitze am freien Ende gibt der keramischen Ferrulscheibe zusätzlichen Halt und verhindert, dass sie im Betrieb nach oben wandert oder sich lockert. Die Bolzen sind zum Anschrauben (in eine vorab angeschweißte Mutter) und zum Anschweißen erhältlich und eignen sich daher für Neubauten ebenso wie für Instandsetzungen mit eingeschränktem Zugang zum Mantel." },
+      { "type": "list", "items": [
+        "Varianten: glatter Schaft, gewellter Schaft, gerändelte Spitze",
+        "Befestigung: angeschraubt (Gewinde M10, M12, M16) oder bolzengeschweißt",
+        "Legierungen: SS304, SS310, Inconel 600",
+        "Anwendungen: Keramikfasermodule, Steigrohre von FCC-Anlagen, Auskleidungen von Kesselkanälen, Zyklone von Zement-Vorwärmern"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Schmelzextraktionsnadeln sind die in der Feuerfestindustrie am häufigsten verwendeten Fasern, da sie weithin anerkannt und wirtschaftlich sind. Sie werden in vielen Legierungen, Längen und Durchmessern angeboten und lassen sich gut durch Förderschläuche pumpen." },
+      { "type": "paragraph", "text": "Die Vorteile von Verstärkungsfasern:" },
+      { "type": "list", "items": [
+        "Hohe Temperaturwechselbeständigkeit",
+        "Begrenzung der Rissbildung",
+        "Hohe Beständigkeit gegen Abplatzen",
+        "Hohe Beständigkeit gegen Vibrationen",
+        "Höhere Tragfähigkeit monolithischer Querschnitte"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Kaltgezogene Nadeln sind durch das Kaltziehen besonders fest. Edelstahl lässt sich nicht durch Wärmebehandlung härten, daher ist das Kaltziehen die Lösung. Die Nadeln werden geschnitten und lassen sich leicht in die Masse einmischen. Gängige Abmessungen sind: Länge 25–35 mm, Durchmesser 0,3–0,7 mm, Zugfestigkeit über 650 MPa." },
+      { "type": "paragraph", "text": "Die Vorteile von Verstärkungsfasern:" },
+      { "type": "list", "items": [
+        "Hohe Temperaturwechselbeständigkeit",
+        "Begrenzung der Rissbildung",
+        "Hohe Beständigkeit gegen Abplatzen",
+        "Hohe Beständigkeit gegen Vibrationen",
+        "Höhere Tragfähigkeit monolithischer Querschnitte"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Stahlfasern mit Endhaken werden aus hochwertigem, kohlenstoffarmem Stahldraht hergestellt. Das sorgt für gute Zähigkeit bei günstigem Preis." },
+      { "type": "paragraph", "text": "Die Vorteile von Verstärkungsfasern:" },
+      { "type": "list", "items": [
+        "Hohe Temperaturwechselbeständigkeit",
+        "Begrenzung der Rissbildung",
+        "Hohe Beständigkeit gegen Abplatzen",
+        "Hohe Beständigkeit gegen Vibrationen",
+        "Höhere Tragfähigkeit monolithischer Querschnitte"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Diese Fasern haben dieselben Eigenschaften wie die geraden kaltgezogenen Nadeln, sind aber gewellt, um der Feuerfestmasse die höchste Festigkeit zu geben." },
+      { "type": "paragraph", "text": "Die Vorteile von Verstärkungsfasern:" },
+      { "type": "list", "items": [
+        "Hohe Temperaturwechselbeständigkeit",
+        "Begrenzung der Rissbildung",
+        "Hohe Beständigkeit gegen Abplatzen",
+        "Hohe Beständigkeit gegen Vibrationen",
+        "Höhere Tragfähigkeit monolithischer Querschnitte"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering liefert viele Arten von Scheiben, Platten und Clips für Feuerfestanker und allgemeine Anwendungen." },
+      { "type": "paragraph", "text": "Wir fertigen runde und quadratische Ringe (mit und ohne Gewinde), rechteckige Ringe, rechteckige Gewinderinge sowie Halteclips, die über Bolzen geschoben werden, um die Auskleidung während der Montage zu halten." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Niedertemperaturdämmung, Anker auf der kalten Seite",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Allgemeiner Einsatz bei mittleren Temperaturen, nicht aggressive Atmosphären",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Oxidierende Atmosphären; zeitweise Temperaturwechsel bei hoher Temperatur",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Befeuerte Erhitzer, Strahlungszonen von Reformern, Standard-Keramikfaserauskleidungen",
+    "High-temperature oxidising service with excellent creep resistance": "Oxidierender Hochtemperaturbetrieb mit ausgezeichneter Kriechfestigkeit",
+    "Corrosive or mildly reducing process atmospheres": "Korrosive oder leicht reduzierende Prozessatmosphären",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Aufkohlende Atmosphären: petrochemische Spaltöfen, Verkokungsöfen",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Hochtemperatur-Reformer, Ethylen-Spaltöfen, stark oxidierender Betrieb",
+    "High-temperature applications with creep loading; hydrogen service": "Hochtemperaturanwendungen mit Kriechbeanspruchung; Wasserstoffbetrieb"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Hochtonerdehaltige Keramik (Al₂O₃ ≥ 60 %)"
+  }
+}

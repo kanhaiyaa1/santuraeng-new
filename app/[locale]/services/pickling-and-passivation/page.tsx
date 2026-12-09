@@ -5,7 +5,8 @@ import { Link } from '@/i18n/navigation';
 import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { btnPrimary } from '@/lib/ui';
-import { getProduct, type Product } from '@/content/products';
+import { type Product } from '@/content/products';
+import { getLocalizedProduct } from '@/content/product-i18n';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 type Props = { params: { locale: string } };
@@ -52,7 +53,7 @@ export default async function PicklingPassivationPage({ params: { locale } }: Pr
 
   const faq = t.raw('faq') as { q: string; a: string }[];
   const pageUrl = buildAlternates(PATH, locale).canonical;
-  const examples = EXAMPLE_PRODUCTS.map(getProduct).filter((p): p is Product => p !== undefined);
+  const examples = EXAMPLE_PRODUCTS.map((s) => getLocalizedProduct(s, locale)).filter((p): p is Product => p !== undefined);
   const rfqHref = { pathname: '/rfq', query: { service: SLUG } } as const;
 
   const jsonLd = [

@@ -145,6 +145,10 @@
     "names": {
       "AE": "Zjednoczone Emiraty Arabskie",
       "SA": "Arabia Saudyjska",
+      "KW": "Kuwejt",
+      "QA": "Katar",
+      "OM": "Oman",
+      "BH": "Bahrajn",
       "DE": "Niemcy",
       "TR": "Turcja",
       "BR": "Brazylia",
@@ -156,7 +160,13 @@
       "ES": "Hiszpania",
       "MX": "Meksyk",
       "GB": "Wielka Brytania",
-      "CA": "Kanada"
+      "CA": "Kanada",
+      "US": "Stany Zjednoczone",
+      "AT": "Austria",
+      "CZ": "Czechy",
+      "SE": "Szwecja",
+      "NO": "Norwegia",
+      "FI": "Finlandia"
     },
     "languages": {
       "en": "angielski",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} – {lining}. Wykonywane według rysunku przez Santura Engineering, producenta kotew ogniotrwałych w Mumbaju w Indiach.",
       "fibre": "{title} do zbrojenia materiałów ogniotrwałych od Santura Engineering, producenta kotew ogniotrwałych i włókien stalowych w Mumbaju w Indiach.",
@@ -235,7 +246,6 @@
       "ceramic": "Ceramiczny"
     },
     "description": "Opis",
-    "technicalEnglish": "Opisy techniczne są dostępne w języku angielskim.",
     "alloys": "Dostępne stopy",
     "grade": "Gatunek",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Zweryfikowane referencje w Europie",
     "referencesNote": "Dostawy dla cementowni potwierdzone przez każdego klienta.",
     "clientNoteConfirmed": "Dostawa potwierdzona przez klienta.",
-    "qualityTitle": "Potwierdzenia jakości"
+    "qualityTitle": "Potwierdzenia jakości",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "alsoSuppliedTitle": "Dostarczamy także dla {country}",
+    "nearbyTitle": "Sąsiednie rynki"
   },
   "contactPage": {
     "metaTitle": "Kontakt Santura Engineering | Producent kotew ogniotrwałych, Mumbaj",
@@ -1239,6 +1252,2302 @@
         "a": "Raport PMI ze zmierzoną zawartością pierwiastków, potwierdzenie gatunku względem specyfikacji oraz identyfikowalność według numeru wytopu do oryginalnego świadectwa hutniczego."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Kotwy Ogniotrwałe dla Cementu i Wapna | Santura",
+    "metaDescription": "Kotwy ogniotrwałe od 1980 roku do pieców cementowych, podgrzewaczy, kalcynatorów i chłodników: typy V, Y i karbowane, głównie z AISI 310. 25+ krajów.",
+    "navLabel": "Przemysł cementowy i wapienniczy",
+    "breadcrumb": "Cement i wapno",
+    "eyebrow": "Branże · Cement i wapno",
+    "h1": "Kotwy Ogniotrwałe do Pieców Cementowych, Wież Podgrzewacza, Chłodników i Kalcynatorów",
+    "subheading": "Cementownie stosują kotwione wyłożenia z betonów ogniotrwałych od cyklonów podgrzewacza po głowicę pieca i chłodnik klinkieru. Produkujemy kotwy V, Y, karbowane oraz wsporniki cegieł dla cementowni i zakładów wapienniczych, głównie z AISI 310 z atestami EN 10204 3.1, i od 1980 roku eksportujemy do ponad 25 krajów.",
+    "ctaHero": "Zapytaj o ofertę kotew dla cementowni",
+    "whyTitle": "Dlaczego cementownie potrzebują kotew ogniotrwałych",
+    "why": [
+      "Cementowy piec obrotowy to obracająca się stalowa rura o długości zwykle 50–100 m i średnicy 4–6 m, w której mączka surowcowa jest wypalana na klinkier w temperaturze materiału do około 1450 °C. Przed piecem wieża cyklonów i kalcynator podgrzewają i dekarbonizują mączkę; za nim chłodnik rusztowy odzyskuje ciepło z klinkieru. Każde z tych urządzeń ma wyłożenie ogniotrwałe, które chroni stalowy płaszcz i utrzymuje ciepło w procesie.",
+      "Wyłożenia z cegieł utrzymują się dzięki własnej geometrii, monolityczne betony ogniotrwałe już nie: mocuje się je do płaszcza metalowymi kotwami przyspawanymi do blachy. Beton ogniotrwały stosuje się tam, gdzie kształt jest złożony lub liczy się czas montażu: w cyklonach, kalcynatorach, kanałach wznośnych i powietrza trzeciego, na wlocie i wylocie pieca, w głowicy pieca oraz na ścianach i stropie chłodnika. Paliwa alternatywne, takie jak opony, paliwo z odpadów i biomasa, zwiększają obciążenie chemiczne tych wyłożeń, zwłaszcza w kalcynatorze i dolnych cyklonach.",
+      "Gdy wyłożenie zawiedzie, płaszcz się przegrzewa, co widać jako gorące punkty na piecu lub obudowie, i zakład zwykle musi stanąć. Konstrukcja, stop, rozstaw i montaż kotew należą do pierwszych rzeczy, które inżynierowie materiałów ogniotrwałych sprawdzają po awarii, dlatego specyfikacje cementowni określają je dokładnie."
+    ],
+    "zonesTitle": "Gdzie w cementowni stosuje się kotwy",
+    "zonesIntro": "Typowe warunki w poszczególnych strefach urządzeń. Temperatury są przybliżonymi temperaturami gazu lub materiału i zależą od konstrukcji pieca, paliwa i wydajności; temperatura na końcu kotwy, wewnątrz wyłożenia, jest znacznie niższa. Ostateczna konstrukcja kotwy wynika ze specyfikacji wyłożenia dostawcy materiałów ogniotrwałych.",
+    "labels": {
+      "temp": "Typowa temperatura",
+      "lining": "Wyłożenie",
+      "stress": "Główne obciążenia",
+      "anchor": "Typy kotew",
+      "alloy": "Typowy stop",
+      "notes": "Uwagi"
+    },
+    "zones": [
+      {
+        "name": "Wieża podgrzewacza (stopnie cyklonów 1–5)",
+        "temp": "Około 300–900 °C, rosnąco od górnego do dolnego stopnia",
+        "lining": "Betony ogniotrwałe: szamotowe w górnych cyklonach, wysokoglinowe i odporne na alkalia niżej",
+        "stress": "Ścieranie przez mączkę surowcową, atak alkaliów i siarki, cykle termiczne",
+        "anchor": "Kotwy V na ścianach cyklonów; kotwy Y na stropach cyklonów i w innych miejscach sufitowych",
+        "alloy": "AISI 304 w chłodniejszych górnych stopniach; AISI 310 w dolnych stopniach i strefach bogatych w alkalia",
+        "notes": "Stropy cyklonów to montaż sufitowy, w którym kotwy przenoszą ciężar betonu, więc kształt i rozstaw kotew są krytyczne. Rozstaw wynika z projektu wyłożenia i najczęściej wynosi 200–300 mm."
+      },
+      {
+        "name": "Kalcynator i kanał wznośny",
+        "temp": "Około 850–1100 °C",
+        "lining": "Betony wysokoglinowe, często odporne na alkalia lub z dodatkiem węglika krzemu",
+        "stress": "Atak alkaliów, siarki i chloru, nasilony przez paliwa alternatywne; wysoka temperatura",
+        "anchor": "Karbowane kotwy V, karbowane kotwy H lub kotwy Y do gęstych betonów",
+        "alloy": "AISI 310; 253MA lub wyższe stopy przy palnikach, jeśli wymaga tego specyfikacja",
+        "notes": "Kalcynator spala dużą część paliwa zakładu, zwykle około 60%. W kalcynatorach i kanałach wznośnych preferuje się betony, bo można je szybko zamontować podczas postoju."
+      },
+      {
+        "name": "Kanał powietrza trzeciego",
+        "temp": "Około 800–1000 °C",
+        "lining": "Betony odporne na ścieranie",
+        "stress": "Silne ścieranie przez pył klinkierowy, zwłaszcza na łukach i przepustnicach",
+        "anchor": "Kotwy V na odcinkach prostych; kotwy karbowane na łukach, przepustnicach i w innych strefach zużycia",
+        "alloy": "AISI 310",
+        "notes": "Kanał doprowadza gorące powietrze z głowicy pieca lub chłodnika do kalcynatora. Ze względu na zapylenie klinkierem głównym kryterium doboru jest odporność na ścieranie."
+      },
+      {
+        "name": "Wlot i wylot pieca",
+        "temp": "Wlot około 900–1100 °C; wylot około 1000–1200 °C",
+        "lining": "Beton na stożku wlotowym, wylocie i pierścieniu wylotowym; cegła wzdłuż pieca",
+        "stress": "Cykle termiczne, obciążenia mechaniczne od obrotu i owalizacji płaszcza, atak alkaliów na wlocie",
+        "anchor": "Kotwy V lub Y w odcinkach betonowych; ciężkie kotwy w gęstych segmentach pierścienia wylotowego",
+        "alloy": "AISI 310",
+        "notes": "Metalowe kotwy mają tylko odcinki pieca wyłożone betonem. Wymurowane strefy przejściowe i strefa spiekania nie są kotwione (zob. następny punkt)."
+      },
+      {
+        "name": "Głowica pieca i pierścień wylotowy",
+        "temp": "Około 1000–1400 °C na stronie gorącej",
+        "lining": "Betony wysokoglinowe lub z węglikiem krzemu; w niektórych konstrukcjach cegła",
+        "stress": "Szok termiczny, ścieranie przez spadający klinkier i pył, atak chemiczny",
+        "anchor": "Kotwy Y, karbowane kotwy V i H; wsporniki cegieł tam, gdzie ściany są murowane",
+        "alloy": "AISI 310; wyższe stopy, takie jak 253MA lub Inconel 601, tylko gdy wymaga tego specyfikacja",
+        "notes": "Głowica i pierścień wylotowy na wylocie pieca należą do najbardziej wymagających miejsc w zakładzie i często wykłada się je kształtkami prefabrykowanymi lub indywidualnymi systemami kotew i betonu."
+      },
+      {
+        "name": "Chłodnik klinkieru",
+        "temp": "Do około 1200 °C w części gorącej; poniżej około 400 °C w części zimnej",
+        "lining": "Betony na ścianach i stropie; w niektórych konstrukcjach cegła lub prefabrykaty",
+        "stress": "Szybkie zmiany temperatury, szok termiczny, ścieranie klinkierem",
+        "anchor": "Kotwy V na ścianach; kotwy Y na stropie i w innych miejscach sufitowych",
+        "alloy": "AISI 310 w części gorącej; w części zimnej można stosować AISI 304",
+        "notes": "Stropy chłodników to częste miejsce awarii kotew: osady pyłu na stropie i różnice rozszerzalności kotwy, płaszcza i betonu podnoszą temperaturę i naprężenia kotwy. Właściwy stop i rozstaw są tu najważniejsze."
+      }
+    ],
+    "kilnTitle": "Wewnątrz pieca obrotowego: gdzie kotwy są stosowane, a gdzie nie",
+    "kilnIntro": "Większość długości pieca jest wymurowana. Metalowe kotwy stosuje się tylko w odcinkach betonowych na obu końcach.",
+    "kilnCols": {
+      "zone": "Strefa pieca",
+      "temp": "Typowa temperatura",
+      "lining": "Wyłożenie",
+      "anchors": "Kotwy metalowe"
+    },
+    "kiln": [
+      {
+        "zone": "Stożek i strefa wlotowa",
+        "temp": "Około 900–1100 °C",
+        "lining": "Beton",
+        "anchors": "Tak: kotwy V lub Y"
+      },
+      {
+        "zone": "Górna strefa przejściowa",
+        "temp": "Około 1100–1300 °C",
+        "lining": "Cegła",
+        "anchors": "Nie"
+      },
+      {
+        "zone": "Strefa spiekania",
+        "temp": "Materiał do około 1450 °C",
+        "lining": "Cegła magnezytowa lub magnezytowo-spinelowa",
+        "anchors": "Nie: powyżej granicy każdego stopu na kotwy"
+      },
+      {
+        "zone": "Dolna strefa przejściowa",
+        "temp": "Około 1100–1350 °C",
+        "lining": "Cegła",
+        "anchors": "Nie"
+      },
+      {
+        "zone": "Wylot i pierścień wylotowy",
+        "temp": "Około 1000–1200 °C",
+        "lining": "Beton lub segmenty prefabrykowane",
+        "anchors": "Tak: ciężkie kotwy"
+      }
+    ],
+    "kilnNote": "Strefa spiekania nie ma metalowych kotew. Jej wymurówkę utrzymuje pierścieniowa geometria płaszcza pieca; metalowe kotwy występują tylko tam, gdzie zamontowano beton.",
+    "selectionTitle": "Dobór typu kotwy",
+    "selectionCols": {
+      "type": "Typ kotwy",
+      "product": "Produkt",
+      "bestFor": "Zastosowanie",
+      "alloys": "Typowe stopy",
+      "advantage": "Dlaczego się ją stosuje"
+    },
+    "selection": {
+      "v": {
+        "type": "Kotwa V",
+        "bestFor": "Ściany cyklonów, proste odcinki kanału powietrza trzeciego, ściany chłodnika",
+        "advantage": "Prosta, ekonomiczna i szybka w spawaniu; do betonów od lekkich po bardzo gęste"
+      },
+      "corrugatedV": {
+        "type": "Karbowana okrągła kotwa V",
+        "bestFor": "Ściany kalcynatora, łuki kanałów, wlot pieca",
+        "advantage": "Karbowane ramiona trzymają gęsty beton i opierają się wyrwaniu przy cyklach termicznych; nadają się do spawania pistoletem"
+      },
+      "flatY": {
+        "type": "Płaska kotwa Y",
+        "bestFor": "Stropy cyklonów, stropy chłodników i inne miejsca sufitowe",
+        "advantage": "Płaskie wąsy rozginane po przyspawaniu dobrze utrzymują beton w pozycji sufitowej"
+      },
+      "splitY": {
+        "type": "Rozcięta kotwa Y",
+        "bestFor": "Ogólne strefy betonowe, kanały, ściany podgrzewacza i chłodnika",
+        "advantage": "Najczęściej stosowana kotwa do betonów, od lekkich po gęste; nadaje się do spawania kołków i pistoletem"
+      },
+      "h": {
+        "type": "Karbowana kotwa H",
+        "bestFor": "Gęsty beton w mocno obciążonych strefach, takich jak głowica pieca",
+        "advantage": "Zaprojektowana do spawania ręcznego; karbowanie poprawia trzymanie w gęstych betonach"
+      },
+      "bullhorn": {
+        "type": "Karbowana kotwa bullhorn",
+        "bestFor": "Betony o lekkiej i średniej gęstości w kanałach i obudowach",
+        "advantage": "Karbowana kotwa powszechnie stosowana w cementowniach; niektóre wersje nadają się do spawania pistoletem"
+      },
+      "brick": {
+        "type": "Wsporniki, pazury i zszywki do cegieł",
+        "bestFor": "Murowane ściany podgrzewacza, głowicy pieca i chłodnika",
+        "advantage": "Podtrzymują i utrzymują wymurówki; wykonywane według geometrii cegieł"
+      }
+    },
+    "alloyTitle": "Stopy i temperatury",
+    "alloyCols": {
+      "grade": "Stop",
+      "temp": "Przybl. maks. na końcu kotwy",
+      "use": "Typowe zastosowanie w cementowni"
+    },
+    "alloyUse": {
+      "304": "Górne cyklony podgrzewacza, zimna część chłodnika",
+      "309": "Temperatury pośrednie, jeśli tak określono",
+      "310": "Standardowy stop kotew w cementowni: dolne cyklony, kalcynator, kanały, wlot i wylot pieca, głowica, gorąca część chłodnika",
+      "601": "Tylko wyjątkowe miejsca, gdy specyfikacja wymaga stopu niklu",
+      "253MA": "Gorące strefy utleniające, w których potrzebna jest lepsza odporność na utlenianie i pełzanie niż w 310"
+    },
+    "alloyNote": "Przybliżone maksymalne temperatury na końcu kotwy przy pracy ciągłej, według publikowanych wytycznych kotwienia materiałów ogniotrwałych. Koniec kotwy jest znacznie chłodniejszy od strony gorącej ze względu na gradient temperatury w wyłożeniu; dlatego kotwy z AISI 310 pracują w strefach, których strona gorąca przekracza 927 °C. Cementownie pilnują kosztów i stosują 310 wszędzie tam, gdzie wystarcza; ostateczny gatunek wyznacza obliczenie cieplne projektanta wyłożenia.",
+    "limeTitle": "Piece wapiennicze",
+    "lime": [
+      "Obrotowe piece wapiennicze mają te same urządzenia co piece cementowe, w mniejszej skali: podgrzewacz lub część wlotową, piec obrotowy, głowicę i chłodnik. Temperatury wypalania są niższe niż dla klinkieru. Beton stosuje się na wlocie, wylocie i w głowicy i mocuje tymi samymi kotwami V i Y, zwykle z AISI 310 w strefach gorących i AISI 304 w chłodniejszych.",
+      "Piece szybowe mają nieruchomy płaszcz, więc ich kotwy nie przenoszą obciążeń od obrotu. Ich wielowarstwowe wyłożenia wykorzystują kotwiony beton tam, gdzie przewiduje to projekt, na przykład w strefach przejściowych i przy otworach, a kotwy dostarczamy według rysunku producenta pieca."
+    ],
+    "whyUsTitle": "Dlaczego cementownie współpracują z Santura",
+    "whyUs": [
+      {
+        "title": "Produkujemy kotwy od 1980 roku",
+        "text": "Kotwy ogniotrwałe są naszym głównym produktem od ponad czterdziestu lat, a cementownie należą do naszych głównych rynków."
+      },
+      {
+        "title": "Europejskie referencje cementowe",
+        "text": "Dostarczaliśmy dla CEMEX w Chorwacji (dostawy na remont pieca, 2024–2026), Hiszpanii (zakład Alcanar) i Czechach (utrzymanie ruchu i wymiana wyłożeń)."
+      },
+      {
+        "title": "Wszystkie strefy od jednego dostawcy",
+        "text": "Kotwy V, Y, karbowane, H i bullhorn, wsporniki cegieł oraz włókna ze stali nierdzewnej, ze stali węglowej, 304, 309, 310, 253MA i stopów niklu, takich jak Inconel 601."
+      },
+      {
+        "title": "Według Twojego rysunku",
+        "text": "Niestandardowe wysokości, długości ramion, kąty wąsów i podstawy dla konkretnych konstrukcji cyklonów, kalcynatorów lub chłodników."
+      },
+      {
+        "title": "Certyfikowany materiał",
+        "text": "Oryginalne atesty hutnicze EN 10204 3.1 i weryfikacja stopu metodą PMI przy każdym zamówieniu."
+      }
+    ],
+    "moreTitle": "Powiązane produkty",
+    "allAnchors": "Wszystkie kotwy ogniotrwałe",
+    "steelFibres": "Włókna stalowe do betonów ogniotrwałych",
+    "countriesTitle": "Rynki cementowe, które obsługujemy",
+    "countriesText": "Strony krajów z lokalnymi producentami cementu, trasami wysyłek i dokumentacją:",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jakie typy kotew stosuje się w cyklonach podgrzewacza pieca cementowego?",
+        "a": "Na ścianach cyklonów stosuje się kotwy V, a na stropach i w innych miejscach sufitowych kotwy Y, ponieważ tam kotwa przenosi ciężar betonu. AISI 304 jest typowy w chłodniejszych górnych stopniach, a AISI 310 w dolnych stopniach i przy silnym ataku alkaliów. Rozstaw wynika z projektu wyłożenia i najczęściej wynosi 200–300 mm, zależnie od gęstości betonu i grubości wyłożenia."
+      },
+      {
+        "q": "Dlaczego w strefie spiekania pieca cementowego nie ma metalowych kotew?",
+        "a": "Temperatura materiału w strefie spiekania sięga około 1450 °C, a płomienia jest znacznie wyższa, powyżej granicy pracy każdego praktycznego stopu na kotwy; nawet Inconel 601 jest ograniczony do około 1093 °C. Strefa jest wyłożona cegłą magnezytową lub magnezytowo-spinelową, utrzymywaną przez pierścieniową geometrię płaszcza. Metalowe kotwy stosuje się tylko tam, gdzie zamontowano beton, głównie na wlocie pieca, wylocie i pierścieniu wylotowym."
+      },
+      {
+        "q": "Co powoduje awarie kotew ogniotrwałych w chłodnikach klinkieru?",
+        "a": "Najczęstsze przyczyny to przegrzanie kotew, na przykład gdy pył gromadzi się na stropie chłodnika i podnosi temperaturę wyłożenia i płaszcza; różnice rozszerzalności cieplnej kotwy, płaszcza i betonu; rozstaw niedopasowany do betonu; oraz atak chemiczny. Stosowanie AISI 310 zamiast 304 w części gorącej i przestrzeganie rozstawu projektanta wyłożenia wydłuża żywotność kotew."
+      },
+      {
+        "q": "Jaki stop stosować na kotwy kalcynatora?",
+        "a": "AISI 310 (około 25% chromu i 20% niklu) jest standardowym wyborem, z maksymalną temperaturą na końcu kotwy około 927 °C przy pracy ciągłej. Kalcynatory pracują w około 850–1100 °C, a paliwa alternatywne dokładają atak alkaliów, siarki i chloru. Gdy specyfikacja wymaga większego zapasu przy palnikach, stosuje się wyższe stopy, takie jak 253MA. Preferowane są profile karbowane, bo lepiej zakleszczają się w gęstych betonach wysokoglinowych stosowanych w kalcynatorach."
+      },
+      {
+        "q": "Czy Santura dostarcza kotwy do pieców wapienniczych?",
+        "a": "Tak. Obrotowe piece wapiennicze stosują w wyłożonych betonem strefach wlotu, wylotu i głowicy te same systemy kotew V i Y co piece cementowe, zwykle z AISI 310 i AISI 304, a do pieców szybowych dostarczamy kotwy według rysunku producenta pieca. Każde zamówienie ma atesty EN 10204 3.1."
+      }
+    ],
+    "ctaTitle": "Planujesz postój pieca lub wymianę wyłożenia?",
+    "ctaText": "Prześlij rysunek, specyfikację wyłożenia lub listę kotew, a przygotujemy ofertę z materiałem, ilościami i terminem dostawy.",
+    "ctaRfq": "Zapytaj o ofertę",
+    "ctaContact": "Skontaktuj się z nami"
+  },
+  "oilGasPage": {
+    "metaTitle": "Kotwy Ogniotrwałe dla Ropy i Gazu | Santura",
+    "metaDescription": "Kotwy ogniotrwałe od 1980 roku do rafinerii, instalacji FCC, pieców, instalacji siarki i krakerów: typy V, Y, karbowane i do włókna. 25+ krajów.",
+    "navLabel": "Przemysł naftowy i gazowy",
+    "breadcrumb": "Ropa i gaz",
+    "eyebrow": "Branże · Ropa i gaz",
+    "h1": "Kotwy Ogniotrwałe dla Rafinerii, Zakładów Petrochemicznych i Przeróbki Gazu",
+    "subheading": "Instalacje FCC, piece procesowe, instalacje odzysku siarki, reformery i krakery opierają się na kotwionych wyłożeniach ogniotrwałych. Produkujemy kotwy V, Y, karbowane i kołki do włókna, a także części pieców, według specyfikacji Państwa projektu, ze świadectwami EN 10204 3.1 i raportami PMI, i od 1980 roku eksportujemy do ponad 25 krajów.",
+    "ctaHero": "Zapytaj o ofertę kotew dla ropy i gazu",
+    "whyTitle": "Dlaczego instalacje naftowe i gazowe potrzebują kotew ogniotrwałych",
+    "why": [
+      "Rafineria, zakład petrochemiczny czy instalacja przeróbki gazu eksploatuje dziesiątki wyłożonych ogniotrwale zbiorników, pieców, kanałów i rurociągów transferowych. Wyłożenia te są narażone na wysokie temperatury, erozję przez cząstki katalizatora i koksu oraz korozyjne atmosfery zawierające wodór i związki siarki. Wyłożenie chroni stalowy płaszcz i utrzymuje niską temperaturę obudowy; jego awaria może skończyć się gorącymi punktami, stratą energii, a nawet nieplanowanym postojem.",
+      "Monolityczne wyłożenia odlewane i torkretowane są utrzymywane przez metalowe kotwy przyspawane do płaszcza. Maty i moduły z włókna ceramicznego w piecach procesowych mocuje się przyspawanymi kołkami i szpilkami. Wyłożenia z cegły, takie jak gorąca warstwa pieca reakcyjnego instalacji odzysku siarki, spoczywają na zakotwionej warstwie podkładowej z betonu ogniotrwałego. Niektóre wyłożenia odporne na erozję w instalacjach FCC i komorach kotłów odzysknicowych wykorzystują hexmesh zamiast pojedynczych kotew.",
+      "Materiał, kształt, rozstaw i spawanie kotew określa specyfikacja projektu, zwykle oparta na API 936 i normach właściciela lub licencjodawcy. Większość kotew kupuje się na planowane postoje remontowe, ze stałymi terminami dostaw, a każda kotwa musi dotrzeć z dokumentacją materiałową."
+    ],
+    "unitsTitle": "Gdzie stosuje się kotwy w rafineriach i zakładach petrochemicznych",
+    "unitsIntro": "Typowe warunki według instalacji. Temperatury są przybliżonymi temperaturami procesu lub spalin i zależą od konstrukcji i eksploatacji; temperatura na końcu kotwy, wewnątrz wyłożenia, jest znacznie niższa. Ostateczny projekt kotwy wynika ze specyfikacji wyłożenia.",
+    "cols": {
+      "component": "Element",
+      "temp": "Typowa temperatura",
+      "lining": "Wyłożenie",
+      "anchors": "Kotwy"
+    },
+    "units": [
+      {
+        "name": "Instalacja fluidalnego krakingu katalitycznego (FCC)",
+        "intro": "Instalacja FCC wykorzystuje więcej kombinacji materiałów ogniotrwałych niż jakakolwiek inna instalacja rafineryjna. Główną przyczyną zużycia wyłożenia jest erozja przez krążący katalizator, dlatego przy doborze kotwy najważniejsze jest utrzymanie gęstego betonu.",
+        "rows": [
+          {
+            "component": "Riser i reaktor",
+            "temp": "Proces ok. 500–550 °C; katalizator wpływa z regeneratora w temperaturze ok. 650–760 °C",
+            "lining": "Gęsty beton odporny na erozję; warstwa izolacyjna w układach dwuwarstwowych",
+            "anchors": "Karbowane kotwy V lub hexmesh dla warstwy erozyjnej; kotwy V dla warstwy izolacyjnej; AISI 304 lub 310"
+          },
+          {
+            "component": "Regenerator",
+            "temp": "Ok. 650–760 °C; więcej przy dopalaniu (afterburn)",
+            "lining": "Betony odporne na erozję i izolacyjne",
+            "anchors": "Kotwy V i karbowane V na ścianach; kotwy Y na kopule i w strefach sufitowych; AISI 310"
+          },
+          {
+            "component": "Cyklony",
+            "temp": "Ok. 650–760 °C w regeneratorze",
+            "lining": "Cienkie wyłożenie odporne na erozję na zakrzywionych powierzchniach",
+            "anchors": "Zwykle hexmesh; pojedyncze kotwy dobrane do małych promieni, gdy konstrukcja na to pozwala"
+          },
+          {
+            "component": "Standpipe'y i rurociągi transferowe",
+            "temp": "Ok. 500–760 °C",
+            "lining": "Beton odporny na erozję",
+            "anchors": "Karbowane kotwy V lub hexmesh; AISI 310"
+          },
+          {
+            "component": "Kanały spalin i zasuwy suwakowe",
+            "temp": "Ok. 300–700 °C",
+            "lining": "Beton izolacyjny; odporny na erozję przy dużych prędkościach",
+            "anchors": "Kotwy V; AISI 304 w chłodniejszych kanałach, AISI 310 w pobliżu regeneratora"
+          }
+        ],
+        "notes": [
+          "Dopalanie w regeneratorze może podnieść temperaturę powyżej projektowej, dlatego stop kotwy wymaga zapasu.",
+          "Postoje instalacji FCC są krótkie, więc kotwy muszą dotrzeć kompletne, posortowane według stref i w pełni udokumentowane."
+        ]
+      },
+      {
+        "name": "Piece procesowe i podgrzewacze",
+        "intro": "Piece ropy surowej, próżniowe, koksowania, visbreakingu, hydrorafinacji i hydrokrakingu buduje się zgodnie z API 560. Ich wyłożenia wykonuje się z włókna ceramicznego, betonu ogniotrwałego, cegły izolacyjnej lub ich połączenia.",
+        "rows": [
+          {
+            "component": "Ściany strefy radiacyjnej",
+            "temp": "Ok. 800–1100 °C po stronie gorącej",
+            "lining": "Mata lub moduły z włókna ceramicznego; beton ogniotrwały; cegła izolacyjna z warstwą podkładową",
+            "anchors": "Przyspawane kołki do włókna z podkładkami zatrzaskowymi, szpilki gwintowane do modułów lub kotwy V do betonu; AISI 304 lub 310"
+          },
+          {
+            "component": "Trzon",
+            "temp": "Ok. 800–1000 °C",
+            "lining": "Beton ogniotrwały, często z gęstą warstwą gorącą, lub cegła",
+            "anchors": "Kotwy V w warstwach betonu"
+          },
+          {
+            "component": "Strop i sklepienie",
+            "temp": "Ok. 800–1100 °C",
+            "lining": "Moduły z włókna ceramicznego lub beton ogniotrwały",
+            "anchors": "Szpilki modułów lub kotwy Y przy betonie sufitowym; AISI 310 w gorącej pracy"
+          },
+          {
+            "component": "Strefa konwekcyjna, czopuch i komin",
+            "temp": "Ok. 200–600 °C",
+            "lining": "Beton izolacyjny lub włókno ceramiczne",
+            "anchors": "Kotwy V lub kołki do włókna; AISI 304 zwykle wystarcza"
+          }
+        ],
+        "notes": [
+          "Kamienie palnikowe to prefabrykowane kształtki mocowane konstrukcją palnika, a nie kotwami drutowymi.",
+          "Piece opalane ciężkim olejem opałowym wytwarzają popiół wanadowo-sodowy, który w wysokiej temperaturze atakuje zarówno materiał ogniotrwały, jak i części metalowe.",
+          "Rozmieszczenie kotew nie może tworzyć mostków termicznych przegrzewających płaszcz."
+        ]
+      },
+      {
+        "name": "Instalacja odzysku siarki (proces Clausa)",
+        "intro": "Piec reakcyjny instalacji odzysku siarki to jedno z najtrudniejszych zastosowań materiałów ogniotrwałych w rafinerii lub zakładzie gazowym, a awaria wyłożenia może uwolnić siarkowodór i dwutlenek siarki.",
+        "rows": [
+          {
+            "component": "Piec reakcyjny (reaktor termiczny)",
+            "temp": "Powyżej ok. 1100 °C; więcej przy wzbogacaniu tlenem, nawet ponad 1500 °C",
+            "lining": "Gorąca warstwa z cegły wysokoglinowej na izolacyjnej warstwie betonu",
+            "anchors": "Kotwy metalowe utrzymują tylko beton podkładowy; warstwa cegły nie jest kotwiona. Zwykle AISI 310"
+          },
+          {
+            "component": "Komora i dno sitowe kotła odzysknicowego",
+            "temp": "Gaz z pieca przy wlotowym dnie sitowym",
+            "lining": "Beton na komorze i dnie sitowym, z ceramicznymi tulejkami w rurach",
+            "anchors": "Kotwy V lub hexmesh na komorze; ceramiczne tulejki chronią wloty rur"
+          },
+          {
+            "component": "Dopalacz (utleniacz termiczny) i komin",
+            "temp": "Ok. 650–1000 °C",
+            "lining": "Beton ogniotrwały, cegła lub włókno ceramiczne",
+            "anchors": "Kotwy V i Y do betonu, kołki do maty; AISI 310 w strefach gorących"
+          },
+          {
+            "component": "Konwertory, kondensatory i wyłożone rurociągi",
+            "temp": "Ok. 200–350 °C",
+            "lining": "Beton izolacyjny tam, gdzie jest wyłożenie wewnętrzne",
+            "anchors": "Kotwy V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Związki siarki atakują metale w wysokiej temperaturze, a stopy o wysokiej zawartości niklu są podatne na siarczkowanie. Stop kotwy wynika ze specyfikacji licencjodawcy lub właściciela dla danej strefy.",
+          "Wzbogacanie tlenem, stosowane w celu zwiększenia wydajności instalacji, podnosi temperaturę pieca i wymagania wobec całego systemu wyłożenia."
+        ]
+      },
+      {
+        "name": "Reformery i instalacje wodoru",
+        "intro": "Parowe reformery metanu i piece reformingu benzyny łączą dużą komorę spalania z izolowanymi od wewnątrz rurociągami gorącego gazu.",
+        "rows": [
+          {
+            "component": "Komora spalania reformera",
+            "temp": "Spaliny ok. 900–1000 °C",
+            "lining": "Moduły lub maty z włókna ceramicznego; beton izolacyjny lub cegła izolacyjna",
+            "anchors": "Kołki do włókna i szpilki modułów; kotwy V do betonu; AISI 310"
+          },
+          {
+            "component": "Kolektory wylotowe i rurociągi transferowe do kotła odzysknicowego",
+            "temp": "Gaz procesowy bogaty w wodór, ok. 800–950 °C",
+            "lining": "Gęsty, niskokrzemionkowy beton odporny na wodór",
+            "anchors": "Kotwy V lub karbowane V; AISI 310 lub według specyfikacji"
+          },
+          {
+            "component": "Kanały spalin",
+            "temp": "Ok. 300–1000 °C",
+            "lining": "Beton izolacyjny lub włókno ceramiczne",
+            "anchors": "Kotwy V i kołki do włókna"
+          }
+        ],
+        "notes": [
+          "Połączenia kolektorów, rurociągów transferowych i kotła podlegają różnej rozszerzalności cieplnej; rozmieszczenie kotew i szczeliny dylatacyjne wynikają ze szczegółów projektanta wyłożenia."
+        ]
+      },
+      {
+        "name": "Krakery etylenu i piece petrochemiczne",
+        "intro": "Piece krakingu parowego pracują z jednymi z najwyższych temperatur komory spalania w przemyśle procesowym.",
+        "rows": [
+          {
+            "component": "Komora pieca krakingowego",
+            "temp": "Ok. 1000–1200 °C",
+            "lining": "Moduły z włókna ceramicznego, cegła izolacyjna lub beton ogniotrwały",
+            "anchors": "Szpilki modułów i kołki do włókna; kotwy V do betonu; AISI 310"
+          },
+          {
+            "component": "Wlot wymiennika na linii transferowej (TLE)",
+            "temp": "Gaz krakingowy ok. 800–850 °C",
+            "lining": "Gęsty beton odporny na erozję",
+            "anchors": "Kotwy V lub karbowane V; AISI 310 lub 253MA według specyfikacji"
+          },
+          {
+            "component": "Kanały i komin",
+            "temp": "Ok. 200–500 °C",
+            "lining": "Beton izolacyjny lub włókno ceramiczne",
+            "anchors": "Kotwy V lub kołki do włókna; AISI 304"
+          }
+        ],
+        "notes": [
+          "Wyłożenie wlotu TLE jest stałą pozycją w planie utrzymania ruchu, więc trwały system kotwienia wydłuża odstępy między wymianami wyłożenia."
+        ]
+      }
+    ],
+    "hexmeshNote": "Hexmesh (hex steel) jest powszechnie wymagany dla cienkich wyłożeń odpornych na erozję w cyklonach FCC oraz w niektórych rurociągach transferowych i komorach kotłów. Nie produkujemy hexmeshu. Tam, gdzie projekt wyłożenia przewiduje pojedyncze kotwy, dostarczamy karbowane kotwy V i inne kotwy do betonu według rysunku.",
+    "selectionTitle": "Dobór typu kotwy",
+    "selectionCols": {
+      "type": "Typ kotwy",
+      "product": "Produkt",
+      "bestFor": "Zastosowanie",
+      "alloys": "Typowe stopy",
+      "advantage": "Dlaczego jest stosowana"
+    },
+    "selection": {
+      "v": {
+        "type": "Kotwa V",
+        "bestFor": "Betonowe ściany pieców, kanałów i kominów; izolacyjne warstwy podkładowe; konwertory i rurociągi instalacji siarki",
+        "advantage": "Najczęściej stosowana kotwa do betonu w rafineriach; prosta, ekonomiczna i szybka w spawaniu"
+      },
+      "corrugatedV": {
+        "type": "Karbowana okrągła kotwa V",
+        "bestFor": "Wyłożenia FCC odporne na erozję, rurociągi transferowe, wloty TLE, beton podkładowy instalacji siarki",
+        "advantage": "Karbowane ramiona zakleszczają się w gęstym betonie i opierają się wyrwaniu przy cyklach termicznych; nadaje się do spawania pistoletowego"
+      },
+      "flatY": {
+        "type": "Płaska kotwa Y",
+        "bestFor": "Stropy, kopuły regeneratora i inne sufitowe lub grube wyłożenia betonowe",
+        "advantage": "Płaskie ramiona rozgięte po przyspawaniu zapewniają mocne utrzymanie w pozycji sufitowej"
+      },
+      "splitY": {
+        "type": "Dzielona kotwa Y",
+        "bestFor": "Trzony i ściany pieców, kanały i beton reformerów",
+        "advantage": "Szeroko stosowana do betonów lekkich i gęstych; nadaje się do zgrzewania kołków i spawania pistoletowego"
+      },
+      "h": {
+        "type": "Karbowana kotwa H",
+        "bestFor": "Gęsty beton w strefach dużych obciążeń",
+        "advantage": "Zaprojektowana do spawania ręcznego; karbowanie poprawia utrzymanie w gęstych betonach"
+      },
+      "bullhorn": {
+        "type": "Karbowana kotwa bullhorn",
+        "bestFor": "Skrzynie pieców i obudowy FCC z betonami lekkimi i średnimi",
+        "advantage": "Karbowane ramiona z szeroką podstawą; niektóre wersje nadają się do spawania pistoletowego"
+      },
+      "fibre": {
+        "type": "Kołki do włókna, szpilki gwintowane i podkładki",
+        "bestFor": "Wyłożenia z mat i modułów z włókna ceramicznego w piecach procesowych, reformerach i krakerach",
+        "advantage": "Przyspawane kołki z podkładkami zatrzaskowymi, szpilki gwintowane oraz ceramiczne tulejki i podkładki do najgorętszych miejsc"
+      },
+      "brick": {
+        "type": "Kotwy ściągające i wsporniki cegieł",
+        "bestFor": "Ściany z cegły i cegły izolacyjnej w piecach, piecach siarki i dopalaczach",
+        "advantage": "Łączą ściany ceglane z płaszczem i przenoszą ich ciężar"
+      }
+    },
+    "alloyTitle": "Stopy i temperatury",
+    "alloyCols": {
+      "grade": "Stop",
+      "temp": "Przybl. maks. na końcu kotwy",
+      "use": "Typowe zastosowanie w ropie i gazie"
+    },
+    "alloyUse": {
+      "304": "Kominy, strefy konwekcyjne, konwertory i kondensatory instalacji siarki, izolacyjne warstwy podkładowe",
+      "309": "Temperatury pośrednie, gdy jest wymagany",
+      "310": "Typowy wybór powyżej ok. 800 °C: instalacje FCC, strefy radiacyjne pieców, reformery i krakery, beton podkładowy instalacji siarki",
+      "601": "Wyjątkowe miejsca utleniające, w których specyfikacja wymaga stopu niklu; nie jest wyborem domyślnym w atmosferze zawierającej siarkę",
+      "253MA": "Gorące, utleniające miejsca, w których potrzebna jest lepsza odporność na utlenianie i pełzanie niż w 310"
+    },
+    "alloyNote": "Przybliżone maksymalne temperatury na końcu kotwy przy pracy ciągłej, według publikowanych wytycznych kotwienia materiałów ogniotrwałych. Koniec kotwy jest znacznie chłodniejszy niż strona gorąca z powodu gradientu temperatury w wyłożeniu. Atmosfera ma takie samo znaczenie jak temperatura: związki siarki, popiół wanadowy i warunki redukcyjne mogą wykluczyć stop, który wystarczyłby w czystej, utleniającej atmosferze. Dostarczamy także 316, 321, 330 i Alloy 800, jeśli wymaga tego specyfikacja.",
+    "standardsTitle": "Normy kotwienia materiałów ogniotrwałych w ropie i gazie",
+    "standardsIntro": "Projekty naftowe i gazowe określają kotwy za pomocą niewielkiej liczby norm branżowych i firmowych. Produkujemy według rysunków kotew, materiałów i wymagań inspekcyjnych ze specyfikacji, którą nam Państwo przekażą.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Kontrola jakości montażu materiałów ogniotrwałych: inspekcja i badania monolitycznych wyłożeń i materiałów, w tym kotew. API certyfikuje również indywidualnych inspektorów materiałów ogniotrwałych według API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Piece procesowe do ogólnej pracy w rafineriach, w tym wymagania dotyczące materiałów ogniotrwałych i kotwienia płaszczy pieców."
+      },
+      {
+        "code": "Saudi Aramco seria SAES-N",
+        "text": "Normy Saudi Aramco dotyczące materiałów ogniotrwałych: SAES-N-100 dla systemów ogniotrwałych, kolejne normy dla montażu betonów i wyłożeń o bardzo wysokiej odporności na erozję oraz rysunki typowe szczegółów kotwienia."
+      },
+      {
+        "code": "Normy ADNOC",
+        "text": "Normy inżynieryjne i specyfikacje projektowe Grupy ADNOC, określające systemy ogniotrwałe i materiały kotew dla obiektów ADNOC."
+      },
+      {
+        "code": "Shell DEP i specyfikacje licencjodawców",
+        "text": "Design and Engineering Practices firmy Shell oraz specyfikacje licencjodawców procesów FCC, reformingu i odzysku siarki określają typy, rozstawy i materiały kotew dla instalacji licencjonowanych."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: szczegóły montażu kotew i akcesoriów ogniotrwałych, z rozstawami kotew V, Y i longhorn w zależności od grubości wyłożenia."
+      }
+    ],
+    "standardsNote": "Wymienienie normy nie oznacza zatwierdzenia przez firmę, która ją wydaje. Zatwierdzenie przez właściciela i wykonawcę odbywa się dla każdego projektu osobno.",
+    "accessoriesTitle": "Inne części pieców, które produkujemy",
+    "accessories": {
+      "tubeSupports": "Podpory, prowadnice i tuleje rur",
+      "counterWeights": "Systemy przeciwwag do rur pieców",
+      "doors": "Drzwiczki obserwacyjne i wzierniki",
+      "gaskets": "Uszczelki i uszczelnienia z włókna ceramicznego",
+      "pmi": "Badania PMI części ze stopów"
+    },
+    "whyUsTitle": "Dlaczego rafinerie i wykonawcy współpracują z Santura",
+    "whyUs": [
+      {
+        "title": "Kotwy od 1980 roku",
+        "text": "Kotwy ogniotrwałe są naszym głównym produktem od ponad czterech dekad, dla instalacji naftowych i gazowych, petrochemii i innych zakładów wysokotemperaturowych."
+      },
+      {
+        "title": "Referencja rafineryjna",
+        "text": "W 2016 roku dostarczyliśmy kotwy ogniotrwałe do izolacji pięciu pieców w projekcie Grassroot Refinery firmy KNPC w Kuwejcie."
+      },
+      {
+        "title": "Wszystkie instalacje od jednego dostawcy",
+        "text": "Kotwy do betonu, kołki i szpilki do włókna, kotwy ściągające, wsporniki cegieł i części pieców ze stali węglowej, 304, 309, 310, 316, 321, 253MA i stopów niklu."
+      },
+      {
+        "title": "Według Państwa specyfikacji",
+        "text": "Wysokości kotew, długości ramion, kąty i podstawy według rysunku projektu, w tym wersje o małym promieniu do cyklonów i króćców."
+      },
+      {
+        "title": "Dokumentacja dla każdej partii",
+        "text": "Oryginalne świadectwa EN 10204 3.1, weryfikacja PMI stopu i raporty kontroli wymiarowej, gotowe do inspekcji strony trzeciej."
+      }
+    ],
+    "allAnchors": "Wszystkie kotwy ogniotrwałe",
+    "relatedIndustry": "Kotwy ogniotrwałe dla cementowni i wapienników",
+    "countriesTitle": "Rynki naftowe i gazowe, które obsługujemy",
+    "countriesText": "Strony krajów z lokalnymi rafineriami, zakładami gazowymi, trasami wysyłek i dokumentacją:",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jakie typy kotew stosuje się w wyłożeniach ogniotrwałych instalacji FCC?",
+        "a": "To zależy od elementu. Wyłożenia odporne na erozję w riserze, reaktorze, standpipe'ach i rurociągach transferowych wykorzystują karbowane kotwy V lub hexmesh, izolacyjne warstwy podkładowe kotwy V, a kopuła regeneratora i inne strefy sufitowe kotwy Y. W cyklonach zwykle stosuje się hexmesh, ponieważ ich wyłożenia są cienkie, a powierzchnie mocno zakrzywione. AISI 310 to typowy stop dla gorących części instalacji, przy temperaturach w regeneratorze ok. 650–760 °C i wyższych podczas dopalania."
+      },
+      {
+        "q": "Jakie normy dotyczą kotew ogniotrwałych w projektach Saudi Aramco i ADNOC?",
+        "a": "Projekty Saudi Aramco stosują serię SAES-N, począwszy od SAES-N-100 dla systemów ogniotrwałych, wraz z rysunkami typowymi Saudi Aramco dla szczegółów kotwienia. Obiekty ADNOC stosują normy inżynieryjne i specyfikacje projektowe Grupy ADNOC. Obie zwykle stosuje się razem z API 936 dla kontroli jakości montażu. Produkujemy kotwy według wymagań rysunkowych i materiałowych specyfikacji projektu, ze świadectwami EN 10204 3.1 i raportami PMI; zatwierdzenie dostawcy wydaje właściciel lub wykonawca dla każdego projektu."
+      },
+      {
+        "q": "Dlaczego AISI 310 jest typowym stopem kotew w rafineriach?",
+        "a": "AISI 310 (ok. 25% chromu i 20% niklu) jest odporny na utlenianie do temperatury końca kotwy ok. 927 °C, zachowuje wytrzymałość przy cyklach termicznych, łatwo się spawa urządzeniami do zgrzewania kołków i spawania pistoletowego i ma rozsądną cenę. Dlatego jest typowym wyborem powyżej ok. 800 °C, a AISI 304 stosuje się w chłodniejszych warunkach. W atmosferze zawierającej siarkę lub przy opalaniu ciężkim olejem atmosfera może mieć większe znaczenie niż temperatura, a specyfikacja może wymagać innego stopu."
+      },
+      {
+        "q": "Jak kotwi się piece procesowe w rafineriach?",
+        "a": "Maty z włókna ceramicznego mocuje się przyspawanymi kołkami z podkładkami zatrzaskowymi, a moduły z włókna szpilkami i własnym osprzętem. Wyłożenia betonowe wykorzystują kotwy V na ścianach i trzonach oraz kotwy Y na stropach i w innych pozycjach sufitowych. Ściany ceglane są łączone z płaszczem. AISI 304 jest typowy w strefach konwekcyjnych i kominach, a AISI 310 w strefach radiacyjnych. Piece buduje się zgodnie z API 560, a rozmieszczenie kotew nie może przegrzewać płaszcza."
+      },
+      {
+        "q": "Czy dostarczacie kotwy do instalacji odzysku siarki?",
+        "a": "Tak. Piec reakcyjny ma zwykle gorącą warstwę z cegły na izolacyjnej warstwie betonu, a kotwy metalowe utrzymują warstwę podkładową, nie cegłę. Temperatury przekraczają ok. 1100 °C, a przy wzbogacaniu tlenem są wyższe, atmosfera zaś zawiera siarkowodór i dwutlenek siarki, dlatego stop kotwy wynika ze specyfikacji licencjodawcy lub właściciela. Dopalacze, komory kotłów odzysknicowych, konwertory i wyłożone rurociągi wykorzystują kotwy V i Y oraz kołki do włókna z AISI 304 lub 310, zależnie od temperatury."
+      }
+    ],
+    "ctaTitle": "Planują Państwo postój remontowy lub nową instalację?",
+    "ctaText": "Prosimy przesłać rysunki kotew, specyfikację wyłożenia lub zestawienie materiałów, a przygotujemy ofertę z materiałem, ilościami, dokumentacją i terminem dostawy.",
+    "ctaRfq": "Zapytaj o ofertę",
+    "ctaContact": "Skontaktuj się z nami"
+  },
+  "steelPage": {
+    "metaTitle": "Kotwy Ogniotrwałe dla Hutnictwa | Santura",
+    "metaDescription": "Kotwy ogniotrwałe od 1980 roku do sklepień EAF, kadzi, tundishy, rynien wielkiego pieca, pieców grzewczych i koksowniczych: V, Y, karbowane. 25+ krajów.",
+    "navLabel": "Hutnictwo żelaza i stali",
+    "breadcrumb": "Hutnictwo",
+    "eyebrow": "Branże · Hutnictwo",
+    "h1": "Kotwy Ogniotrwałe dla Hutnictwa — Piec Łukowy, Kadzie, Tundishe, Wielki Piec i Koksownie",
+    "subheading": "Sklepienia elektrycznych pieców łukowych, kadzie, tundishe, rynny wielkiego pieca, piece grzewcze i drzwi pieców koksowniczych opierają się na kotwionych wyłożeniach z betonu ogniotrwałego, mas torkretowych i włókna ceramicznego. Produkujemy kotwy V, Y, karbowane i kołki do włókna według Państwa rysunków, ze świadectwami EN 10204 3.1 i raportami PMI, i od 1980 roku eksportujemy do ponad 25 krajów.",
+    "ctaHero": "Zapytaj o ofertę kotew dla huty",
+    "whyTitle": "Dlaczego huty potrzebują kotew ogniotrwałych",
+    "why": [
+      "Produkcja stali to jedno z najcięższych zastosowań materiałów ogniotrwałych w przemyśle. Elektryczne piece łukowe osiągają ok. 1800 °C, ciekła stal jest transportowana w kadziach w temperaturze ok. 1550–1700 °C, a każdy wytop ponownie nagrzewa i chłodzi wyłożenia. Hutnictwo jest największym odbiorcą materiałów ogniotrwałych, a huta zintegrowana lub mini-huta eksploatuje dziesiątki wyłożonych pieców, naczyń, rynien i kanałów.",
+      "Nie każde wyłożenie jest kotwione. Wiele z najgorętszych wyłożeń roboczych to cegła, utrzymywana kształtem naczynia, płytami chłodzącymi lub samym wiązaniem muru. Kotwy metalowe utrzymują wyłożenia monolityczne: betony i masy torkretowe w sklepieniach pieców łukowych i kadziowych, systemach odciągu spalin, wyłożeniach bezpieczeństwa kadzi, wyłożeniach stałych tundishy, rynnach wielkiego pieca i przewodach gorącego dmuchu, piecach grzewczych i drzwiach pieców koksowniczych, a także wyłożenia z włókna ceramicznego w piecach grzewczych i do obróbki cieplnej.",
+      "Większość tych wyłożeń wymienia się w stałych cyklach, od kilku tygodni w niektórych rynnach do kilku lat w sklepieniach. Kotwy kupuje się więc zarówno do nowych instalacji, jak i na każdy planowany remont wyłożenia, a muszą one dotrzeć kompletne, zgodne z rysunkiem i z dokumentacją materiałową przed rozpoczęciem postoju."
+    ],
+    "unitsTitle": "Gdzie stosuje się kotwy w hucie",
+    "unitsIntro": "Typowe warunki według obszaru. Temperatury są przybliżonymi temperaturami procesu lub strony gorącej i zależą od konstrukcji i eksploatacji; koniec kotwy znajduje się za stroną gorącą i jest znacznie chłodniejszy. Ostateczny projekt kotwy wynika ze specyfikacji wyłożenia.",
+    "cols": {
+      "component": "Element",
+      "temp": "Typowa temperatura",
+      "lining": "Wyłożenie",
+      "anchors": "Kotwy"
+    },
+    "units": [
+      {
+        "name": "Elektryczny piec łukowy i piec kadziowy",
+        "intro": "Panele chłodzone wodą pokrywają większość ścian i sklepienia nowoczesnego pieca łukowego, dlatego kotwiony materiał ogniotrwały koncentruje się w strefach, których nie da się chłodzić: w środkowej części sklepienia wokół elektrod, w części systemu odciągu spalin i w rejonie drzwi. Piece kadziowe mają podobne sklepienie z ogniotrwałą częścią środkową.",
+        "rows": [
+          {
+            "component": "Środek sklepienia pieca łukowego (delta)",
+            "temp": "Temperatury w piecu do ok. 1800 °C; bezpośrednie promieniowanie łuku i rozpryski",
+            "lining": "Prefabrykowana delta z betonu wysokoglinowego wokół otworów elektrod",
+            "anchors": "Kotwy V lub Y zatopione w prefabrykacie lub przyspawane do ramy sklepienia; AISI 310 lub 253MA według specyfikacji"
+          },
+          {
+            "component": "System odciągu spalin: komora osadcza, komora dopalania i wyłożone odcinki kanałów",
+            "temp": "Ok. 800–1200 °C; gaz zapylony",
+            "lining": "Beton odporny na erozję",
+            "anchors": "Kotwy V lub karbowane V; AISI 310"
+          },
+          {
+            "component": "Obramowanie drzwi żużlowych i inne betonowe obszary kadłuba",
+            "temp": "Ok. 1000–1400 °C po stronie gorącej",
+            "lining": "Beton lub masa torkretowa, jeśli przewiduje to projekt",
+            "anchors": "Kotwy V; AISI 310"
+          },
+          {
+            "component": "Środek sklepienia pieca kadziowego",
+            "temp": "Promieniowanie łuku i rozpryski żużla kadziowego",
+            "lining": "Prefabrykowana część środkowa z betonu",
+            "anchors": "Kotwy V lub Y w prefabrykacie; AISI 310"
+          }
+        ],
+        "notes": [
+          "Trzon i dolna część kadłuba są wyłożone cegłą magnezytową i masami ubijanymi, których nie utrzymują kotwy drutowe.",
+          "Nowy piec łukowy wymaga pełnego pierwszego kompletu kotew do delty, systemu odciągu spalin i wyłożeń pomocniczych, a potem kompletów wymiennych przy każdym remoncie."
+        ]
+      },
+      {
+        "name": "Kadzie stalownicze",
+        "intro": "Kadź przenosi ciekłą stal z pieca przez metalurgię pozapiecową do maszyny COS. Jej wyłożenie ma dwie warstwy: często wymieniane wyłożenie robocze i wyłożenie bezpieczeństwa (stałe), które chroni płaszcz znacznie dłużej.",
+        "rows": [
+          {
+            "component": "Wyłożenie bezpieczeństwa",
+            "temp": "Za wyłożeniem roboczym; przy płaszczu znacznie chłodniej",
+            "lining": "Beton lub cegła",
+            "anchors": "Gdy wyłożenie bezpieczeństwa jest betonowe, utrzymują je kotwy V przyspawane do płaszcza; AISI 304 lub 310 według specyfikacji"
+          },
+          {
+            "component": "Wyłożenie robocze (ściana i strefa żużlowa)",
+            "temp": "Ok. 1550–1700 °C w kontakcie ze stalą i żużlem",
+            "lining": "Cegła magnezytowo-węglowa lub glinowo-magnezytowo-węglowa",
+            "anchors": "Bez kotew drutowych; wyłożenie ceglane jest samonośne i utrzymywane przy krawędzi"
+          },
+          {
+            "component": "Krawędź i pierścień górny kadzi",
+            "temp": "Rozpryski i kontakt z żużlem",
+            "lining": "Beton lub kształtki prefabrykowane",
+            "anchors": "Kotwy V; AISI 304 lub 310"
+          },
+          {
+            "component": "Pokrywy kadzi i okapy podgrzewaczy",
+            "temp": "Ok. 1000–1200 °C podczas podgrzewania",
+            "lining": "Beton lub włókno ceramiczne",
+            "anchors": "Kotwy Y do betonu sufitowego, kołki do włókna; AISI 310"
+          }
+        ],
+        "notes": [
+          "Kształtki gniazdowe i płyty uderzeniowe w dnie kadzi to prefabrykaty osadzane na miejscu, nieutrzymywane kotwami drutowymi.",
+          "Wyłożenie robocze wymienia się wiele razy, podczas gdy wyłożenie bezpieczeństwa i jego kotwy pozostają, więc jakość kotew decyduje o trwałości wyłożenia bezpieczeństwa."
+        ]
+      },
+      {
+        "name": "Tundish i ciągłe odlewanie",
+        "intro": "Tundish rozdziela stal z kadzi do krystalizatorów maszyny COS. Jego wyłożenie stałe chroni płaszcz przez wiele sekwencji odlewania; cienkie wyłożenie robocze odnawia się w każdej kampanii.",
+        "rows": [
+          {
+            "component": "Wyłożenie stałe",
+            "temp": "Za wyłożeniem roboczym; przy płaszczu znacznie chłodniej",
+            "lining": "Beton, czasem cegła",
+            "anchors": "Kotwy V przyspawane do płaszcza; AISI 304 lub 310 według specyfikacji"
+          },
+          {
+            "component": "Wyłożenie robocze",
+            "temp": "Ok. 1500–1550 °C w kontakcie ze stalą",
+            "lining": "Masa magnezytowa natryskiwana lub wibrowana na sucho",
+            "anchors": "Bez kotew; warstwę usuwa się i odnawia po każdej kampanii"
+          },
+          {
+            "component": "Pokrywa tundisha",
+            "temp": "Ok. 800–1200 °C od spodu",
+            "lining": "Beton lub włókno ceramiczne",
+            "anchors": "Kotwy Y do betonu sufitowego, w pozostałych miejscach kotwy V; AISI 304 lub 310"
+          }
+        ],
+        "notes": [
+          "Płyty uderzeniowe w miejscu wlewu strugi z kadzi są ustalane pasowaniem, a nie kotwami drutowymi."
+        ]
+      },
+      {
+        "name": "Hala lejnicza wielkiego pieca i system gorącego dmuchu",
+        "intro": "Szyb, przestron i gar wielkiego pieca mają wyłożenia z cegły i węgla chłodzone płytami (staves); nie stosuje się w nich kotew drutowych. Kotwy używane są w hali lejniczej oraz w systemach gorącego dmuchu i gazu wokół pieca.",
+        "rows": [
+          {
+            "component": "Rynna główna i rynny surówkowe",
+            "temp": "Ciekła surówka ok. 1400–1500 °C",
+            "lining": "Gęsty beton w stalowej rynnie, na wyłożeniu stałym",
+            "anchors": "Kotwy V lub karbowane V przyspawane do rynny; AISI 310"
+          },
+          {
+            "component": "Rynny żużlowe i pokrywy rynien",
+            "temp": "Żużel ok. 1300–1500 °C; pokrywy nad strugą",
+            "lining": "Gęsty beton",
+            "anchors": "Kotwy V; kotwy Y od spodu pokryw; AISI 304 lub 310"
+          },
+          {
+            "component": "Nagrzewnice, przewód gorącego dmuchu i okrężnica",
+            "temp": "Gorący dmuch ok. 1100–1300 °C",
+            "lining": "Gorąca warstwa z cegły z izolacyjnymi warstwami betonu lub torkretu przy płaszczu",
+            "anchors": "Kotwy V w warstwach betonu; AISI 304 lub 310 zależnie od miejsca"
+          },
+          {
+            "component": "System gazu gardzielowego: odciągi, rura opadowa i odpylnik",
+            "temp": "Ok. 200–500 °C",
+            "lining": "Beton, często odporny na erozję",
+            "anchors": "Kotwy V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Wyłożenia robocze rynien naprawia się lub odlewa ponownie w krótkich cyklach, więc kotwy do rynien są stałym zakupem utrzymania ruchu.",
+          "Wypełnienie kratowe nagrzewnic jest z cegły i nie ma kotew."
+        ]
+      },
+      {
+        "name": "Piece grzewcze i do obróbki cieplnej",
+        "intro": "Piece z belkami kroczącymi, przepychowe i z obrotowym trzonem nagrzewają kęsiska płaskie, kwadratowe i kęsy do ok. 1100–1300 °C przed walcowaniem. Ich duże ściany i stropy wykłada się modułami z włókna ceramicznego lub betonem ogniotrwałym.",
+        "rows": [
+          {
+            "component": "Strop",
+            "temp": "Ok. 1200–1350 °C",
+            "lining": "Moduły z włókna ceramicznego lub podwieszany beton",
+            "anchors": "Szpilki modułów dla włókna; kotwy Y do betonu sufitowego; AISI 310"
+          },
+          {
+            "component": "Ściany boczne",
+            "temp": "Ok. 1100–1300 °C",
+            "lining": "Moduły z włókna ceramicznego lub beton",
+            "anchors": "Kołki do włókna lub kotwy V do betonu; AISI 304 lub 310 zależnie od strefy"
+          },
+          {
+            "component": "Trzon (piece z trzonem kroczącym)",
+            "temp": "Ok. 1100–1300 °C",
+            "lining": "Gęsty beton lub bloki prefabrykowane",
+            "anchors": "Kotwy V; AISI 310"
+          },
+          {
+            "component": "Izolacja rur ślizgowych i nośnych",
+            "temp": "Atmosfera pieca ok. 1100–1300 °C; rury chłodzone wodą",
+            "lining": "Beton, włókno ceramiczne lub prefabrykowane elementy izolacyjne wokół rury",
+            "anchors": "Kotwy przyspawane do powierzchni rury; AISI 304 lub 310 według specyfikacji"
+          },
+          {
+            "component": "Drzwi załadowcze i wyładowcze",
+            "temp": "Zmienna",
+            "lining": "Beton lub włókno ceramiczne",
+            "anchors": "Kotwy V lub kołki do włókna; AISI 304 lub 310"
+          }
+        ],
+        "notes": [
+          "Kamienie palnikowe to prefabrykaty mocowane konstrukcją palnika.",
+          "Piece do wyżarzania, normalizowania i innej obróbki cieplnej, piece wgłębne oraz podgrzewacze kadzi wykorzystują te same systemy kotwienia włókna i betonu."
+        ]
+      },
+      {
+        "name": "Piece koksownicze",
+        "intro": "Ściany komór pieców koksowniczych są z cegły krzemionkowej i nie są kotwione. Kotwy stosuje się w urządzeniach wokół baterii, przede wszystkim w drzwiach pieców.",
+        "rows": [
+          {
+            "component": "Wyłożenia drzwi pieców",
+            "temp": "Ok. 1000–1100 °C od strony komory; schładzane przy każdym otwarciu",
+            "lining": "Korek lub wyłożenie z betonu na stalowych drzwiach",
+            "anchors": "Kotwy V mocujące beton do drzwi; AISI 310"
+          },
+          {
+            "component": "Rury wznośne",
+            "temp": "Ok. 400–800 °C",
+            "lining": "Beton lub cegła",
+            "anchors": "Kotwy V do wyłożeń betonowych; AISI 304"
+          },
+          {
+            "component": "Tunele i kanały pieców z odzyskiem ciepła",
+            "temp": "Ok. 600–1000 °C",
+            "lining": "Beton",
+            "anchors": "Kotwy V na ścianach, kotwy Y na stropach; AISI 304 lub 310 zależnie od strefy"
+          }
+        ],
+        "notes": [
+          "Wyłożenia drzwi przechodzą silne cykle termiczne, bo drzwi otwiera się przy każdym załadunku i wypychaniu koksu, więc dobrze zakotwione wyłożenie dłużej wytrzymuje między naprawami."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Gdzie nie stosuje się kotew drutowych",
+    "notAnchored": [
+      {
+        "title": "Szyb, przestron i gar wielkiego pieca",
+        "text": "Wyłożenia z cegły i węgla utrzymywane i chłodzone płytami chłodzącymi z miedzi lub żeliwa."
+      },
+      {
+        "title": "Konwertor tlenowy (BOF)",
+        "text": "Wyłożenie z cegły magnezytowo-węglowej utrzymuje kształt naczynia. Kotwiony beton występuje tylko w niektórych obszarach pomocniczych."
+      },
+      {
+        "title": "Wyłożenia robocze kadzi i tundisha",
+        "text": "Cegła lub masy natryskowe, samonośne lub odnawiane w każdej kampanii."
+      },
+      {
+        "title": "Ściany komór koksowniczych i wypełnienie kratowe nagrzewnic",
+        "text": "Mur z cegły krzemionkowej i innych cegieł ogniotrwałych."
+      }
+    ],
+    "selectionTitle": "Dobór typu kotwy",
+    "selectionCols": {
+      "type": "Typ kotwy",
+      "product": "Produkt",
+      "bestFor": "Zastosowanie",
+      "alloys": "Typowe stopy",
+      "advantage": "Dlaczego jest stosowana"
+    },
+    "selection": {
+      "v": {
+        "type": "Kotwa V",
+        "bestFor": "Wyłożenia bezpieczeństwa kadzi i tundishy, rynny, drzwi pieców koksowniczych, ściany pieców grzewczych, kanały spalin",
+        "advantage": "Najczęściej stosowana kotwa do betonu w hutach; prosta, ekonomiczna i szybka w spawaniu"
+      },
+      "corrugatedV": {
+        "type": "Karbowana okrągła kotwa V",
+        "bestFor": "Systemy odciągu spalin pieców łukowych, rynny surówkowe i inne gęste betony odporne na erozję",
+        "advantage": "Karbowane ramiona zakleszczają się w gęstym betonie i opierają się wyrwaniu przy cyklach termicznych; nadaje się do spawania pistoletowego"
+      },
+      "flatY": {
+        "type": "Płaska kotwa Y",
+        "bestFor": "Stropy pieców grzewczych, pokrywy kadzi i tundishy, pokrywy rynien i inny beton sufitowy",
+        "advantage": "Płaskie ramiona rozgięte po przyspawaniu zapewniają mocne utrzymanie w pozycji sufitowej i w grubych wyłożeniach"
+      },
+      "splitY": {
+        "type": "Dzielona kotwa Y",
+        "bestFor": "Ściany i trzony pieców, delty sklepień i wyłożenia betonowe ogólnie",
+        "advantage": "Szeroko stosowana do betonów lekkich i gęstych; nadaje się do zgrzewania kołków i spawania pistoletowego"
+      },
+      "h": {
+        "type": "Karbowana kotwa H",
+        "bestFor": "Gęsty beton w strefach dużych obciążeń spawany ręcznie",
+        "advantage": "Zaprojektowana do spawania ręcznego; karbowanie poprawia utrzymanie w gęstych betonach"
+      },
+      "fibre": {
+        "type": "Kołki do włókna, szpilki gwintowane i podkładki",
+        "bestFor": "Wyłożenia z włókna ceramicznego w piecach grzewczych i do obróbki cieplnej, podgrzewaczach i pokrywach kadzi",
+        "advantage": "Przyspawane kołki z podkładkami, szpilki gwintowane do modułów oraz ceramiczne tulejki i podkładki do najgorętszych miejsc"
+      },
+      "brick": {
+        "type": "Klamry do cegieł i kotwy ściągające",
+        "bestFor": "Ceglane warstwy bezpieczeństwa i izolacji, ściany ceglane w piecach i kanałach",
+        "advantage": "Utrzymują warstwy cegieł na miejscu i łączą ściany ceglane z płaszczem"
+      }
+    },
+    "alloyTitle": "Stopy i temperatury",
+    "alloyCols": {
+      "grade": "Stop",
+      "temp": "Przybl. maks. na końcu kotwy",
+      "use": "Typowe zastosowanie w hucie"
+    },
+    "alloyUse": {
+      "304": "Wyłożenia bezpieczeństwa kadzi i tundishy, gaz gardzielowy i chłodniejsze kanały, rury wznośne, chłodniejsze strefy pieców",
+      "309": "Temperatury pośrednie, gdy jest wymagany",
+      "310": "Typowy wybór powyżej ok. 800 °C: sklepienia pieców łukowych i kadziowych, systemy odciągu spalin, rynny, gorące strefy pieców grzewczych, drzwi pieców koksowniczych",
+      "601": "Tylko wyjątkowe miejsca, w których specyfikacja wymaga stopu niklu; w hutach rzadko potrzebny",
+      "253MA": "Gorące miejsca, w których potrzebna jest lepsza odporność na utlenianie i pełzanie niż w 310, np. niektóre delty sklepień"
+    },
+    "alloyNote": "Przybliżone maksymalne temperatury na końcu kotwy przy pracy ciągłej, według publikowanych wytycznych kotwienia materiałów ogniotrwałych. Koniec kotwy jest znacznie chłodniejszy niż strona gorąca z powodu gradientu temperatury w wyłożeniu. W hutach cykle termiczne mają takie samo znaczenie jak temperatura maksymalna, więc stop powinien pracować z zapasem względem swojej granicy. Dostarczamy także 316, 321, 330 i Alloy 800, jeśli wymaga tego specyfikacja.",
+    "transitionTitle": "Nowe elektryczne piece łukowe w Europie",
+    "transitionIntro": "Światowa produkcja stali surowej wyniosła w 2025 roku ok. 1849 mln ton, a udział pieców łukowych wzrósł do 30,3% (worldsteel, World Steel in Figures 2026). W Europie kilku producentów zastępuje wielkie piece elektrycznymi piecami łukowymi. Każdy projekt kończy jeden rodzaj zapotrzebowania na materiały ogniotrwałe, remonty wielkich pieców i koksowni, i otwiera inny: wyłożenia pieców łukowych, kadzi i metalurgii pozapiecowej.",
+    "transitionCols": {
+      "date": "Planowany start",
+      "plant": "Zakład",
+      "change": "Zmiana",
+      "demand": "Zapotrzebowanie na kotwy"
+    },
+    "transition": [
+      {
+        "date": "Pierwsza połowa 2027",
+        "plant": "voestalpine Linz (Austria)",
+        "change": "Elektryczny piec łukowy, ok. 1,6 mln ton rocznie",
+        "demand": "Nowe wyłożenia pieca łukowego, kadzi i metalurgii pozapiecowej"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Austria)",
+        "change": "Elektryczny piec łukowy, ok. 850 tys. ton rocznie",
+        "demand": "Nowe wyłożenia pieca łukowego i kadzi"
+      },
+      {
+        "date": "II kwartał 2027",
+        "plant": "SSAB Oxelösund (Szwecja)",
+        "change": "Elektryczny piec łukowy 1,2 mln ton rocznie zamiast wielkiego pieca i koksowni",
+        "demand": "Nowe wyłożenia pieca łukowego i kadzi; kończą się remonty wielkiego pieca i pieców koksowniczych"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Niemcy), SALCOS etap 1",
+        "change": "Instalacja bezpośredniej redukcji i elektryczny piec łukowy ok. 1,9 mln ton rocznie; kolejne etapy przesunięte o ok. trzy lata",
+        "demand": "Nowe wyłożenia pieca łukowego, kadzi i systemu odciągu spalin"
+      },
+      {
+        "date": "Koniec 2029",
+        "plant": "SSAB Luleå (Szwecja)",
+        "change": "Mini-huta z dwoma piecami łukowymi, 2,5 mln ton rocznie",
+        "demand": "Nowe wyłożenia pieców łukowych i kadzi; kończą się remonty wielkiego pieca"
+      }
+    ],
+    "transitionNote": "Terminy według zapowiedzi firm, sprawdzone w grudniu 2026 roku; mogą ulec zmianie. Kotwy ogniotrwałe klasyfikuje się w kodach CN 7318 i 7326, objętych unijnym mechanizmem dostosowania cen na granicach z uwzględnieniem emisji CO₂ (CBAM) dla wyrobów z żelaza i stali.",
+    "accessoriesTitle": "Inne produkty dla hut",
+    "accessories": {
+      "fibres": "Włókna stalowe do betonów ogniotrwałych",
+      "doors": "Drzwiczki obserwacyjne i wzierniki",
+      "gaskets": "Uszczelki i uszczelnienia z włókna ceramicznego",
+      "pmi": "Badania PMI części ze stopów"
+    },
+    "whyUsTitle": "Dlaczego huty i firmy ogniotrwałe współpracują z Santura",
+    "whyUs": [
+      {
+        "title": "Kotwy od 1980 roku",
+        "text": "Kotwy ogniotrwałe są naszym głównym produktem od ponad czterech dekad, dla hutnictwa, cementowni, przemysłu naftowego i gazowego oraz innych branż wysokotemperaturowych."
+      },
+      {
+        "title": "Wszystkie wyłożenia od jednego dostawcy",
+        "text": "Kotwy do betonu, kołki do włókna, klamry do cegieł, kotwy ściągające i włókna stalowe, ze stali węglowej, 304, 309, 310, 316, 321, 253MA i stopów niklu."
+      },
+      {
+        "title": "Według Państwa rysunku",
+        "text": "Wysokości kotew, długości ramion, kąty i podstawy według rysunku wyłożenia, do płaszczy kadzi, rynien, delt sklepień i innych nietypowych kształtów."
+      },
+      {
+        "title": "Dokumentacja dla każdej partii",
+        "text": "Oryginalne świadectwa EN 10204 3.1, weryfikacja PMI stopu i raporty kontroli wymiarowej, gotowe do kontroli przyjęcia."
+      },
+      {
+        "title": "Dostawa na postój",
+        "text": "Ilości potwierdzone na podstawie planu remontu i pakowane według stref, aby kotwy były na miejscu, zanim piec, kadź lub rynna zostaną wyłączone z ruchu."
+      }
+    ],
+    "allAnchors": "Wszystkie kotwy ogniotrwałe",
+    "relatedCement": "Kotwy ogniotrwałe dla cementowni i wapienników",
+    "relatedOilGas": "Kotwy ogniotrwałe dla przemysłu naftowego i gazowego",
+    "countriesTitle": "Rynki hutnicze, które obsługujemy",
+    "countriesText": "Strony krajów z lokalnymi hutami, trasami wysyłek i dokumentacją:",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jakie typy kotew stosuje się w wyłożeniach elektrycznego pieca łukowego?",
+        "a": "Większość ścian i sklepienia nowoczesnego pieca łukowego jest chłodzona wodą, dlatego kotwiony materiał ogniotrwały koncentruje się w pozostałych strefach. Delta sklepienia wokół elektrod to zwykle prefabrykat z betonu wysokoglinowego z kotwami V lub Y z AISI 310 lub 253MA według specyfikacji. Wyłożone części systemu odciągu spalin, takie jak komora osadcza i komora dopalania, wykorzystują kotwy V lub karbowane V z AISI 310 do betonu odpornego na erozję. Trzon i dolna część kadłuba są z cegły magnezytowej i masy ubijanej i nie są utrzymywane kotwami drutowymi."
+      },
+      {
+        "q": "Jakich kotew wymaga wyłożenie kadzi stalowniczej?",
+        "a": "Kotwy utrzymują wyłożenie bezpieczeństwa (stałe) kadzi, a nie wyłożenie robocze. Gdy wyłożenie bezpieczeństwa jest betonowe, utrzymują je kotwy V przyspawane do płaszcza, zwykle z AISI 304, przez wiele kampanii wyłożenia roboczego. Wyłożenie robocze z cegły magnezytowo-węglowej lub glinowo-magnezytowo-węglowej jest samonośne i utrzymywane przy krawędzi, więc nie wymaga kotew drutowych. Krawędzie i pierścienie górne wykorzystują kotwy V do betonu, a pokrywy kadzi i okapy podgrzewaczy kotwy Y lub kołki do włókna."
+      },
+      {
+        "q": "Czy w wielkich piecach stosuje się kotwy ogniotrwałe?",
+        "a": "Nie w szybie, przestronie i garze: ich wyłożenia z cegły i węgla utrzymują i chłodzą płyty chłodzące. Kotwy stosuje się wokół pieca. Rynny główne i surówkowe wykorzystują kotwy V lub karbowane V z AISI 310 przyspawane do stalowej rynny, a ich wyłożenia robocze naprawia się w krótkich cyklach. Rynny żużlowe, pokrywy rynien, warstwy betonu nagrzewnic, przewód gorącego dmuchu, okrężnica i system gazu gardzielowego również wykorzystują kotwy V i Y z AISI 304 lub 310 zależnie od temperatury."
+      },
+      {
+        "q": "Jakie stopy stosować na kotwy ogniotrwałe w hutnictwie?",
+        "a": "AISI 304 nadaje się do kotew osłoniętych wyłożeniem roboczym, np. w wyłożeniach bezpieczeństwa kadzi i tundishy, oraz do kanałów poniżej ok. 750 °C na końcu kotwy. AISI 310 (ok. 25% chromu i 20% niklu) to typowy wybór powyżej ok. 800 °C, do sklepień pieców łukowych i kadziowych, systemów odciągu spalin, rynien, gorących stref pieców grzewczych i drzwi pieców koksowniczych; jest odporny na utlenianie do temperatury końca kotwy ok. 927 °C. 253MA stosuje się tam, gdzie potrzebna jest większa odporność na utlenianie i pełzanie. Cykle termiczne w hutach są ostre, więc wybrany stop powinien pracować z zapasem względem swojej granicy."
+      },
+      {
+        "q": "Jak przejście na elektryczne piece łukowe w Europie wpływa na zapotrzebowanie na kotwy?",
+        "a": "Przesuwa zapotrzebowanie zamiast je likwidować. voestalpine w Linzu i Donawitz, SSAB w Oxelösund i Salzgitter planują uruchomienie pieców łukowych w 2027 roku, a SSAB planuje do końca 2029 roku mini-hutę z dwoma piecami w Luleå. Każdy nowy piec łukowy wymaga pierwszego kompletu kotew do delty, systemu odciągu spalin, kadzi i wyłożeń pomocniczych, a następnie kompletów wymiennych przy każdym remoncie, podczas gdy remonty wielkich pieców i pieców koksowniczych dobiegają końca. Światowy udział pieców łukowych w produkcji stali surowej wzrósł w 2025 roku do 30,3%."
+      }
+    ],
+    "ctaTitle": "Planują Państwo remont wyłożenia lub nowy piec?",
+    "ctaText": "Prosimy przesłać rysunki kotew, specyfikację wyłożenia lub zestawienie materiałów, a przygotujemy ofertę z materiałem, ilościami, dokumentacją i terminem dostawy.",
+    "ctaRfq": "Zapytaj o ofertę",
+    "ctaContact": "Skontaktuj się z nami"
+  },
+  "powerPage": {
+    "metaTitle": "Kotwy ogniotrwałe dla energetyki | Santura",
+    "metaDescription": "Kotwy ogniotrwałe od 1980 r. do kotłów CFB, cyklonów, kotłów pyłowych i biomasowych oraz kanałów HRSG: do ścian rurowych, V, Y i do włókien. 25+ krajów.",
+    "navLabel": "Sektor energetyczny",
+    "breadcrumb": "Energetyka",
+    "eyebrow": "Branże · Energetyka",
+    "h1": "Kotwy ogniotrwałe dla energetyki — kotły CFB, kotły pyłowe, biomasa i kanały HRSG",
+    "subheading": "Ściany rurowe kotłów, cyklony i zamknięcia syfonowe kotłów CFB, gardziele palników, paleniska rusztowe i kanały HRSG wymagają wymurówki lub izolacji utrzymywanej przez kotwy. Produkujemy kotwy do ścian rurowych, kotwy V i Y, kotwy karbowane i kołki do włókien według Państwa rysunków, ze świadectwami EN 10204 3.1 i raportami PMI, i od 1980 roku eksportujemy je do ponad 25 krajów.",
+    "ctaHero": "Zapytaj o kotwy dla elektrowni",
+    "whyTitle": "Dlaczego elektrownie potrzebują kotew ogniotrwałych",
+    "why": [
+      "Kocioł to w większości stal chłodzona wodą, więc materiał ogniotrwały stosuje się tam, gdzie rury wymagają ochrony, albo tam, gdzie rur nie ma. W kotłach z cyrkulacyjną warstwą fluidalną (CFB) oznacza to duże powierzchnie: dolną część komory paleniskowej, cyklony, zamknięcia syfonowe i nogi powrotne, wystawione na szybki strumień materiału złoża. W kotłach pyłowych dotyczy to gardzieli palników, otworów, uszczelnień i kanałów. Kotły na biomasę i odpady dodają chemiczny atak alkaliów i chloru z paliwa.",
+      "Stosuje się dwa bardzo różne systemy kotwienia. Na chłodzonych wodą ścianach rurowych cienką warstwę wymurówki utrzymuje gęsty układ kołków lub kotew płaskich przyspawanych do rur i płetw; jest to spawanie elementów ciśnieniowych według przepisów kotłowych. Na niechłodzonych stalowych obudowach, takich jak cyklony, zamknięcia syfonowe i kanały, grubą dwuwarstwową wymurówkę utrzymują kotwy V lub Y przyspawane do obudowy. Elektrownie gazowo-parowe stosują trzeci system: izolację z włókna ceramicznego za blachami osłonowymi w kanałach HRSG, mocowaną kołkami i podkładkami.",
+      "Erozja, cykle cieplne i zmiany paliwa zużywają te wymurówki w regularnym cyklu. Naprawy cyklonów, zamknięć syfonowych i palników planuje się w postojach kotła, dlatego kotwy kupuje się zarówno do nowych kotłów, jak i na każdy planowy postój, a muszą one dotrzeć kompletne, zgodne z rysunkiem i z dokumentami materiałowymi, zanim kocioł zostanie odstawiony."
+    ],
+    "compareTitle": "Porównanie kotłów CFB, pyłowych, na biomasę i HRSG",
+    "compareIntro": "To, gdzie stosuje się materiał ogniotrwały i co go zużywa, zależy od typu kotła. Temperatury są przybliżonymi temperaturami gazu lub złoża.",
+    "compareCols": {
+      "type": "Typ kotła",
+      "temp": "Typowa temperatura",
+      "threat": "Główne zagrożenie dla wymurówki",
+      "linings": "Gdzie są wymurówki kotwione",
+      "anchors": "Typowe kotwienie"
+    },
+    "compare": [
+      {
+        "type": "Cyrkulacyjna warstwa fluidalna (CFB)",
+        "temp": "Złoże ok. 850–900 °C",
+        "threat": "Erozja przez krążący materiał złoża; cykle cieplne",
+        "linings": "Ściany rurowe dolnej części paleniska, cyklony, zamknięcia syfonowe, nogi powrotne, kanały",
+        "anchors": "Kołki lub kotwy płaskie na ścianach rurowych; karbowane V, V i Y na obudowach"
+      },
+      {
+        "type": "Kocioł pyłowy (PC)",
+        "temp": "Gaz w palenisku znacznie powyżej 1000 °C",
+        "threat": "Płomień, żużel i erozja popiołem przy otworach",
+        "linings": "Gardziele i kształtki palników, otwory w ścianach, uszczelnienia, leje popiołu, kanały",
+        "anchors": "Kotwy do ścian rurowych przy otworach; gdzie indziej kotwy V i kołki do włókien"
+      },
+      {
+        "type": "Kotły rusztowe na biomasę i spalarnie odpadów",
+        "temp": "Co najmniej 850 °C przy spalaniu odpadów",
+        "threat": "Atak alkaliów i chloru, żużlowanie, ścieranie",
+        "linings": "Ściany boczne rusztu, ściany rurowe pierwszego ciągu, sklepienia, leje popiołu",
+        "anchors": "Łączniki ścinane do płytek; kotwy V i Y z 310 lub wyżej stopowanych materiałów"
+      },
+      {
+        "type": "HRSG (blok gazowo-parowy)",
+        "temp": "Spaliny turbiny gazowej ok. 540–650 °C; wyżej z dopalaniem",
+        "threat": "Zmiany obciążenia, duża prędkość gazu",
+        "linings": "Kanały wlotowe i przejściowe, strefa dopalania, obudowa",
+        "anchors": "Kołki, kołki gwintowane i podkładki mocujące włókno i blachy osłonowe"
+      }
+    ],
+    "unitsTitle": "Gdzie stosuje się kotwy w kotłach energetycznych",
+    "unitsIntro": "Typowe warunki w poszczególnych strefach. Temperatury są przybliżone i zależą od konstrukcji, paliwa i eksploatacji; końcówka kotwy znajduje się za gorącą powierzchnią i pracuje znacznie chłodniej. Ostateczny projekt kotwy wynika ze specyfikacji kotła i wymurówki.",
+    "cols": {
+      "component": "Element",
+      "temp": "Typowa temperatura",
+      "lining": "Wymurówka",
+      "anchors": "Kotwy"
+    },
+    "units": [
+      {
+        "name": "Kotły z cyrkulacyjną warstwą fluidalną (CFB)",
+        "intro": "Kotły CFB spalają węgiel kamienny, węgiel brunatny, koks naftowy lub biomasę w złożu krążących cząstek stałych w temperaturze ok. 850–900 °C. Utrzymuje to niskie emisje, ale przepuszcza dużą masę ściernych cząstek przez palenisko, cyklony i układ powrotny. Mają więcej materiału ogniotrwałego niż jakikolwiek inny typ kotła, a główną przyczyną uszkodzeń wymurówki jest erozja, nie temperatura.",
+        "rows": [
+          {
+            "component": "Dolna część paleniska (poniżej dysz powietrza wtórnego)",
+            "temp": "Złoże ok. 850–900 °C; atmosfera redukcyjna",
+            "lining": "Cienka warstwa gęstego, odpornego na erozję betonu lub masy plastycznej na ścianach rurowych",
+            "anchors": "Gęsty układ kołków lub kotew płaskich przyspawanych do rur i płetw według technologii spawania producenta kotła; stop według specyfikacji kotła"
+          },
+          {
+            "component": "Kanał wlotowy cyklonu i ściana uderzeniowa",
+            "temp": "Ok. 850–950 °C przy dużym zapyleniu",
+            "lining": "Gęsty beton odporny na erozję na betonie izolacyjnym",
+            "anchors": "Karbowane kotwy V lub karbowane kotwy H na obudowie; AISI 310, 253MA według specyfikacji; włókna stalowe w betonie"
+          },
+          {
+            "component": "Korpus, stożek i strop cyklonu",
+            "temp": "Ok. 850–950 °C",
+            "lining": "Gęsty beton odporny na erozję na betonie izolacyjnym",
+            "anchors": "Kotwy V na ścianach i stożku, kotwy Y w stropie; AISI 310"
+          },
+          {
+            "component": "Zamknięcie syfonowe i noga powrotna",
+            "temp": "Zawracany materiał ok. 800–900 °C",
+            "lining": "Gęsty beton na betonie izolacyjnym",
+            "anchors": "Kotwy V lub Y na obudowie; AISI 304 lub 310"
+          },
+          {
+            "component": "Otwory paleniska: podawanie paliwa, dysze powietrza wtórnego, palniki rozpałkowe",
+            "temp": "Warunki złoża i płomienia",
+            "lining": "Gęsty beton lub masa plastyczna wokół otworów",
+            "anchors": "Kotwy do ścian rurowych przy otworach w rurach, kotwy V na częściach niechłodzonych; AISI 310"
+          }
+        ],
+        "notes": [
+          "Niektóre konstrukcje CFB mają cyklony chłodzone wodą lub parą. Mają one cienką wymurówkę na rurach z kołkami, kotwioną jak dolna część paleniska, zamiast grubej wymurówki na stalowej obudowie.",
+          "Wymiana wymurówki cyklonów i zamknięć syfonowych to stała praca postojowa, dlatego elektrownie z kotłami CFB kupują kotwy na planowe postoje, a nie tylko do nowych kotłów."
+        ]
+      },
+      {
+        "name": "Kotły pyłowe",
+        "intro": "Kotły pyłowe to najczęstsza konstrukcja kotłów węglowych. Nowoczesne ściany membranowe wymagają niewiele materiału ogniotrwałego; skupia się on przy palnikach, otworach w ścianach, uszczelnieniach i kanałach.",
+        "rows": [
+          {
+            "component": "Gardziele i kształtki palników",
+            "temp": "Kontakt z płomieniem",
+            "lining": "Gęsty beton lub masa plastyczna",
+            "anchors": "Kotwy do ścian rurowych tam, gdzie gardziel tworzą gięte rury; kotwy V w niechłodzonych częściach palnika; AISI 310"
+          },
+          {
+            "component": "Dolna część paleniska kotłów z ciekłym odprowadzaniem żużla i palenisk cyklonowych",
+            "temp": "Ciekły żużel",
+            "lining": "Masa ubijana na rurach z kołkami",
+            "anchors": "Kołki przyspawane do rur według specyfikacji producenta kotła"
+          },
+          {
+            "component": "Przejścia przez ściany, uszczelnienia penthouse'u i stropu",
+            "temp": "Zależna od miejsca",
+            "lining": "Beton, masa plastyczna lub uszczelnienia z włókna ceramicznego",
+            "anchors": "Kotwy V lub kołki do włókien; AISI 304 lub 310"
+          },
+          {
+            "component": "Skrzynia powietrza, podgrzewacz powietrza i kanały spalin",
+            "temp": "Przeważnie poniżej ok. 400 °C",
+            "lining": "Beton izolacyjny tam, gdzie jest wymurówka wewnętrzna",
+            "anchors": "Kotwy V lub kołki szczelinowe; stal węglowa lub AISI 304"
+          },
+          {
+            "component": "Leje popiołu",
+            "temp": "Gorący popiół",
+            "lining": "Beton odporny na ścieranie",
+            "anchors": "Kotwy V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Starsze kotły bez ścian membranowych i kotły przestawiane na inne paliwa wymagają zwykle więcej materiału ogniotrwałego niż nowoczesne kotły ze ścianami membranowymi."
+        ]
+      },
+      {
+        "name": "Kotły rusztowe na biomasę i spalarnie odpadów",
+        "intro": "Kotły rusztowe spalają zrębkę, pelety, pozostałości rolnicze lub odpady. Ich popiół zawiera dużo potasu, sodu i chloru, które atakują zarówno materiał ogniotrwały, jak i metal, dlatego materiały wymurówki i stopy kotew dobiera się pod kątem odporności chemicznej, a nie tylko temperatury.",
+        "rows": [
+          {
+            "component": "Ściany boczne rusztu i komora spalania",
+            "temp": "Co najmniej 850 °C przez dwie sekundy przy spalaniu odpadów w UE; często wyżej",
+            "lining": "Beton lub cegły z węglika krzemu",
+            "anchors": "Kotwy V; AISI 310, 253MA lub stopy niklu według specyfikacji"
+          },
+          {
+            "component": "Ściany rurowe pierwszego ciągu",
+            "temp": "Spaliny z osadami korozyjnymi",
+            "lining": "Płytki lub beton z węglika krzemu na rurach; niektórzy operatorzy stosują zamiast tego napawanie",
+            "anchors": "Łączniki ścinane do płytek lub kotwy do ścian rurowych do betonu"
+          },
+          {
+            "component": "Sklepienia zapłonowe i dopalania, strop paleniska",
+            "temp": "Zbliżona do temperatury paleniska",
+            "lining": "Gęsty beton",
+            "anchors": "Kotwy Y; AISI 310 lub wyższe"
+          },
+          {
+            "component": "Leje popiołu, zsypy i kanały",
+            "temp": "Niższa temperatura, ścierny popiół",
+            "lining": "Beton odporny na ścieranie lub izolacyjny",
+            "anchors": "Kotwy V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Alkalia z biomasy wnikają w pory materiału ogniotrwałego, osłabiają wiązanie i powodują pęcznienie i odpryski; gęstszy układ kotew i odpowiednie stopy pomagają utrzymać wymurówkę na miejscu.",
+          "Przestawienie kotła węglowego na biomasę oznacza przegląd wymurówki i często jej wymianę na materiały odporne na alkalia, z nowymi kotwami."
+        ]
+      },
+      {
+        "name": "Kanały HRSG w blokach gazowo-parowych",
+        "intro": "Kocioł odzyskowy (HRSG) wykorzystuje ciepło spalin turbiny gazowej. Kanały wlotowe i obudowa są zwykle izolowane od wewnątrz: mata z włókna ceramicznego za pływającymi blachami osłonowymi, mocowanymi kołkami przyspawanymi do obudowy z podkładkami i nakrętkami, tak aby osłona mogła swobodnie się wydłużać.",
+        "rows": [
+          {
+            "component": "Kanały wlotowe i przejściowe",
+            "temp": "Spaliny turbiny gazowej ok. 540–650 °C przy dużej prędkości",
+            "lining": "Włókno ceramiczne za pływającymi blachami osłonowymi",
+            "anchors": "Kołki, kołki gwintowane, podkładki i nakrętki; AISI 304 lub według specyfikacji"
+          },
+          {
+            "component": "Strefa palników dopalających",
+            "temp": "Wyższa, przy dopalaniu",
+            "lining": "Lepsze materiały włókniste i osłonowe",
+            "anchors": "Kołki i podkładki z wyższych stopów, często AISI 310; tulejki ceramiczne według specyfikacji"
+          },
+          {
+            "component": "Ściany i strop obudowy wokół modułów wymiennika",
+            "temp": "Spada wzdłuż kotła",
+            "lining": "Izolacja z włókna ceramicznego lub mineralna za blachami osłonowymi",
+            "anchors": "Kołki i podkładki; AISI 304 lub stal węglowa w chłodniejszych strefach"
+          },
+          {
+            "component": "Sekcje katalizatora, kanał wylotowy i komin",
+            "temp": "Niższe temperatury",
+            "lining": "Izolacja za blachami osłonowymi",
+            "anchors": "Kołki i podkładki; stal węglowa lub AISI 304"
+          }
+        ],
+        "notes": [
+          "Bloki gazowo-parowe uruchamiane i odstawiane codziennie poddają blachy osłonowe, kołki i podkładki powtarzalnym cyklom wydłużeń, dlatego materiał kołków i jakość spoin mają znaczenie.",
+          "Dostarczamy kołki, kołki gwintowane i podkładki według Państwa rysunku osłony."
+        ]
+      }
+    ],
+    "tubeTitle": "Ściany rurowe i obudowy kotwi się inaczej",
+    "tube": [
+      {
+        "title": "Chłodzone wodą ściany rurowe",
+        "text": "Dolne części palenisk CFB, otwory palników, paleniska z ciekłym żużlem i ściany pierwszego ciągu mają cienką wymurówkę utrzymywaną przez gęsty układ kołków, kotew płaskich lub łączników ścinanych przyspawanych do rur i płetw. Jest to spawanie elementów ciśnieniowych, więc kotwa, stop i technologia wynikają ze specyfikacji producenta kotła."
+      },
+      {
+        "title": "Niechłodzone obudowy i kanały",
+        "text": "Cyklony, zamknięcia syfonowe, nogi powrotne, palniki i kanały spalin mają grubą, zwykle dwuwarstwową wymurówkę utrzymywaną przez kotwy V, Y lub karbowane przyspawane do stalowej obudowy. Tu stop kotwy dobiera się według temperatury na jej końcówce."
+      }
+    ],
+    "selectionTitle": "Dobór typu kotwy",
+    "selectionCols": {
+      "type": "Typ kotwy",
+      "product": "Produkt",
+      "bestFor": "Najlepsza do",
+      "alloys": "Typowe stopy",
+      "advantage": "Dlaczego się ją stosuje"
+    },
+    "selection": {
+      "strip": {
+        "type": "Karbowana kotwa płaska",
+        "bestFor": "Ściany rurowe: dolna część paleniska CFB, otwory palników i inne strefy z kołkami",
+        "advantage": "Zaprojektowana do spawania pistoletowego na ścianach rurowych kotłów; płaski przekrój podtrzymuje ciężkie, gęste wymurówki"
+      },
+      "slit": {
+        "type": "Kołek szczelinowy",
+        "bestFor": "Betony izolacyjne i lekkie w kanałach, skrzyniach powietrza i obudowach",
+        "advantage": "Ekonomiczny kołek do spawania metodą Rapid Arc"
+      },
+      "shear": {
+        "type": "Łącznik ścinany",
+        "bestFor": "Płytki z węglika krzemu na ścianach rurowych kotłów na odpady i biomasę",
+        "advantage": "Przyspawany kołkowo wspornik do ochrony ścian rurowych płytkami"
+      },
+      "corrugatedV": {
+        "type": "Karbowana okrągła kotwa V",
+        "bestFor": "Wloty i ściany uderzeniowe cyklonów CFB, kanały łączące i inne strefy silnej erozji",
+        "advantage": "Karbowane ramiona trzymają gęsty, odporny na erozję beton i nie wysuwają się podczas cykli cieplnych"
+      },
+      "v": {
+        "type": "Kotwa V",
+        "bestFor": "Korpusy i stożki cyklonów, zamknięcia syfonowe, nogi powrotne, palniki, leje popiołu i kanały",
+        "advantage": "Najczęściej stosowana kotwa na obudowy; prosta, ekonomiczna i szybka w spawaniu"
+      },
+      "y": {
+        "type": "Kotwa Y",
+        "bestFor": "Stropy cyklonów, sklepienia, stropy kanałów i inne wymurówki stropowe lub grube",
+        "advantage": "Pewnie utrzymuje beton stropowy i grube wymurówki"
+      },
+      "h": {
+        "type": "Karbowana kotwa H",
+        "bestFor": "Gęsty beton w silnie obciążonych strefach cyklonu przy spawaniu ręcznym",
+        "advantage": "Zaprojektowana do spawania ręcznego; karby poprawiają zakotwienie w gęstych betonach"
+      },
+      "fibre": {
+        "type": "Kołki do włókien, kołki gwintowane i podkładki",
+        "bestFor": "Izolacja i blachy osłonowe kanałów HRSG, uszczelnienia z włókna ceramicznego i obudowy kotłów",
+        "advantage": "Kołki spawane lub przykręcane z podkładkami i tulejkami ceramicznymi do mocowania włókna i osłon"
+      }
+    },
+    "alloyTitle": "Przewodnik po temperaturach stopów",
+    "alloyCols": {
+      "grade": "Stop",
+      "temp": "Przybliżona maks. temperatura na końcówce kotwy",
+      "use": "Typowe zastosowanie w elektrowniach"
+    },
+    "alloyUse": {
+      "304": "Kołki HRSG, kanały, skrzynie powietrza, leje popiołu, warstwy tylne zamknięć syfonowych",
+      "309": "Temperatury pośrednie i spalanie samego węgla, jeśli tak przewiduje specyfikacja",
+      "310": "Zwykły wybór w cyklonach i zamknięciach syfonowych CFB, gardzielach palników i paleniskach na biomasę",
+      "601": "Tylko tam, gdzie specyfikacja wymaga stopu niklu, np. w niektórych strefach rusztu spalarni odpadów",
+      "253MA": "Wloty cyklonów, ściany uderzeniowe i strefy biomasowe lub odpadowe, gdzie potrzebna jest lepsza odporność na utlenianie i pełzanie"
+    },
+    "alloyNote": "Przybliżone maksymalne temperatury na końcówce kotwy przy pracy ciągłej, według opublikowanych wytycznych kotwienia materiałów ogniotrwałych. Końcówka pracuje znacznie chłodniej niż gorąca powierzchnia ze względu na spadek temperatury w wymurówce. Paliwo wpływa na wybór: biomasa i paliwa z odpadów zwykle uzasadniają 310, 253MA lub wyższe stopy. Dostarczamy też 316, 321, 330 i Alloy 800, jeśli wymaga tego specyfikacja.",
+    "marketTitle": "Kotły CFB w Polsce i przestawienia na biomasę w Wielkiej Brytanii",
+    "marketIntro": "W 2025 roku na świecie oddano do eksploatacji 97,4 GW mocy węglowych, najwięcej od dziesięciu lat, w tym 78,1 GW w Chinach i 10 GW w Indiach (Global Energy Monitor, Boom and Bust Coal 2026). W Europie zapotrzebowanie dotyczy istniejących kotłów: bloków CFB, które wymagają regularnej wymiany wymurówki cyklonów i zamknięć syfonowych, oraz bloków węglowych przestawionych na biomasę. Poniższe elektrownie są branżowymi przykładami obu przypadków.",
+    "marketCols": {
+      "plant": "Elektrownia",
+      "boiler": "Kotły",
+      "detail": "Szczegóły",
+      "demand": "Zapotrzebowanie na kotwy"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polska)",
+        "boiler": "Sześć bloków CFB na węgiel brunatny",
+        "detail": "Trzy bloki 235 MW przebudowane z kotłami CFB i trzy bloki 261,6 MW z kotłami Compact CFB, konstrukcja Foster Wheeler",
+        "demand": "Wymiana wymurówki cyklonów, zamknięć syfonowych i dolnej części paleniska"
+      },
+      {
+        "plant": "Łagisza (Polska)",
+        "boiler": "Blok CFB 460 MWe",
+        "detail": "Pierwszy na świecie nadkrytyczny kocioł CFB, w eksploatacji od 2009 roku",
+        "demand": "Wymiana wymurówki cyklonów, zamknięć syfonowych i dolnej części paleniska"
+      },
+      {
+        "plant": "Drax (Wielka Brytania)",
+        "boiler": "Cztery bloki pyłowe przestawione na biomasę",
+        "detail": "Przestawione z węgla w latach 2013–2018, ok. 2,6 GW na peletach drzewnych",
+        "demand": "Wymurówka palników i paleniska do spalania biomasy"
+      },
+      {
+        "plant": "Lynemouth (Wielka Brytania)",
+        "boiler": "Dawna elektrownia węglowa 420 MW",
+        "detail": "W całości przestawiona na biomasę w 2018 roku",
+        "demand": "Wymurówka palników i paleniska do spalania biomasy"
+      }
+    ],
+    "marketNote": "Elektrownie podano jako przykłady branżowe na podstawie informacji publicznych, sprawdzonych w grudniu 2026 r.; nie są przedstawiane jako klienci Santura. Kotwy ogniotrwałe klasyfikuje się do kodów CN 7318 i 7326, wśród wyrobów z żeliwa i stali objętych unijnym mechanizmem dostosowywania cen na granicach z uwzględnieniem emisji CO2 (CBAM).",
+    "accessoriesTitle": "Inne produkty dla elektrowni",
+    "accessories": {
+      "fibres": "Włókna stalowe do betonów odpornych na erozję",
+      "doors": "Drzwiczki wziernikowe i rewizyjne",
+      "gaskets": "Uszczelki i uszczelnienia z włókna ceramicznego",
+      "pmi": "Badania PMI elementów ze stopów"
+    },
+    "whyUsTitle": "Dlaczego producenci kotłów i elektrownie współpracują z Santura",
+    "whyUs": [
+      {
+        "title": "Kotwy od 1980 roku",
+        "text": "Kotwy ogniotrwałe są naszym podstawowym produktem od ponad czterdziestu lat, dla energetyki, cementowni, hutnictwa, przemysłu naftowego i gazowego oraz innych branż wysokotemperaturowych."
+      },
+      {
+        "title": "Kotwy do ścian rurowych i obudów",
+        "text": "Kotwy płaskie i kołki szczelinowe do ścian rurowych, łączniki ścinane do płytek, kotwy V, Y i karbowane do obudów oraz kołki do włókien do kanałów HRSG od jednego dostawcy."
+      },
+      {
+        "title": "Według Państwa rysunku",
+        "text": "Wysokości kotew, długości ramion, kąty końcówek i podstawy według rysunku kotła lub wymurówki, w tym wykonania nietypowe dla konkretnych kotłów."
+      },
+      {
+        "title": "Dokumenty do każdej partii",
+        "text": "Oryginalne świadectwa EN 10204 3.1, weryfikacja stopu metodą PMI i raporty wymiarowe, gotowe do kontroli przyjęcia."
+      },
+      {
+        "title": "Dostawa pod postój",
+        "text": "Ilości potwierdzamy na podstawie zakresu postoju i pakujemy według stref, tak aby kotwy były na budowie przed odstawieniem kotła."
+      }
+    ],
+    "allAnchors": "Wszystkie kotwy ogniotrwałe",
+    "relatedCement": "Kotwy ogniotrwałe dla cementowni i wapienników",
+    "relatedOilGas": "Kotwy ogniotrwałe dla przemysłu naftowego i gazowego",
+    "relatedSteel": "Kotwy ogniotrwałe dla hutnictwa żelaza i stali",
+    "countriesTitle": "Rynki energetyczne, które obsługujemy",
+    "countriesText": "Strony krajów z lokalnymi elektrowniami, trasami wysyłki i dokumentami:",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jakie kotwy ogniotrwałe stosuje się w cyklonach kotłów CFB?",
+        "a": "W cyklonie ze stalową obudową wymurówka to gęsty, odporny na erozję beton na warstwie izolacyjnej, utrzymywany przez kotwy przyspawane do obudowy. Kanał wlotowy i ściana uderzeniowa przyjmują najsilniejsze uderzenia cząstek i zwykle mają karbowane kotwy V lub karbowane kotwy H z AISI 310 albo, według specyfikacji, z 253MA, często z włóknami stalowymi w betonie. Korpus i stożek mają kotwy V z AISI 310, a strop kotwy Y do wymurówki stropowej. Cyklony chłodzone wodą lub parą są inne: mają cienką wymurówkę na kołkach przyspawanych do rur."
+      },
+      {
+        "q": "Jakie kotwy stosuje się w izolacji kanałów HRSG?",
+        "a": "Kanały wlotowe i obudowy HRSG izoluje się zwykle od wewnątrz matą z włókna ceramicznego za pływającymi blachami osłonowymi. Kołki przyspawane do obudowy przechodzą przez izolację i osłonę, a podkładki i nakrętki utrzymują osłonę, pozwalając jej się wydłużać. W głównym kanale kołki są zwykle z AISI 304, a w strefie dopalania, gdzie temperatura gazu rośnie, z wyższych stopów, np. AISI 310. Tulejki ceramiczne stosuje się, gdy wymaga ich specyfikacja."
+      },
+      {
+        "q": "Czym różnią się kotwy do ścian rurowych od kotew do obudów?",
+        "a": "Na chłodzonych wodą ścianach rurowych, np. w dolnej części paleniska kotła CFB, przy otworach palników lub w paleniskach z ciekłym żużlem, cienką warstwę wymurówki utrzymuje gęsty układ kołków, kotew płaskich lub łączników ścinanych przyspawanych do rur i płetw. Jest to spawanie elementów ciśnieniowych według specyfikacji producenta kotła. Na niechłodzonych obudowach, takich jak cyklony, zamknięcia syfonowe i kanały, grubą dwuwarstwową wymurówkę utrzymują kotwy V, Y lub karbowane przyspawane do stalowej obudowy, a stop dobiera się według temperatury na końcówce kotwy."
+      },
+      {
+        "q": "Jakie stopy stosować na kotwy ogniotrwałe w elektrowniach?",
+        "a": "AISI 304 nadaje się do kołków HRSG, kanałów, skrzyń powietrza i lejów popiołu, gdzie końcówka kotwy pozostaje poniżej ok. 750 °C. AISI 310 (ok. 25% chromu i 20% niklu) to zwykły wybór dla cyklonów i zamknięć syfonowych CFB, gardzieli palników i palenisk na biomasę; jest odporny na utlenianie do ok. 927 °C na końcówce kotwy. 253MA stosuje się we wlotach cyklonów, na ścianach uderzeniowych i w strefach biomasowych lub odpadowych, które wymagają lepszej odporności na utlenianie i pełzanie. Paliwo ma takie samo znaczenie jak temperatura: alkalia i chlor z biomasy i odpadów zwykle uzasadniają 310, 253MA lub stop niklu."
+      },
+      {
+        "q": "Czy dostarczacie kotwy do przestawiania kotłów węglowych na biomasę?",
+        "a": "Tak. Przestawienie kotła węglowego na biomasę zmienia warunki pracy wymurówki: popiół z biomasy zawiera dużo potasu i sodu, które wnikają w pory, osłabiają wiązanie i powodują odpryski. Dlatego takie projekty obejmują zwykle przegląd wymurówki oraz wymianę wymurówki palników i stref paleniska na materiały odporne na alkalia, z nowymi kotwami. Produkujemy do nich kotwy V, Y, kotwy do ścian rurowych i kołki do włókien ze stopów, które specyfikacja kotła przewiduje dla nowego paliwa, zwykle AISI 310 lub 253MA w palenisku i AISI 304 w chłodniejszych kanałach."
+      }
+    ],
+    "ctaTitle": "Planują Państwo postój kotła lub nowy blok?",
+    "ctaText": "Prosimy przesłać rysunki kotew, specyfikację wymurówki lub zestawienie materiałów, a przygotujemy ofertę z materiałem, ilościami, dokumentami i terminem dostawy.",
+    "ctaRfq": "Zapytanie ofertowe",
+    "ctaContact": "Kontakt z naszym zespołem"
+  },
+  "wtePage": {
+    "metaTitle": "Kotwy ogniotrwałe do spalarni odpadów | Santura",
+    "metaDescription": "Kotwy ogniotrwałe od 1980 r. do kotłów rusztowych, ścian rurowych, pieców obrotowych i kanałów spalin w spalarniach: V, Y, kołki. 25+ krajów.",
+    "navLabel": "Branża termicznego przekształcania odpadów",
+    "breadcrumb": "Spalarnie odpadów",
+    "eyebrow": "Branże · Spalarnie odpadów",
+    "h1": "Kotwy ogniotrwałe do spalarni odpadów — kotły rusztowe, ochrona ścian rurowych i oczyszczanie spalin",
+    "subheading": "Spalarnie odpadów z odzyskiem energii spalają najbardziej korozyjne paliwo w energetyce. Ściany boczne rusztu, stropy komory paleniskowej, ściany rurowe pierwszego ciągu, piece obrotowe i kanały spalin zależą od wyłożeń ogniotrwałych utrzymywanych przez kotwy, które muszą wytrzymać atak chloru, siarki i alkaliów. Produkujemy kotwy V, Y i karbowane, kotwy do ścian rurowych, wsporniki płytek i kołki do włókna według Państwa rysunków, ze świadectwami EN 10204 3.1 i raportami PMI, i od 1980 roku eksportujemy do ponad 25 krajów.",
+    "ctaHero": "Zapytaj o ofertę kotew do spalarni odpadów",
+    "whyTitle": "Dlaczego spalarnie odpadów potrzebują kotew ogniotrwałych",
+    "why": [
+      "Spalarnia odpadów z odzyskiem energii spala zmieszane odpady komunalne lub przemysłowe na ruszcie ruchomym i odzyskuje ciepło w kotle wodnorurowym. Przepisy UE wymagają, aby spaliny po ostatnim doprowadzeniu powietrza utrzymywały temperaturę powyżej 850 °C przez co najmniej dwie sekundy, a powyżej 1100 °C przy spalaniu odpadów niebezpiecznych zawierających ponad 1 % chlorowcowanych substancji organicznych. Komora paleniskowa, pierwszy ciąg kotła i układy żużla są więc jednocześnie narażone na wysoką temperaturę, ścierny popiół i żużel.",
+      "Większym problemem jest paliwo. Odpady zawierają tworzywa takie jak PVC, sól, siarkę, metale alkaliczne i metale ciężkie, które tworzą chlorowodór, osady chlorków i siarczanów oraz niskotopliwe sole. Atakują one zarówno rury kotła, jak i materiał ogniotrwały. Kotły spalarni wytwarzają zwykle parę o niższych parametrach niż elektrownie węglowe, typowo około 400 °C i 40 bar, aby ograniczyć korozję rur, a dolna część komory paleniskowej i pierwszy ciąg są chronione materiałem ogniotrwałym lub napawaniem.",
+      "Kotwy utrzymują ten materiał ogniotrwały na miejscu, a w kotle spalarni znajdują się za wyłożeniem w środowisku korozyjnym. Dobór stopu, rozmieszczenie kotew i jakość spawania decydują o trwałości wyłożenia. Większość instalacji remontuje część komory paleniskowej przy każdym planowym postoju, dlatego kotwy kupuje się na każdy postój, a nie tylko na nowe linie, i muszą one dotrzeć kompletne, zgodne z rysunkiem i z dokumentami materiałowymi przed odstawieniem linii."
+    ],
+    "corrosionTitle": "Dlaczego chlor i siarka atakują kotły spalarni",
+    "corrosion": [
+      {
+        "title": "Chlor",
+        "text": "Ponad połowę masy PVC stanowi chlor, a odpady zawierają też sól z żywności i innych źródeł. Spalanie uwalnia chlorowodór oraz chlorki metali alkalicznych i ciężkich, które osadzają się na ścianach rurowych i wnikają przez spoiny i pęknięcia materiału ogniotrwałego aż do kotew za nim."
+      },
+      {
+        "title": "Siarka",
+        "text": "Dwutlenek siarki reaguje z osadami chlorków, tworząc siarczany i uwalniając chlor bezpośrednio na powierzchni rury. Dalej na drodze spalin kwas siarkowy i solny skraplają się wszędzie tam, gdzie kanały i wyłożenia schodzą poniżej kwasowego punktu rosy."
+      },
+      {
+        "title": "Alkalia i metale ciężkie",
+        "text": "Potas, sód, cynk i ołów tworzą niskotopliwe sole i lepkie osady. Wnikają one w materiał ogniotrwały, osłabiają jego wiązanie i powodują pęcznienie i odpryski, dlatego wyłożenia spalarni wymagają odpowiednich materiałów i dobrze zaprojektowanego kotwienia."
+      }
+    ],
+    "protectTitle": "Trzy sposoby ochrony ścian rurowych w spalarniach",
+    "protectIntro": "Dolna część komory paleniskowej i pierwszy ciąg kotła spalarni są chronione jednym z trzech systemów, często łączonych w tym samym kotle. Tylko dwa z nich wykorzystują kotwy.",
+    "protectCols": {
+      "system": "System",
+      "where": "Zastosowanie",
+      "how": "Zasada działania",
+      "anchoring": "Kotwienie",
+      "supply": "Co dostarczamy"
+    },
+    "protect": [
+      {
+        "system": "Płytki z węglika krzemu",
+        "where": "Ściany dolnej części komory i pierwszego ciągu, szeroko stosowane w instalacjach europejskich",
+        "how": "Płytki z węglika krzemu wiązanego azotkiem zawieszone przed ścianą rurową, z wypełnieniem zaprawą lub szczeliną wentylowaną za nimi",
+        "anchoring": "Kołki lub kotwy przyspawane do ściany membranowej, według projektu dostawcy płytek",
+        "supply": "Łączniki przyspawane zgrzewaniem kołków jako wsporniki płytek, wykonane według rysunku dostawcy płytek. Płytek nie dostarczamy."
+      },
+      {
+        "system": "Napawanie stopem niklu (Inconel 625)",
+        "where": "Ściany dolnej części komory i pierwszego ciągu, czasem rury przegrzewacza",
+        "how": "Odporna na korozję warstwa stopu niklu napawana bezpośrednio na rury i płetwy",
+        "anchoring": "Brak: napoina zastępuje materiał ogniotrwały tam, gdzie ją nałożono",
+        "supply": "Nie nasz produkt. Napawanie zmniejsza powierzchnię wyłożoną, ale stropy, otwory, ściany rusztu i kanały pozostają wyłożone."
+      },
+      {
+        "system": "Beton ogniotrwały na kotwach ścian rurowych",
+        "where": "Ściany i stropy komory, otwory, pierwszy ciąg w wykonaniach betonowych",
+        "how": "Beton z węglika krzemu lub korundowy na gęstej siatce kotew przyspawanych do rur i płetw",
+        "anchoring": "Kotwy płaskie, kołki, kotwy V i Y",
+        "supply": "Nasz główny produkt, według Państwa rysunku i specyfikacji stopu"
+      }
+    ],
+    "unitsTitle": "Gdzie stosuje się kotwy w spalarniach odpadów",
+    "unitsIntro": "Typowe warunki według strefy. Temperatury są orientacyjne i zależą od konstrukcji, odpadów i eksploatacji; końcówka kotwy znajduje się za gorącą powierzchnią i pracuje znacznie chłodniej. Ostateczny projekt kotwienia wynika ze specyfikacji kotła, płytek i wyłożenia.",
+    "cols": {
+      "component": "Element",
+      "temp": "Typowe warunki",
+      "lining": "Wyłożenie",
+      "anchors": "Kotwy"
+    },
+    "units": [
+      {
+        "name": "Palenisko rusztowe i pierwszy ciąg",
+        "intro": "Spalanie na ruszcie ruchomym to dominująca technologia termicznego przekształcania odpadów. Odpady przechodzą na ruszcie przez strefy suszenia, zapłonu, spalania i dopalania, a powietrze jest wdmuchiwane od dołu i od góry. Otaczające ściany komory, strop i pierwszy ciąg kotła zawierają większość materiału ogniotrwałego instalacji.",
+        "rows": [
+          {
+            "component": "Gardziel leja i zsyp zasilający",
+            "temp": "Uderzenia i ścieranie przez odpady; ciepło z komory",
+            "lining": "Gęsty beton odporny na ścieranie lub blachy trudnościeralne",
+            "anchors": "Kotwy V lub karbowane kotwy V; AISI 310"
+          },
+          {
+            "component": "Ściany boczne rusztu",
+            "temp": "Płonące odpady, żużel i ścieranie przy krawędzi rusztu",
+            "lining": "Bloki z węglika krzemu, cegły lub beton; niektóre wykonania chłodzone powietrzem lub wodą",
+            "anchors": "Kotwy V w strefach betonowych; AISI 310, 253MA lub stopy niklu według specyfikacji"
+          },
+          {
+            "component": "Strop komory, ściana przednia, sklepienia zapłonowe i dopalające",
+            "temp": "Ciepło promieniowania płonącej warstwy; często najgorętszy materiał ogniotrwały instalacji",
+            "lining": "Gęsty beton lub beton z węglika krzemu",
+            "anchors": "Kotwy Y w stropie i sklepieniach, kotwy V na ścianach; AISI 310 lub 253MA"
+          },
+          {
+            "component": "Ściany rurowe dolnej części komory i pierwszego ciągu",
+            "temp": "Spaliny o temperaturze 850 °C lub wyższej, z osadami chlorków",
+            "lining": "Płytki z węglika krzemu, beton z węglika krzemu lub napawanie stopem niklu",
+            "anchors": "Łączniki do płytek; kotwy płaskie lub kołki do betonu; według specyfikacji producenta kotła lub dostawcy płytek"
+          },
+          {
+            "component": "Dysze powietrza wtórnego, palniki pomocnicze i drzwi",
+            "temp": "Warunki płomienia i komory",
+            "lining": "Gęsty beton wokół otworów",
+            "anchors": "Kotwy ścian rurowych przy otworach, kotwy V na częściach niechłodzonych; AISI 310"
+          },
+          {
+            "component": "Odżużlacz i zsypy popiołu",
+            "temp": "Gorący, mokry i ścierny żużel",
+            "lining": "Beton odporny na ścieranie lub blachy trudnościeralne",
+            "anchors": "Kotwy V; AISI 304 lub 310"
+          }
+        ],
+        "notes": [
+          "Wysokość ochrony w pierwszym ciągu ustala producent kotła na podstawie temperatury spalin i korozji obserwowanej w eksploatacji.",
+          "Stropy komory to miejsce krytyczne: jeśli beton stropowy ulegnie zniszczeniu, spada na ruszt i linię trzeba zatrzymać."
+        ]
+      },
+      {
+        "name": "Przegrzewacze i ciągi konwekcyjne",
+        "intro": "Przegrzewacze najsilniej cierpią z powodu korozji chlorkowej w kotle spalarni, ponieważ mają najgorętszy metal rur. Instalacje ograniczają ją umiarkowanymi parametrami pary, prowadząc spaliny przez puste ciągi radiacyjne, aby docierały do przegrzewaczy chłodniejsze, oraz chroniąc same rury.",
+        "rows": [
+          {
+            "component": "Puste ciągi radiacyjne (drugi i trzeci ciąg)",
+            "temp": "Schładzanie spalin przed przegrzewaczami",
+            "lining": "Gołe ściany rurowe, w dolnych częściach według specyfikacji z płytkami, betonem lub napoiną",
+            "anchors": "Kotwy ścian rurowych lub łączniki tam, gdzie jest wyłożenie"
+          },
+          {
+            "component": "Pęczki rur przegrzewacza",
+            "temp": "Najgorętszy metal rur w kotle",
+            "lining": "Bez wyłożenia ogniotrwałego: chronione osłonami rur, napawaniem stopem niklu lub rurami wyżej stopowymi",
+            "anchors": "Brak"
+          },
+          {
+            "component": "Ściany, przegrody i podpory wokół przegrzewaczy",
+            "temp": "Spaliny z korozyjnym popiołem",
+            "lining": "Beton według specyfikacji",
+            "anchors": "Kotwy V; AISI 310"
+          },
+          {
+            "component": "Strop kotła, uszczelnienia penthouse'u i drzwi rewizyjne",
+            "temp": "Zależnie od miejsca",
+            "lining": "Beton lub uszczelnienia z włókna ceramicznego",
+            "anchors": "Kotwy V lub kołki do włókna; AISI 304 lub 310"
+          },
+          {
+            "component": "Leje popiołu ekonomizera i kotła",
+            "temp": "Niższa temperatura, ścierny popiół lotny",
+            "lining": "Beton tam, gdzie jest wyłożenie wewnętrzne",
+            "anchors": "Kotwy V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Materiał ogniotrwały nie chroni bezpośrednio rur przegrzewacza; jego rola dotyczy komory paleniskowej i pierwszego ciągu, przed przegrzewaczami."
+        ]
+      },
+      {
+        "name": "Piece obrotowe i komory dopalania dla odpadów niebezpiecznych",
+        "intro": "Odpady niebezpieczne i przemysłowe spala się często w piecu obrotowym z następującą po nim stałą komorą dopalania. Żużel z tych odpadów jest bardzo agresywny, a wyłożenia zużywają się szybciej niż w instalacjach rusztowych.",
+        "rows": [
+          {
+            "component": "Ściana czołowa pieca i strefa zasilania",
+            "temp": "Płomień palnika, szok termiczny od zimnego wsadu",
+            "lining": "Gęsty beton",
+            "anchors": "Kotwy V na ścianach, Y nad głową; AISI 310"
+          },
+          {
+            "component": "Bęben pieca",
+            "temp": "Strefa gorąca powyżej 1000 °C z ciekłym żużlem",
+            "lining": "Zwykle cegły wysokoglinowe lub chromowo-glinowe; w niektórych wykonaniach beton",
+            "anchors": "Kotwy V na płaszczu tylko przy betonie; AISI 310 lub 253MA"
+          },
+          {
+            "component": "Wylot pieca i pierścień wylotowy",
+            "temp": "Gorące spaliny i żużel na przejściu do stałej komory",
+            "lining": "Gęsty beton",
+            "anchors": "Kotwy V lub karbowane kotwy V; AISI 310 lub 253MA"
+          },
+          {
+            "component": "Komora dopalania",
+            "temp": "Co najmniej 1100 °C tam, gdzie obowiązuje przepis UE dla odpadów chlorowcowanych",
+            "lining": "Gęsty beton lub cegły",
+            "anchors": "Kotwy V na ścianach, Y w stropie; AISI 310 lub 253MA"
+          },
+          {
+            "component": "Odprowadzenie żużla i schładzanie",
+            "temp": "Żużel i woda",
+            "lining": "Beton odporny na ścieranie",
+            "anchors": "Kotwy V; AISI 304 lub 310"
+          }
+        ],
+        "notes": [
+          "Obrót pieca stale obciąża spoiny kotew, dlatego jakość spawania jest równie ważna jak stop."
+        ]
+      },
+      {
+        "name": "Oczyszczanie spalin i kanały",
+        "intro": "Za kotłem spaliny przechodzą przez odpylanie, oczyszczanie z gazów kwaśnych i w wielu instalacjach katalityczną redukcję NOx. Spaliny są chłodniejsze, ale nadal korozyjne, a głównym ryzykiem staje się kondensacja kwasów.",
+        "rows": [
+          {
+            "component": "Kanały wylotowe kotła i ekonomizera",
+            "temp": "Umiarkowana temperatura, zapylone spaliny",
+            "lining": "Beton izolacyjny lub włókno ceramiczne tam, gdzie jest wyłożenie wewnętrzne",
+            "anchors": "Kotwy V lub kołki do włókna; AISI 304"
+          },
+          {
+            "component": "Kanały katalizatora SCR",
+            "temp": "Spaliny utrzymywane w zakresie pracy katalizatora",
+            "lining": "Włókno ceramiczne lub izolacja zewnętrzna",
+            "anchors": "Kołki do włókna, szpilki gwintowane i podkładki; AISI 304"
+          },
+          {
+            "component": "Kanały quench i wlotu do płuczki",
+            "temp": "Mokre spaliny, w kwasowym punkcie rosy lub poniżej",
+            "lining": "Wyłożenie kwasoodporne",
+            "anchors": "Kotwy V lub kołki; AISI 316 lub wyższy, według specyfikacji"
+          },
+          {
+            "component": "Obudowy filtrów workowych i kanały wylotowe",
+            "temp": "Utrzymywane powyżej kwasowego punktu rosy",
+            "lining": "Głównie izolacja zewnętrzna",
+            "anchors": "Kołki izolacyjne i podkładki; stal węglowa lub AISI 304"
+          },
+          {
+            "component": "Komin",
+            "temp": "Niska temperatura, kwaśny kondensat",
+            "lining": "Wyłożenie kwasoodporne, jeśli stosowane",
+            "anchors": "AISI 316 lub wyższy, według specyfikacji"
+          }
+        ],
+        "notes": [
+          "Poniżej kwasowego punktu rosy kwas solny i siarkowy skraplają się na ścianach kanałów; dobra izolacja i kwasoodporne stopy kotew chronią obudowę."
+        ]
+      }
+    ],
+    "selectionTitle": "Wybór typu kotwy",
+    "selectionCols": {
+      "type": "Typ kotwy",
+      "product": "Produkt",
+      "bestFor": "Najlepsze do",
+      "alloys": "Typowe stopy",
+      "advantage": "Dlaczego się ją stosuje"
+    },
+    "selection": {
+      "shear": {
+        "type": "Łącznik",
+        "bestFor": "Podtrzymywanie płytek z węglika krzemu na ścianach rurowych dolnej części komory i pierwszego ciągu",
+        "advantage": "Wspornik płytek przyspawany zgrzewaniem kołków, wykonany według rysunku dostawcy płytek"
+      },
+      "strip": {
+        "type": "Karbowana kotwa płaska",
+        "bestFor": "Beton na ścianach rurowych: dolna część komory, pierwszy ciąg i otwory",
+        "advantage": "Zaprojektowana do zgrzewania pistoletem na ścianach rurowych kotła; płaski przekrój przenosi ciężkie, gęste wyłożenia"
+      },
+      "v": {
+        "type": "Kotwa V",
+        "bestFor": "Ściany boczne rusztu, ściany komory, czoła pieców, komory dopalania, leje popiołu i kanały",
+        "advantage": "Najczęściej stosowana kotwa do betonu; prosta, ekonomiczna i szybka w spawaniu"
+      },
+      "corrugatedV": {
+        "type": "Karbowana okrągła kotwa V",
+        "bestFor": "Zsypy zasilające, pierścienie wylotowe pieców i inne strefy uderzeń lub silnej erozji",
+        "advantage": "Karbowane ramiona trzymają się gęstego betonu i są odporne na wyrywanie przy uderzeniach i cyklach termicznych"
+      },
+      "y": {
+        "type": "Kotwa Y",
+        "bestFor": "Stropy komory, sklepienia zapłonowe i dopalające, stropy komór dopalania i kanałów",
+        "advantage": "Pewnie utrzymuje beton stropowy i grube warstwy betonu tam, gdzie awaria wyłożenia zatrzymałaby linię"
+      },
+      "h": {
+        "type": "Karbowana kotwa H",
+        "bestFor": "Gęsty beton w silnie obciążonych strefach komory i pieca, spawanych ręcznie",
+        "advantage": "Zaprojektowana do spawania ręcznego; karby poprawiają przyczepność w gęstych betonach"
+      },
+      "fibre": {
+        "type": "Kołki do włókna, szpilki gwintowane i podkładki",
+        "bestFor": "Uszczelnienia z włókna ceramicznego, kanały SCR, obudowy filtrów i izolacja kanałów",
+        "advantage": "Kołki zgrzewane lub przykręcane z podkładkami i tulejami ceramicznymi do mocowania włókna i izolacji"
+      }
+    },
+    "alloyTitle": "Przewodnik temperatur dla stopów",
+    "alloyCols": {
+      "grade": "Stop",
+      "temp": "Przybl. maks. temperatura końcówki kotwy",
+      "use": "Typowe zastosowanie w spalarniach"
+    },
+    "alloyUse": {
+      "304": "Kanały ekonomizera i filtrów, leje popiołu i inne strefy bez silnego oddziaływania chlorków",
+      "309": "Temperatury pośrednie, według specyfikacji",
+      "310": "Zwykłe minimum dla kotew w komorze, pierwszym ciągu, piecu obrotowym i komorze dopalania",
+      "601": "Ściany boczne rusztu i inne strefy silnej korozji chlorkowej, gdy specyfikacja wymaga stopu niklu",
+      "253MA": "Stropy komory, sklepienia i strefy pieca wymagające lepszej odporności na utlenianie i pełzanie niż 310"
+    },
+    "alloyNote": "Przybliżone maksymalne temperatury końcówki kotwy w pracy ciągłej, według opublikowanych wytycznych kotwienia materiałów ogniotrwałych. W spalarniach korozja chlorkowa często ogranicza trwałość kotew wcześniej niż temperatura, dlatego wiele specyfikacji wymaga wyższego stopu, niż wynikałoby z samej temperatury. Dostarczamy też 316 do stref kondensacji kwasów oraz 321, 330 i Alloy 800, gdy wymaga tego specyfikacja.",
+    "marketTitle": "Spalarnie odpadów w Europie",
+    "marketIntro": "W 2023 roku Europa miała 499 spalarni odpadów z odzyskiem energii, które przetworzyły 101 milionów ton odpadów resztkowych, bez spalarni odpadów niebezpiecznych (CEWEP). Największe rynki pod względem tonażu to Niemcy, Wielka Brytania i Francja; Szwecja, Dania i Holandia przetwarzają w ten sposób dużą część swoich odpadów. Każda instalacja remontuje części komory i kotła podczas regularnych postojów.",
+    "marketCols": {
+      "country": "Kraj",
+      "plants": "Instalacje",
+      "tonnes": "Mln ton przetworzonych"
+    },
+    "marketNote": "Źródło: CEWEP, Waste-to-Energy in Europe in 2023, dane członków CEWEP i źródeł krajowych; bez spalarni odpadów niebezpiecznych. Kotwy ogniotrwałe są klasyfikowane w kodach CN 7318 i 7326, w grupie wyrobów z żeliwa i stali objętych unijnym mechanizmem dostosowywania cen na granicach z uwzględnieniem emisji CO2 (CBAM).",
+    "accessoriesTitle": "Inne produkty dla spalarni",
+    "accessories": {
+      "fibres": "Włókna stalowe do betonów ogniotrwałych",
+      "doors": "Wzierniki i drzwi rewizyjne",
+      "gaskets": "Uszczelki i uszczelnienia z włókna ceramicznego",
+      "pmi": "Badania PMI części ze stopów"
+    },
+    "whyUsTitle": "Dlaczego operatorzy spalarni i wykonawcy wyłożeń współpracują z Santura",
+    "whyUs": [
+      {
+        "title": "Kotwy od 1980 roku",
+        "text": "Kotwy ogniotrwałe są naszym głównym produktem od ponad czterdziestu lat, dla spalarni odpadów, energetyki, cementowni, hutnictwa, przemysłu naftowego i gazowego oraz innych branż wysokotemperaturowych."
+      },
+      {
+        "title": "Stopy do pracy w chlorkach",
+        "text": "Kotwy z 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 i Inconel 601, aby stop odpowiadał warunkom korozji, a nie tylko temperaturze."
+      },
+      {
+        "title": "Według Państwa rysunku",
+        "text": "Wysokości kotew, długości ramion, kąty końcówek, wsporniki płytek i podstawy według rysunku kotła, płytek lub wyłożenia."
+      },
+      {
+        "title": "Dokumenty do każdej partii",
+        "text": "Oryginalne świadectwa EN 10204 3.1, weryfikacja PMI stopu i raporty wymiarowe, gotowe do kontroli odbiorczej."
+      },
+      {
+        "title": "Dostawa na postój",
+        "text": "Ilości są potwierdzane według zakresu postoju i pakowane według stref, aby kotwy były na miejscu przed odstawieniem linii."
+      }
+    ],
+    "allAnchors": "Wszystkie kotwy ogniotrwałe",
+    "relatedCement": "Kotwy ogniotrwałe dla cementowni i wapienników",
+    "relatedOilGas": "Kotwy ogniotrwałe dla przemysłu naftowego i gazowego",
+    "relatedSteel": "Kotwy ogniotrwałe dla hutnictwa żelaza i stali",
+    "relatedPower": "Kotwy ogniotrwałe dla energetyki",
+    "countriesTitle": "Rynki spalarni odpadów, które obsługujemy",
+    "countriesText": "Strony krajów z lokalnymi instalacjami, trasami wysyłek i dokumentami:",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jakie kotwy ogniotrwałe stosuje się w kotłach rusztowych spalarni odpadów?",
+        "a": "Ściany boczne rusztu i ściany komory wykorzystują kotwy V w gęstym betonie lub betonie z węglika krzemu, zwykle z AISI 310, 253MA lub stopu niklu przy silnej korozji chlorkowej. Strop komory oraz sklepienia zapłonowe i dopalające wykorzystują kotwy Y do utrzymania betonu stropowego, ponieważ awaria stropu powoduje spadek materiału ogniotrwałego na ruszt. Beton na ścianach rurowych dolnej części komory i pierwszego ciągu utrzymują kotwy płaskie lub kołki przyspawane do rur i płetw, a płytki z węglika krzemu wiszą na wspornikach przyspawanych zgrzewaniem kołków, takich jak łączniki. Leje popiołu i kanały wykorzystują kotwy V z AISI 304."
+      },
+      {
+        "q": "Dlaczego korozja w kotłach spalarni jest tak silna?",
+        "a": "Odpady zawierają PVC, którego ponad połowę masy stanowi chlor, a także sól, siarkę, metale alkaliczne i ciężkie. Spalanie przekształca je w chlorowodór, osady chlorków i siarczanów oraz niskotopliwe sole, które atakują rury kotła i materiał ogniotrwały, a chlorki przenikają przez spoiny aż do kotew. Dwutlenek siarki, reagując z osadami chlorków, uwalnia chlor bezpośrednio na powierzchni rury. Dlatego kotły spalarni pracują zwykle przy niższych parametrach pary niż elektrownie węglowe, typowo około 400 °C i 40 bar, a stopy kotew dobiera się zarówno pod kątem korozji, jak i temperatury."
+      },
+      {
+        "q": "Czy dostarczacie kotwy do systemów płytek z węglika krzemu i napawania Inconel 625?",
+        "a": "Do systemów płytek z węglika krzemu dostarczamy łączniki przyspawane zgrzewaniem kołków, które podtrzymują płytki, wykonane według rysunku dostawcy płytek; płytki i projekt systemu pochodzą od dostawcy płytek. Napawanie Inconel 625 to inna technologia: warstwa stopu niklu napawana bezpośrednio na rury, która zastępuje materiał ogniotrwały tam, gdzie ją nałożono, więc nie wymaga kotew i nie jest naszym produktem. Napawanie zmniejsza powierzchnię wyłożoną, ale stropy komory, ściany boczne rusztu, otwory, wyłożenia pieców i kanały nadal wymagają zakotwionego materiału ogniotrwałego."
+      },
+      {
+        "q": "Jakie stopy zaleca się na kotwy w spalarniach odpadów?",
+        "a": "AISI 310 to zwykłe minimum dla kotew w komorze, pierwszym ciągu, piecu obrotowym i komorze dopalania. 253MA stosuje się w stropach komory, sklepieniach i strefach pieca wymagających lepszej odporności na utlenianie i pełzanie, a stopy niklu, takie jak Inconel 601, tam, gdzie specyfikacja wymaga ich w strefach silnej korozji chlorkowej, np. na ścianach bocznych rusztu. AISI 304 nadaje się do kanałów ekonomizera, obudów filtrów i lejów popiołu bez silnego oddziaływania chlorków, a AISI 316 stosuje się tam, gdzie może skraplać się kwas, np. w kanałach quench i płuczki oraz w kominach."
+      },
+      {
+        "q": "Czy dostarczacie kotwy do pieców obrotowych spalarni odpadów niebezpiecznych?",
+        "a": "Tak. W spalarniach z piecem obrotowym bęben jest zwykle wyłożony cegłami wysokoglinowymi lub chromowo-glinowymi, a ściana czołowa, strefa zasilania, wylot, pierścień wylotowy i stała komora dopalania są wyłożone gęstym betonem na kotwach. Dostarczamy kotwy V, karbowane V, Y i karbowane H do tych stref, zwykle z AISI 310 lub 253MA, także do pieców z betonem w bębnie. Obrót pieca i agresywny żużel sprawiają, że jakość spawania i dobór stopu są szczególnie ważne."
+      }
+    ],
+    "ctaTitle": "Planują Państwo postój lub nową linię spalarni?",
+    "ctaText": "Prosimy przesłać rysunki kotew, specyfikację wyłożenia lub płytek albo zestawienie materiałów, a podamy materiał, ilości, dokumenty i termin dostawy.",
+    "ctaRfq": "Zapytaj o ofertę",
+    "ctaContact": "Skontaktuj się z naszym zespołem"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Kalkulator masy kotew ogniotrwałych | Santura",
+    "metaDescription": "Darmowy kalkulator masy kotew V, Y, bullhorn, H i kołków w 16 stopach. Santura, producent kotew od 1980 r., eksport do ponad 25 krajów.",
+    "navLabel": "Kalkulator masy kotew",
+    "breadcrumb": "Kalkulator masy",
+    "eyebrow": "Narzędzia · Kotwy ogniotrwałe",
+    "h1": "Kalkulator masy kotew ogniotrwałych",
+    "subheading": "Obliczaj masę metalowych kotew ogniotrwałych na podstawie typu kotwy, gatunku stopu i wymiarów. Wyniki aktualizują się podczas wpisywania, na sztukę i dla zamawianej ilości, w jednostkach metrycznych lub calowych, dla kotew V, Y, dzielonych Y, bullhorn, falistych V, H i kołków.",
+    "calc": {
+      "title": "Kalkulator masy",
+      "unitSystem": "System jednostek",
+      "metric": "Metryczny (mm, kg)",
+      "imperial": "Calowy (in, lb)",
+      "anchorType": "Typ kotwy",
+      "alloy": "Gatunek stopu",
+      "group": {
+        "carbon": "Stal węglowa",
+        "stainless": "Stale nierdzewne",
+        "nickel": "Stopy niklu"
+      },
+      "carbonSteel": "Stal węglowa (CS)",
+      "onRequest": "na zamówienie",
+      "quantity": "Ilość",
+      "pcs": "szt.",
+      "wireDia": "Średnica drutu",
+      "wireDiaHint": "Typowe średnice: 5, 6, 8, 10 i 12 mm",
+      "width": "Szerokość taśmy",
+      "widthHint": "Typowe szerokości: 20, 25, 30 i 40 mm",
+      "thickness": "Grubość taśmy",
+      "thicknessHint": "Typowe grubości: 2, 3, 4, 5 i 6 mm",
+      "armLength": "Długość ramienia",
+      "armLengthHint": "Długość każdego ramienia zatopionego w materiale ogniotrwałym",
+      "weldLeg": "Długość stopy spawanej",
+      "weldLegHint": "Długość poniżej zagięcia, przyspawana do płaszcza",
+      "legs": "Liczba ramion",
+      "legsOption": {
+        "1": "1 (kołek)",
+        "2": "2 (typ V)",
+        "3": "3 (typ Y)",
+        "4": "4 (typ H lub bullhorn)"
+      },
+      "results": "Wyniki",
+      "unitWeight": "Masa jednej kotwy",
+      "totalWeight": "Razem dla {qty} szt.",
+      "wireLength": "Materiał na kotwę",
+      "volume": "Objętość",
+      "density": "Gęstość stopu",
+      "formulaLength": "ramię × liczba ramion + stopa spawana",
+      "viewProduct": "Zobacz stronę produktu {code}",
+      "disclaimer": "Obliczone masy są teoretyczne, oparte na wymiarach nominalnych i publikowanych gęstościach stopów. Rzeczywiste masy różnią się o około ±5 % zależnie od promienia gięcia, falowania, spoiny i tolerancji wykonania. Aby uzyskać dokładne masy i ceny, <link>skontaktuj się z Santura Engineering</link> z rysunkiem."
+    },
+    "types": {
+      "vRound": "Kotwa V (drut okrągły)",
+      "yRound": "Kotwa Y (drut okrągły)",
+      "yFlat": "Kotwa Y (profil płaski)",
+      "splitY": "Kotwa Y dzielona (profil płaski)",
+      "bullhorn": "Kotwa bullhorn (drut okrągły)",
+      "corrugatedV": "Kotwa V falista (drut okrągły)",
+      "hAnchor": "Kotwa H falista (profil płaski)",
+      "stud": "Kołek (pręt okrągły)",
+      "customRound": "Niestandardowa, drut okrągły",
+      "customFlat": "Niestandardowa, profil płaski"
+    },
+    "noscript": "Ten kalkulator wymaga JavaScriptu. Włącz go lub skontaktuj się z nami, a prześlemy masy kotew dla Twojego rysunku.",
+    "densityTitle": "Gęstość i temperatura stopów",
+    "densityIntro": "Gęstości według ASTM i kart danych producentów. Kolumna temperatury podaje przybliżoną maksymalną temperaturę końcówki kotwy w pracy ciągłej, według publikowanych wytycznych kotwienia materiałów ogniotrwałych; końcówka jest chłodniejsza niż gorąca strona wyłożenia.",
+    "densityCols": {
+      "grade": "Gatunek stopu",
+      "uns": "UNS",
+      "gcm3": "Gęstość (g/cm³)",
+      "kgm3": "Gęstość (kg/m³)",
+      "lbin3": "Gęstość (lb/in³)",
+      "maxTemp": "Maks. temperatura końcówki kotwy"
+    },
+    "densityNote": "Kreska oznacza, że użyte tu wytyczne nie podają wartości; zapytaj nas o granicę dla danego gatunku w Twoich warunkach. 253MA podano z maksymalną temperaturą pracy w powietrzu według producenta. Gatunki oznaczone jako na zamówienie nie są standardowymi gatunkami katalogowymi i są dostarczane na zamówienie.",
+    "methodTitle": "Jak oblicza się masę kotwy ogniotrwałej",
+    "methodIntro": "Masa metalowej kotwy ogniotrwałej zależy od trzech wielkości: przekroju drutu lub taśmy, całkowitej długości materiału w kotwie oraz gęstości stopu. Kalkulator mnoży te trzy wartości.",
+    "methodWireTitle": "Kotwy z drutu okrągłego (V, Y, bullhorn, falista V)",
+    "methodWireText": "Przekrój drutu okrągłego wynosi π × (d/2)², gdzie d to średnica drutu. Długość materiału to długość ramienia pomnożona przez liczbę ramion, plus stopa spawana poniżej zagięcia. Masa = π × (d/2)² × (ramię × liczba ramion + stopa spawana) × gęstość.",
+    "methodFlatTitle": "Kotwy o profilu płaskim (płaska Y, dzielona Y, H)",
+    "methodFlatText": "Dla kotew ciętych lub formowanych z taśmy przekrój to szerokość pomnożona przez grubość. Masa = szerokość × grubość × (ramię × liczba ramion + stopa spawana) × gęstość. Falowanie dodaje nieco materiału, którego ta metoda prostej długości nie uwzględnia.",
+    "methodStudTitle": "Kołki",
+    "methodStudText": "Kołek to pojedynczy pręt okrągły, więc kalkulator przyjmuje jedno ramię: masa = π × (d/2)² × długość × gęstość. Podkładki, pierścienie ceramiczne i kołnierze spawalnicze nie są uwzględnione.",
+    "methodExample": "Przykład: kotwa V z drutu SS 304 o średnicy 6 mm, z dwoma ramionami po 75 mm i stopą spawaną 30 mm, zużywa 180 mm drutu, ma objętość około 5,09 cm³ i waży około 40 g. Ta sama kotwa z Inconelu 601 waży około 41 g.",
+    "typesTitle": "Typy kotew w kalkulatorze",
+    "typesIntro": "Każdy typ prowadzi do strony produktu Santura z rysunkami, rozmiarami i dostępnymi stopami.",
+    "typeUse": {
+      "vRound": "Najczęściej stosowana kotwa do jednowarstwowych wyłożeń z betonu ogniotrwałego na ścianach i do ogólnych prac piecowych.",
+      "yRound": "Trzy ramiona dla lepszej odporności na wyrywanie w grubszym betonie i wyłożeniach sufitowych.",
+      "yFlat": "Kotwa Y o profilu płaskim do cięższych wyłożeń betonowych i sklepień.",
+      "splitY": "Płaska kotwa Y dzielona u podstawy dla szerszej powierzchni spawania.",
+      "bullhorn": "Ciężka kotwa z falistymi ramionami do grubych, ciężkich wyłożeń.",
+      "corrugatedV": "Kotwa V z drutu okrągłego z falistymi ramionami dla lepszego trzymania w gęstym betonie.",
+      "hAnchor": "Płaska falista kotwa H do gęstego betonu, przeznaczona do spawania ręcznego.",
+      "stud": "Okrągłe kołki do mat z włókna ceramicznego, izolacji i lekkiego betonu."
+    },
+    "relatedTitle": "Powiązane poradniki i produkty",
+    "related": {
+      "alloy": "Porównanie stopów",
+      "selection": "Poradnik doboru kotew",
+      "anchors": "Wszystkie kotwy ogniotrwałe",
+      "fibres": "Włókna stalowe do betonów",
+      "rfq": "Zapytanie ofertowe"
+    },
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jak obliczyć masę kotwy ogniotrwałej?",
+        "a": "Pomnóż przekrój drutu lub taśmy przez całkowitą długość materiału w kotwie i przez gęstość stopu. Dla kotew z drutu okrągłego, takich jak typy V i Y, wzór to masa = π × (d/2)² × długość całkowita × gęstość, gdzie długość całkowita to długość ramienia razy liczba ramion plus stopa spawana. Kalkulator na tej stronie robi to dla wszystkich typowych kotew i stopów."
+      },
+      {
+        "q": "Jaka jest gęstość stali SS 304 stosowanej w kotwach ogniotrwałych?",
+        "a": "SS 304 ma gęstość 7,93 g/cm³, czyli 7930 kg/m³ lub 0,286 lb/in³. To najczęściej stosowany stop do kotew ogniotrwałych, z przybliżoną maksymalną temperaturą końcówki kotwy 816 °C (1500 °F) w pracy ciągłej."
+      },
+      {
+        "q": "Który stop jest najcięższy dla kotew ogniotrwałych?",
+        "a": "Spośród gatunków w tym kalkulatorze najgęstsze są Inconel 600 (8,47 g/cm³) i Inconel 625 (8,44 g/cm³), więc ta sama kotwa waży w nich około 7 % i 6 % więcej niż z SS 304 (7,93 g/cm³). 253MA (7,80 g/cm³) i SS 314 (7,72 g/cm³) to najlżejsze z wymienionych stali nierdzewnych."
+      },
+      {
+        "q": "Ile waży kotwa V?",
+        "a": "Kotwa V z drutu SS 304 o średnicy 6 mm, z dwoma ramionami po 75 mm i stopą spawaną 30 mm, zużywa 180 mm drutu i waży około 40 g. Kotwa o tym samym kształcie z drutu 8 mm waży około 72 g. Masa zależy od średnicy drutu, długości ramion, stopy spawanej i stopu; użyj kalkulatora dla swoich dokładnych wymiarów."
+      },
+      {
+        "q": "Czym różni się masa teoretyczna od rzeczywistej masy kotwy?",
+        "a": "Masa teoretyczna jest obliczana z wymiarów nominalnych i publikowanej gęstości stopu. Masa rzeczywista może różnić się o około ±5 % z powodu tolerancji wykonania, promienia gięcia, falowania i spoiny u podstawy. Do zakupów i transportu potwierdź masy u producenta."
+      }
+    ],
+    "ctaTitle": "Potrzebujesz mas kotew do pełnego zestawienia materiałów?",
+    "ctaText": "Prześlij rysunki kotew lub zestawienie materiałów, a potwierdzimy masy, stopy, ilości, dokumenty i termin dostawy.",
+    "ctaRfq": "Zapytanie ofertowe",
+    "ctaContact": "Skontaktuj się z nami"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Porównanie stopów na kotwy ogniotrwałe | Santura",
+    "metaDescription": "Porównaj SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 i 625 na kotwy ogniotrwałe. Santura, producent kotew od 1980 r., eksport do 25+ krajów.",
+    "navLabel": "Porównanie stopów na kotwy",
+    "breadcrumb": "Porównanie stopów",
+    "eyebrow": "Poradniki · Kotwy ogniotrwałe",
+    "h1": "Porównanie stopów na kotwy ogniotrwałe",
+    "subheading": "Zestawienie dziewięciu gatunków stopów stosowanych na metalowe kotwy ogniotrwałe. Porównaj skład chemiczny, gęstość, maksymalną temperaturę końcówki kotwy, odporność na korozję, koszt względny i typowe zastosowania, aby dobrać właściwy stop do wyłożenia.",
+    "tableTitle": "Porównaj stopy na kotwy",
+    "tableIntro": "Zaznacz gatunki do porównania i kliknij właściwość, aby wyróżnić ją w tabeli. Na małych ekranach tabela przewija się w bok, a nazwy właściwości pozostają widoczne.",
+    "table": {
+      "filter": "Stopy do porównania",
+      "filterHint": "Pozostaw zaznaczone co najmniej dwa gatunki.",
+      "property": "Właściwość",
+      "onRequest": "Na zamówienie",
+      "bal": "Reszta",
+      "costAria": "Koszt względny {n} z 5",
+      "rows": {
+        "uns": "Numer UNS",
+        "cr": "Chrom, %",
+        "ni": "Nikiel, %",
+        "fe": "Żelazo, %",
+        "mo": "Molibden, %",
+        "c": "Węgiel, % maks.",
+        "other": "Inne dodatki, %",
+        "density": "Gęstość, g/cm³",
+        "maxTemp": "Maks. temperatura końcówki kotwy",
+        "corrosion": "Odporność na korozję",
+        "cost": "Koszt względny",
+        "applications": "Typowe zastosowania kotew"
+      },
+      "corrosion": {
+        "ss304": "Dobra ogólna odporność na korozję i utlenianie",
+        "ss304l": "Jak 304, z lepszą odpornością na korozję po spawaniu",
+        "ss310s": "Doskonała odporność na utlenianie i zgorzelinowanie",
+        "ss316": "Dobra, z lepszą odpornością na chlorki i korozję wżerową",
+        "ss321": "Dobra; stabilizowana przeciw uczuleniu",
+        "ss347": "Dobra; stabilizowana przeciw uczuleniu",
+        "incoloy800": "Dobra odporność na utlenianie i nawęglanie",
+        "inconel601": "Doskonała odporność na utlenianie i siarczkowanie",
+        "inconel625": "Doskonała odporność na korozję w każdym środowisku"
+      },
+      "applications": {
+        "ss304": "Kotwy ogólnego przeznaczenia do podgrzewaczy, chłodników, obudów kotłów i chłodniejszych stref pieców",
+        "ss304l": "Spawane zespoły kotew, gdy istotna jest korozja po spawaniu",
+        "ss310s": "Gorące strefy pieców cementowych, pieców grzewczych w hutach, pieców procesowych i spalarni",
+        "ss316": "Kanały, kominy i instalacje procesowe z chlorkami lub kondensatem kwaśnym",
+        "ss321": "Zespoły spawane przy cyklicznym nagrzewaniu, np. piece rafineryjne i kanały elektrowni",
+        "ss347": "Zespoły spawane w energetyce i petrochemii, wymagające wyższej odporności na pełzanie",
+        "incoloy800": "Piece petrochemiczne, reformery i inne atmosfery nawęglające",
+        "inconel601": "Najgorętsze strefy kotwienia pieców cementowych, pieców hutniczych i spalarni",
+        "inconel625": "Chlorki w połączeniu z wysoką temperaturą, np. w spalarniach odpadów"
+      },
+      "note": "Skład w % masowych: ASTM A240 dla stali nierdzewnych i karty danych producentów dla stopów niklu. Pojedyncze wartości są maksymalne. Maksymalne temperatury końcówki kotwy to przybliżone granice dla pracy ciągłej według publikowanych wytycznych kotwienia; końcówka jest chłodniejsza niż gorąca strona. Koszt jest tylko względny. Gatunki oznaczone jako na zamówienie nie są standardowymi gatunkami katalogowymi i są dostarczane na zamówienie."
+    },
+    "chooseTitle": "Jak dobrać stop na kotwy ogniotrwałe",
+    "chooseIntro": "Zacznij od temperatury końcówki kotwy, którą projektant wyłożenia oblicza na podstawie temperatury gorącej strony i budowy wyłożenia. Następnie sprawdź atmosferę i ewentualny kondensat korozyjny, a potem wybierz najtańszy gatunek, który spełnia oba warunki.",
+    "byTempTitle": "Według temperatury",
+    "byTemp": [
+      "Do 816 °C (1500 °F): SS 304 to najtańszy wybór; SS 304L nadaje się do zespołów spawanych, SS 316 do środowisk z chlorkami, SS 321 lub SS 347 do pracy cyklicznej, a Incoloy 800 do atmosfer nawęglających.",
+      "Do 871 °C (1600 °F): SS 309S.",
+      "Do 927 °C (1700 °F): SS 310S.",
+      "Do 982 °C (1800 °F): Inconel 625.",
+      "Do 1093 °C (2000 °F): Inconel 601.",
+      "253MA, nieujęty w tabeli porównawczej, jest według producenta przeznaczony do pracy w powietrzu do 1150 °C i stosowany jako tańsza alternatywa dla stopów niklu w niektórych warunkach utleniających."
+    ],
+    "byEnvTitle": "Według środowiska",
+    "byEnv": [
+      "Typowe atmosfery utleniające: SS 304 lub SS 304L.",
+      "Chlorki lub kondensat kwaśny: SS 316 lub Inconel 625.",
+      "Atmosfery siarczkujące: Inconel 601.",
+      "Atmosfery nawęglające: Incoloy 800.",
+      "Wysoka temperatura w połączeniu z korozją: Inconel 625."
+    ],
+    "byCostTitle": "Według kosztu",
+    "byCost": [
+      "Większość zastosowań: SS 304.",
+      "Wyższa temperatura lub lepsza odporność na korozję: SS 310S lub SS 316.",
+      "Trudne warunki: Inconel 601 lub Inconel 625."
+    ],
+    "profilesTitle": "Charakterystyka stopów",
+    "profiles": {
+      "ss304": {
+        "text": "Standardowy gatunek na kotwy ogniotrwałe. SS 304 zapewnia dobrą odporność na utlenianie do temperatury końcówki kotwy około 816 °C przy najniższym koszcie spośród austenitycznych stali nierdzewnych i łatwo daje się formować w złożone kształty kotew.",
+        "points": [
+          "Najtańszy gatunek austenityczny",
+          "Dobra formowalność i spawalność",
+          "Do podgrzewaczy, chłodników, obudów kotłów i chłodniejszych stref pieców"
+        ]
+      },
+      "ss304l": {
+        "text": "Niskowęglowa odmiana 304. Limit węgla 0,03 % zamiast 0,08 % ogranicza uczulenie i ryzyko korozji międzykrystalicznej w strefie wpływu ciepła po spawaniu.",
+        "points": [
+          "Mniejsze ryzyko korozji po spawaniu",
+          "Ta sama granica temperatury co SS 304",
+          "Do zespołów spawanych narażonych na kondensat korozyjny"
+        ]
+      },
+      "ss310s": {
+        "text": "Gatunek o wysokiej zawartości chromu i niklu do podwyższonych temperatur. Przy 24–26 % chromu i 19–22 % niklu jest odporny na utlenianie i zgorzelinowanie do temperatury końcówki kotwy około 927 °C.",
+        "points": [
+          "Typowy gatunek nierdzewny do gorących stref",
+          "Doskonała odporność na zgorzelinowanie",
+          "Do pieców cementowych, pieców grzewczych, pieców procesowych i spalarni"
+        ]
+      },
+      "ss316": {
+        "text": "Gatunek z molibdenem (2–3 % Mo), bardziej odporny na chlorki i korozję wżerową niż 304. Jego granica temperatury jest taka sama jak dla 304, więc wybiera się go ze względu na korozję, a nie temperaturę.",
+        "points": [
+          "Lepsza odporność na chlorki i wżery niż SS 304",
+          "Ta sama granica 816 °C co SS 304",
+          "Tam, gdzie w kanałach, kominach i instalacjach skrapla się kwas"
+        ]
+      },
+      "ss321": {
+        "text": "Gatunek stabilizowany tytanem. Tytan wiąże węgiel, dzięki czemu podczas spawania lub pracy w zakresie uczulenia około 425–860 °C na granicach ziaren nie tworzą się węgliki chromu.",
+        "points": [
+          "Odpowiedni do cyklicznego nagrzewania",
+          "Odporny na uczulenie w zakresie 425–860 °C",
+          "Do zespołów spawanych w piecach rafineryjnych i kanałach elektrowni"
+        ]
+      },
+      "ss347": {
+        "text": "Gatunek stabilizowany niobem, podobny do 321, ale stabilizowany niobem zamiast tytanu, o lepszej odporności na pełzanie w podwyższonej temperaturze.",
+        "points": [
+          "Lepsza odporność na pełzanie niż SS 321",
+          "Odporny na uczulenie",
+          "Do zespołów spawanych w energetyce i petrochemii"
+        ]
+      },
+      "incoloy800": {
+        "text": "Stop niklu, żelaza i chromu z 30–35 % niklu i 19–23 % chromu. Jest odporny na nawęglanie i utlenianie oraz zachowuje stabilną strukturę podczas długiej pracy w wysokiej temperaturze.",
+        "points": [
+          "Doskonała odporność na nawęglanie",
+          "Dobre właściwości przy pełzaniu",
+          "Do pieców petrochemicznych, reformerów i pieców do krakingu etylenu"
+        ]
+      },
+      "inconel601": {
+        "text": "Stop o wysokiej zawartości niklu (co najmniej 58 %) z dodatkiem aluminium dla odporności na utlenianie w bardzo wysokiej temperaturze. Jego granica temperatury końcówki kotwy, około 1093 °C, jest najwyższa wśród gatunków w tym porównaniu.",
+        "points": [
+          "Najwyższa granica temperatury końcówki w tym porównaniu",
+          "Doskonała odporność na siarczkowanie",
+          "Do najgorętszych stref pieców cementowych, pieców hutniczych i spalarni"
+        ]
+      },
+      "inconel625": {
+        "text": "Stop niklu, chromu, molibdenu i niobu o najlepszej ogólnej odporności na korozję spośród tu omawianych. Łączy wysoką wytrzymałość z odpornością na korozję wżerową, szczelinową i naprężeniową.",
+        "points": [
+          "Najlepsza ogólna odporność na korozję w tym porównaniu",
+          "Mocny przy łącznym działaniu chlorków i wysokiej temperatury",
+          "Do spalarni odpadów i odsiarczania spalin"
+        ]
+      }
+    },
+    "industriesLabel": "Branże:",
+    "catalogueLink": "Kotwy z tego stopu",
+    "onRequestLink": "Zapytaj o kotwy z tego stopu",
+    "onRequestNote": "Dostępny na zamówienie",
+    "relatedTitle": "Powiązane narzędzia i poradniki",
+    "related": {
+      "calculator": "Kalkulator masy kotew",
+      "selection": "Poradnik doboru kotew",
+      "anchors": "Wszystkie kotwy ogniotrwałe",
+      "rfq": "Zapytanie ofertowe"
+    },
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jaki stop jest najlepszy na kotwy ogniotrwałe?",
+        "a": "SS 304 to najczęściej stosowany stop na kotwy ogniotrwałe; nadaje się do temperatury końcówki kotwy do około 816 °C (1500 °F). Przy wyższych temperaturach stosuje się SS 310S do około 927 °C i Inconel 601 do około 1093 °C. Przy chlorkach lub kondensacie kwaśnym wybiera się SS 316 lub Inconel 625. Najlepszy stop to najtańszy, który spełnia zarówno warunek temperatury, jak i atmosfery."
+      },
+      {
+        "q": "Jaka jest maksymalna temperatura dla kotew ogniotrwałych z SS 304?",
+        "a": "Przybliżona maksymalna temperatura końcówki kotwy dla SS 304 w pracy ciągłej wynosi 816 °C (1500 °F). Powyżej stop szybciej się utlenia i traci wytrzymałość. Dla gorętszych końcówek rozważ SS 310S (około 927 °C), Inconel 625 (około 982 °C) lub Inconel 601 (około 1093 °C)."
+      },
+      {
+        "q": "Czym różni się SS 304 od SS 310S w kotwach ogniotrwałych?",
+        "a": "SS 310S zawiera więcej chromu (24–26 % wobec 18–20 %) i więcej niklu (19–22 % wobec 8–10,5 %) niż SS 304. Daje mu to lepszą odporność na utlenianie i wyższą maksymalną temperaturę końcówki kotwy, około 927 °C wobec 816 °C. Jest droższy, więc stosuje się go tam, gdzie wymaga tego temperatura, np. w piecach cementowych i piecach grzewczych w hutach."
+      },
+      {
+        "q": "Kiedy stosować Inconel 601 zamiast kotew ze stali nierdzewnej?",
+        "a": "Stosuj Inconel 601, gdy temperatura końcówki kotwy przekracza granicę SS 310S, około 927 °C, lub w atmosferach siarczkujących, które atakują stale nierdzewne. Typowe zastosowania to najgorętsze strefy pieców cementowych, takie jak pierścień wylotowy i strefa palnika. 253MA, stal nierdzewna przeznaczona według producenta do pracy w powietrzu do 1150 °C, jest tańszą alternatywą w niektórych warunkach utleniających; decydować powinno obliczenie cieplne projektanta wyłożenia."
+      },
+      {
+        "q": "Czy SS 316 jest lepszy od SS 304 na kotwy ogniotrwałe?",
+        "a": "SS 316 jest lepszy od SS 304 tylko tam, gdzie ryzykiem są chlorki, kondensat kwaśny lub korozja wżerowa, dzięki 2–3 % molibdenu. Dla utleniania w wysokiej temperaturze oba gatunki mają tę samą granicę około 816 °C. SS 316 jest droższy, dlatego preferuje się SS 304, o ile nie występuje korozja chlorkowa lub kwasowa."
+      }
+    ],
+    "ctaTitle": "Nie wiesz, jakiego stopu wymaga Twoje wyłożenie?",
+    "ctaText": "Prześlij temperaturę gorącej strony, budowę wyłożenia i atmosferę, a zarekomendujemy gatunek i przygotujemy ofertę na kotwy z atestami EN 10204 3.1 i raportami PMI.",
+    "ctaRfq": "Zapytanie ofertowe",
+    "ctaContact": "Skontaktuj się z nami"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Poradnik doboru kotew ogniotrwałych | Santura",
+    "metaDescription": "Dobierz kotwę ogniotrwałą do zastosowania, temperatury i wyłożenia: kotwy V, Y, H, bullhorn, kołki i do cegieł. Santura, od 1980 r., ponad 25 krajów.",
+    "navLabel": "Poradnik doboru kotew",
+    "breadcrumb": "Dobór kotew",
+    "eyebrow": "Poradniki · Kotwy ogniotrwałe",
+    "h1": "Poradnik doboru kotew ogniotrwałych",
+    "subheading": "Odpowiedz na cztery pytania o swoje zastosowanie, aby otrzymać zalecany typ kotwy, gatunek stopu, wysokość kotwy i rozstaw. Poradnik obejmuje kotwy V, Y, faliste H, bullhorn, kołki, kotwy przesuwne, do ścian rurowych i do cegieł, dla wyłożeń z betonu, dwuwarstwowych, z włókna ceramicznego i ceglanych.",
+    "wizardTitle": "Znajdź właściwą kotwę",
+    "wizard": {
+      "stepOf": "Pytanie {n} z {total}",
+      "back": "Wstecz",
+      "startOver": "Zacznij od nowa",
+      "q": {
+        "app": "Jakie urządzenie wymaga zakotwienia?",
+        "temp": "Jaka jest maksymalna temperatura gorącej strony?",
+        "lining": "Jaki rodzaj wyłożenia ogniotrwałego?",
+        "thick": "Jaka jest całkowita grubość wyłożenia?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Piec (ściany i sklepienie)",
+          "boiler": "Kocioł lub wymiennik ciepła",
+          "ladle": "Kadź, kadź pośrednia lub zbiornik",
+          "duct": "Kanał, czopuch lub komin",
+          "rotaryKiln": "Piec obrotowy",
+          "fibre": "Izolacja z włókna ceramicznego"
+        },
+        "temp": {
+          "t800": "Do 800 °C (1472 °F)",
+          "t1000": "800–1000 °C (1472–1832 °F)",
+          "t1200": "1000–1200 °C (1832–2192 °F)",
+          "t1400": "1200–1400 °C (2192–2552 °F)",
+          "t1400plus": "Powyżej 1400 °C (2552 °F)"
+        },
+        "lining": {
+          "castable": "Beton lub masa torkretowa (jednowarstwowe)",
+          "twoComponent": "Beton z warstwą izolacyjną (dwuwarstwowe)",
+          "plastic": "Masa plastyczna lub ubijana",
+          "fibre": "Maty lub moduły z włókna ceramicznego",
+          "brick": "Wyłożenie ceglane"
+        },
+        "thick": {
+          "lt50": "Poniżej 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Powyżej 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Zalecany system kotwienia",
+      "primary": "Główne zalecenie",
+      "alternative": "Alternatywa",
+      "whenToUse": "Kiedy stosować:",
+      "alloy": "Stop",
+      "maxTip": "maks. końcówka około {c} °C",
+      "height": "Wysokość kotwy",
+      "heightValue": "Dla wyłożenia {t} mm: {range} mm",
+      "heightThin": "Końcówka co najmniej 25 mm od gorącej strony; przy cienkich wyłożeniach zapytaj nas",
+      "spacing": "Rozstaw (siatka kwadratowa)",
+      "walls": "Ściany",
+      "roof": "Sklepienie",
+      "spacingValue": "{mm} mm, około {n} kotew na m²",
+      "spacingNone": "poza standardową tabelą; zapytaj nas",
+      "calcWeight": "Oblicz masę kotew",
+      "notes": "Uwagi",
+      "contact": "Poproś o konsultację techniczną",
+      "types": {
+        "v": "Kotwa V",
+        "y": "Kotwa Y",
+        "h": "Kotwa H falista",
+        "bullhorn": "Kotwa bullhorn",
+        "stud": "Kołki do włókna i kołki gwintowane",
+        "brick": "Klamry, konsole i pazury do cegieł",
+        "tieBack": "Kotwy ściągające",
+        "moveable": "Kotwy przesuwne",
+        "strip": "Kotwy z taśmy falistej"
+      },
+      "reasons": {
+        "tieBack": "do przytwierdzenia ściany ceglanej do stalowego płaszcza.",
+        "moveable": "gdzie ruchy płaszcza i cykle cieplne spękałyby sztywno zakotwione wyłożenie.",
+        "yMedium": "do wyłożeń średniej grubości i sklepień zbiorników.",
+        "yRoof": "w stropach kanałów i innych miejscach nad głową, gdzie trzy ramiona utrzymują wyłożenie wbrew grawitacji.",
+        "hDense": "w gęstym betonie wymagającym dodatkowego zazębienia mechanicznego; przeznaczona do spawania ręcznego.",
+        "bullhornThick": "do bardzo grubych, ciężkich wyłożeń.",
+        "stripTube": "do betonu na ścianach rurowych kotłów; przeznaczona do spawania pistoletowego na rurach."
+      },
+      "noteText": {
+        "tip1200": "Przy tej temperaturze gorącej strony SS 310S zwykle wystarcza, bo końcówka jest chłodniejsza; jeśli obliczona temperatura końcówki przekracza około 927 °C, użyj Inconelu 601.",
+        "tipHigh": "Przy tej temperaturze gorącej strony temperaturę końcówki kotwy trzeba sprawdzić obliczeniem cieplnym; Inconel 601 jest ograniczony do około 1093 °C na końcówce.",
+        "fibre": "Kołki utrzymują maty i moduły za pomocą podkładek lub zacisków; rozstaw kołków wynika z planu układania dostawcy włókna i masy maty.",
+        "brick": "Typ i rozmieszczenie kotew do cegieł zależą od formatu cegły i konstrukcji ściany.",
+        "kiln": "Piece obrotowe zwykle wymagają co najmniej SS 310S. Końcówki kotew często się powleka, np. bitumem lub nasadkami z tworzywa, aby przejąć rozszerzalność.",
+        "ladle": "Płaszcze kadzi i zbiorników pracują w umiarkowanej temperaturze, więc przy kotwie zwykle wystarcza SS 304 lub SS 310S.",
+        "duct": "Kotwy V na ścianach i kotwy Y w stropach. Tam, gdzie może skraplać się kwas, wybierz SS 316.",
+        "plastic": "Masy plastyczne i ubijane kotwi się tu jak betony; potwierdź typ kotwy u dostawcy wyłożenia.",
+        "twoComponent": "Kotwy przechodzą przez warstwę izolacyjną i sięgają na 75–85 % w warstwę gęstą.",
+        "roofY": "Kotwy Y w sklepieniu i innych miejscach nad głową.",
+        "boiler": "Wyłożenia płaszcza i obudowy kotwi się według zasad dla betonów; ściany rurowe otrzymują kotwy przyspawane do rur według specyfikacji producenta kotła.",
+        "alloy": "Stop dobrano ostrożnie na podstawie temperatury gorącej strony; ostateczny gatunek wynika z temperatury końcówki z obliczenia cieplnego projektanta wyłożenia.",
+        "consult": "Po dokładną specyfikację prześlij nam projekt wyłożenia do konsultacji technicznej."
+      }
+    },
+    "typesTitle": "Typy kotew w skrócie",
+    "typesIntro": "Wszystkie rodziny kotew Santura wraz z ich najlepszym zastosowaniem. Każda karta prowadzi do stron produktów z rysunkami, rozmiarami i stopami.",
+    "typeCards": {
+      "v": {
+        "name": "Kotwy V",
+        "text": "Kotwa z drutu okrągłego z dwoma ramionami w kształcie V. Najczęściej stosowana kotwa ogniotrwała, do jednowarstwowego betonu na ścianach i ogólnych prac piecowych."
+      },
+      "yRound": {
+        "name": "Okrągłe kotwy Y",
+        "text": "Kotwa z drutu okrągłego z trzonem i dwoma ramionami. Lepsza odporność na wyrywanie w grubszym betonie i wyłożeniach nad głową."
+      },
+      "yFlat": {
+        "name": "Płaskie kotwy Y",
+        "text": "Kotwy Y o profilu płaskim do grubego betonu powyżej 150 mm, sklepień i wyłożeń dwuwarstwowych."
+      },
+      "splitY": {
+        "name": "Dzielone kotwy Y",
+        "text": "Płaska kotwa Y dzielona u podstawy dla szerszej powierzchni spawania w ciężkim betonie."
+      },
+      "corrugatedV": {
+        "name": "Faliste kotwy V",
+        "text": "Kotwa V z falistymi ramionami, które trzymają gęsty beton i opierają się wyrywaniu przy uderzeniach i cyklach cieplnych."
+      },
+      "h": {
+        "name": "Faliste kotwy H",
+        "text": "Płaska falista kotwa do gęstego betonu wymagającego dodatkowego zazębienia mechanicznego; przeznaczona do spawania ręcznego."
+      },
+      "bullhorn": {
+        "name": "Kotwy bullhorn",
+        "text": "Ciężka kotwa z falistymi ramionami do bardzo grubych, ciężkich wyłożeń, np. w kadziach i zbiornikach."
+      },
+      "strip": {
+        "name": "Kotwy z taśmy falistej",
+        "text": "Płaskie kotwy z taśmy do spawania pistoletowego na ścianach rurowych kotłów pod gęstym betonem."
+      },
+      "moveable": {
+        "name": "Kotwy przesuwne",
+        "text": "Kotwy pozwalające na ruch między płaszczem a wyłożeniem, do pieców obrotowych i urządzeń o silnych cyklach cieplnych."
+      },
+      "studs": {
+        "name": "Kołki",
+        "text": "Kołki do włókna, kołki gwintowane i kołki szczelinowe do mat i modułów z włókna ceramicznego, izolacji i lekkiego betonu."
+      },
+      "brick": {
+        "name": "Kotwy do cegieł",
+        "text": "Klamry, konsole, pazury, zaciski nożycowe i kotwy ściągające do mocowania wyłożeń ceglanych do obudowy."
+      },
+      "other": {
+        "name": "Inne kotwy",
+        "text": "Kotwy o profilu płaskim, uniwersalne, dwutrzpieniowe, wkręcane i różne, a także łączniki ścinane, do nietypowych konstrukcji wyłożeń."
+      }
+    },
+    "allAnchors": "Wszystkie kotwy ogniotrwałe",
+    "sizingTitle": "Wysokość i rozstaw kotew",
+    "sizingIntro": "Wysokość i rozstaw kotew decydują o tym, jak dobrze trzyma się wyłożenie. Oto standardowe zasady dla wyłożeń betonowych; projektant może je dostosować do materiału, kształtu urządzenia i warunków pracy.",
+    "sizingRules": [
+      "Wysokość kotwy wynosi 75–85 % grubości głównego wyłożenia.",
+      "Końcówka kotwy musi znajdować się co najmniej 25 mm (1 in) od gorącej strony, aby się nie przegrzewała.",
+      "Przy wyłożeniach grubszych niż 175 mm (7 in) końcówka powinna być nie dalej niż 50 mm (2 in) od gorącej strony, aby zewnętrzna część wyłożenia pozostała podparta."
+    ],
+    "diagram": {
+      "hotFace": "Gorąca strona",
+      "shell": "Płaszcz stalowy",
+      "lining": "Grubość wyłożenia",
+      "height": "Wysokość kotwy 75–85 %",
+      "tip": "Końcówka min. 25 mm od gorącej strony"
+    },
+    "spacingTitle": "Zalecany rozstaw kotew",
+    "spacingCols": {
+      "location": "Miejsce",
+      "thickness": "Grubość wyłożenia",
+      "spacing": "Rozstaw",
+      "perM2": "Kotwy na m²"
+    },
+    "locations": {
+      "walls": "Ściany",
+      "roof": "Sklepienie",
+      "floor": "Trzon"
+    },
+    "spacingNote": "Siatka kwadratowa; liczba kotew na m² zaokrąglona. Sklepienia wymagają gęstszego rozstawu niż ściany, bo wyłożenie wisi na kotwach; trzony pozwalają na większy rozstaw.",
+    "alloyTitle": "Dobór stopu",
+    "alloyIntro": "Stop dobiera się według temperatury końcówki kotwy i atmosfery. Przybliżone maksymalne temperatury końcówki w pracy ciągłej:",
+    "alloyList": [
+      "Do 816 °C (1500 °F): SS 304, najtańszy gatunek; SS 316 przy chlorkach lub kondensacie kwaśnym.",
+      "Do 927 °C (1700 °F): SS 310S.",
+      "Do 1093 °C (2000 °F): Inconel 601.",
+      "Chlorki w wysokiej temperaturze: Inconel 625, dostępny na zamówienie."
+    ],
+    "alloyLink": "Pełne porównanie stopów",
+    "relatedTitle": "Powiązane narzędzia i branże",
+    "related": {
+      "calculator": "Kalkulator masy kotew",
+      "alloy": "Porównanie stopów",
+      "fibres": "Włókna stalowe do betonów",
+      "rfq": "Zapytanie ofertowe"
+    },
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Jak dobrać właściwy typ kotwy ogniotrwałej?",
+        "a": "Dobieraj według czterech czynników: urządzenia, maksymalnej temperatury, rodzaju wyłożenia i jego grubości. Dla jednowarstwowego betonu do 150 mm standardem są kotwy V. Dla grubszego betonu lepsze podparcie dają kotwy Y. Faliste kotwy H nadają się do gęstego betonu, kotwy bullhorn do ciężkich wyłożeń kadzi i zbiorników, kołki utrzymują izolację z włókna ceramicznego, a klamry i pazury kotwią wyłożenia ceglane."
+      },
+      {
+        "q": "Czym różnią się kotwy V od kotew Y?",
+        "a": "Kotwy V mają dwa ramiona wygięte w kształt V i są najczęstszym typem do standardowych wyłożeń betonowych. Kotwy Y mają trzon i dwa ramiona, co daje większą odporność na wyrywanie; dlatego preferuje się je przy wyłożeniach powyżej 150 mm, w sklepieniach i innych miejscach nad głową oraz w wyłożeniach dwuwarstwowych."
+      },
+      {
+        "q": "Jak określić wysokość kotwy ogniotrwałej?",
+        "a": "Wysokość kotwy powinna wynosić 75–85 % grubości głównego wyłożenia. Końcówka musi znajdować się co najmniej 25 mm (1 in) od gorącej strony, aby się nie przegrzewała. Przy wyłożeniach grubszych niż 175 mm końcówka powinna być nie dalej niż 50 mm od gorącej strony, aby zewnętrzna część wyłożenia pozostała podparta."
+      },
+      {
+        "q": "Jaki rozstaw kotew stosować w wyłożeniach ogniotrwałych?",
+        "a": "Rozstaw zależy od grubości wyłożenia i miejsca. Na ścianach: 150 mm dla wyłożeń 50–100 mm, 225 mm dla 100–200 mm i 300 mm dla 200–300 mm. Sklepienia wymagają gęstszego rozstawu: 175 mm dla 100–200 mm i 250 mm powyżej 200 mm. Trzony pozwalają na większy rozstaw, od 300 do 500 mm zależnie od grubości."
+      },
+      {
+        "q": "Jaki typ kotwy jest najlepszy do izolacji z włókna ceramicznego?",
+        "a": "Standardem dla mat i modułów z włókna ceramicznego są kołki. Przyspawa się je do płaszcza, włókno nabija się na nie i mocuje podkładkami lub zaciskami. Stop zależy od temperatury przy kołku: SS 304 do około 816 °C, SS 310S do około 927 °C, a powyżej Inconel 601."
+      }
+    ],
+    "ctaTitle": "Chcesz, abyśmy sprawdzili Twój projekt kotwienia?",
+    "ctaText": "Prześlij projekt wyłożenia, temperatury i rysunki, a zarekomendujemy typ kotwy, stop i rozmieszczenie oraz przygotujemy ofertę z atestami EN 10204 3.1 i raportami PMI.",
+    "ctaRfq": "Zapytanie ofertowe",
+    "ctaContact": "Skontaktuj się z nami"
   },
   "swPage": {
     "metaTitle": "Zgrzewanie kołków dla kotew ogniotrwałych | Santura Engineering",

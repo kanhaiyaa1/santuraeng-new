@@ -1,5 +1,6 @@
 // Generated from docs/dev-reference.md (Product Catalog). Single source of truth for product pages.
-// Technical text is kept in English (seo-strategy.md rule 10); UI labels live in messages/*.json.
+// English source. Translations of name/description/alloy notes/material live in content/product-i18n/<locale>.json
+// (applied via localizeProduct, seo-strategy.md rule 10); UI labels live in messages/*.json.
 
 export type LiningType = 'brick' | 'castable' | 'double' | 'ceramic' | 'washers' | 'fibres';
 export type SectionType = 'round' | 'flat' | 'various' | 'ceramic';
@@ -1078,27 +1079,27 @@ export const PRODUCTS: Product[] = [
       },
       {
         "grade": "SS 304 / 304H",
-        "maxTemp": "Up to 800 °C",
+        "maxTemp": "Up to 816 °C",
         "use": "General-purpose medium temperature, non-aggressive atmospheres"
       },
       {
         "grade": "SS 309",
-        "maxTemp": "Up to 980 °C",
+        "maxTemp": "Up to 871 °C",
         "use": "Oxidising atmospheres; intermittent high-temperature cycling"
       },
       {
         "grade": "SS 310S / 314",
-        "maxTemp": "Up to 1050 °C",
+        "maxTemp": "Up to 927 °C",
         "use": "Fired heaters, reformer radiant sections, standard ceramic fiber installations"
       },
       {
         "grade": "253MA",
-        "maxTemp": "Up to 1100 °C",
+        "maxTemp": "Up to 1150 °C",
         "use": "High-temperature oxidising service with excellent creep resistance"
       },
       {
         "grade": "SS 316 / 321",
-        "maxTemp": "Up to 850 °C",
+        "maxTemp": "Up to 816 °C",
         "use": "Corrosive or mildly reducing process atmospheres"
       },
       {
@@ -1113,7 +1114,7 @@ export const PRODUCTS: Product[] = [
       },
       {
         "grade": "Incoloy 800 / 800H",
-        "maxTemp": "Up to 1150 °C",
+        "maxTemp": "Up to 816 °C",
         "use": "High-temperature applications with creep loading; hydrogen service"
       }
     ],

@@ -145,6 +145,10 @@
     "names": {
       "AE": "Emiratos Árabes Unidos",
       "SA": "Arabia Saudí",
+      "KW": "Kuwait",
+      "QA": "Catar",
+      "OM": "Omán",
+      "BH": "Baréin",
       "DE": "Alemania",
       "TR": "Turquía",
       "BR": "Brasil",
@@ -156,7 +160,13 @@
       "ES": "España",
       "MX": "México",
       "GB": "Reino Unido",
-      "CA": "Canadá"
+      "CA": "Canadá",
+      "US": "Estados Unidos",
+      "AT": "Austria",
+      "CZ": "Chequia",
+      "SE": "Suecia",
+      "NO": "Noruega",
+      "FI": "Finlandia"
     },
     "languages": {
       "en": "inglés",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} para {lining}. Fabricado según plano por Santura Engineering, fabricante de anclajes refractarios en Mumbai, India.",
       "fibre": "{title} para refuerzo de refractarios, de Santura Engineering, fabricante de anclajes refractarios y fibras de acero en Mumbai, India.",
@@ -235,7 +246,6 @@
       "ceramic": "Cerámica"
     },
     "description": "Descripción",
-    "technicalEnglish": "Las descripciones técnicas se ofrecen en inglés.",
     "alloys": "Aleaciones disponibles",
     "grade": "Aleación",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Referencias verificadas en Europa",
     "referencesNote": "Suministro a plantas de cemento confirmado por cada cliente.",
     "clientNoteConfirmed": "Suministro confirmado por el cliente.",
-    "qualityTitle": "Aprobaciones de calidad"
+    "qualityTitle": "Aprobaciones de calidad",
+    "faqTitle": "Preguntas frecuentes",
+    "alsoSuppliedTitle": "También suministramos para {country}",
+    "nearbyTitle": "Mercados cercanos"
   },
   "contactPage": {
     "metaTitle": "Contacto Santura Engineering | Fabricante de anclajes refractarios, Bombay",
@@ -1239,6 +1252,2302 @@
         "a": "Un informe PMI con los porcentajes medidos de cada elemento, la confirmación de la aleación frente a la especificación y la trazabilidad por número de colada hasta el certificado de material original."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Anclajes Refractarios para Cemento y Cal | Santura",
+    "metaDescription": "Anclajes refractarios desde 1980 para hornos de cemento, precalentadores, calcinadores y enfriadores: tipos V, Y y corrugados en AISI 310. 25+ países.",
+    "navLabel": "Industria del cemento y la cal",
+    "breadcrumb": "Cemento y cal",
+    "eyebrow": "Industrias · Cemento y cal",
+    "h1": "Anclajes Refractarios para Hornos de Cemento, Torres de Precalentamiento, Enfriadores y Calcinadores",
+    "subheading": "Las plantas de cemento utilizan revestimientos de hormigón refractario anclados desde los ciclones del precalentador hasta la campana del horno y el enfriador de clínker. Fabricamos anclajes en V, en Y, corrugados y soportes de ladrillo para plantas de cemento y cal, principalmente en AISI 310 con certificados EN 10204 3.1, y exportamos a más de 25 países desde 1980.",
+    "ctaHero": "Solicitar oferta de anclajes para cementeras",
+    "whyTitle": "Por qué las plantas de cemento necesitan anclajes refractarios",
+    "why": [
+      "Un horno rotatorio de cemento es un tubo de acero giratorio, normalmente de 50–100 m de longitud y 4–6 m de diámetro, en el que la harina cruda se cuece hasta clínker a temperaturas de material de hasta unos 1.450 °C. Antes del horno, una torre de ciclones y un calcinador calientan y descarbonatan la harina cruda; después, un enfriador de parrilla recupera el calor del clínker. Cada uno de estos equipos lleva un revestimiento refractario que protege la virola de acero y mantiene el calor en el proceso.",
+      "Los revestimientos de ladrillo se sostienen por su propia geometría, pero los hormigones refractarios monolíticos no: se sujetan a la virola mediante anclajes metálicos soldados a la chapa. El hormigón refractario se utiliza donde la forma es compleja o el tiempo de instalación es importante: ciclones, calcinadores, conductos ascendentes y de aire terciario, entrada y salida del horno, campana del horno y paredes y techo del enfriador. Los combustibles alternativos, como neumáticos, combustible derivado de residuos y biomasa, aumentan la carga química sobre estos revestimientos, sobre todo en el calcinador y en los ciclones inferiores.",
+      "Cuando un revestimiento falla, la virola se sobrecalienta, lo que se ve como puntos calientes en el horno o la carcasa, y normalmente la planta debe parar. El diseño, la aleación, la separación y la instalación de los anclajes están entre lo primero que revisan los ingenieros de refractarios tras un fallo, y por eso las especificaciones de las cementeras los definen con precisión."
+    ],
+    "zonesTitle": "Dónde se usan anclajes en una planta de cemento",
+    "zonesIntro": "Condiciones típicas por zona de equipo. Las temperaturas son valores aproximados de gas o material y varían según el diseño del horno, el combustible y la producción; la temperatura en la punta del anclaje, dentro del revestimiento, es bastante menor. El diseño final del anclaje sigue la especificación de revestimiento del proveedor de refractarios.",
+    "labels": {
+      "temp": "Temperatura típica",
+      "lining": "Revestimiento",
+      "stress": "Principales solicitaciones",
+      "anchor": "Tipos de anclaje",
+      "alloy": "Aleación habitual",
+      "notes": "Notas"
+    },
+    "zones": [
+      {
+        "name": "Torre de precalentamiento (etapas de ciclón 1–5)",
+        "temp": "Unos 300–900 °C, aumentando de la etapa superior a la inferior",
+        "lining": "Hormigones refractarios: arcilla refractaria en los ciclones superiores, calidades ricas en alúmina y resistentes a álcalis más abajo",
+        "stress": "Abrasión por la harina cruda, ataque de álcalis y azufre, ciclos térmicos",
+        "anchor": "Anclajes en V en las paredes de los ciclones; anclajes en Y en los techos y otras zonas en posición elevada",
+        "alloy": "AISI 304 en las etapas superiores, más frías; AISI 310 en las etapas inferiores y zonas con muchos álcalis",
+        "notes": "Los techos de los ciclones son instalaciones sobre cabeza en las que los anclajes soportan el peso del hormigón, por lo que la forma y la separación de los anclajes son críticas. La separación la fija el diseño del revestimiento y suele estar entre 200 y 300 mm."
+      },
+      {
+        "name": "Calcinador y conducto ascendente",
+        "temp": "Unos 850–1.100 °C",
+        "lining": "Hormigones de alta alúmina, a menudo resistentes a álcalis o con carburo de silicio",
+        "stress": "Ataque de álcalis, azufre y cloro, mayor con combustibles alternativos; alta temperatura",
+        "anchor": "Anclajes en V corrugados, anclajes en H corrugados o anclajes en Y para hormigones densos",
+        "alloy": "AISI 310; 253MA o aleaciones superiores cerca de los quemadores si la especificación lo exige",
+        "notes": "El calcinador quema una gran parte del combustible de la planta, normalmente en torno al 60 %. En calcinadores y conductos ascendentes se prefieren los hormigones porque se instalan rápidamente durante una parada."
+      },
+      {
+        "name": "Conducto de aire terciario",
+        "temp": "Unos 800–1.000 °C",
+        "lining": "Hormigones resistentes a la abrasión",
+        "stress": "Abrasión severa por polvo de clínker, sobre todo en codos y compuertas",
+        "anchor": "Anclajes en V en tramos rectos; anclajes corrugados en codos, compuertas y otras zonas de desgaste",
+        "alloy": "AISI 310",
+        "notes": "El conducto lleva aire caliente desde la campana del horno o el enfriador hasta el calcinador. La carga de polvo de clínker hace de la resistencia a la abrasión el criterio principal."
+      },
+      {
+        "name": "Entrada y salida del horno",
+        "temp": "Entrada unos 900–1.100 °C; salida unos 1.000–1.200 °C",
+        "lining": "Hormigón en el cono de entrada, la salida y el anillo de nariz; ladrillo a lo largo del horno",
+        "stress": "Ciclos térmicos, esfuerzos mecánicos por la rotación y la ovalidad de la virola, ataque de álcalis en la entrada",
+        "anchor": "Anclajes en V o en Y en las secciones de hormigón; anclajes pesados en segmentos densos del anillo de nariz",
+        "alloy": "AISI 310",
+        "notes": "Solo las secciones del horno revestidas con hormigón llevan anclajes metálicos. Las zonas de transición y de clinkerización revestidas con ladrillo no se anclan (véase la sección siguiente)."
+      },
+      {
+        "name": "Campana del horno y anillo de nariz",
+        "temp": "Unos 1.000–1.400 °C en la cara caliente",
+        "lining": "Hormigones de alta alúmina o con carburo de silicio; ladrillo en algunos diseños",
+        "stress": "Choque térmico, abrasión por la caída de clínker y polvo, ataque químico",
+        "anchor": "Anclajes en Y, anclajes en V y en H corrugados; soportes de ladrillo donde las paredes son de ladrillo",
+        "alloy": "AISI 310; aleaciones superiores como 253MA o Inconel 601 solo cuando la especificación lo exige",
+        "notes": "La campana y el anillo de nariz en la descarga del horno están entre las zonas más exigentes de la planta y suelen revestirse con piezas prefabricadas o sistemas de anclaje y hormigón a medida."
+      },
+      {
+        "name": "Enfriador de clínker",
+        "temp": "Hasta unos 1.200 °C en la zona caliente; por debajo de unos 400 °C en la zona fría",
+        "lining": "Hormigones en paredes y techo; ladrillo o piezas prefabricadas en algunos diseños",
+        "stress": "Cambios rápidos de temperatura, choque térmico, abrasión por clínker",
+        "anchor": "Anclajes en V en las paredes; anclajes en Y en el techo y otras posiciones sobre cabeza",
+        "alloy": "AISI 310 en la zona caliente; AISI 304 puede usarse en la zona fría",
+        "notes": "Los techos del enfriador son un punto habitual de fallo: la acumulación de polvo sobre el techo y la dilatación diferencial entre anclaje, virola y hormigón elevan la temperatura y las tensiones del anclaje. Aquí la aleación y la separación correctas son lo más importante."
+      }
+    ],
+    "kilnTitle": "Dentro del horno rotatorio: dónde se usan anclajes y dónde no",
+    "kilnIntro": "La mayor parte de la longitud del horno está revestida con ladrillo. Los anclajes metálicos solo se usan en las secciones de hormigón de cada extremo.",
+    "kilnCols": {
+      "zone": "Zona del horno",
+      "temp": "Temperatura típica",
+      "lining": "Revestimiento",
+      "anchors": "Anclajes metálicos"
+    },
+    "kiln": [
+      {
+        "zone": "Cono y zona de entrada",
+        "temp": "Unos 900–1.100 °C",
+        "lining": "Hormigón",
+        "anchors": "Sí: anclajes en V o en Y"
+      },
+      {
+        "zone": "Zona de transición superior",
+        "temp": "Unos 1.100–1.300 °C",
+        "lining": "Ladrillo",
+        "anchors": "No"
+      },
+      {
+        "zone": "Zona de clinkerización",
+        "temp": "Material hasta unos 1.450 °C",
+        "lining": "Ladrillo de magnesia o magnesia-espinela",
+        "anchors": "No: supera el límite de cualquier aleación de anclaje"
+      },
+      {
+        "zone": "Zona de transición inferior",
+        "temp": "Unos 1.100–1.350 °C",
+        "lining": "Ladrillo",
+        "anchors": "No"
+      },
+      {
+        "zone": "Salida y anillo de nariz",
+        "temp": "Unos 1.000–1.200 °C",
+        "lining": "Hormigón o segmentos prefabricados",
+        "anchors": "Sí: anclajes pesados"
+      }
+    ],
+    "kilnNote": "La zona de clinkerización no lleva anclajes metálicos. Su revestimiento de ladrillo se sostiene por la geometría anular de la virola; los anclajes metálicos solo aparecen donde se instala hormigón.",
+    "selectionTitle": "Cómo elegir el tipo de anclaje",
+    "selectionCols": {
+      "type": "Tipo de anclaje",
+      "product": "Producto",
+      "bestFor": "Indicado para",
+      "alloys": "Aleaciones habituales",
+      "advantage": "Por qué se usa"
+    },
+    "selection": {
+      "v": {
+        "type": "Anclaje en V",
+        "bestFor": "Paredes de ciclones, tramos rectos del conducto de aire terciario, paredes del enfriador",
+        "advantage": "Sencillo, económico y rápido de soldar; apto para hormigones ligeros a muy densos"
+      },
+      "corrugatedV": {
+        "type": "Anclaje en V redondo corrugado",
+        "bestFor": "Paredes del calcinador, codos de conductos, entrada del horno",
+        "advantage": "Las patas corrugadas agarran el hormigón denso y resisten el arranque con los ciclos térmicos; aptos para soldadura con pistola"
+      },
+      "flatY": {
+        "type": "Anclaje en Y plano",
+        "bestFor": "Techos de ciclones, techos del enfriador y otras posiciones sobre cabeza",
+        "advantage": "Las púas planas, abiertas tras la soldadura, sujetan bien el hormigón sobre cabeza"
+      },
+      "splitY": {
+        "type": "Anclaje en Y partido",
+        "bestFor": "Zonas generales de hormigón, conductos, paredes del precalentador y del enfriador",
+        "advantage": "El anclaje para hormigón más utilizado, para refractarios ligeros a densos; apto para soldadura de espárragos y con pistola"
+      },
+      "h": {
+        "type": "Anclaje en H corrugado",
+        "bestFor": "Hormigón denso en zonas muy solicitadas, como la campana del horno",
+        "advantage": "Diseñado para soldadura manual; la corrugación mejora la retención en hormigones densos"
+      },
+      "bullhorn": {
+        "type": "Anclaje bullhorn corrugado",
+        "bestFor": "Hormigones de densidad ligera y media en conductos y carcasas",
+        "advantage": "Anclaje corrugado muy utilizado en cementeras; algunas versiones admiten soldadura con pistola"
+      },
+      "brick": {
+        "type": "Soportes, garras y grapas para ladrillo",
+        "bestFor": "Paredes de ladrillo en el precalentador, la campana del horno y el enfriador",
+        "advantage": "Soportan y retienen los revestimientos de ladrillo; se fabrican según la geometría del ladrillo"
+      }
+    },
+    "alloyTitle": "Guía de aleaciones y temperaturas",
+    "alloyCols": {
+      "grade": "Aleación",
+      "temp": "Máx. aprox. en la punta del anclaje",
+      "use": "Uso típico en cementeras"
+    },
+    "alloyUse": {
+      "304": "Ciclones superiores del precalentador, zona fría del enfriador",
+      "309": "Temperaturas intermedias, cuando se especifica",
+      "310": "La aleación estándar para anclajes en cementeras: ciclones inferiores, calcinador, conductos, entrada y salida del horno, campana, zona caliente del enfriador",
+      "601": "Solo posiciones excepcionales, cuando la especificación exige una aleación de níquel",
+      "253MA": "Zonas calientes y oxidantes donde se busca más resistencia a la oxidación y a la fluencia que con 310"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas en la punta del anclaje en servicio continuo, según guías publicadas de anclaje refractario. La punta trabaja mucho más fría que la cara caliente por el gradiente de temperatura del revestimiento; por eso los anclajes de AISI 310 sirven en zonas cuya cara caliente supera los 927 °C. Las cementeras cuidan los costes y usan 310 siempre que es suficiente; el cálculo térmico del diseñador del revestimiento fija la calidad final.",
+    "limeTitle": "Hornos de cal",
+    "lime": [
+      "Los hornos rotatorios de cal usan el mismo tipo de equipos que los de cemento a menor escala: precalentador o sección de entrada, horno rotatorio, campana y enfriador. Las temperaturas de cocción son inferiores a las del clínker. El hormigón se emplea en la entrada, la salida y la campana, sujeto con los mismos anclajes en V y en Y, normalmente AISI 310 en las zonas calientes y AISI 304 en las más frías.",
+      "Los hornos verticales de cuba tienen una virola fija, por lo que sus anclajes no soportan cargas de rotación. Sus revestimientos multicapa usan hormigón anclado donde lo prevé el diseño, por ejemplo en transiciones y aberturas, y suministramos los anclajes según el plano del fabricante del horno."
+    ],
+    "whyUsTitle": "Por qué las cementeras trabajan con Santura",
+    "whyUs": [
+      {
+        "title": "Fabricamos anclajes desde 1980",
+        "text": "Los anclajes refractarios son nuestro producto principal desde hace más de cuatro décadas, y las plantas de cemento son uno de nuestros mercados principales."
+      },
+      {
+        "title": "Referencias en cemento en Europa",
+        "text": "Hemos suministrado a CEMEX en Croacia (suministro para revisión de horno, 2024–2026), España (planta de Alcanar) y la República Checa (mantenimiento y rerrevestimiento de planta)."
+      },
+      {
+        "title": "Todas las zonas, un solo proveedor",
+        "text": "Anclajes en V, en Y, corrugados, en H y bullhorn, soportes de ladrillo y fibras de acero inoxidable, en acero al carbono, 304, 309, 310, 253MA y aleaciones de níquel como Inconel 601."
+      },
+      {
+        "title": "Fabricados según su plano",
+        "text": "Alturas, longitudes de pata, ángulos de púa y bases especiales para diseños concretos de ciclón, calcinador o enfriador."
+      },
+      {
+        "title": "Material certificado",
+        "text": "Certificados originales de acería EN 10204 3.1 y verificación PMI de la aleación en cada pedido."
+      }
+    ],
+    "moreTitle": "Productos relacionados",
+    "allAnchors": "Todos los anclajes refractarios",
+    "steelFibres": "Fibras de acero para hormigones refractarios",
+    "countriesTitle": "Mercados del cemento que atendemos",
+    "countriesText": "Páginas por país con los fabricantes de cemento locales, rutas de envío y documentación:",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Qué tipos de anclaje se usan en los ciclones del precalentador de un horno de cemento?",
+        "a": "En las paredes de los ciclones se usan anclajes en V y en los techos y otras zonas sobre cabeza anclajes en Y, porque allí el anclaje soporta el peso del hormigón. AISI 304 es habitual en las etapas superiores, más frías, y AISI 310 en las inferiores y en zonas con fuerte ataque de álcalis. La separación sigue el diseño del revestimiento y suele ser de 200–300 mm según la densidad del hormigón y el espesor del revestimiento."
+      },
+      {
+        "q": "¿Por qué no hay anclajes metálicos en la zona de clinkerización del horno?",
+        "a": "La temperatura del material en la zona de clinkerización alcanza unos 1.450 °C y la de la llama es muy superior, por encima del límite de servicio de cualquier aleación de anclaje práctica; incluso Inconel 601 está limitado a unos 1.093 °C. La zona se reviste con ladrillo de magnesia o magnesia-espinela, sujeto por la geometría anular de la virola. Los anclajes metálicos solo se usan donde se instala hormigón, principalmente en la entrada del horno, la salida y el anillo de nariz."
+      },
+      {
+        "q": "¿Qué causa el fallo de los anclajes refractarios en los enfriadores de clínker?",
+        "a": "Las causas más comunes son el sobrecalentamiento de los anclajes, por ejemplo cuando se acumula polvo sobre el techo del enfriador y eleva la temperatura del revestimiento y la virola; la dilatación diferencial entre anclaje, virola y hormigón; una separación inadecuada para el hormigón; y el ataque químico. Usar AISI 310 en lugar de 304 en la zona caliente y respetar la separación del diseñador del revestimiento alarga la vida de los anclajes."
+      },
+      {
+        "q": "¿Qué aleación debe usarse para los anclajes del calcinador?",
+        "a": "AISI 310 (aproximadamente 25 % de cromo y 20 % de níquel) es la opción estándar, con una temperatura máxima en la punta del anclaje de unos 927 °C en servicio continuo. Los calcinadores trabajan a unos 850–1.100 °C, y los combustibles alternativos añaden ataque de álcalis, azufre y cloro. Cuando la especificación pide más margen cerca de los quemadores, se usan aleaciones superiores como 253MA. Se prefieren los perfiles corrugados porque se traban mejor en los hormigones densos de alta alúmina de los calcinadores."
+      },
+      {
+        "q": "¿Suministra Santura anclajes para hornos de cal?",
+        "a": "Sí. Los hornos rotatorios de cal usan los mismos sistemas de anclajes en V y en Y que los hornos de cemento en sus zonas de entrada, salida y campana revestidas con hormigón, normalmente en AISI 310 y AISI 304, y suministramos anclajes para hornos verticales según el plano del fabricante del horno. Cada pedido incluye certificados EN 10204 3.1."
+      }
+    ],
+    "ctaTitle": "¿Prepara una parada de horno o un rerrevestimiento?",
+    "ctaText": "Envíenos su plano, la especificación del revestimiento o la lista de anclajes y le ofertaremos los anclajes con material, cantidades y plazo de entrega.",
+    "ctaRfq": "Solicitar oferta",
+    "ctaContact": "Contactar con nuestro equipo"
+  },
+  "oilGasPage": {
+    "metaTitle": "Anclajes Refractarios para Petróleo y Gas | Santura",
+    "metaDescription": "Anclajes refractarios desde 1980 para refinerías, unidades FCC, hornos, plantas de azufre y crackers: tipos V, Y, corrugados y de fibra. 25+ países.",
+    "navLabel": "Industria del petróleo y gas",
+    "breadcrumb": "Petróleo y gas",
+    "eyebrow": "Industrias · Petróleo y gas",
+    "h1": "Anclajes Refractarios para Refinerías, Plantas Petroquímicas y Procesamiento de Gas",
+    "subheading": "Las unidades FCC, los hornos de proceso, las unidades de recuperación de azufre, los reformadores y los crackers dependen de revestimientos refractarios anclados. Fabricamos anclajes en V, en Y, corrugados y pernos para fibra, así como piezas para hornos, según la especificación de su proyecto, con certificados EN 10204 3.1 e informes PMI, y exportamos a más de 25 países desde 1980.",
+    "ctaHero": "Solicitar oferta de anclajes para petróleo y gas",
+    "whyTitle": "Por qué las plantas de petróleo y gas necesitan anclajes refractarios",
+    "why": [
+      "Una refinería, una planta petroquímica o una planta de procesamiento de gas opera decenas de recipientes, hornos, conductos y líneas de transferencia con revestimiento refractario. Estos revestimientos soportan altas temperaturas, erosión por partículas de catalizador y coque, y atmósferas corrosivas con hidrógeno y compuestos de azufre. El revestimiento protege la envolvente de acero y mantiene fría la carcasa; cuando falla, las consecuencias van desde puntos calientes y pérdidas de energía hasta una parada no programada.",
+      "Los revestimientos monolíticos colados y proyectados se sujetan a la envolvente mediante anclajes metálicos soldados a la carcasa. Las mantas y módulos de fibra cerámica de los hornos de proceso se sujetan con pernos y espárragos soldados. Los revestimientos de ladrillo, como la cara caliente del horno de reacción de una unidad de recuperación de azufre, se apoyan sobre una capa de respaldo de hormigón refractario anclada. Algunos revestimientos antierosión de unidades FCC y canales de calderas de recuperación utilizan hexmesh en lugar de anclajes individuales.",
+      "El material, la forma, la separación y la soldadura de los anclajes se definen en la especificación del proyecto, normalmente basada en API 936 y en las normas del propietario o del licenciante. La mayoría de los anclajes se compra para paradas programadas, con fechas de entrega fijas, y cada anclaje debe llegar con su documentación de material."
+    ],
+    "unitsTitle": "Dónde se usan los anclajes en refinerías y plantas petroquímicas",
+    "unitsIntro": "Condiciones típicas por unidad. Las temperaturas son aproximadas, de proceso o de gases de combustión, y varían según el diseño y la operación; la temperatura en la punta del anclaje, dentro del revestimiento, es considerablemente menor. El diseño final del anclaje sigue la especificación del revestimiento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura típica",
+      "lining": "Revestimiento",
+      "anchors": "Anclajes"
+    },
+    "units": [
+      {
+        "name": "Unidad de craqueo catalítico fluidizado (FCC)",
+        "intro": "La unidad FCC utiliza más combinaciones de refractarios que cualquier otra unidad de refinería. La erosión por el catalizador circulante es la causa principal del desgaste del revestimiento, por lo que la selección del anclaje prioriza la retención en el hormigón denso.",
+        "rows": [
+          {
+            "component": "Riser y reactor",
+            "temp": "Proceso a unos 500–550 °C; el catalizador llega del regenerador a unos 650–760 °C",
+            "lining": "Hormigón denso antierosión; respaldo aislante en diseños de doble capa",
+            "anchors": "Anclajes en V corrugados o hexmesh para la capa antierosión; anclajes en V para el respaldo aislante; AISI 304 o 310"
+          },
+          {
+            "component": "Regenerador",
+            "temp": "Unos 650–760 °C; más durante la postcombustión",
+            "lining": "Hormigones antierosión y aislantes",
+            "anchors": "Anclajes en V y en V corrugados en paredes; anclajes en Y en la cúpula y zonas superiores; AISI 310"
+          },
+          {
+            "component": "Ciclones",
+            "temp": "Unos 650–760 °C en el regenerador",
+            "lining": "Revestimiento antierosión delgado sobre superficies curvas",
+            "anchors": "Normalmente hexmesh; anclajes individuales dimensionados para radios pequeños cuando el diseño lo permite"
+          },
+          {
+            "component": "Standpipes y líneas de transferencia",
+            "temp": "Unos 500–760 °C",
+            "lining": "Hormigón antierosión",
+            "anchors": "Anclajes en V corrugados o hexmesh; AISI 310"
+          },
+          {
+            "component": "Conductos de gases y válvulas de corredera",
+            "temp": "Unos 300–700 °C",
+            "lining": "Hormigón aislante; antierosión a alta velocidad",
+            "anchors": "Anclajes en V; AISI 304 en conductos más fríos, AISI 310 cerca del regenerador"
+          }
+        ],
+        "notes": [
+          "La postcombustión en el regenerador puede elevar la temperatura por encima del valor de diseño, por lo que la aleación del anclaje necesita margen.",
+          "Las paradas de FCC son cortas, por lo que los anclajes deben llegar completos, clasificados por zona y totalmente documentados."
+        ]
+      },
+      {
+        "name": "Hornos de proceso y calentadores",
+        "intro": "Los hornos de crudo, vacío, coquización, visbreaking, hidrotratamiento e hidrocraqueo se construyen según API 560. Sus revestimientos son de fibra cerámica, hormigón refractario, ladrillo aislante o una combinación.",
+        "rows": [
+          {
+            "component": "Paredes de radiación",
+            "temp": "Unos 800–1.100 °C en la cara caliente",
+            "lining": "Manta o módulos de fibra cerámica; hormigón refractario; ladrillo aislante con respaldo",
+            "anchors": "Pernos para fibra soldados con arandelas de fijación rápida, espárragos roscados para módulos o anclajes en V para hormigón; AISI 304 o 310"
+          },
+          {
+            "component": "Suelo",
+            "temp": "Unos 800–1.000 °C",
+            "lining": "Hormigón refractario, a menudo con cara caliente densa, o ladrillo",
+            "anchors": "Anclajes en V en las capas de hormigón"
+          },
+          {
+            "component": "Techo y bóveda",
+            "temp": "Unos 800–1.100 °C",
+            "lining": "Módulos de fibra cerámica u hormigón refractario",
+            "anchors": "Espárragos de módulo, o anclajes en Y donde hay hormigón en posición superior; AISI 310 en servicio caliente"
+          },
+          {
+            "component": "Sección de convección, conducto y chimenea",
+            "temp": "Unos 200–600 °C",
+            "lining": "Hormigón aislante o fibra cerámica",
+            "anchors": "Anclajes en V o pernos para fibra; AISI 304 suele ser suficiente"
+          }
+        ],
+        "notes": [
+          "Los bloques de quemador son piezas prefabricadas fijadas por el diseño del quemador, no por anclajes de alambre.",
+          "Los hornos que queman fueloil pesado generan cenizas de vanadio y sodio que atacan tanto el refractario como las piezas metálicas a alta temperatura.",
+          "La disposición de los anclajes no debe crear puentes térmicos que sobrecalienten la carcasa."
+        ]
+      },
+      {
+        "name": "Unidad de recuperación de azufre (proceso Claus)",
+        "intro": "El horno de reacción de la unidad de recuperación de azufre es uno de los servicios refractarios más exigentes de una refinería o planta de gas, y un fallo del revestimiento puede liberar sulfuro de hidrógeno y dióxido de azufre.",
+        "rows": [
+          {
+            "component": "Horno de reacción (reactor térmico)",
+            "temp": "Por encima de unos 1.100 °C; más con enriquecimiento de oxígeno, que puede superar los 1.500 °C",
+            "lining": "Cara caliente de ladrillo de alta alúmina sobre un respaldo de hormigón aislante",
+            "anchors": "Los anclajes metálicos solo sujetan el hormigón de respaldo; la cara caliente de ladrillo no se ancla. Lo habitual es AISI 310"
+          },
+          {
+            "component": "Canal y placa tubular de la caldera de recuperación",
+            "temp": "Gas del horno en la placa tubular de entrada",
+            "lining": "Hormigón en el canal y la placa tubular, con férulas cerámicas en los tubos",
+            "anchors": "Anclajes en V o hexmesh en el canal; las férulas cerámicas protegen las entradas de los tubos"
+          },
+          {
+            "component": "Incinerador (oxidador térmico) y chimenea",
+            "temp": "Unos 650–1.000 °C",
+            "lining": "Hormigón refractario, ladrillo o fibra cerámica",
+            "anchors": "Anclajes en V y en Y para hormigón, pernos para manta de fibra; AISI 310 en las zonas calientes"
+          },
+          {
+            "component": "Convertidores, condensadores y tuberías revestidas",
+            "temp": "Unos 200–350 °C",
+            "lining": "Hormigón aislante donde hay revestimiento interior",
+            "anchors": "Anclajes en V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Los compuestos de azufre atacan los metales a alta temperatura, y las aleaciones con alto contenido de níquel son vulnerables a la sulfuración. La aleación del anclaje sigue la especificación del licenciante o del propietario para cada zona.",
+          "El enriquecimiento de oxígeno, usado para aumentar la capacidad de la unidad, eleva la temperatura del horno y las exigencias sobre todo el sistema de revestimiento."
+        ]
+      },
+      {
+        "name": "Reformadores y plantas de hidrógeno",
+        "intro": "Los reformadores de metano con vapor y los hornos de reformado de nafta combinan una gran cámara de combustión con líneas de gas caliente aisladas interiormente.",
+        "rows": [
+          {
+            "component": "Cámara de combustión del reformador",
+            "temp": "Gases de combustión a unos 900–1.000 °C",
+            "lining": "Módulos o manta de fibra cerámica; hormigón aislante o ladrillo aislante",
+            "anchors": "Pernos para fibra y espárragos de módulo; anclajes en V para hormigón; AISI 310"
+          },
+          {
+            "component": "Colectores de salida y líneas de transferencia a la caldera de recuperación",
+            "temp": "Gas de proceso rico en hidrógeno a unos 800–950 °C",
+            "lining": "Hormigón denso, de bajo contenido en sílice, resistente al hidrógeno",
+            "anchors": "Anclajes en V o en V corrugados; AISI 310 o según especificación"
+          },
+          {
+            "component": "Conductos de gases",
+            "temp": "Unos 300–1.000 °C",
+            "lining": "Hormigón aislante o fibra cerámica",
+            "anchors": "Anclajes en V y pernos para fibra"
+          }
+        ],
+        "notes": [
+          "Las uniones entre colectores, líneas de transferencia y caldera sufren dilataciones diferenciales; la disposición de anclajes y las juntas de dilatación siguen los detalles del diseñador del revestimiento."
+        ]
+      },
+      {
+        "name": "Crackers de etileno y hornos petroquímicos",
+        "intro": "Los hornos de craqueo con vapor trabajan con algunas de las temperaturas de cámara más altas de la industria de procesos.",
+        "rows": [
+          {
+            "component": "Cámara del horno de craqueo",
+            "temp": "Unos 1.000–1.200 °C",
+            "lining": "Módulos de fibra cerámica, ladrillo aislante u hormigón refractario",
+            "anchors": "Espárragos de módulo y pernos para fibra; anclajes en V para hormigón; AISI 310"
+          },
+          {
+            "component": "Entrada del intercambiador de línea de transferencia (TLE)",
+            "temp": "Gas craqueado a unos 800–850 °C",
+            "lining": "Hormigón denso antierosión",
+            "anchors": "Anclajes en V o en V corrugados; AISI 310 o 253MA según especificación"
+          },
+          {
+            "component": "Conductos y chimenea",
+            "temp": "Unos 200–500 °C",
+            "lining": "Hormigón aislante o fibra cerámica",
+            "anchors": "Anclajes en V o pernos para fibra; AISI 304"
+          }
+        ],
+        "notes": [
+          "El revestimiento de entrada del TLE es una partida habitual de mantenimiento, por lo que un sistema de anclaje duradero alarga el intervalo entre reparaciones."
+        ]
+      }
+    ],
+    "hexmeshNote": "El hexmesh (hex steel) se especifica con frecuencia para revestimientos antierosión delgados en ciclones FCC y en algunas líneas de transferencia y canales de calderas. No fabricamos hexmesh. Cuando el diseño del revestimiento utiliza anclajes individuales, suministramos anclajes en V corrugados y otros anclajes para hormigón según plano.",
+    "selectionTitle": "Cómo elegir el tipo de anclaje",
+    "selectionCols": {
+      "type": "Tipo de anclaje",
+      "product": "Producto",
+      "bestFor": "Indicado para",
+      "alloys": "Aleaciones habituales",
+      "advantage": "Por qué se usa"
+    },
+    "selection": {
+      "v": {
+        "type": "Anclaje en V",
+        "bestFor": "Paredes de hormigón de hornos, conductos y chimeneas; capas aislantes de respaldo; convertidores y tuberías de la unidad de azufre",
+        "advantage": "El anclaje para hormigón más común en refinerías; sencillo, económico y rápido de soldar"
+      },
+      "corrugatedV": {
+        "type": "Anclaje en V redondo corrugado",
+        "bestFor": "Revestimientos antierosión de FCC, líneas de transferencia, entradas de TLE, hormigón de respaldo de la unidad de azufre",
+        "advantage": "Las patas corrugadas se agarran al hormigón denso y resisten el arrancamiento con los ciclos térmicos; aptos para soldadura con pistola"
+      },
+      "flatY": {
+        "type": "Anclaje en Y plano",
+        "bestFor": "Techos, cúpulas de regenerador y otros revestimientos de hormigón superiores o gruesos",
+        "advantage": "Las puntas planas, abiertas tras la soldadura, ofrecen una retención sólida en posición superior"
+      },
+      "splitY": {
+        "type": "Anclaje en Y partido",
+        "bestFor": "Suelos y paredes de hornos, conductos y hormigón de reformadores",
+        "advantage": "Muy usado con hormigones ligeros a densos; apto para soldadura de pernos y con pistola"
+      },
+      "h": {
+        "type": "Anclaje en H corrugado",
+        "bestFor": "Hormigón denso en zonas de alta solicitación",
+        "advantage": "Diseñado para soldadura manual; el corrugado mejora la retención en hormigones densos"
+      },
+      "bullhorn": {
+        "type": "Anclaje bullhorn corrugado",
+        "bestFor": "Cajas de hornos y carcasas FCC con hormigones de densidad ligera y media",
+        "advantage": "Patas corrugadas con base ancha; algunas versiones son aptas para soldadura con pistola"
+      },
+      "fibre": {
+        "type": "Pernos para fibra, espárragos roscados y arandelas",
+        "bestFor": "Revestimientos de manta y módulos de fibra cerámica en hornos de proceso, reformadores y crackers",
+        "advantage": "Pernos soldados con arandelas de fijación rápida, espárragos roscados y férulas y arandelas cerámicas para las posiciones más calientes"
+      },
+      "brick": {
+        "type": "Anclajes de sujeción y soportes de ladrillo",
+        "bestFor": "Paredes de ladrillo y ladrillo aislante en hornos, hornos de azufre e incineradores",
+        "advantage": "Sujetan las paredes de ladrillo a la carcasa y soportan su peso"
+      }
+    },
+    "alloyTitle": "Guía de temperaturas por aleación",
+    "alloyCols": {
+      "grade": "Aleación",
+      "temp": "Máx. aprox. en la punta del anclaje",
+      "use": "Uso típico en petróleo y gas"
+    },
+    "alloyUse": {
+      "304": "Chimeneas, secciones de convección, convertidores y condensadores de la unidad de azufre, capas aislantes de respaldo",
+      "309": "Temperaturas intermedias, cuando se especifica",
+      "310": "La opción habitual por encima de unos 800 °C: unidades FCC, secciones de radiación, reformadores y crackers, hormigón de respaldo de la unidad de azufre",
+      "601": "Posiciones oxidantes excepcionales en las que la especificación exige una aleación de níquel; no es una opción por defecto en servicio con azufre",
+      "253MA": "Posiciones calientes y oxidantes donde se busca mejor resistencia a la oxidación y a la fluencia que con 310"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas en la punta del anclaje en servicio continuo, según guías publicadas de anclaje refractario. La punta trabaja mucho más fría que la cara caliente por el gradiente de temperatura a través del revestimiento. La atmósfera importa tanto como la temperatura: los compuestos de azufre, las cenizas de vanadio y las condiciones reductoras pueden descartar una aleación que sería adecuada en servicio limpio y oxidante. También suministramos 316, 321, 330 y Alloy 800 cuando la especificación lo exige.",
+    "standardsTitle": "Normas de anclaje refractario en petróleo y gas",
+    "standardsIntro": "Los proyectos de petróleo y gas definen los anclajes mediante un número reducido de normas sectoriales y de empresa. Fabricamos según los planos de anclaje, materiales y requisitos de inspección de la especificación que nos envíe.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Control de calidad de la instalación refractaria: inspección y ensayo de revestimientos y materiales refractarios monolíticos, incluidos los anclajes. API certifica además a inspectores de refractarios según API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Hornos de proceso para servicio general de refinería, incluidos los requisitos de refractario y anclaje de las carcasas."
+      },
+      {
+        "code": "Saudi Aramco serie SAES-N",
+        "text": "Normas de refractarios de Saudi Aramco: SAES-N-100 para sistemas refractarios, con otras normas para la instalación de hormigones y revestimientos de extrema resistencia a la erosión, y planos estándar para los detalles de anclaje."
+      },
+      {
+        "code": "Normas de ADNOC",
+        "text": "Normas de ingeniería y especificaciones de proyecto del Grupo ADNOC, que definen los sistemas refractarios y los materiales de anclaje para sus instalaciones."
+      },
+      {
+        "code": "Shell DEP y especificaciones de licenciantes",
+        "text": "Las Design and Engineering Practices de Shell y las especificaciones de los licenciantes de procesos FCC, reformado y recuperación de azufre fijan tipos, patrones y materiales de anclaje para las unidades licenciadas."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: detalles de instalación de anclajes y accesorios refractarios, con patrones para anclajes en V, en Y y longhorn según el espesor del revestimiento."
+      }
+    ],
+    "standardsNote": "Mencionar una norma aquí no implica la aprobación de la empresa que la emite. La aprobación del propietario y del contratista se otorga por proyecto.",
+    "accessoriesTitle": "Otras piezas para hornos que fabricamos",
+    "accessories": {
+      "tubeSupports": "Soportes, guías y manguitos de tubos",
+      "counterWeights": "Sistemas de contrapeso para tubos de hornos",
+      "doors": "Puertas de observación y mirillas",
+      "gaskets": "Juntas y sellos de fibra cerámica",
+      "pmi": "Ensayos PMI de piezas de aleación"
+    },
+    "whyUsTitle": "Por qué refinerías y contratistas trabajan con Santura",
+    "whyUs": [
+      {
+        "title": "Fabricando anclajes desde 1980",
+        "text": "Los anclajes refractarios son nuestro producto principal desde hace más de cuatro décadas, para plantas de petróleo y gas, petroquímicas y otras instalaciones de alta temperatura."
+      },
+      {
+        "title": "Referencia en refinería",
+        "text": "En 2016 suministramos anclajes refractarios para el aislamiento de cinco hornos del proyecto Grassroot Refinery de KNPC en Kuwait."
+      },
+      {
+        "title": "Todas las unidades, un solo proveedor",
+        "text": "Anclajes para hormigón, pernos y espárragos para fibra, anclajes de sujeción, soportes de ladrillo y piezas para hornos, en acero al carbono, 304, 309, 310, 316, 321, 253MA y aleaciones de níquel."
+      },
+      {
+        "title": "Fabricados según su especificación",
+        "text": "Alturas, longitudes de pata, ángulos de punta y bases según el plano del proyecto, incluidos diseños de radio pequeño para ciclones y toberas."
+      },
+      {
+        "title": "Documentación para cada lote",
+        "text": "Certificados originales EN 10204 3.1, verificación PMI de la aleación e informes de inspección dimensional, preparados para la inspección de terceros."
+      }
+    ],
+    "allAnchors": "Todos los anclajes refractarios",
+    "relatedIndustry": "Anclajes refractarios para plantas de cemento y cal",
+    "countriesTitle": "Mercados de petróleo y gas que atendemos",
+    "countriesText": "Páginas por país con refinerías, plantas de gas, rutas de envío y documentación locales:",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Qué tipos de anclaje se usan en los revestimientos refractarios de una unidad FCC?",
+        "a": "Depende del componente. Los revestimientos antierosión del riser, el reactor, los standpipes y las líneas de transferencia usan anclajes en V corrugados o hexmesh; las capas aislantes de respaldo usan anclajes en V, y la cúpula del regenerador y otras zonas superiores usan anclajes en Y. Los ciclones suelen usar hexmesh porque sus revestimientos son delgados y sus superficies muy curvas. AISI 310 es la aleación habitual para las partes calientes de la unidad, con temperaturas en el regenerador de unos 650–760 °C y superiores durante la postcombustión."
+      },
+      {
+        "q": "¿Qué normas se aplican a los anclajes refractarios en proyectos de Saudi Aramco y ADNOC?",
+        "a": "Los proyectos de Saudi Aramco siguen la serie SAES-N, empezando por SAES-N-100 para sistemas refractarios, junto con los planos estándar de Saudi Aramco para los detalles de anclaje. Las instalaciones de ADNOC siguen las normas de ingeniería y las especificaciones de proyecto del Grupo ADNOC. Ambas se aplican normalmente junto con API 936 para el control de calidad de la instalación. Fabricamos los anclajes según los requisitos de plano y material de la especificación del proyecto, con certificados EN 10204 3.1 e informes PMI; la aprobación como proveedor la otorga el propietario o el contratista en cada proyecto."
+      },
+      {
+        "q": "¿Por qué AISI 310 es la aleación habitual para anclajes en refinerías?",
+        "a": "AISI 310 (aproximadamente 25 % de cromo y 20 % de níquel) resiste la oxidación hasta una temperatura en la punta del anclaje de unos 927 °C, mantiene su resistencia con los ciclos térmicos, se suelda fácilmente con equipos de soldadura de pernos y de pistola, y tiene un precio razonable. Por eso es la opción habitual por encima de unos 800 °C, mientras que AISI 304 se usa en servicio más frío. En servicio con azufre o con fueloil pesado, la atmósfera puede importar más que la temperatura, y la especificación puede exigir otra aleación."
+      },
+      {
+        "q": "¿Cómo se anclan los hornos de proceso de refinería?",
+        "a": "La manta de fibra cerámica se sujeta con pernos soldados y arandelas de fijación rápida, y los módulos de fibra con espárragos y sus propios herrajes. Los revestimientos de hormigón usan anclajes en V en paredes y suelos, y anclajes en Y en techos y otras posiciones superiores. Las paredes de ladrillo se sujetan a la carcasa. AISI 304 es habitual en secciones de convección y chimeneas, y AISI 310 en secciones de radiación. Los hornos se construyen según API 560, y la disposición de anclajes no debe sobrecalentar la carcasa."
+      },
+      {
+        "q": "¿Suministran anclajes para unidades de recuperación de azufre?",
+        "a": "Sí. El horno de reacción de la unidad suele tener una cara caliente de ladrillo sobre un respaldo de hormigón aislante, y los anclajes metálicos sujetan la capa de respaldo, no el ladrillo. Las temperaturas superan unos 1.100 °C, más con enriquecimiento de oxígeno, y la atmósfera contiene sulfuro de hidrógeno y dióxido de azufre, por lo que la aleación del anclaje sigue la especificación del licenciante o del propietario. Los incineradores, canales de calderas de recuperación, convertidores y tuberías revestidas usan anclajes en V y en Y y pernos para fibra en AISI 304 o 310 según la temperatura."
+      }
+    ],
+    "ctaTitle": "¿Prepara una parada o una nueva unidad?",
+    "ctaText": "Envíenos sus planos de anclaje, la especificación del revestimiento o la lista de materiales y le enviaremos una oferta con material, cantidades, documentación y plazo de entrega.",
+    "ctaRfq": "Solicitar oferta",
+    "ctaContact": "Contactar con nuestro equipo"
+  },
+  "steelPage": {
+    "metaTitle": "Anclajes Refractarios para Siderurgia | Santura",
+    "metaDescription": "Anclajes refractarios desde 1980 para hornos eléctricos, cucharas, artesas, altos hornos, hornos de recalentamiento y coque: tipos V e Y. 25+ países.",
+    "navLabel": "Industria siderúrgica",
+    "breadcrumb": "Hierro y acero",
+    "eyebrow": "Industrias · Hierro y acero",
+    "h1": "Anclajes Refractarios para Acerías — Horno Eléctrico de Arco, Cucharas, Artesas, Alto Horno y Hornos de Coque",
+    "subheading": "Las bóvedas de los hornos eléctricos de arco, las cucharas, las artesas, los canales de alto horno, los hornos de recalentamiento y las puertas de los hornos de coque dependen de revestimientos anclados de hormigón refractario, gunitados y de fibra cerámica. Fabricamos anclajes en V, en Y, corrugados y pernos para fibra según sus planos, con certificados EN 10204 3.1 e informes PMI, y exportamos a más de 25 países desde 1980.",
+    "ctaHero": "Solicitar oferta de anclajes para acerías",
+    "whyTitle": "Por qué las acerías necesitan anclajes refractarios",
+    "why": [
+      "La fabricación de acero somete a los refractarios a uno de los servicios más duros de la industria. Los hornos eléctricos de arco alcanzan unos 1.800 °C, el acero líquido se transporta en cucharas a unos 1.550–1.700 °C, y cada colada vuelve a calentar y enfriar los revestimientos. La siderurgia es el mayor consumidor de refractarios, y una planta integrada o una miniacería opera decenas de hornos, recipientes, canales y conductos revestidos.",
+      "No todos los revestimientos están anclados. Muchos de los revestimientos de trabajo más calientes son de ladrillo, sujetos por la forma del recipiente, por placas de refrigeración o por el propio aparejo. Los anclajes metálicos sujetan los revestimientos monolíticos: hormigones y gunitados en bóvedas de hornos eléctricos y de cuchara, sistemas de humos, revestimientos de seguridad de cucharas, revestimientos permanentes de artesas, canales de alto horno y conductos de viento caliente, hornos de recalentamiento y puertas de hornos de coque, además de los revestimientos de fibra cerámica en hornos de recalentamiento y de tratamiento térmico.",
+      "La mayoría de estos revestimientos se renueva en ciclos fijos, desde unas semanas en algunos canales hasta varios años en las bóvedas. Por eso los anclajes se compran tanto para instalaciones nuevas como para cada reparación programada, y deben llegar completos, según plano y con su documentación de material antes de que empiece la parada."
+    ],
+    "unitsTitle": "Dónde se usan los anclajes en una acería",
+    "unitsIntro": "Condiciones típicas por zona. Las temperaturas son aproximadas, de proceso o de cara caliente, y varían según el diseño y la operación; la punta del anclaje queda detrás de la cara caliente y trabaja bastante más fría. El diseño final del anclaje sigue la especificación del revestimiento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura típica",
+      "lining": "Revestimiento",
+      "anchors": "Anclajes"
+    },
+    "units": [
+      {
+        "name": "Horno eléctrico de arco y horno cuchara",
+        "intro": "Los paneles refrigerados por agua cubren la mayor parte de las paredes y la bóveda de un horno eléctrico de arco moderno, por lo que el refractario anclado se concentra en las zonas que no pueden refrigerarse: el delta central de la bóveda alrededor de los electrodos, partes del sistema de humos y la zona de la puerta. Los hornos cuchara usan una bóveda similar con una sección central refractaria.",
+        "rows": [
+          {
+            "component": "Delta de la bóveda del horno eléctrico (sección central)",
+            "temp": "Temperaturas del horno de hasta unos 1.800 °C; radiación directa del arco y salpicaduras",
+            "lining": "Delta prefabricado de hormigón de alta alúmina alrededor de los pasos de electrodo",
+            "anchors": "Anclajes en V o en Y embebidos en la pieza prefabricada o soldados al bastidor de la bóveda; AISI 310, o 253MA según especificación"
+          },
+          {
+            "component": "Sistema de humos: caja de decantación, cámara de combustión y tramos de conducto revestidos",
+            "temp": "Unos 800–1.200 °C; gas cargado de polvo",
+            "lining": "Hormigón antierosión",
+            "anchors": "Anclajes en V o en V corrugados; AISI 310"
+          },
+          {
+            "component": "Contorno de la puerta de escoria y otras zonas de hormigón de la cuba",
+            "temp": "Unos 1.000–1.400 °C en la cara caliente",
+            "lining": "Hormigón o gunitado donde el diseño lo prevé",
+            "anchors": "Anclajes en V; AISI 310"
+          },
+          {
+            "component": "Delta de la bóveda del horno cuchara",
+            "temp": "Radiación del arco y salpicaduras de escoria de cuchara",
+            "lining": "Sección central prefabricada de hormigón",
+            "anchors": "Anclajes en V o en Y en la pieza prefabricada; AISI 310"
+          }
+        ],
+        "notes": [
+          "La solera y la cuba inferior se revisten con ladrillo de magnesia y masas apisonadas, que no se sujetan con anclajes de alambre.",
+          "Un horno eléctrico nuevo necesita un primer juego completo de anclajes para el delta, el sistema de humos y los revestimientos auxiliares, y luego juegos de reposición en cada reparación."
+        ]
+      },
+      {
+        "name": "Cucharas de acero",
+        "intro": "La cuchara lleva el acero líquido desde el horno, a través de la metalurgia secundaria, hasta la colada continua. Su revestimiento tiene dos capas: un revestimiento de trabajo que se renueva con frecuencia y un revestimiento de seguridad (permanente) que protege la envolvente durante mucho más tiempo.",
+        "rows": [
+          {
+            "component": "Revestimiento de seguridad",
+            "temp": "Detrás del revestimiento de trabajo; mucho más frío en la envolvente",
+            "lining": "Hormigón o ladrillo",
+            "anchors": "Cuando el revestimiento de seguridad es de hormigón, lo sujetan anclajes en V soldados a la envolvente; AISI 304, o 310 según especificación"
+          },
+          {
+            "component": "Revestimiento de trabajo (pared y línea de escoria)",
+            "temp": "Unos 1.550–1.700 °C en contacto con acero y escoria",
+            "lining": "Ladrillo de magnesia-carbono o alúmina-magnesia-carbono",
+            "anchors": "Sin anclajes de alambre; el revestimiento de ladrillo es autoportante y se retiene en el borde"
+          },
+          {
+            "component": "Labio y anillo superior de la cuchara",
+            "temp": "Salpicaduras y contacto con escoria",
+            "lining": "Hormigón o piezas prefabricadas",
+            "anchors": "Anclajes en V; AISI 304 o 310"
+          },
+          {
+            "component": "Tapas de cuchara y campanas de precalentamiento",
+            "temp": "Unos 1.000–1.200 °C durante el precalentamiento",
+            "lining": "Hormigón o fibra cerámica",
+            "anchors": "Anclajes en Y para hormigón en posición superior, pernos para fibra; AISI 310"
+          }
+        ],
+        "notes": [
+          "Los bloques de asiento y las placas de impacto del fondo son piezas prefabricadas colocadas en su sitio, no sujetas con anclajes de alambre.",
+          "El revestimiento de trabajo se renueva muchas veces mientras el de seguridad y sus anclajes permanecen, por lo que la calidad del anclaje determina la duración del revestimiento de seguridad."
+        ]
+      },
+      {
+        "name": "Artesa y colada continua",
+        "intro": "La artesa (tundish) distribuye el acero de la cuchara a las lingoteras de la colada continua. Su revestimiento permanente protege la envolvente durante muchas secuencias; un revestimiento de trabajo delgado se renueva en cada campaña.",
+        "rows": [
+          {
+            "component": "Revestimiento permanente",
+            "temp": "Detrás del revestimiento de trabajo; mucho más frío en la envolvente",
+            "lining": "Hormigón, a veces ladrillo",
+            "anchors": "Anclajes en V soldados a la envolvente; AISI 304, o 310 según especificación"
+          },
+          {
+            "component": "Revestimiento de trabajo",
+            "temp": "Unos 1.500–1.550 °C en contacto con el acero",
+            "lining": "Masa proyectada o vibrada en seco a base de magnesia",
+            "anchors": "Sin anclajes; la capa se retira y se renueva tras cada campaña"
+          },
+          {
+            "component": "Tapa de la artesa",
+            "temp": "Unos 800–1.200 °C en la cara inferior",
+            "lining": "Hormigón o fibra cerámica",
+            "anchors": "Anclajes en Y para hormigón en posición superior, anclajes en V en el resto; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "Las placas de impacto donde entra el chorro de la cuchara se colocan por ajuste, no con anclajes de alambre."
+        ]
+      },
+      {
+        "name": "Piquera de alto horno y sistema de viento caliente",
+        "intro": "La cuba, el etalaje y el crisol del alto horno son revestimientos de ladrillo y carbono refrigerados por placas (staves); no usan anclajes de alambre. Los anclajes se emplean en la nave de colada y en los sistemas de viento caliente y de gas alrededor del horno.",
+        "rows": [
+          {
+            "component": "Canal principal y canales de arrabio",
+            "temp": "Arrabio líquido a unos 1.400–1.500 °C",
+            "lining": "Hormigón denso en un canal de acero, sobre un revestimiento permanente",
+            "anchors": "Anclajes en V o en V corrugados soldados al canal; AISI 310"
+          },
+          {
+            "component": "Canales de escoria y tapas de canal",
+            "temp": "Escoria a unos 1.300–1.500 °C; tapas sobre el chorro",
+            "lining": "Hormigón denso",
+            "anchors": "Anclajes en V; anclajes en Y en la cara inferior de las tapas; AISI 304 o 310"
+          },
+          {
+            "component": "Estufas de viento caliente, conducto principal y conducto anular",
+            "temp": "Viento caliente a unos 1.100–1.300 °C",
+            "lining": "Cara caliente de ladrillo con capas aislantes de hormigón o gunitado junto a la envolvente",
+            "anchors": "Anclajes en V en las capas de hormigón; AISI 304 o 310 según la posición"
+          },
+          {
+            "component": "Sistema de gas de tragante: tomas, bajante y colector de polvo",
+            "temp": "Unos 200–500 °C",
+            "lining": "Hormigón, a menudo antierosión",
+            "anchors": "Anclajes en V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Los revestimientos de trabajo de los canales se reparan o se vuelven a colar en ciclos cortos, por lo que los anclajes para canales son una compra habitual de mantenimiento.",
+          "El empilado de las estufas es de ladrillo y no lleva anclajes."
+        ]
+      },
+      {
+        "name": "Hornos de recalentamiento y de tratamiento térmico",
+        "intro": "Los hornos de vigas galopantes, de empuje y de solera giratoria calientan planchones, tochos y palanquillas a unos 1.100–1.300 °C para la laminación. Sus grandes paredes y techos se revisten con módulos de fibra cerámica u hormigón refractario.",
+        "rows": [
+          {
+            "component": "Techo",
+            "temp": "Unos 1.200–1.350 °C",
+            "lining": "Módulos de fibra cerámica u hormigón suspendido",
+            "anchors": "Espárragos de módulo para fibra; anclajes en Y para hormigón en posición superior; AISI 310"
+          },
+          {
+            "component": "Paredes laterales",
+            "temp": "Unos 1.100–1.300 °C",
+            "lining": "Módulos de fibra cerámica u hormigón",
+            "anchors": "Pernos para fibra o anclajes en V para hormigón; AISI 304 o 310 según la zona"
+          },
+          {
+            "component": "Solera (hornos de solera galopante)",
+            "temp": "Unos 1.100–1.300 °C",
+            "lining": "Hormigón denso o bloques prefabricados",
+            "anchors": "Anclajes en V; AISI 310"
+          },
+          {
+            "component": "Aislamiento de tubos de patín y soporte",
+            "temp": "Atmósfera del horno a unos 1.100–1.300 °C; tubos refrigerados por agua",
+            "lining": "Hormigón, fibra cerámica o piezas aislantes prefabricadas alrededor del tubo",
+            "anchors": "Anclajes soldados a la superficie del tubo; AISI 304 o 310 según especificación"
+          },
+          {
+            "component": "Puertas de carga y descarga",
+            "temp": "Variable",
+            "lining": "Hormigón o fibra cerámica",
+            "anchors": "Anclajes en V o pernos para fibra; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "Los bloques de quemador son piezas prefabricadas fijadas por el diseño del quemador.",
+          "Los hornos de recocido, normalizado y otros tratamientos térmicos, los hornos fosa y los precalentadores de cuchara usan los mismos sistemas de anclaje para fibra y hormigón."
+        ]
+      },
+      {
+        "name": "Hornos de coque",
+        "intro": "Las paredes de las cámaras de los hornos de coque son de ladrillo de sílice y no se anclan. Los anclajes se emplean en los equipos que rodean la batería, sobre todo en las puertas de los hornos.",
+        "rows": [
+          {
+            "component": "Revestimiento de las puertas",
+            "temp": "Unos 1.000–1.100 °C en el lado de la cámara; se enfría cada vez que se abre la puerta",
+            "lining": "Tapón o revestimiento de hormigón en la puerta de acero",
+            "anchors": "Anclajes en V que sujetan el hormigón a la puerta; AISI 310"
+          },
+          {
+            "component": "Tubos ascensionales",
+            "temp": "Unos 400–800 °C",
+            "lining": "Hormigón o ladrillo",
+            "anchors": "Anclajes en V para revestimientos de hormigón; AISI 304"
+          },
+          {
+            "component": "Túneles y conductos de hornos con recuperación de calor",
+            "temp": "Unos 600–1.000 °C",
+            "lining": "Hormigón",
+            "anchors": "Anclajes en V en paredes, anclajes en Y en techos; AISI 304 o 310 según la zona"
+          }
+        ],
+        "notes": [
+          "Los revestimientos de las puertas sufren fuertes ciclos térmicos porque las puertas se abren en cada carga y deshornado, por lo que un revestimiento bien anclado dura más entre reparaciones."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Dónde no se usan anclajes de alambre",
+    "notAnchored": [
+      {
+        "title": "Cuba, etalaje y crisol del alto horno",
+        "text": "Revestimientos de ladrillo y carbono retenidos y refrigerados por placas de cobre o fundición."
+      },
+      {
+        "title": "Convertidor BOF",
+        "text": "El revestimiento de ladrillo de magnesia-carbono se sostiene por la forma del recipiente. El hormigón anclado solo aparece en algunas zonas auxiliares."
+      },
+      {
+        "title": "Revestimientos de trabajo de cuchara y artesa",
+        "text": "Ladrillo o masas proyectadas autoportantes o renovadas en cada campaña."
+      },
+      {
+        "title": "Paredes de cámaras de coque y empilado de estufas",
+        "text": "Construcción de ladrillo de sílice y otros ladrillos refractarios."
+      }
+    ],
+    "selectionTitle": "Cómo elegir el tipo de anclaje",
+    "selectionCols": {
+      "type": "Tipo de anclaje",
+      "product": "Producto",
+      "bestFor": "Indicado para",
+      "alloys": "Aleaciones habituales",
+      "advantage": "Por qué se usa"
+    },
+    "selection": {
+      "v": {
+        "type": "Anclaje en V",
+        "bestFor": "Revestimientos de seguridad de cucharas y artesas, canales, puertas de hornos de coque, paredes de hornos de recalentamiento, conductos de humos",
+        "advantage": "El anclaje para hormigón más usado en acerías; sencillo, económico y rápido de soldar"
+      },
+      "corrugatedV": {
+        "type": "Anclaje en V redondo corrugado",
+        "bestFor": "Sistemas de humos de hornos eléctricos, canales de arrabio y otros hormigones densos antierosión",
+        "advantage": "Las patas corrugadas se agarran al hormigón denso y resisten el arrancamiento con los ciclos térmicos; aptos para soldadura con pistola"
+      },
+      "flatY": {
+        "type": "Anclaje en Y plano",
+        "bestFor": "Techos de hornos de recalentamiento, tapas de cuchara y artesa, tapas de canal y otros hormigones en posición superior",
+        "advantage": "Las puntas planas, abiertas tras la soldadura, ofrecen una retención sólida en posición superior y en revestimientos gruesos"
+      },
+      "splitY": {
+        "type": "Anclaje en Y partido",
+        "bestFor": "Paredes y soleras de hornos, deltas de bóveda y revestimientos de hormigón en general",
+        "advantage": "Muy usado con hormigones ligeros a densos; apto para soldadura de pernos y con pistola"
+      },
+      "h": {
+        "type": "Anclaje en H corrugado",
+        "bestFor": "Hormigón denso en zonas de alta solicitación con soldadura manual",
+        "advantage": "Diseñado para soldadura manual; el corrugado mejora la retención en hormigones densos"
+      },
+      "fibre": {
+        "type": "Pernos para fibra, espárragos roscados y arandelas",
+        "bestFor": "Revestimientos de fibra cerámica en hornos de recalentamiento y tratamiento térmico, precalentadores y tapas de cuchara",
+        "advantage": "Pernos soldados con arandelas, espárragos roscados para módulos y férulas y arandelas cerámicas para las posiciones más calientes"
+      },
+      "brick": {
+        "type": "Grapas para ladrillo y anclajes de sujeción",
+        "bestFor": "Capas de seguridad y aislamiento de ladrillo, paredes de ladrillo en hornos y conductos",
+        "advantage": "Mantienen las hiladas en su sitio y sujetan las paredes de ladrillo a la carcasa"
+      }
+    },
+    "alloyTitle": "Guía de temperaturas por aleación",
+    "alloyCols": {
+      "grade": "Aleación",
+      "temp": "Máx. aprox. en la punta del anclaje",
+      "use": "Uso típico en acerías"
+    },
+    "alloyUse": {
+      "304": "Revestimientos de seguridad de cucharas y artesas, gas de tragante y conductos más fríos, tubos ascensionales, zonas frías de hornos",
+      "309": "Temperaturas intermedias, cuando se especifica",
+      "310": "La opción habitual por encima de unos 800 °C: bóvedas de hornos eléctricos y de cuchara, sistemas de humos, canales, zonas calientes de hornos de recalentamiento, puertas de hornos de coque",
+      "601": "Solo posiciones excepcionales en las que la especificación exige una aleación de níquel; rara vez necesaria en acerías",
+      "253MA": "Posiciones calientes donde se busca mejor resistencia a la oxidación y a la fluencia que con 310, como algunos deltas de bóveda"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas en la punta del anclaje en servicio continuo, según guías publicadas de anclaje refractario. La punta trabaja mucho más fría que la cara caliente por el gradiente de temperatura a través del revestimiento. En acerías los ciclos térmicos importan tanto como la temperatura máxima, por lo que la aleación debe trabajar con margen respecto a su límite. También suministramos 316, 321, 330 y Alloy 800 cuando la especificación lo exige.",
+    "transitionTitle": "Nuevos hornos eléctricos de arco en Europa",
+    "transitionIntro": "La producción mundial de acero bruto fue de unos 1.849 millones de toneladas en 2025, y la cuota del horno eléctrico de arco subió al 30,3 % (worldsteel, World Steel in Figures 2026). En Europa, varios fabricantes están sustituyendo altos hornos por hornos eléctricos de arco. Cada proyecto pone fin a un tipo de demanda refractaria, las reparaciones de alto horno y coquería, e inicia otro: revestimientos de horno eléctrico, cucharas y metalurgia secundaria.",
+    "transitionCols": {
+      "date": "Inicio previsto",
+      "plant": "Planta",
+      "change": "Cambio",
+      "demand": "Demanda de anclajes"
+    },
+    "transition": [
+      {
+        "date": "Primer semestre de 2027",
+        "plant": "voestalpine Linz (Austria)",
+        "change": "Horno eléctrico de arco, unos 1,6 millones de toneladas al año",
+        "demand": "Nuevos revestimientos de horno eléctrico, cucharas y metalurgia secundaria"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Austria)",
+        "change": "Horno eléctrico de arco, unas 850.000 toneladas al año",
+        "demand": "Nuevos revestimientos de horno eléctrico y cucharas"
+      },
+      {
+        "date": "2.º trimestre de 2027",
+        "plant": "SSAB Oxelösund (Suecia)",
+        "change": "Horno eléctrico de arco de 1,2 millones de toneladas al año que sustituye al alto horno y la coquería",
+        "demand": "Nuevos revestimientos de horno eléctrico y cucharas; terminan las reparaciones de alto horno y hornos de coque"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Alemania), SALCOS etapa 1",
+        "change": "Planta de reducción directa y horno eléctrico de arco de unos 1,9 millones de toneladas al año; las etapas siguientes se aplazan unos tres años",
+        "demand": "Nuevos revestimientos de horno eléctrico, cucharas y sistema de humos"
+      },
+      {
+        "date": "Finales de 2029",
+        "plant": "SSAB Luleå (Suecia)",
+        "change": "Miniacería con dos hornos eléctricos de arco, 2,5 millones de toneladas al año",
+        "demand": "Nuevos revestimientos de hornos eléctricos y cucharas; terminan las reparaciones de alto horno"
+      }
+    ],
+    "transitionNote": "Fechas anunciadas por las empresas y comprobadas en diciembre de 2026; pueden cambiar. Los anclajes refractarios se clasifican en los códigos NC 7318 y 7326, incluidos en el ámbito del Mecanismo de Ajuste en Frontera por Carbono (CBAM) de la UE para productos de hierro y acero.",
+    "accessoriesTitle": "Otros productos para acerías",
+    "accessories": {
+      "fibres": "Fibras de acero para hormigones refractarios",
+      "doors": "Puertas de observación y mirillas",
+      "gaskets": "Juntas y sellos de fibra cerámica",
+      "pmi": "Ensayos PMI de piezas de aleación"
+    },
+    "whyUsTitle": "Por qué acerías y contratistas de refractario trabajan con Santura",
+    "whyUs": [
+      {
+        "title": "Fabricando anclajes desde 1980",
+        "text": "Los anclajes refractarios son nuestro producto principal desde hace más de cuatro décadas, para la siderurgia, el cemento, el petróleo y gas y otras industrias de alta temperatura."
+      },
+      {
+        "title": "Todos los revestimientos, un solo proveedor",
+        "text": "Anclajes para hormigón, pernos para fibra, grapas para ladrillo, anclajes de sujeción y fibras de acero, en acero al carbono, 304, 309, 310, 316, 321, 253MA y aleaciones de níquel."
+      },
+      {
+        "title": "Fabricados según su plano",
+        "text": "Alturas, longitudes de pata, ángulos de punta y bases según el plano del revestimiento, para envolventes de cuchara, canales, deltas de bóveda y otras geometrías especiales."
+      },
+      {
+        "title": "Documentación para cada lote",
+        "text": "Certificados originales EN 10204 3.1, verificación PMI de la aleación e informes de inspección dimensional, listos para la inspección de recepción."
+      },
+      {
+        "title": "Entregados para la parada",
+        "text": "Cantidades confirmadas a partir del plan de reparación y embaladas por zona, para que los anclajes estén en planta antes de que el horno, la cuchara o el canal salgan de servicio."
+      }
+    ],
+    "allAnchors": "Todos los anclajes refractarios",
+    "relatedCement": "Anclajes refractarios para plantas de cemento y cal",
+    "relatedOilGas": "Anclajes refractarios para petróleo y gas",
+    "countriesTitle": "Mercados siderúrgicos que atendemos",
+    "countriesText": "Páginas por país con acerías, rutas de envío y documentación locales:",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Qué tipos de anclaje se usan en los revestimientos del horno eléctrico de arco?",
+        "a": "La mayor parte de las paredes y la bóveda de un horno eléctrico moderno está refrigerada por agua, por lo que el refractario anclado se concentra en las demás zonas. El delta de la bóveda alrededor de los electrodos suele ser una pieza prefabricada de hormigón de alta alúmina con anclajes en V o en Y de AISI 310, o 253MA según especificación. Las partes revestidas del sistema de humos, como la caja de decantación y la cámara de combustión, usan anclajes en V o en V corrugados de AISI 310 para hormigón antierosión. La solera y la cuba inferior son de ladrillo de magnesia y masa apisonada y no se sujetan con anclajes de alambre."
+      },
+      {
+        "q": "¿Qué anclajes necesita el revestimiento de una cuchara de acero?",
+        "a": "Los anclajes sujetan el revestimiento de seguridad (permanente) de la cuchara, no el de trabajo. Cuando el revestimiento de seguridad es de hormigón, lo sujetan anclajes en V soldados a la envolvente, normalmente de AISI 304, durante muchas campañas del revestimiento de trabajo. El revestimiento de trabajo de ladrillo de magnesia-carbono o alúmina-magnesia-carbono es autoportante y se retiene en el borde, por lo que no usa anclajes de alambre. Los labios y anillos superiores usan anclajes en V para su hormigón, y las tapas de cuchara y campanas de precalentamiento usan anclajes en Y o pernos para fibra."
+      },
+      {
+        "q": "¿Se usan anclajes refractarios en los altos hornos?",
+        "a": "No en la cuba, el etalaje ni el crisol: sus revestimientos de ladrillo y carbono se retienen y refrigeran con placas. Los anclajes se usan alrededor del horno. Los canales principales y de arrabio usan anclajes en V o en V corrugados de AISI 310 soldados al canal de acero, y sus revestimientos de trabajo se reparan en ciclos cortos. Los canales de escoria, las tapas de canal, las capas de hormigón de las estufas, el conducto principal y anular de viento caliente y el sistema de gas de tragante también usan anclajes en V y en Y de AISI 304 o 310 según la temperatura."
+      },
+      {
+        "q": "¿Qué aleaciones deben usarse para anclajes refractarios en acerías?",
+        "a": "AISI 304 es adecuado para anclajes protegidos detrás de un revestimiento de trabajo, como los de seguridad de cucharas y artesas, y para conductos por debajo de unos 750 °C en la punta del anclaje. AISI 310 (aproximadamente 25 % de cromo y 20 % de níquel) es la opción habitual por encima de unos 800 °C, en bóvedas de hornos eléctricos y de cuchara, sistemas de humos, canales, zonas calientes de hornos de recalentamiento y puertas de hornos de coque; resiste la oxidación hasta una temperatura en la punta de unos 927 °C. 253MA se usa donde se busca mayor resistencia a la oxidación y a la fluencia. Los ciclos térmicos son severos en las acerías, por lo que la aleación elegida debe trabajar con margen respecto a su límite."
+      },
+      {
+        "q": "¿Cómo afecta a la demanda de anclajes el paso a hornos eléctricos de arco en Europa?",
+        "a": "Desplaza la demanda en lugar de eliminarla. voestalpine en Linz y Donawitz, SSAB en Oxelösund y Salzgitter prevén poner en marcha hornos eléctricos de arco en 2027, y SSAB prevé una miniacería con dos hornos en Luleå para finales de 2029. Cada horno eléctrico nuevo necesita un primer juego de anclajes para el delta, el sistema de humos, las cucharas y los revestimientos auxiliares, y luego juegos de reposición en cada reparación, mientras terminan las reparaciones de altos hornos y hornos de coque. La cuota mundial del horno eléctrico en la producción de acero bruto subió al 30,3 % en 2025."
+      }
+    ],
+    "ctaTitle": "¿Prepara una reparación o un horno nuevo?",
+    "ctaText": "Envíenos sus planos de anclaje, la especificación del revestimiento o la lista de materiales y le enviaremos una oferta con material, cantidades, documentación y plazo de entrega.",
+    "ctaRfq": "Solicitar oferta",
+    "ctaContact": "Contactar con nuestro equipo"
+  },
+  "powerPage": {
+    "metaTitle": "Anclajes refractarios para centrales eléctricas | Santura",
+    "metaDescription": "Anclajes refractarios desde 1980 para calderas CFB, ciclones, carbón pulverizado, biomasa y conductos HRSG: de pared de tubos, V, Y y fibra. 25+ países.",
+    "navLabel": "Sector de generación eléctrica",
+    "breadcrumb": "Generación eléctrica",
+    "eyebrow": "Sectores · Generación eléctrica",
+    "h1": "Anclajes refractarios para generación eléctrica — calderas CFB, carbón pulverizado, biomasa y conductos HRSG",
+    "subheading": "Las paredes de tubos de las calderas, los ciclones y sellos de lazo de las CFB, las gargantas de quemadores, los hogares de parrilla y los conductos HRSG dependen de refractario o aislamiento sujeto con anclajes. Fabricamos anclajes para paredes de tubos, anclajes V e Y, anclajes corrugados y espárragos para fibra según sus planos, con certificados EN 10204 3.1 e informes PMI, y exportamos a más de 25 países desde 1980.",
+    "ctaHero": "Solicite oferta de anclajes para centrales",
+    "whyTitle": "Por qué las centrales eléctricas necesitan anclajes refractarios",
+    "why": [
+      "Una caldera es sobre todo acero refrigerado por agua, así que el refractario se usa donde los tubos necesitan protección o donde no hay tubos. En las calderas de lecho fluidizado circulante (CFB) eso supone grandes superficies: el hogar inferior, los ciclones, los sellos de lazo y las patas de retorno, todos expuestos a un flujo rápido de material del lecho. En las calderas de carbón pulverizado afecta a gargantas de quemadores, aberturas, sellos y conductos. Las calderas de biomasa y residuos añaden el ataque químico de los álcalis y el cloro del combustible.",
+      "Se usan dos sistemas de anclaje muy distintos. En las paredes de tubos refrigeradas, una capa fina de refractario se sujeta con un patrón denso de espárragos o anclajes de pletina soldados a los tubos y a la membrana; esta soldadura es trabajo en partes a presión según el código de calderas. En las envolventes de acero no refrigeradas, como ciclones, sellos de lazo y conductos, un revestimiento grueso de dos capas se sujeta con anclajes V o Y soldados a la envolvente. Las centrales de ciclo combinado usan un tercer sistema: aislamiento de fibra cerámica tras chapas de forro en los conductos HRSG, sujeto con espárragos y arandelas.",
+      "La erosión, los ciclos térmicos y los cambios de combustible desgastan estos revestimientos con regularidad. Las reparaciones de ciclones, sellos de lazo y quemadores se planifican en las paradas de caldera, por lo que los anclajes se compran para calderas nuevas y para cada parada programada, y deben llegar completos, conformes al plano y con documentación de material antes de que la caldera salga de servicio."
+    ],
+    "compareTitle": "CFB, carbón pulverizado, biomasa y HRSG comparados",
+    "compareIntro": "Dónde se usa refractario y qué lo desgasta depende del tipo de caldera. Las temperaturas son aproximadas, de gas o de lecho.",
+    "compareCols": {
+      "type": "Tipo de caldera",
+      "temp": "Temperatura típica",
+      "threat": "Principal amenaza para el revestimiento",
+      "linings": "Dónde hay revestimientos anclados",
+      "anchors": "Anclaje típico"
+    },
+    "compare": [
+      {
+        "type": "Lecho fluidizado circulante (CFB)",
+        "temp": "Lecho a unos 850–900 °C",
+        "threat": "Erosión por material del lecho circulante; ciclos térmicos",
+        "linings": "Paredes de tubos del hogar inferior, ciclones, sellos de lazo, patas de retorno, conductos",
+        "anchors": "Espárragos o anclajes de pletina en paredes de tubos; V corrugados, V e Y en envolventes"
+      },
+      {
+        "type": "Carbón pulverizado (PC)",
+        "temp": "Gas del hogar muy por encima de 1.000 °C",
+        "threat": "Llama, escoria y erosión por ceniza en aberturas",
+        "linings": "Gargantas y bloques de quemador, aberturas de pared, sellos, tolvas de ceniza, conductos",
+        "anchors": "Anclajes de pared de tubos en aberturas; anclajes V y espárragos para fibra en el resto"
+      },
+      {
+        "type": "Parrilla para biomasa y valorización energética de residuos",
+        "temp": "Al menos 850 °C en incineración de residuos",
+        "threat": "Ataque de álcalis y cloro, escoriación, abrasión",
+        "linings": "Paredes laterales de la parrilla, paredes de tubos del primer paso, bóvedas, tolvas de ceniza",
+        "anchors": "Conectores de cortante para losetas; anclajes V e Y en 310 o aleaciones superiores"
+      },
+      {
+        "type": "HRSG (ciclo combinado)",
+        "temp": "Escape de turbina de gas a unos 540–650 °C; más con quemadores de postcombustión",
+        "threat": "Ciclos de carga, alta velocidad del gas",
+        "linings": "Conductos de entrada y transición, zona de postcombustión, envolvente",
+        "anchors": "Espárragos, espárragos roscados y arandelas que sujetan fibra y chapas de forro"
+      }
+    ],
+    "unitsTitle": "Dónde se usan anclajes en las calderas de centrales",
+    "unitsIntro": "Condiciones típicas por zona. Las temperaturas son aproximadas y varían con el diseño, el combustible y la operación; la punta del anclaje queda detrás de la cara caliente y trabaja mucho más fría. El diseño final del anclaje sigue la especificación de la caldera y del revestimiento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Temperatura típica",
+      "lining": "Revestimiento",
+      "anchors": "Anclajes"
+    },
+    "units": [
+      {
+        "name": "Calderas de lecho fluidizado circulante (CFB)",
+        "intro": "Las calderas CFB queman carbón, lignito, coque de petróleo o biomasa en un lecho de sólidos circulantes a unos 850–900 °C, lo que mantiene bajas las emisiones pero hace pasar una gran masa de partículas abrasivas por el hogar, los ciclones y el sistema de retorno. Llevan más refractario que cualquier otro tipo de caldera, y la principal causa de fallo del revestimiento es la erosión, no la temperatura.",
+        "rows": [
+          {
+            "component": "Hogar inferior (bajo las toberas de aire secundario)",
+            "temp": "Lecho a unos 850–900 °C; atmósfera reductora",
+            "lining": "Hormigón o masa plástica densa y resistente a la erosión, en capa fina sobre las paredes de tubos",
+            "anchors": "Patrón denso de espárragos o anclajes de pletina soldados a tubos y membrana, según el procedimiento de soldadura del fabricante de la caldera; aleación según especificación de la caldera"
+          },
+          {
+            "component": "Conducto de entrada al ciclón y pared de impacto",
+            "temp": "Unos 850–950 °C con alta carga de sólidos",
+            "lining": "Hormigón denso resistente a la erosión sobre hormigón aislante",
+            "anchors": "Anclajes V corrugados o H corrugados en la envolvente; AISI 310, 253MA según especificación; fibras de acero en el hormigón"
+          },
+          {
+            "component": "Cuerpo, cono y techo del ciclón",
+            "temp": "Unos 850–950 °C",
+            "lining": "Hormigón denso resistente a la erosión sobre hormigón aislante",
+            "anchors": "Anclajes V en paredes y cono, anclajes Y en el techo; AISI 310"
+          },
+          {
+            "component": "Sello de lazo y pata de retorno",
+            "temp": "Sólidos de retorno a unos 800–900 °C",
+            "lining": "Hormigón denso sobre hormigón aislante",
+            "anchors": "Anclajes V o Y en la envolvente; AISI 304 o 310"
+          },
+          {
+            "component": "Aberturas del hogar: alimentación de combustible, toberas de aire secundario, quemadores de arranque",
+            "temp": "Condiciones de lecho y llama",
+            "lining": "Hormigón o masa plástica densa alrededor de las aberturas",
+            "anchors": "Anclajes de pared de tubos en las aberturas de tubos, anclajes V en partes no refrigeradas; AISI 310"
+          }
+        ],
+        "notes": [
+          "Algunos diseños CFB usan ciclones refrigerados por agua o vapor. Llevan un revestimiento fino sobre tubos con espárragos, anclado como el hogar inferior, en lugar de un revestimiento grueso sobre una envolvente de acero.",
+          "El rerrevestimiento de ciclones y sellos de lazo es un trabajo habitual de parada, por lo que las centrales CFB compran anclajes para las paradas programadas además de para calderas nuevas."
+        ]
+      },
+      {
+        "name": "Calderas de carbón pulverizado",
+        "intro": "Las calderas de carbón pulverizado son el diseño de carbón más extendido. Las paredes de membrana modernas necesitan poco refractario, que se concentra en quemadores, aberturas de pared, sellos y conductos.",
+        "rows": [
+          {
+            "component": "Gargantas y bloques de quemador",
+            "temp": "Contacto con llama",
+            "lining": "Hormigón denso o refractario plástico",
+            "anchors": "Anclajes de pared de tubos donde la garganta se forma con tubos curvados; anclajes V en partes no refrigeradas del quemador; AISI 310"
+          },
+          {
+            "component": "Hogar inferior de calderas de fondo húmedo (escoria líquida) y de hogar ciclónico",
+            "temp": "Escoria fundida",
+            "lining": "Masa apisonada sobre tubos con espárragos",
+            "anchors": "Espárragos soldados a los tubos, según especificación del fabricante de la caldera"
+          },
+          {
+            "component": "Pasos de pared, sellos del penthouse y del techo",
+            "temp": "Variable según ubicación",
+            "lining": "Hormigón, masa plástica o sellos de fibra cerámica",
+            "anchors": "Anclajes V o espárragos para fibra; AISI 304 o 310"
+          },
+          {
+            "component": "Caja de aire, precalentador de aire y conductos de gases",
+            "temp": "Mayormente por debajo de unos 400 °C",
+            "lining": "Hormigón aislante donde hay revestimiento interior",
+            "anchors": "Anclajes V o espárragos ranurados; acero al carbono o AISI 304"
+          },
+          {
+            "component": "Tolvas de ceniza",
+            "temp": "Ceniza caliente",
+            "lining": "Hormigón resistente a la abrasión",
+            "anchors": "Anclajes V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Las calderas antiguas sin paredes de membrana y las que se convierten a otros combustibles suelen necesitar más refractario que las unidades modernas de paredes de membrana."
+        ]
+      },
+      {
+        "name": "Calderas de parrilla para biomasa y valorización energética de residuos",
+        "intro": "Las calderas de parrilla queman astillas, pellets, residuos agrícolas o residuos urbanos. Su ceniza es rica en potasio, sodio y cloro, que atacan tanto al refractario como al metal, por lo que los materiales de revestimiento y las aleaciones de anclaje se eligen por resistencia química además de por temperatura.",
+        "rows": [
+          {
+            "component": "Paredes laterales de la parrilla y cámara de combustión",
+            "temp": "Al menos 850 °C durante dos segundos en la incineración de residuos de la UE; a menudo más",
+            "lining": "Hormigón o ladrillos de carburo de silicio",
+            "anchors": "Anclajes V; AISI 310, 253MA o aleaciones de níquel según especificación"
+          },
+          {
+            "component": "Paredes de tubos del primer paso",
+            "temp": "Gases con depósitos corrosivos",
+            "lining": "Losetas o hormigón de carburo de silicio sobre los tubos; algunos operadores usan recargue por soldadura en su lugar",
+            "anchors": "Conectores de cortante para losetas, o anclajes de pared de tubos para hormigón"
+          },
+          {
+            "component": "Bóvedas de ignición y de quemado final, techo del hogar",
+            "temp": "Cercana a la del hogar",
+            "lining": "Hormigón denso",
+            "anchors": "Anclajes Y; AISI 310 o superior"
+          },
+          {
+            "component": "Tolvas de ceniza, rampas y conductos",
+            "temp": "Temperatura menor, ceniza abrasiva",
+            "lining": "Hormigón resistente a la abrasión o aislante",
+            "anchors": "Anclajes V; AISI 304"
+          }
+        ],
+        "notes": [
+          "Los álcalis de la biomasa penetran en los poros del refractario, debilitan la unión y provocan expansión y desconchado; patrones de anclaje más densos y aleaciones adecuadas ayudan a mantener el revestimiento en su sitio.",
+          "Convertir una caldera de carbón a biomasa supone revisar el refractario y, a menudo, rerrevestir con materiales resistentes a los álcalis y anclajes nuevos."
+        ]
+      },
+      {
+        "name": "Conductos HRSG en centrales de ciclo combinado",
+        "intro": "La caldera de recuperación de calor (HRSG) aprovecha el calor del escape de la turbina de gas. Sus conductos de entrada y su envolvente suelen aislarse por dentro: manta de fibra cerámica tras chapas de forro flotantes, sujetas con espárragos soldados a la envolvente con arandelas y tuercas, para que el forro pueda dilatar libremente.",
+        "rows": [
+          {
+            "component": "Conductos de entrada y transición",
+            "temp": "Escape de turbina de gas a unos 540–650 °C y alta velocidad",
+            "lining": "Fibra cerámica tras chapas de forro flotantes",
+            "anchors": "Espárragos, espárragos roscados, arandelas y tuercas; AISI 304 o según especificación"
+          },
+          {
+            "component": "Zona de quemadores de postcombustión",
+            "temp": "Más alta, con postcombustión",
+            "lining": "Materiales de fibra y forro de mayor calidad",
+            "anchors": "Espárragos y arandelas en aleaciones superiores, a menudo AISI 310; casquillos cerámicos según especificación"
+          },
+          {
+            "component": "Paredes y techo de la envolvente alrededor de los módulos de intercambio",
+            "temp": "Desciende a lo largo de la caldera",
+            "lining": "Aislamiento de fibra cerámica o mineral tras chapas de forro",
+            "anchors": "Espárragos y arandelas; AISI 304 o acero al carbono en zonas más frías"
+          },
+          {
+            "component": "Secciones de catalizador, conducto de salida y chimenea",
+            "temp": "Temperaturas más bajas",
+            "lining": "Aislamiento tras chapas de forro",
+            "anchors": "Espárragos y arandelas; acero al carbono o AISI 304"
+          }
+        ],
+        "notes": [
+          "Las centrales de ciclo combinado que arrancan y paran a diario someten las chapas de forro, los espárragos y las arandelas a ciclos repetidos de dilatación, por lo que el material del espárrago y la calidad de la soldadura importan.",
+          "Suministramos espárragos, espárragos roscados y arandelas según su plano de forro."
+        ]
+      }
+    ],
+    "tubeTitle": "Las paredes de tubos y las envolventes se anclan de forma distinta",
+    "tube": [
+      {
+        "title": "Paredes de tubos refrigeradas por agua",
+        "text": "Los hogares inferiores CFB, las aberturas de quemador, los hogares de escoria líquida y las paredes del primer paso llevan un revestimiento fino sujeto con un patrón denso de espárragos, anclajes de pletina o conectores de cortante soldados a los tubos y a la membrana. Es soldadura en partes a presión, por lo que el anclaje, la aleación y el procedimiento siguen la especificación del fabricante de la caldera."
+      },
+      {
+        "title": "Envolventes y conductos no refrigerados",
+        "text": "Los ciclones, sellos de lazo, patas de retorno, quemadores y conductos de gases llevan un revestimiento grueso, normalmente de dos capas, sujeto con anclajes V, Y o corrugados soldados a la envolvente de acero. Aquí la aleación del anclaje se elige según la temperatura en su punta."
+      }
+    ],
+    "selectionTitle": "Elección del tipo de anclaje",
+    "selectionCols": {
+      "type": "Tipo de anclaje",
+      "product": "Producto",
+      "bestFor": "Uso recomendado",
+      "alloys": "Aleaciones habituales",
+      "advantage": "Por qué se usa"
+    },
+    "selection": {
+      "strip": {
+        "type": "Anclaje de pletina corrugada",
+        "bestFor": "Paredes de tubos: hogar inferior CFB, aberturas de quemador y otras zonas con espárragos",
+        "advantage": "Diseñado para soldadura con pistola sobre paredes de tubos de caldera; la sección plana soporta revestimientos densos y pesados"
+      },
+      "slit": {
+        "type": "Espárrago ranurado",
+        "bestFor": "Hormigones aislantes y ligeros en conductos, cajas de aire y envolventes",
+        "advantage": "Espárrago económico para soldadura Rapid Arc"
+      },
+      "shear": {
+        "type": "Conector de cortante",
+        "bestFor": "Losetas de carburo de silicio sobre paredes de tubos en calderas de residuos y biomasa",
+        "advantage": "Soporte soldado por espárrago para la protección con losetas de las paredes de tubos"
+      },
+      "corrugatedV": {
+        "type": "Anclaje V redondo corrugado",
+        "bestFor": "Entradas y paredes de impacto de ciclones CFB, conductos de conexión y otras zonas de alta erosión",
+        "advantage": "Las patas corrugadas agarran el hormigón denso resistente a la erosión y resisten el arranque durante los ciclos térmicos"
+      },
+      "v": {
+        "type": "Anclaje V",
+        "bestFor": "Cuerpos y conos de ciclón, sellos de lazo, patas de retorno, quemadores, tolvas de ceniza y conductos",
+        "advantage": "El anclaje de envolvente más común; sencillo, económico y rápido de soldar"
+      },
+      "y": {
+        "type": "Anclaje Y",
+        "bestFor": "Techos de ciclón, bóvedas, techos de conductos y otros revestimientos en techo o gruesos",
+        "advantage": "Sujeta con seguridad el hormigón en techo y los revestimientos gruesos"
+      },
+      "h": {
+        "type": "Anclaje H corrugado",
+        "bestFor": "Hormigón denso en zonas del ciclón muy solicitadas con soldadura manual",
+        "advantage": "Diseñado para soldadura manual; las corrugaciones mejoran el agarre en hormigones densos"
+      },
+      "fibre": {
+        "type": "Espárragos para fibra, espárragos roscados y arandelas",
+        "bestFor": "Aislamiento y chapas de forro de conductos HRSG, sellos de fibra cerámica y envolventes de caldera",
+        "advantage": "Espárragos soldados o atornillados con arandelas y casquillos cerámicos para sujetar fibra y forros"
+      }
+    },
+    "alloyTitle": "Guía de temperaturas por aleación",
+    "alloyCols": {
+      "grade": "Aleación",
+      "temp": "Temperatura máx. aprox. en la punta del anclaje",
+      "use": "Uso típico en centrales eléctricas"
+    },
+    "alloyUse": {
+      "304": "Espárragos HRSG, conductos, cajas de aire, tolvas de ceniza, capas de respaldo de sellos de lazo",
+      "309": "Temperaturas intermedias y combustión de carbón solo, cuando se especifica",
+      "310": "La opción habitual en ciclones y sellos de lazo CFB, gargantas de quemador y hogares de biomasa",
+      "601": "Solo donde la especificación exige una aleación de níquel, como algunas zonas de parrilla en incineración de residuos",
+      "253MA": "Entradas de ciclón, paredes de impacto y zonas de biomasa o residuos donde se busca mejor resistencia a la oxidación y a la fluencia"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas en la punta del anclaje en servicio continuo, según guías publicadas de anclaje refractario. La punta trabaja mucho más fría que la cara caliente por el gradiente de temperatura a través del revestimiento. El combustible condiciona la elección: la biomasa y los combustibles derivados de residuos suelen justificar 310, 253MA o superior. También suministramos 316, 321, 330 y Alloy 800 cuando la especificación lo requiere.",
+    "marketTitle": "Calderas CFB en Polonia y conversiones a biomasa en el Reino Unido",
+    "marketIntro": "En 2025 se añadieron en el mundo 97,4 GW de potencia de carbón, la mayor cifra en diez años, con 78,1 GW en China y 10 GW en India (Global Energy Monitor, Boom and Bust Coal 2026). En Europa la demanda está en las calderas existentes: unidades CFB que necesitan rerrevestir periódicamente ciclones y sellos de lazo, y unidades de carbón convertidas a biomasa. Las plantas siguientes son ejemplos del sector de cada caso.",
+    "marketCols": {
+      "plant": "Planta",
+      "boiler": "Calderas",
+      "detail": "Detalle",
+      "demand": "Demanda de anclajes"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polonia)",
+        "boiler": "Seis unidades CFB de lignito",
+        "detail": "Tres unidades de 235 MW reconstruidas con calderas CFB y tres unidades Compact CFB de 261,6 MW, diseño Foster Wheeler",
+        "demand": "Rerrevestimiento de ciclones, sellos de lazo y hogar inferior"
+      },
+      {
+        "plant": "Łagisza (Polonia)",
+        "boiler": "Unidad CFB de 460 MWe",
+        "detail": "La primera caldera CFB supercrítica del mundo, en servicio desde 2009",
+        "demand": "Rerrevestimiento de ciclones, sellos de lazo y hogar inferior"
+      },
+      {
+        "plant": "Drax (Reino Unido)",
+        "boiler": "Cuatro unidades de carbón pulverizado convertidas a biomasa",
+        "detail": "Convertidas del carbón entre 2013 y 2018, unos 2,6 GW con pellets de madera",
+        "demand": "Refractario de quemadores y hogar para combustión de biomasa"
+      },
+      {
+        "plant": "Lynemouth (Reino Unido)",
+        "boiler": "Antigua central de carbón de 420 MW",
+        "detail": "Convertida por completo a biomasa en 2018",
+        "demand": "Refractario de quemadores y hogar para combustión de biomasa"
+      }
+    ],
+    "marketNote": "Las plantas se citan como ejemplos del sector a partir de información pública, revisada en diciembre de 2026; no se presentan como clientes de Santura. Los anclajes refractarios se clasifican en las partidas NC 7318 y 7326, dentro de los productos de hierro y acero cubiertos por el Mecanismo de Ajuste en Frontera por Carbono de la UE (CBAM).",
+    "accessoriesTitle": "Otros productos para centrales eléctricas",
+    "accessories": {
+      "fibres": "Fibras de acero para hormigones resistentes a la erosión",
+      "doors": "Puertas de observación e inspección",
+      "gaskets": "Juntas y sellos de fibra cerámica",
+      "pmi": "Ensayos PMI de piezas aleadas"
+    },
+    "whyUsTitle": "Por qué los fabricantes de calderas y las centrales trabajan con Santura",
+    "whyUs": [
+      {
+        "title": "Anclajes desde 1980",
+        "text": "Los anclajes refractarios son nuestro producto principal desde hace más de cuarenta años, para generación eléctrica, cemento, acero, petróleo y gas y otras industrias de alta temperatura."
+      },
+      {
+        "title": "Anclajes para tubos y envolventes",
+        "text": "Anclajes de pletina y espárragos ranurados para paredes de tubos, conectores de cortante para losetas, anclajes V, Y y corrugados para envolventes y espárragos para fibra en conductos HRSG, de un solo proveedor."
+      },
+      {
+        "title": "Fabricados según su plano",
+        "text": "Alturas de anclaje, longitudes de pata, ángulos de punta y bases según el plano de la caldera o del revestimiento, incluidos diseños especiales para calderas concretas."
+      },
+      {
+        "title": "Documentación de cada lote",
+        "text": "Certificados EN 10204 3.1 originales, verificación PMI de la aleación e informes dimensionales, listos para la inspección de recepción."
+      },
+      {
+        "title": "Entrega según la parada",
+        "text": "Las cantidades se confirman a partir del alcance de la parada y se embalan por zonas, para que los anclajes estén en obra antes de que la caldera salga de servicio."
+      }
+    ],
+    "allAnchors": "Todos los anclajes refractarios",
+    "relatedCement": "Anclajes refractarios para plantas de cemento y cal",
+    "relatedOilGas": "Anclajes refractarios para petróleo y gas",
+    "relatedSteel": "Anclajes refractarios para hierro y acero",
+    "countriesTitle": "Mercados de generación que atendemos",
+    "countriesText": "Páginas de país con centrales locales, rutas de envío y documentación:",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Qué anclajes refractarios se usan en los ciclones de calderas CFB?",
+        "a": "En un ciclón con envolvente de acero, el revestimiento es un hormigón denso resistente a la erosión sobre una capa aislante, sujeto con anclajes soldados a la envolvente. El conducto de entrada y la pared de impacto reciben el mayor impacto de partículas y suelen llevar anclajes V corrugados o H corrugados en AISI 310, o 253MA según especificación, a menudo con fibras de acero en el hormigón. El cuerpo y el cono usan anclajes V en AISI 310 y el techo anclajes Y para el revestimiento en techo. Los ciclones refrigerados por agua o vapor son distintos: llevan un revestimiento fino sobre espárragos soldados a los tubos."
+      },
+      {
+        "q": "¿Qué anclajes se usan en el aislamiento de conductos HRSG?",
+        "a": "Los conductos de entrada y la envolvente de la HRSG suelen aislarse por dentro con manta de fibra cerámica tras chapas de forro flotantes. Los espárragos soldados a la envolvente atraviesan el aislamiento y el forro, y las arandelas y tuercas sujetan el forro dejándolo dilatar. Los espárragos suelen ser de AISI 304 en el conducto principal, con aleaciones superiores como AISI 310 en la zona de postcombustión, donde sube la temperatura del gas. Los casquillos cerámicos se usan cuando la especificación los exige."
+      },
+      {
+        "q": "¿Qué diferencia hay entre los anclajes de pared de tubos y los de envolvente?",
+        "a": "En las paredes de tubos refrigeradas, como el hogar inferior de una caldera CFB, las aberturas de quemador o los hogares de escoria líquida, una capa fina de refractario se sujeta con un patrón denso de espárragos, anclajes de pletina o conectores de cortante soldados a los tubos y a la membrana. Es soldadura en partes a presión y sigue la especificación del fabricante de la caldera. En las envolventes no refrigeradas, como ciclones, sellos de lazo y conductos, un revestimiento grueso de dos capas se sujeta con anclajes V, Y o corrugados soldados a la envolvente de acero, con la aleación elegida según la temperatura en la punta del anclaje."
+      },
+      {
+        "q": "¿Qué aleaciones deben usarse en los anclajes refractarios de centrales eléctricas?",
+        "a": "El AISI 304 sirve para espárragos HRSG, conductos, cajas de aire y tolvas de ceniza, donde la punta del anclaje queda por debajo de unos 750 °C. El AISI 310 (alrededor de un 25 % de cromo y un 20 % de níquel) es la opción habitual para ciclones y sellos de lazo CFB, gargantas de quemador y hogares de biomasa, y resiste la oxidación hasta unos 927 °C en la punta del anclaje. El 253MA se usa en entradas de ciclón, paredes de impacto y zonas de biomasa o residuos que requieren mejor resistencia a la oxidación y a la fluencia. El combustible importa tanto como la temperatura: los álcalis y el cloro de la biomasa y los residuos suelen justificar 310, 253MA o una aleación de níquel."
+      },
+      {
+        "q": "¿Suministran anclajes para conversiones de calderas de carbón a biomasa?",
+        "a": "Sí. Convertir una caldera de carbón a biomasa cambia las condiciones del refractario: la ceniza de biomasa es rica en potasio y sodio, que penetran en los poros, debilitan la unión y provocan desconchado. Por eso las conversiones suelen incluir la revisión del revestimiento y el rerrevestimiento de quemadores y zonas del hogar con materiales resistentes a los álcalis y anclajes nuevos. Fabricamos anclajes V, Y y de pared de tubos y espárragos para fibra para estos proyectos, en las aleaciones que fija la especificación de la caldera para el nuevo combustible, normalmente AISI 310 o 253MA en el hogar y AISI 304 en los conductos más fríos."
+      }
+    ],
+    "ctaTitle": "¿Planifica una parada de caldera o una unidad nueva?",
+    "ctaText": "Envíe sus planos de anclajes, la especificación del revestimiento o la lista de materiales y le ofertaremos material, cantidades, documentación y plazo de entrega.",
+    "ctaRfq": "Solicitar oferta",
+    "ctaContact": "Contacte con nuestro equipo"
+  },
+  "wtePage": {
+    "metaTitle": "Anclajes refractarios para valorización energética | Santura",
+    "metaDescription": "Anclajes refractarios desde 1980 para calderas de parrilla, paredes de tubos, hornos rotativos y conductos en valorización: V, Y, pernos. 25+ países.",
+    "navLabel": "Sector de valorización energética",
+    "breadcrumb": "Valorización energética de residuos",
+    "eyebrow": "Sectores · Valorización energética",
+    "h1": "Anclajes refractarios para valorización energética de residuos — calderas de parrilla, protección de paredes de tubos y sistemas de gases",
+    "subheading": "Las plantas de valorización energética queman el combustible más corrosivo del sector eléctrico. Las paredes laterales de la parrilla, las bóvedas del hogar, las paredes de tubos del primer paso, los hornos rotativos y los conductos de gases dependen de refractarios sujetos por anclajes que deben resistir el ataque de cloro, azufre y álcalis. Fabricamos anclajes en V, en Y y corrugados, anclajes para paredes de tubos, soportes de baldosas y pernos para fibra según sus planos, con certificados EN 10204 3.1 e informes PMI, y exportamos a más de 25 países desde 1980.",
+    "ctaHero": "Solicitar presupuesto de anclajes para valorización energética",
+    "whyTitle": "Por qué las plantas de valorización energética necesitan anclajes refractarios",
+    "why": [
+      "Una planta de valorización energética quema residuos urbanos o comerciales mezclados sobre una parrilla móvil y recupera el calor en una caldera acuotubular. La normativa de la UE exige que los gases se mantengan por encima de 850 °C durante al menos dos segundos tras la última inyección de aire, y por encima de 1.100 °C cuando se incineran residuos peligrosos con más de un 1 % de sustancias orgánicas halogenadas. El hogar, el primer paso de la caldera y los sistemas de escorias están por tanto expuestos a la vez a alta temperatura, cenizas abrasivas y escoria.",
+      "El problema mayor es el combustible. Los residuos contienen plásticos como el PVC, sal, azufre, metales alcalinos y metales pesados, que forman cloruro de hidrógeno, depósitos de cloruros y sulfatos y sales de bajo punto de fusión. Estos atacan por igual los tubos de la caldera y el refractario. Las calderas de valorización suelen generar vapor en condiciones más bajas que las centrales de carbón, habitualmente en torno a 400 °C y 40 bar, para controlar la corrosión de los tubos, y la parte baja del hogar y el primer paso se protegen con refractario o recargue por soldadura.",
+      "Los anclajes mantienen ese refractario en su sitio y, en una caldera de valorización, quedan detrás del revestimiento en un ambiente corrosivo. La elección de la aleación, el patrón de anclaje y la calidad de la soldadura deciden cuánto dura el revestimiento. La mayoría de las plantas reparan partes del hogar en cada parada programada, por lo que los anclajes se compran para cada parada además de para las líneas nuevas, y deben llegar completos, conformes al plano y con sus documentos de material antes de que la línea se detenga."
+    ],
+    "corrosionTitle": "Por qué el cloro y el azufre atacan las calderas de valorización",
+    "corrosion": [
+      {
+        "title": "Cloro",
+        "text": "Más de la mitad del peso del PVC es cloro, y los residuos contienen además sal procedente de alimentos y otras fuentes. La combustión libera cloruro de hidrógeno y cloruros alcalinos y de metales pesados, que se depositan en las paredes de tubos y penetran por juntas y grietas del refractario hasta los anclajes situados detrás."
+      },
+      {
+        "title": "Azufre",
+        "text": "El dióxido de azufre reacciona con los depósitos de cloruros formando sulfatos y libera cloro justo en la superficie del tubo. Más adelante en el recorrido de los gases, los ácidos sulfúrico y clorhídrico condensan allí donde los conductos y revestimientos bajan del punto de rocío ácido."
+      },
+      {
+        "title": "Álcalis y metales pesados",
+        "text": "El potasio, el sodio, el zinc y el plomo forman sales de bajo punto de fusión y depósitos pegajosos. Se infiltran en el refractario, debilitan su unión y provocan expansión y desconchado, por lo que los revestimientos de valorización necesitan materiales adecuados y un anclaje bien diseñado."
+      }
+    ],
+    "protectTitle": "Tres formas de proteger las paredes de tubos",
+    "protectIntro": "La parte baja del hogar y el primer paso de una caldera de valorización se protegen con uno de tres sistemas, a menudo combinados en la misma caldera. Solo dos de ellos usan anclajes.",
+    "protectCols": {
+      "system": "Sistema",
+      "where": "Dónde se usa",
+      "how": "Cómo funciona",
+      "anchoring": "Anclaje",
+      "supply": "Qué suministramos"
+    },
+    "protect": [
+      {
+        "system": "Baldosas de carburo de silicio",
+        "where": "Paredes de la parte baja del hogar y del primer paso, muy extendidas en plantas europeas",
+        "how": "Baldosas de carburo de silicio ligado con nitruro colgadas delante de la pared de tubos, con relleno de mortero o cámara ventilada detrás",
+        "anchoring": "Pernos o anclajes soldados a la pared membrana, según el diseño del proveedor de baldosas",
+        "supply": "Conectores soldados por espárrago para sostener las baldosas, fabricados según el plano del proveedor de baldosas. No suministramos las baldosas."
+      },
+      {
+        "system": "Recargue de aleación de níquel (Inconel 625)",
+        "where": "Paredes de la parte baja del hogar y del primer paso, a veces tubos del sobrecalentador",
+        "how": "Una capa de aleación de níquel resistente a la corrosión soldada directamente sobre tubos y membrana",
+        "anchoring": "Ninguno: el recargue sustituye al refractario donde se aplica",
+        "supply": "No es nuestro producto. El recargue reduce la superficie revestida, pero bóvedas, aberturas, paredes de parrilla y conductos siguen revestidos."
+      },
+      {
+        "system": "Hormigón refractario sobre anclajes de pared de tubos",
+        "where": "Paredes y bóvedas del hogar, aberturas, primer paso en diseños de hormigón",
+        "how": "Hormigón de carburo de silicio o alúmina sobre un patrón denso de anclajes soldados a tubos y membrana",
+        "anchoring": "Anclajes de pletina, pernos, anclajes en V y en Y",
+        "supply": "Nuestro producto principal, según su plano y especificación de aleación"
+      }
+    ],
+    "unitsTitle": "Dónde se usan anclajes en plantas de valorización energética",
+    "unitsIntro": "Condiciones típicas por zona. Las temperaturas son aproximadas y varían según el diseño, el residuo y la operación; la punta del anclaje queda detrás de la cara caliente y trabaja mucho más fría. El diseño final del anclaje sigue la especificación de la caldera, las baldosas y el revestimiento.",
+    "cols": {
+      "component": "Componente",
+      "temp": "Condiciones típicas",
+      "lining": "Revestimiento",
+      "anchors": "Anclajes"
+    },
+    "units": [
+      {
+        "name": "Hogar de parrilla móvil y primer paso",
+        "intro": "La incineración en parrilla móvil es la tecnología dominante en valorización energética. El residuo atraviesa sobre la parrilla las zonas de secado, ignición, combustión y quemado final mientras se insufla aire desde abajo y desde arriba. Las paredes del hogar, la bóveda y el primer paso de la caldera concentran la mayor parte del refractario de la planta.",
+        "rows": [
+          {
+            "component": "Garganta de tolva y canal de alimentación",
+            "temp": "Impacto y abrasión del residuo; calor del hogar",
+            "lining": "Hormigón denso resistente a la abrasión o chapas de desgaste",
+            "anchors": "Anclajes en V o en V corrugados; AISI 310"
+          },
+          {
+            "component": "Paredes laterales de la parrilla",
+            "temp": "Residuo en combustión, escoria y abrasión en el borde de la parrilla",
+            "lining": "Bloques de carburo de silicio, ladrillos u hormigón; algunos diseños refrigerados por aire o agua",
+            "anchors": "Anclajes en V en zonas de hormigón; AISI 310, 253MA o aleaciones de níquel según especificación"
+          },
+          {
+            "component": "Bóveda del hogar, pared frontal, bóvedas de ignición y de quemado final",
+            "temp": "Calor radiante del lecho en combustión; a menudo el refractario más caliente de la planta",
+            "lining": "Hormigón denso u hormigón de carburo de silicio",
+            "anchors": "Anclajes en Y en bóveda y arcos, en V en paredes; AISI 310 o 253MA"
+          },
+          {
+            "component": "Paredes de tubos de la parte baja del hogar y del primer paso",
+            "temp": "Gases a 850 °C o más, con depósitos de cloruros",
+            "lining": "Baldosas de carburo de silicio, hormigón de carburo de silicio o recargue de aleación de níquel",
+            "anchors": "Conectores para baldosas; anclajes de pletina o pernos para hormigón; según la especificación del fabricante de la caldera o del proveedor de baldosas"
+          },
+          {
+            "component": "Toberas de aire secundario, quemadores auxiliares y puertas",
+            "temp": "Condiciones de llama y hogar",
+            "lining": "Hormigón denso alrededor de las aberturas",
+            "anchors": "Anclajes de pared de tubos en aberturas, en V en partes no refrigeradas; AISI 310"
+          },
+          {
+            "component": "Extractor de escorias y canales",
+            "temp": "Escoria caliente, húmeda y abrasiva",
+            "lining": "Hormigón resistente a la abrasión o chapas de desgaste",
+            "anchors": "Anclajes en V; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "La altura de la protección en el primer paso la fija el fabricante de la caldera, según la temperatura de los gases y la corrosión observada en operación.",
+          "Las bóvedas del hogar son un punto crítico: si el hormigón de la bóveda falla, cae sobre la parrilla y la línea tiene que parar."
+        ]
+      },
+      {
+        "name": "Sobrecalentadores y pasos de convección",
+        "intro": "Los sobrecalentadores sufren la corrosión por cloruros más severa de una caldera de valorización porque tienen el metal de tubo más caliente. Las plantas la controlan con condiciones de vapor moderadas, haciendo pasar los gases por pasos de radiación vacíos para que lleguen más fríos a los sobrecalentadores, y protegiendo los propios tubos.",
+        "rows": [
+          {
+            "component": "Pasos de radiación vacíos (segundo y tercer paso)",
+            "temp": "Enfriamiento de los gases antes de los sobrecalentadores",
+            "lining": "Paredes de tubos desnudas, con baldosas, hormigón o recargue en la parte baja según especificación",
+            "anchors": "Anclajes de pared de tubos o conectores donde hay revestimiento"
+          },
+          {
+            "component": "Haces de tubos del sobrecalentador",
+            "temp": "Metal de tubo más caliente de la caldera",
+            "lining": "Sin refractario: protegidos con escudos de tubo, recargue de aleación de níquel o tubos de mayor aleación",
+            "anchors": "Ninguno"
+          },
+          {
+            "component": "Paredes, deflectores y soportes alrededor de los sobrecalentadores",
+            "temp": "Gases con cenizas corrosivas",
+            "lining": "Hormigón según especificación",
+            "anchors": "Anclajes en V; AISI 310"
+          },
+          {
+            "component": "Techo de caldera, sellos del penthouse y puertas de inspección",
+            "temp": "Varía según la ubicación",
+            "lining": "Hormigón o sellos de fibra cerámica",
+            "anchors": "Anclajes en V o pernos para fibra; AISI 304 o 310"
+          },
+          {
+            "component": "Tolvas de cenizas del economizador y de la caldera",
+            "temp": "Menor temperatura, cenizas volantes abrasivas",
+            "lining": "Hormigón donde hay revestimiento interior",
+            "anchors": "Anclajes en V; AISI 304"
+          }
+        ],
+        "notes": [
+          "El refractario no protege directamente los tubos del sobrecalentador; su función está en el hogar y el primer paso, antes de los sobrecalentadores."
+        ]
+      },
+      {
+        "name": "Hornos rotativos y cámaras de postcombustión para residuos peligrosos",
+        "intro": "Los residuos peligrosos e industriales se queman a menudo en un horno rotativo seguido de una cámara de postcombustión fija. La escoria de estos residuos es muy agresiva y los revestimientos se desgastan más rápido que en las plantas de parrilla.",
+        "rows": [
+          {
+            "component": "Pared frontal del horno y zona de alimentación",
+            "temp": "Llama del quemador, choque térmico por la carga fría",
+            "lining": "Hormigón denso",
+            "anchors": "Anclajes en V en paredes, en Y en techo; AISI 310"
+          },
+          {
+            "component": "Virola del horno",
+            "temp": "Zona caliente por encima de 1.000 °C con escoria fundida",
+            "lining": "Normalmente ladrillo de alta alúmina o cromo-alúmina; hormigón en algunos diseños",
+            "anchors": "Anclajes en V en la virola solo si se usa hormigón; AISI 310 o 253MA"
+          },
+          {
+            "component": "Salida del horno y anillo de nariz",
+            "temp": "Gases calientes y escoria en la transición a la cámara fija",
+            "lining": "Hormigón denso",
+            "anchors": "Anclajes en V o en V corrugados; AISI 310 o 253MA"
+          },
+          {
+            "component": "Cámara de postcombustión",
+            "temp": "Al menos 1.100 °C donde se aplica la norma de la UE para residuos halogenados",
+            "lining": "Hormigón denso o ladrillo",
+            "anchors": "Anclajes en V en paredes, en Y en techo; AISI 310 o 253MA"
+          },
+          {
+            "component": "Descarga de escoria y enfriamiento",
+            "temp": "Escoria y agua",
+            "lining": "Hormigón resistente a la abrasión",
+            "anchors": "Anclajes en V; AISI 304 o 310"
+          }
+        ],
+        "notes": [
+          "La rotación del horno carga continuamente las soldaduras de los anclajes, por lo que la calidad de soldadura importa tanto como la aleación."
+        ]
+      },
+      {
+        "name": "Depuración de gases y conductos",
+        "intro": "Tras la caldera, los gases pasan por el desempolvado, la depuración de gases ácidos y, en muchas plantas, la reducción catalítica de NOx. Los gases están más fríos pero siguen siendo corrosivos, y el riesgo principal pasa a ser la condensación ácida.",
+        "rows": [
+          {
+            "component": "Conductos de salida de caldera y economizador",
+            "temp": "Temperatura moderada, gases cargados de polvo",
+            "lining": "Hormigón aislante o fibra cerámica donde hay revestimiento interior",
+            "anchors": "Anclajes en V o pernos para fibra; AISI 304"
+          },
+          {
+            "component": "Conductos del catalizador SCR",
+            "temp": "Gases mantenidos en el rango de trabajo del catalizador",
+            "lining": "Fibra cerámica o aislamiento exterior",
+            "anchors": "Pernos para fibra, espárragos roscados y arandelas; AISI 304"
+          },
+          {
+            "component": "Conductos de enfriamiento y de entrada al lavador",
+            "temp": "Gases húmedos, en el punto de rocío ácido o por debajo",
+            "lining": "Revestimiento antiácido",
+            "anchors": "Anclajes en V o pernos; AISI 316 o superior, según especificación"
+          },
+          {
+            "component": "Carcasas de filtros de mangas y conductos de salida",
+            "temp": "Mantenidos por encima del punto de rocío ácido",
+            "lining": "Principalmente aislamiento exterior",
+            "anchors": "Pernos de aislamiento y arandelas; acero al carbono o AISI 304"
+          },
+          {
+            "component": "Chimenea",
+            "temp": "Baja temperatura, condensado ácido",
+            "lining": "Revestimiento antiácido donde se usa",
+            "anchors": "AISI 316 o superior, según especificación"
+          }
+        ],
+        "notes": [
+          "Por debajo del punto de rocío ácido, los ácidos clorhídrico y sulfúrico condensan en las paredes de los conductos; un buen aislamiento y aleaciones de anclaje resistentes a los ácidos protegen la envolvente."
+        ]
+      }
+    ],
+    "selectionTitle": "Elección del tipo de anclaje",
+    "selectionCols": {
+      "type": "Tipo de anclaje",
+      "product": "Producto",
+      "bestFor": "Indicado para",
+      "alloys": "Aleaciones habituales",
+      "advantage": "Por qué se usa"
+    },
+    "selection": {
+      "shear": {
+        "type": "Conector",
+        "bestFor": "Soporte de baldosas de carburo de silicio en paredes de tubos de la parte baja del hogar y del primer paso",
+        "advantage": "Soporte de baldosas soldado por espárrago, fabricado según el plano del proveedor de baldosas"
+      },
+      "strip": {
+        "type": "Anclaje de pletina corrugada",
+        "bestFor": "Hormigón sobre paredes de tubos: parte baja del hogar, primer paso y aberturas",
+        "advantage": "Diseñado para soldadura con pistola sobre paredes de tubos de caldera; la sección plana soporta revestimientos pesados y densos"
+      },
+      "v": {
+        "type": "Anclaje en V",
+        "bestFor": "Paredes laterales de parrilla, paredes del hogar, extremos de horno, cámaras de postcombustión, tolvas de cenizas y conductos",
+        "advantage": "El anclaje para hormigón más común; sencillo, económico y rápido de soldar"
+      },
+      "corrugatedV": {
+        "type": "Anclaje en V redondo corrugado",
+        "bestFor": "Canales de alimentación, anillos de nariz de horno y otras zonas de impacto o alta erosión",
+        "advantage": "Las patas corrugadas agarran el hormigón denso y resisten el arrancamiento bajo impactos y ciclos térmicos"
+      },
+      "y": {
+        "type": "Anclaje en Y",
+        "bestFor": "Bóvedas del hogar, bóvedas de ignición y quemado final, techos de cámaras de postcombustión y de conductos",
+        "advantage": "Sujeta con seguridad el hormigón en techo y de gran espesor, donde un fallo del revestimiento pararía la línea"
+      },
+      "h": {
+        "type": "Anclaje en H corrugado",
+        "bestFor": "Hormigón denso en zonas muy solicitadas del hogar y del horno con soldadura manual",
+        "advantage": "Diseñado para soldadura manual; las corrugaciones mejoran el agarre en hormigones densos"
+      },
+      "fibre": {
+        "type": "Pernos para fibra, espárragos roscados y arandelas",
+        "bestFor": "Sellos de fibra cerámica, conductos SCR, carcasas de filtros y aislamiento de conductos",
+        "advantage": "Pernos soldados o atornillados con arandelas y casquillos cerámicos para sujetar fibra y aislamiento"
+      }
+    },
+    "alloyTitle": "Guía de temperaturas por aleación",
+    "alloyCols": {
+      "grade": "Aleación",
+      "temp": "Temperatura máx. aprox. en la punta del anclaje",
+      "use": "Uso típico en plantas de valorización"
+    },
+    "alloyUse": {
+      "304": "Conductos de economizador y de filtros, tolvas de cenizas y otras zonas sin fuerte exposición a cloruros",
+      "309": "Temperaturas intermedias, según especificación",
+      "310": "Mínimo habitual para anclajes del hogar, primer paso, horno rotativo y cámara de postcombustión",
+      "601": "Paredes laterales de parrilla y otras zonas de fuerte ataque por cloruros, cuando la especificación exige una aleación de níquel",
+      "253MA": "Bóvedas del hogar, arcos y zonas de horno que requieren mejor resistencia a la oxidación y a la fluencia que el 310"
+    },
+    "alloyNote": "Temperaturas máximas aproximadas en la punta del anclaje en servicio continuo, según guías publicadas de anclaje de refractarios. En plantas de valorización, el ataque por cloruros suele limitar la vida del anclaje antes que la temperatura, por lo que muchas especificaciones exigen una aleación superior a la que requeriría solo la temperatura. También suministramos 316 para zonas de condensación ácida, y 321, 330 y Alloy 800 cuando la especificación lo pide.",
+    "marketTitle": "Valorización energética en Europa",
+    "marketIntro": "Europa contaba con 499 plantas de valorización energética en 2023, que trataron 101 millones de toneladas de residuos, sin contar las incineradoras de residuos peligrosos (CEWEP). Los mayores mercados por tonelaje son Alemania, el Reino Unido y Francia; Suecia, Dinamarca y los Países Bajos tratan así una parte elevada de sus residuos. Cada planta repara partes de su hogar y caldera en paradas periódicas.",
+    "marketCols": {
+      "country": "País",
+      "plants": "Plantas",
+      "tonnes": "Millones de toneladas tratadas"
+    },
+    "marketNote": "Fuente: CEWEP, Waste-to-Energy in Europe in 2023, datos de miembros de CEWEP y fuentes nacionales; no incluye incineradoras de residuos peligrosos. Los anclajes refractarios se clasifican en los códigos NC 7318 y 7326, dentro de los productos de hierro y acero cubiertos por el Mecanismo de Ajuste en Frontera por Carbono de la UE (CBAM).",
+    "accessoriesTitle": "Otros productos para plantas de valorización",
+    "accessories": {
+      "fibres": "Fibras de acero para hormigones refractarios",
+      "doors": "Mirillas y puertas de inspección",
+      "gaskets": "Juntas y sellos de fibra cerámica",
+      "pmi": "Ensayo PMI de piezas de aleación"
+    },
+    "whyUsTitle": "Por qué operadores y contratistas de refractarios trabajan con Santura",
+    "whyUs": [
+      {
+        "title": "Anclajes desde 1980",
+        "text": "Los anclajes refractarios son nuestro producto principal desde hace más de cuarenta años, para valorización energética, generación eléctrica, cemento, acero, petróleo y gas y otras industrias de alta temperatura."
+      },
+      {
+        "title": "Aleaciones para servicio con cloruros",
+        "text": "Anclajes en 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 e Inconel 601, para que la aleación responda a las condiciones de corrosión y no solo a la temperatura."
+      },
+      {
+        "title": "Fabricados según su plano",
+        "text": "Alturas de anclaje, longitudes de pata, ángulos de punta, soportes de baldosas y bases según el plano de la caldera, las baldosas o el revestimiento."
+      },
+      {
+        "title": "Documentación de cada lote",
+        "text": "Certificados EN 10204 3.1 originales, verificación PMI de la aleación e informes dimensionales, listos para la inspección de recepción."
+      },
+      {
+        "title": "Entrega para la parada",
+        "text": "Las cantidades se confirman según el alcance de la parada y se embalan por zona, para que los anclajes estén en obra antes de que la línea se detenga."
+      }
+    ],
+    "allAnchors": "Todos los anclajes refractarios",
+    "relatedCement": "Anclajes refractarios para plantas de cemento y cal",
+    "relatedOilGas": "Anclajes refractarios para petróleo y gas",
+    "relatedSteel": "Anclajes refractarios para siderurgia",
+    "relatedPower": "Anclajes refractarios para generación eléctrica",
+    "countriesTitle": "Mercados de valorización energética que atendemos",
+    "countriesText": "Páginas de país con plantas locales, rutas de envío y documentación:",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Qué anclajes refractarios se usan en calderas de parrilla de valorización energética?",
+        "a": "Las paredes laterales de la parrilla y las paredes del hogar usan anclajes en V en hormigón denso o de carburo de silicio, normalmente en AISI 310, 253MA o una aleación de níquel cuando el ataque por cloruros es severo. La bóveda del hogar y las bóvedas de ignición y quemado final usan anclajes en Y para sujetar el hormigón en techo, porque un fallo de la bóveda hace caer el refractario sobre la parrilla. El hormigón de las paredes de tubos de la parte baja del hogar y del primer paso se sujeta con anclajes de pletina o pernos soldados a tubos y membrana, y las baldosas de carburo de silicio se cuelgan de soportes soldados por espárrago, como los conectores. Las tolvas de cenizas y los conductos usan anclajes en V en AISI 304."
+      },
+      {
+        "q": "¿Por qué la corrosión es tan severa en las calderas de valorización?",
+        "a": "Los residuos contienen PVC, que tiene más de la mitad de su peso en cloro, además de sal, azufre, metales alcalinos y metales pesados. La combustión los convierte en cloruro de hidrógeno, depósitos de cloruros y sulfatos y sales de bajo punto de fusión que atacan los tubos y el refractario, y los cloruros penetran por las juntas hasta los anclajes. El dióxido de azufre, al reaccionar con los depósitos de cloruros, libera cloro justo en la superficie del tubo. Por eso las calderas de valorización suelen trabajar con condiciones de vapor más bajas que las centrales de carbón, habitualmente en torno a 400 °C y 40 bar, y las aleaciones de anclaje se eligen por corrosión además de por temperatura."
+      },
+      {
+        "q": "¿Suministran anclajes para sistemas de baldosas de carburo de silicio y recargue de Inconel 625?",
+        "a": "Para sistemas de baldosas de carburo de silicio suministramos conectores soldados por espárrago que sostienen las baldosas, fabricados según el plano del proveedor de baldosas; las baldosas y el diseño del sistema los aporta el proveedor de baldosas. El recargue de Inconel 625 es otra tecnología: una capa de aleación de níquel soldada directamente sobre los tubos, que sustituye al refractario donde se aplica, por lo que no necesita anclajes y no es nuestro producto. El recargue reduce la superficie revestida, pero las bóvedas del hogar, las paredes laterales de la parrilla, las aberturas, los revestimientos de horno y los conductos siguen necesitando refractario anclado."
+      },
+      {
+        "q": "¿Qué aleaciones se recomiendan para anclajes en plantas de valorización?",
+        "a": "El AISI 310 es el mínimo habitual para anclajes del hogar, el primer paso, el horno rotativo y la cámara de postcombustión. El 253MA se usa en bóvedas del hogar, arcos y zonas de horno que requieren mejor resistencia a la oxidación y a la fluencia, y las aleaciones de níquel como el Inconel 601 cuando la especificación las exige en zonas de fuerte ataque por cloruros, como las paredes laterales de la parrilla. El AISI 304 sirve para conductos de economizador, carcasas de filtros y tolvas de cenizas sin fuerte exposición a cloruros, y el AISI 316 se usa donde puede condensar ácido, como en conductos de enfriamiento y lavador y en chimeneas."
+      },
+      {
+        "q": "¿Suministran anclajes para hornos rotativos de incineración de residuos peligrosos?",
+        "a": "Sí. En los incineradores de horno rotativo, la virola suele revestirse con ladrillo de alta alúmina o cromo-alúmina, mientras que la pared frontal, la zona de alimentación, la salida, el anillo de nariz y la cámara de postcombustión fija se revisten con hormigón denso sobre anclajes. Suministramos anclajes en V, en V corrugados, en Y y en H corrugados para estas zonas, normalmente en AISI 310 o 253MA, también para hornos con hormigón en la virola. La rotación del horno y la agresividad de la escoria hacen que la calidad de soldadura y la elección de la aleación sean especialmente importantes."
+      }
+    ],
+    "ctaTitle": "¿Prepara una parada o una nueva línea de valorización?",
+    "ctaText": "Envíe sus planos de anclajes, la especificación del revestimiento o de las baldosas o la lista de materiales, y le cotizaremos material, cantidades, documentación y plazo.",
+    "ctaRfq": "Solicitar presupuesto",
+    "ctaContact": "Contactar con nuestro equipo"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Calculadora de peso de anclajes refractarios | Santura",
+    "metaDescription": "Calculadora gratuita del peso de anclajes V, Y, bullhorn, H y pernos en 16 aleaciones. Santura, fabricante de anclajes desde 1980, exporta a 25+ países.",
+    "navLabel": "Calculadora de peso de anclajes",
+    "breadcrumb": "Calculadora de peso",
+    "eyebrow": "Herramientas · Anclajes refractarios",
+    "h1": "Calculadora de peso de anclajes refractarios",
+    "subheading": "Calcule el peso de los anclajes refractarios metálicos a partir del tipo de anclaje, la aleación y las dimensiones. Los resultados se actualizan al escribir, por pieza y para su cantidad de pedido, en unidades métricas o imperiales, para anclajes V, Y, Y partido, bullhorn, V corrugado, H y pernos.",
+    "calc": {
+      "title": "Calculadora de peso",
+      "unitSystem": "Sistema de unidades",
+      "metric": "Métrico (mm, kg)",
+      "imperial": "Imperial (in, lb)",
+      "anchorType": "Tipo de anclaje",
+      "alloy": "Aleación",
+      "group": {
+        "carbon": "Acero al carbono",
+        "stainless": "Aceros inoxidables",
+        "nickel": "Aleaciones de níquel"
+      },
+      "carbonSteel": "Acero al carbono (CS)",
+      "onRequest": "bajo pedido",
+      "quantity": "Cantidad",
+      "pcs": "uds.",
+      "wireDia": "Diámetro del alambre",
+      "wireDiaHint": "Tamaños habituales: 5, 6, 8, 10 y 12 mm",
+      "width": "Ancho del fleje",
+      "widthHint": "Anchos habituales: 20, 25, 30 y 40 mm",
+      "thickness": "Espesor del fleje",
+      "thicknessHint": "Espesores habituales: 2, 3, 4, 5 y 6 mm",
+      "armLength": "Longitud del brazo",
+      "armLengthHint": "Longitud de cada brazo embebido en el refractario",
+      "weldLeg": "Longitud del pie de soldadura",
+      "weldLegHint": "Longitud bajo el doblez que se suelda a la chapa",
+      "legs": "Número de brazos",
+      "legsOption": {
+        "1": "1 (perno)",
+        "2": "2 (tipo V)",
+        "3": "3 (tipo Y)",
+        "4": "4 (tipo H o bullhorn)"
+      },
+      "results": "Resultados",
+      "unitWeight": "Peso por anclaje",
+      "totalWeight": "Total para {qty} uds.",
+      "wireLength": "Material por anclaje",
+      "volume": "Volumen",
+      "density": "Densidad de la aleación",
+      "formulaLength": "brazo × brazos + pie de soldadura",
+      "viewProduct": "Ver la página del producto {code}",
+      "disclaimer": "Los pesos calculados son teóricos, basados en dimensiones nominales y densidades publicadas. Los pesos reales varían alrededor de ±5 % según el radio de doblado, el corrugado, el aporte de soldadura y las tolerancias de fabricación. Para pesos y precios exactos, <link>contacte con Santura Engineering</link> con su plano."
+    },
+    "types": {
+      "vRound": "Anclaje V (alambre redondo)",
+      "yRound": "Anclaje Y (alambre redondo)",
+      "yFlat": "Anclaje Y (sección plana)",
+      "splitY": "Anclaje Y partido (sección plana)",
+      "bullhorn": "Anclaje bullhorn (alambre redondo)",
+      "corrugatedV": "Anclaje V corrugado (alambre redondo)",
+      "hAnchor": "Anclaje H corrugado (sección plana)",
+      "stud": "Perno (barra redonda)",
+      "customRound": "A medida, alambre redondo",
+      "customFlat": "A medida, sección plana"
+    },
+    "noscript": "Esta calculadora necesita JavaScript. Actívelo, o contáctenos y le enviaremos los pesos de anclajes para su plano.",
+    "densityTitle": "Referencia de densidad y temperatura de aleaciones",
+    "densityIntro": "Densidades según ASTM y fichas técnicas de los productores. La columna de temperatura indica la temperatura máxima aproximada en la punta del anclaje en servicio continuo, según la guía publicada de anclaje refractario; la punta está más fría que la cara caliente del revestimiento.",
+    "densityCols": {
+      "grade": "Aleación",
+      "uns": "UNS",
+      "gcm3": "Densidad (g/cm³)",
+      "kgm3": "Densidad (kg/m³)",
+      "lbin3": "Densidad (lb/in³)",
+      "maxTemp": "Temp. máx. en la punta del anclaje"
+    },
+    "densityNote": "Un guion significa que la guía usada aquí no da un valor; consúltenos el límite de la aleación en sus condiciones. El 253MA se muestra con la temperatura máxima de servicio en aire indicada por su productor. Las aleaciones marcadas bajo pedido no son estándar del catálogo y se suministran por encargo.",
+    "methodTitle": "Cómo se calcula el peso de un anclaje refractario",
+    "methodIntro": "El peso de un anclaje refractario metálico depende de tres factores: la sección del alambre o fleje, la longitud total de material del anclaje y la densidad de la aleación. La calculadora multiplica los tres.",
+    "methodWireTitle": "Anclajes de alambre redondo (V, Y, bullhorn, V corrugado)",
+    "methodWireText": "La sección de un alambre redondo es π × (d/2)², donde d es el diámetro. La longitud de material es la longitud del brazo multiplicada por el número de brazos, más el pie de soldadura bajo el doblez. Peso = π × (d/2)² × (brazo × brazos + pie de soldadura) × densidad.",
+    "methodFlatTitle": "Anclajes de sección plana (Y plano, Y partido, H)",
+    "methodFlatText": "En los anclajes cortados o conformados de fleje, la sección es el ancho multiplicado por el espesor. Peso = ancho × espesor × (brazo × brazos + pie de soldadura) × densidad. El corrugado añade algo de material que este cálculo por longitud recta no cuenta.",
+    "methodStudTitle": "Pernos",
+    "methodStudText": "Un perno es una sola barra redonda, así que la calculadora usa un brazo: peso = π × (d/2)² × longitud × densidad. No se incluyen arandelas, férulas ni collarines de soldadura.",
+    "methodExample": "Ejemplo: un anclaje V de alambre SS 304 de 6 mm con dos brazos de 75 mm y un pie de soldadura de 30 mm usa 180 mm de alambre, un volumen de unos 5,09 cm³, y pesa unos 40 g. En Inconel 601 el mismo anclaje pesa unos 41 g.",
+    "typesTitle": "Tipos de anclaje en la calculadora",
+    "typesIntro": "Cada tipo enlaza con la página de producto de Santura con planos, tamaños y aleaciones disponibles.",
+    "typeUse": {
+      "vRound": "El anclaje más utilizado para revestimientos de hormigón refractario monocapa en paredes y trabajos generales de hornos.",
+      "yRound": "Tres brazos para mayor resistencia al arranque en hormigones más gruesos y revestimientos en techo.",
+      "yFlat": "Anclaje Y de sección plana para revestimientos de hormigón más pesados y bóvedas.",
+      "splitY": "Anclaje Y plano partido en la base para una superficie de soldadura más ancha.",
+      "bullhorn": "Anclaje pesado con brazos corrugados para revestimientos gruesos y pesados.",
+      "corrugatedV": "Anclaje V de alambre redondo con brazos corrugados para mayor agarre en hormigón denso.",
+      "hAnchor": "Anclaje H plano corrugado para hormigón denso, diseñado para soldadura manual.",
+      "stud": "Pernos redondos para manta de fibra cerámica, aislamiento y hormigón ligero."
+    },
+    "relatedTitle": "Guías y productos relacionados",
+    "related": {
+      "alloy": "Guía comparativa de aleaciones",
+      "selection": "Guía de selección de anclajes",
+      "anchors": "Todos los anclajes refractarios",
+      "fibres": "Fibras de acero para hormigones",
+      "rfq": "Solicitar presupuesto"
+    },
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Cómo se calcula el peso de un anclaje refractario?",
+        "a": "Multiplique la sección del alambre o fleje por la longitud total de material del anclaje y por la densidad de la aleación. Para anclajes de alambre redondo como los tipos V e Y, la fórmula es peso = π × (d/2)² × longitud total × densidad, donde la longitud total es la longitud del brazo por el número de brazos más el pie de soldadura. La calculadora de esta página lo hace para todos los tipos de anclaje y aleaciones habituales."
+      },
+      {
+        "q": "¿Cuál es la densidad del SS 304 usado en anclajes refractarios?",
+        "a": "El SS 304 tiene una densidad de 7,93 g/cm³, es decir, 7.930 kg/m³ o 0,286 lb/in³. Es la aleación más utilizada para anclajes refractarios, con una temperatura máxima aproximada en la punta del anclaje de 816 °C (1.500 °F) en servicio continuo."
+      },
+      {
+        "q": "¿Qué aleación es la más pesada para anclajes refractarios?",
+        "a": "De las aleaciones de esta calculadora, el Inconel 600 (8,47 g/cm³) y el Inconel 625 (8,44 g/cm³) son las más densas, por lo que el mismo anclaje pesa alrededor de un 7 % y un 6 % más que en SS 304 (7,93 g/cm³). El 253MA (7,80 g/cm³) y el SS 314 (7,72 g/cm³) son los inoxidables más ligeros de la lista."
+      },
+      {
+        "q": "¿Cuánto pesa un anclaje V?",
+        "a": "Un anclaje V de alambre SS 304 de 6 mm con dos brazos de 75 mm y un pie de soldadura de 30 mm usa 180 mm de alambre y pesa unos 40 g. Un anclaje de la misma forma en alambre de 8 mm pesa unos 72 g. El peso depende del diámetro del alambre, la longitud de los brazos, el pie de soldadura y la aleación; use la calculadora para sus dimensiones exactas."
+      },
+      {
+        "q": "¿Qué diferencia hay entre el peso teórico y el real de un anclaje?",
+        "a": "El peso teórico se calcula a partir de las dimensiones nominales y la densidad publicada de la aleación. El peso real puede diferir alrededor de ±5 % por las tolerancias de fabricación, el radio de doblado, el corrugado y la soldadura en la base. Para compras y fletes, confirme los pesos con el fabricante."
+      }
+    ],
+    "ctaTitle": "¿Necesita los pesos de anclajes para una lista de materiales completa?",
+    "ctaText": "Envíe sus planos de anclajes o su lista de materiales y confirmaremos pesos, aleaciones, cantidades, documentación y plazo de entrega.",
+    "ctaRfq": "Solicitar presupuesto",
+    "ctaContact": "Contactar con nuestro equipo"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Aleaciones para anclajes refractarios comparadas | Santura",
+    "metaDescription": "Compare SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 y 625 para anclajes refractarios. Santura, fabricante desde 1980, exporta a 25+ países.",
+    "navLabel": "Comparativa de aleaciones para anclajes",
+    "breadcrumb": "Comparativa de aleaciones",
+    "eyebrow": "Guías · Anclajes refractarios",
+    "h1": "Guía comparativa de aleaciones para anclajes refractarios",
+    "subheading": "Una comparación lado a lado de nueve aleaciones usadas en anclajes refractarios metálicos. Compare composición química, densidad, temperatura máxima en la punta del anclaje, resistencia a la corrosión, coste relativo y aplicaciones típicas para elegir la aleación adecuada para su revestimiento.",
+    "tableTitle": "Compare las aleaciones para anclajes lado a lado",
+    "tableIntro": "Seleccione las aleaciones que desea comparar y haga clic en una propiedad para resaltarla en la tabla. En pantallas pequeñas la tabla se desplaza lateralmente con los nombres de las propiedades fijos.",
+    "table": {
+      "filter": "Aleaciones a comparar",
+      "filterHint": "Mantenga al menos dos aleaciones seleccionadas.",
+      "property": "Propiedad",
+      "onRequest": "Bajo pedido",
+      "bal": "Resto",
+      "costAria": "Coste relativo {n} de 5",
+      "rows": {
+        "uns": "Número UNS",
+        "cr": "Cromo, %",
+        "ni": "Níquel, %",
+        "fe": "Hierro, %",
+        "mo": "Molibdeno, %",
+        "c": "Carbono, % máx.",
+        "other": "Otras adiciones, %",
+        "density": "Densidad, g/cm³",
+        "maxTemp": "Temp. máx. en la punta del anclaje",
+        "corrosion": "Resistencia a la corrosión",
+        "cost": "Coste relativo",
+        "applications": "Aplicaciones típicas de anclajes"
+      },
+      "corrosion": {
+        "ss304": "Buena resistencia general a la corrosión y la oxidación",
+        "ss304l": "Como el 304, con mejor resistencia a la corrosión tras la soldadura",
+        "ss310s": "Excelente resistencia a la oxidación y la cascarilla",
+        "ss316": "Buena, con mejor resistencia a cloruros y picaduras",
+        "ss321": "Buena; estabilizado frente a la sensibilización",
+        "ss347": "Buena; estabilizado frente a la sensibilización",
+        "incoloy800": "Buena resistencia a la oxidación y la carburación",
+        "inconel601": "Excelente resistencia a la oxidación y la sulfuración",
+        "inconel625": "Excelente resistencia a la corrosión en todos los medios"
+      },
+      "applications": {
+        "ss304": "Anclajes de uso general para precalentadores, enfriadores, carcasas de calderas y zonas de horno menos calientes",
+        "ss304l": "Conjuntos de anclajes soldados donde preocupa la corrosión tras la soldadura",
+        "ss310s": "Zonas calientes de hornos de cemento, hornos de recalentamiento de acero, hornos de proceso e incineradoras",
+        "ss316": "Conductos, chimeneas y unidades de proceso con cloruros o condensación ácida",
+        "ss321": "Conjuntos soldados con calentamiento cíclico, como hornos de refinería y conductos de centrales",
+        "ss347": "Conjuntos soldados en centrales y petroquímica que necesitan mayor resistencia a la fluencia",
+        "incoloy800": "Hornos petroquímicos, reformadores y otras atmósferas carburantes",
+        "inconel601": "Las zonas de anclaje más calientes de hornos de cemento, hornos siderúrgicos e incineradoras",
+        "inconel625": "Cloruros combinados con alta temperatura, como en plantas de valorización energética"
+      },
+      "note": "Composiciones en % en peso: ASTM A240 para los aceros inoxidables y fichas técnicas de los productores para las aleaciones de níquel. Los valores únicos son máximos. Las temperaturas máximas en la punta del anclaje son límites aproximados en servicio continuo, según la guía publicada de anclaje refractario; la punta está más fría que la cara caliente. El coste es solo relativo. Las aleaciones marcadas bajo pedido no son estándar del catálogo y se suministran por encargo."
+    },
+    "chooseTitle": "Cómo elegir la aleación adecuada para anclajes refractarios",
+    "chooseIntro": "Parta de la temperatura en la punta del anclaje, que el diseñador del revestimiento calcula a partir de la temperatura de la cara caliente y la composición del revestimiento. Después compruebe la atmósfera y cualquier condensado corrosivo, y elija la aleación más económica que cumpla ambas condiciones.",
+    "byTempTitle": "Por temperatura",
+    "byTemp": [
+      "Hasta 816 °C (1.500 °F): el SS 304 es la opción más económica; el SS 304L sirve para conjuntos soldados, el SS 316 para ambientes con cloruros, el SS 321 o SS 347 para servicio cíclico y el Incoloy 800 para atmósferas carburantes.",
+      "Hasta 871 °C (1.600 °F): SS 309S.",
+      "Hasta 927 °C (1.700 °F): SS 310S.",
+      "Hasta 982 °C (1.800 °F): Inconel 625.",
+      "Hasta 1.093 °C (2.000 °F): Inconel 601.",
+      "El 253MA, que no figura en la tabla comparativa, está homologado por su productor para servicio en aire hasta 1.150 °C y se usa como alternativa más económica a las aleaciones de níquel en algunos servicios oxidantes."
+    ],
+    "byEnvTitle": "Por ambiente",
+    "byEnv": [
+      "Atmósferas oxidantes generales: SS 304 o SS 304L.",
+      "Cloruros o condensación ácida: SS 316 o Inconel 625.",
+      "Atmósferas sulfurantes: Inconel 601.",
+      "Atmósferas carburantes: Incoloy 800.",
+      "Alta temperatura combinada con corrosión: Inconel 625."
+    ],
+    "byCostTitle": "Por coste",
+    "byCost": [
+      "La mayoría de las aplicaciones: SS 304.",
+      "Mayor temperatura o mejor resistencia a la corrosión: SS 310S o SS 316.",
+      "Condiciones severas: Inconel 601 o Inconel 625."
+    ],
+    "profilesTitle": "Perfiles de las aleaciones",
+    "profiles": {
+      "ss304": {
+        "text": "La aleación estándar para anclajes refractarios. El SS 304 ofrece buena resistencia a la oxidación hasta una temperatura en la punta del anclaje de unos 816 °C, con el menor coste de los inoxidables austeníticos, y se conforma fácilmente en anclajes de formas complejas.",
+        "points": [
+          "Aleación austenítica más económica",
+          "Buena conformabilidad y soldabilidad",
+          "Para precalentadores, enfriadores, carcasas de calderas y zonas de horno menos calientes"
+        ]
+      },
+      "ss304l": {
+        "text": "La versión de bajo carbono del 304. Su límite de carbono del 0,03 % en lugar del 0,08 % reduce la sensibilización y el riesgo de corrosión intergranular en la zona afectada por el calor tras la soldadura.",
+        "points": [
+          "Menor riesgo de corrosión tras la soldadura",
+          "Mismo límite de temperatura que el SS 304",
+          "Para conjuntos soldados expuestos a condensado corrosivo"
+        ]
+      },
+      "ss310s": {
+        "text": "Una aleación con alto contenido de cromo y níquel para temperaturas elevadas. Con 24–26 % de cromo y 19–22 % de níquel resiste la oxidación y la cascarilla hasta una temperatura en la punta del anclaje de unos 927 °C.",
+        "points": [
+          "La aleación inoxidable habitual para zonas calientes",
+          "Excelente resistencia a la cascarilla",
+          "Para hornos de cemento, hornos de recalentamiento, hornos de proceso e incineradoras"
+        ]
+      },
+      "ss316": {
+        "text": "Una aleación con molibdeno (2–3 % Mo) con mejor resistencia a cloruros y picaduras que el 304. Su límite de temperatura es el mismo que el del 304, así que se elige por la corrosión, no por el calor.",
+        "points": [
+          "Mejor resistencia a cloruros y picaduras que el SS 304",
+          "Mismo límite de 816 °C que el SS 304",
+          "Donde condensa ácido en conductos, chimeneas y unidades de proceso"
+        ]
+      },
+      "ss321": {
+        "text": "Una aleación estabilizada con titanio. El titanio fija el carbono, de modo que no se forman carburos de cromo en los límites de grano durante la soldadura o en servicio en el rango de sensibilización de unos 425–860 °C.",
+        "points": [
+          "Adecuado para calentamiento cíclico",
+          "Resiste la sensibilización entre 425 y 860 °C",
+          "Para conjuntos soldados en hornos de refinería y conductos de centrales"
+        ]
+      },
+      "ss347": {
+        "text": "Una aleación estabilizada con niobio, similar al 321 pero estabilizada con niobio en lugar de titanio, con mejor resistencia a la fluencia a temperatura elevada.",
+        "points": [
+          "Mejor resistencia a la fluencia que el SS 321",
+          "Resiste la sensibilización",
+          "Para conjuntos soldados en centrales y petroquímica"
+        ]
+      },
+      "incoloy800": {
+        "text": "Una aleación de níquel-hierro-cromo con 30–35 % de níquel y 19–23 % de cromo. Resiste la carburación y la oxidación y mantiene una estructura estable en servicios largos a alta temperatura.",
+        "points": [
+          "Excelente resistencia a la carburación",
+          "Buenas propiedades de fluencia y rotura",
+          "Para hornos petroquímicos, reformadores y hornos de craqueo de etileno"
+        ]
+      },
+      "inconel601": {
+        "text": "Una aleación de alto níquel (58 % mínimo) con adición de aluminio para resistir la oxidación a muy alta temperatura. Su límite en la punta del anclaje de unos 1.093 °C es el más alto de las aleaciones de esta comparativa.",
+        "points": [
+          "Límite en la punta más alto de esta comparativa",
+          "Excelente resistencia a la sulfuración",
+          "Para las zonas más calientes de hornos de cemento, hornos siderúrgicos e incineradoras"
+        ]
+      },
+      "inconel625": {
+        "text": "Una aleación de níquel-cromo-molibdeno-niobio con la mejor resistencia general a la corrosión de las aleaciones aquí incluidas. Combina alta resistencia mecánica con resistencia a picaduras, corrosión en resquicios y corrosión bajo tensión.",
+        "points": [
+          "Mejor resistencia general a la corrosión de esta comparativa",
+          "Eficaz con cloruros combinados con alta temperatura",
+          "Para plantas de valorización energética y desulfuración de gases"
+        ]
+      }
+    },
+    "industriesLabel": "Industrias:",
+    "catalogueLink": "Anclajes en esta aleación",
+    "onRequestLink": "Solicitar anclajes en esta aleación",
+    "onRequestNote": "Suministro bajo pedido",
+    "relatedTitle": "Herramientas y guías relacionadas",
+    "related": {
+      "calculator": "Calculadora de peso de anclajes",
+      "selection": "Guía de selección de anclajes",
+      "anchors": "Todos los anclajes refractarios",
+      "rfq": "Solicitar presupuesto"
+    },
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Cuál es la mejor aleación para anclajes refractarios?",
+        "a": "El SS 304 es la aleación más utilizada para anclajes refractarios y sirve hasta una temperatura en la punta del anclaje de unos 816 °C (1.500 °F). Para temperaturas mayores se usa el SS 310S hasta unos 927 °C y el Inconel 601 hasta unos 1.093 °C. Si hay cloruros o condensado ácido, se elige el SS 316 o el Inconel 625. La mejor aleación es la más económica que cumple a la vez la temperatura y la atmósfera."
+      },
+      {
+        "q": "¿Cuál es la temperatura máxima de los anclajes refractarios de SS 304?",
+        "a": "La temperatura máxima aproximada en la punta del anclaje para el SS 304 en servicio continuo es de 816 °C (1.500 °F). Por encima, la aleación forma cascarilla más rápido y pierde resistencia. Para puntas más calientes, considere el SS 310S (unos 927 °C), el Inconel 625 (unos 982 °C) o el Inconel 601 (unos 1.093 °C)."
+      },
+      {
+        "q": "¿Qué diferencia hay entre el SS 304 y el SS 310S para anclajes refractarios?",
+        "a": "El SS 310S contiene más cromo (24–26 % frente a 18–20 %) y más níquel (19–22 % frente a 8–10,5 %) que el SS 304. Esto le da mejor resistencia a la oxidación y una temperatura máxima en la punta más alta, unos 927 °C frente a 816 °C. Cuesta más, por lo que se usa donde la temperatura lo exige, como en hornos de cemento y hornos de recalentamiento de acero."
+      },
+      {
+        "q": "¿Cuándo usar Inconel 601 en lugar de anclajes de acero inoxidable?",
+        "a": "Use Inconel 601 cuando la temperatura en la punta del anclaje supere el límite del SS 310S, unos 927 °C, o en atmósferas sulfurantes que atacan los inoxidables. Las aplicaciones típicas son las zonas más calientes de los hornos de cemento, como el anillo de salida y la zona del quemador. El 253MA, un inoxidable homologado por su productor para servicio en aire hasta 1.150 °C, es una alternativa más económica en algunos servicios oxidantes; debe decidirlo el cálculo térmico del diseñador del revestimiento."
+      },
+      {
+        "q": "¿Es el SS 316 mejor que el SS 304 para anclajes refractarios?",
+        "a": "El SS 316 solo es mejor que el SS 304 cuando hay riesgo de cloruros, condensación ácida o picaduras, gracias a su 2–3 % de molibdeno. Para la oxidación a alta temperatura ambas aleaciones tienen el mismo límite de unos 816 °C. El SS 316 cuesta más, por lo que se prefiere el SS 304 salvo que preocupe la corrosión por cloruros o ácidos."
+      }
+    ],
+    "ctaTitle": "¿No sabe qué aleación necesita su revestimiento?",
+    "ctaText": "Envíe la temperatura de la cara caliente, la composición del revestimiento y la atmósfera; le recomendaremos una aleación y cotizaremos anclajes con certificados EN 10204 3.1 e informes PMI.",
+    "ctaRfq": "Solicitar presupuesto",
+    "ctaContact": "Contactar con nuestro equipo"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Guía de selección de anclajes refractarios | Santura",
+    "metaDescription": "Elija el anclaje refractario según aplicación, temperatura y revestimiento: V, Y, H, bullhorn, pernos y ladrillo. Santura, desde 1980, en 25+ países.",
+    "navLabel": "Guía de selección de anclajes",
+    "breadcrumb": "Selección de anclajes",
+    "eyebrow": "Guías · Anclajes refractarios",
+    "h1": "Guía de selección de anclajes refractarios",
+    "subheading": "Responda cuatro preguntas sobre su aplicación y obtenga una recomendación de tipo de anclaje, aleación, altura y separación. La guía cubre anclajes V, Y, H corrugados, bullhorn, pernos, móviles, para paredes de tubos y para ladrillo, en revestimientos de hormigón, bicapa, fibra cerámica y ladrillo.",
+    "wizardTitle": "Encuentre el anclaje adecuado",
+    "wizard": {
+      "stepOf": "Pregunta {n} de {total}",
+      "back": "Atrás",
+      "startOver": "Empezar de nuevo",
+      "q": {
+        "app": "¿Qué tipo de equipo hay que anclar?",
+        "temp": "¿Cuál es la temperatura máxima de la cara caliente?",
+        "lining": "¿Qué tipo de revestimiento refractario?",
+        "thick": "¿Cuál es el espesor total del revestimiento?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Horno (paredes y bóveda)",
+          "boiler": "Caldera o intercambiador",
+          "ladle": "Cuchara, artesa o recipiente",
+          "duct": "Conducto, humero o chimenea",
+          "rotaryKiln": "Horno rotativo",
+          "fibre": "Aislamiento de fibra cerámica"
+        },
+        "temp": {
+          "t800": "Hasta 800 °C (1.472 °F)",
+          "t1000": "800–1.000 °C (1.472–1.832 °F)",
+          "t1200": "1.000–1.200 °C (1.832–2.192 °F)",
+          "t1400": "1.200–1.400 °C (2.192–2.552 °F)",
+          "t1400plus": "Más de 1.400 °C (2.552 °F)"
+        },
+        "lining": {
+          "castable": "Hormigón o gunitado (monocapa)",
+          "twoComponent": "Hormigón con capa aislante (bicapa)",
+          "plastic": "Plástico o masa apisonable",
+          "fibre": "Manta o módulos de fibra cerámica",
+          "brick": "Revestimiento de ladrillo"
+        },
+        "thick": {
+          "lt50": "Menos de 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Más de 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Sistema de anclaje recomendado",
+      "primary": "Recomendación principal",
+      "alternative": "Alternativa",
+      "whenToUse": "Cuándo usarlo:",
+      "alloy": "Aleación",
+      "maxTip": "punta máx. unos {c} °C",
+      "height": "Altura del anclaje",
+      "heightValue": "Para un revestimiento de {t} mm: {range} mm",
+      "heightThin": "Mantenga la punta al menos a 25 mm de la cara caliente; consúltenos para revestimientos delgados",
+      "spacing": "Separación (patrón cuadrado)",
+      "walls": "Paredes",
+      "roof": "Bóveda",
+      "spacingValue": "{mm} mm, unos {n} anclajes por m²",
+      "spacingNone": "no cubierto por la tabla estándar; consúltenos",
+      "calcWeight": "Calcular el peso de los anclajes",
+      "notes": "Notas",
+      "contact": "Solicitar una consulta técnica",
+      "types": {
+        "v": "Anclaje V",
+        "y": "Anclaje Y",
+        "h": "Anclaje H corrugado",
+        "bullhorn": "Anclaje bullhorn",
+        "stud": "Pernos para fibra y pernos roscados",
+        "brick": "Grapas, ménsulas y garras para ladrillo",
+        "tieBack": "Anclajes de atado",
+        "moveable": "Anclajes móviles",
+        "strip": "Anclajes de fleje corrugado"
+      },
+      "reasons": {
+        "tieBack": "para atar una pared de ladrillo a la carcasa de acero.",
+        "moveable": "donde el movimiento de la carcasa y los ciclos térmicos agrietarían un revestimiento anclado de forma rígida.",
+        "yMedium": "para revestimientos de espesor medio y bóvedas de recipientes.",
+        "yRoof": "en techos de conductos y otras zonas elevadas, donde tres brazos sujetan el revestimiento contra la gravedad.",
+        "hDense": "en hormigón denso que necesita más agarre mecánico; diseñado para soldadura manual.",
+        "bullhornThick": "para revestimientos muy gruesos y pesados.",
+        "stripTube": "para hormigón sobre paredes de tubos de calderas; diseñado para soldadura con pistola sobre los tubos."
+      },
+      "noteText": {
+        "tip1200": "A esta temperatura de cara caliente el SS 310S suele bastar porque la punta está más fría; si la temperatura calculada en la punta supera unos 927 °C, use Inconel 601.",
+        "tipHigh": "A esta temperatura de cara caliente debe comprobarse la temperatura en la punta del anclaje con un cálculo térmico; el Inconel 601 está limitado a unos 1.093 °C en la punta.",
+        "fibre": "Los pernos sujetan manta y módulos con arandelas o clips; el patrón sigue el plano de montaje del proveedor de fibra y el peso de la manta.",
+        "brick": "El tipo y el patrón de los anclajes para ladrillo dependen del tamaño del ladrillo y del diseño de la pared.",
+        "kiln": "Los hornos rotativos suelen necesitar al menos SS 310S. Las puntas se recubren a menudo, por ejemplo con betún o capuchones plásticos, para absorber la dilatación.",
+        "ladle": "Las carcasas de cucharas y recipientes trabajan a temperaturas moderadas, por lo que el SS 304 o el SS 310S suele bastar en el anclaje.",
+        "duct": "Use anclajes V en paredes y Y en techos. Donde pueda condensar ácido, elija SS 316.",
+        "plastic": "Los plásticos y masas apisonables se anclan aquí como hormigones; confirme el tipo de anclaje con el proveedor del revestimiento.",
+        "twoComponent": "Los anclajes atraviesan la capa aislante y penetran un 75–85 % en la capa densa.",
+        "roofY": "Use anclajes Y en la bóveda y en otras zonas elevadas.",
+        "boiler": "Los revestimientos de carcasa siguen las reglas de los hormigones; las paredes de tubos llevan anclajes soldados a los tubos según la especificación del fabricante de la caldera.",
+        "alloy": "La aleación se basa en la temperatura de la cara caliente como guía conservadora; la aleación final depende de la temperatura en la punta según el cálculo térmico del diseñador del revestimiento.",
+        "consult": "Para especificaciones exactas, envíenos el diseño de su revestimiento para una consulta técnica."
+      }
+    },
+    "typesTitle": "Tipos de anclaje de un vistazo",
+    "typesIntro": "Todas las familias de anclajes Santura y su mejor uso. Cada tarjeta enlaza con las páginas de producto con planos, tamaños y aleaciones.",
+    "typeCards": {
+      "v": {
+        "name": "Anclajes V",
+        "text": "Anclaje de alambre redondo con dos brazos en V. El anclaje refractario más utilizado, para hormigón monocapa en paredes y trabajos generales de hornos."
+      },
+      "yRound": {
+        "name": "Anclajes Y redondos",
+        "text": "Anclaje de alambre redondo con un vástago y dos brazos. Mayor resistencia al arranque para hormigones más gruesos y revestimientos elevados."
+      },
+      "yFlat": {
+        "name": "Anclajes Y planos",
+        "text": "Anclajes Y de sección plana para hormigón grueso de más de 150 mm, bóvedas y revestimientos bicapa."
+      },
+      "splitY": {
+        "name": "Anclajes Y partidos",
+        "text": "Anclaje Y plano partido en la base para una superficie de soldadura más ancha en hormigones pesados."
+      },
+      "corrugatedV": {
+        "name": "Anclajes V corrugados",
+        "text": "Anclaje V con brazos corrugados que agarran el hormigón denso y resisten el arranque ante impactos y ciclos térmicos."
+      },
+      "h": {
+        "name": "Anclajes H corrugados",
+        "text": "Anclaje plano corrugado para hormigón denso que necesita más agarre mecánico; diseñado para soldadura manual."
+      },
+      "bullhorn": {
+        "name": "Anclajes bullhorn",
+        "text": "Anclaje pesado con brazos corrugados para revestimientos muy gruesos y pesados, como en cucharas y recipientes."
+      },
+      "strip": {
+        "name": "Anclajes de fleje corrugado",
+        "text": "Anclajes planos de fleje para soldar con pistola sobre paredes de tubos de calderas bajo hormigón denso."
+      },
+      "moveable": {
+        "name": "Anclajes móviles",
+        "text": "Anclajes que permiten el movimiento entre carcasa y revestimiento, para hornos rotativos y equipos con fuertes ciclos térmicos."
+      },
+      "studs": {
+        "name": "Pernos",
+        "text": "Pernos para fibra, pernos roscados y pernos ranurados para manta y módulos de fibra cerámica, aislamiento y hormigón ligero."
+      },
+      "brick": {
+        "name": "Anclajes para ladrillo",
+        "text": "Grapas, ménsulas, garras, clips de tijera y anclajes de atado para fijar revestimientos de ladrillo a la carcasa."
+      },
+      "other": {
+        "name": "Otros anclajes",
+        "text": "Anclajes de sección plana, multiuso, de doble pasador, roscados y varios, y conectores de cortante, para diseños de revestimiento especiales."
+      }
+    },
+    "allAnchors": "Todos los anclajes refractarios",
+    "sizingTitle": "Altura y separación de los anclajes",
+    "sizingIntro": "La altura y la separación de los anclajes determinan lo bien que se sujeta el revestimiento. Estas son las reglas estándar para revestimientos de hormigón; el diseñador puede ajustarlas según el material, la forma del equipo y las condiciones de operación.",
+    "sizingRules": [
+      "La altura del anclaje es el 75–85 % del espesor del revestimiento principal.",
+      "La punta debe quedar al menos a 25 mm (1 in) de la cara caliente, para que no se sobrecaliente.",
+      "En revestimientos de más de 175 mm (7 in), mantenga la punta a no más de 50 mm (2 in) de la cara caliente, para que la parte exterior del revestimiento siga sujeta."
+    ],
+    "diagram": {
+      "hotFace": "Cara caliente",
+      "shell": "Carcasa de acero",
+      "lining": "Espesor del revestimiento",
+      "height": "Altura del anclaje 75–85 %",
+      "tip": "Punta a 25 mm mín. de la cara caliente"
+    },
+    "spacingTitle": "Separación recomendada de anclajes",
+    "spacingCols": {
+      "location": "Zona",
+      "thickness": "Espesor del revestimiento",
+      "spacing": "Separación",
+      "perM2": "Anclajes por m²"
+    },
+    "locations": {
+      "walls": "Paredes",
+      "roof": "Bóveda",
+      "floor": "Solera"
+    },
+    "spacingNote": "Patrón cuadrado; anclajes por m² redondeados. Las bóvedas necesitan una separación menor que las paredes porque el revestimiento cuelga de los anclajes; las soleras admiten mayor separación.",
+    "alloyTitle": "Elección de la aleación",
+    "alloyIntro": "La aleación se elige según la temperatura en la punta del anclaje y la atmósfera. Temperaturas máximas aproximadas en la punta en servicio continuo:",
+    "alloyList": [
+      "Hasta 816 °C (1.500 °F): SS 304, la aleación más económica; SS 316 si hay cloruros o condensado ácido.",
+      "Hasta 927 °C (1.700 °F): SS 310S.",
+      "Hasta 1.093 °C (2.000 °F): Inconel 601.",
+      "Cloruros con alta temperatura: Inconel 625, bajo pedido."
+    ],
+    "alloyLink": "Comparativa completa de aleaciones",
+    "relatedTitle": "Herramientas e industrias relacionadas",
+    "related": {
+      "calculator": "Calculadora de peso de anclajes",
+      "alloy": "Guía comparativa de aleaciones",
+      "fibres": "Fibras de acero para hormigones",
+      "rfq": "Solicitar presupuesto"
+    },
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Cómo se elige el tipo de anclaje refractario adecuado?",
+        "a": "Elija según cuatro factores: el equipo, la temperatura máxima, el tipo de revestimiento y su espesor. Para hormigón monocapa de hasta 150 mm, los anclajes V son la opción estándar. Para hormigones más gruesos, los anclajes Y sujetan mejor. Los anclajes H corrugados son adecuados para hormigón denso, los bullhorn para revestimientos pesados en cucharas y recipientes, los pernos sujetan el aislamiento de fibra cerámica, y las grapas y garras anclan los revestimientos de ladrillo."
+      },
+      {
+        "q": "¿Qué diferencia hay entre los anclajes V y los anclajes Y?",
+        "a": "Los anclajes V tienen dos brazos doblados en V y son el tipo más común para revestimientos de hormigón estándar. Los anclajes Y tienen un vástago y dos brazos, lo que da mayor resistencia al arranque, por lo que se prefieren para revestimientos de más de 150 mm, bóvedas y otras zonas elevadas, y revestimientos bicapa."
+      },
+      {
+        "q": "¿Cómo se determina la altura de un anclaje refractario?",
+        "a": "La altura del anclaje debe ser el 75–85 % del espesor del revestimiento principal. La punta debe quedar al menos a 25 mm (1 in) de la cara caliente para que no se sobrecaliente. En revestimientos de más de 175 mm, mantenga la punta a no más de 50 mm de la cara caliente para que la parte exterior del revestimiento siga sujeta."
+      },
+      {
+        "q": "¿Qué separación de anclajes debo usar en revestimientos refractarios?",
+        "a": "La separación depende del espesor del revestimiento y de la zona. En paredes: 150 mm para revestimientos de 50–100 mm, 225 mm para 100–200 mm y 300 mm para 200–300 mm. Las bóvedas necesitan menor separación: 175 mm para 100–200 mm y 250 mm por encima de 200 mm. Las soleras admiten mayor separación, de 300 a 500 mm según el espesor."
+      },
+      {
+        "q": "¿Qué tipo de anclaje es el mejor para aislamiento de fibra cerámica?",
+        "a": "Los pernos son la opción estándar para manta y módulos de fibra cerámica. Se sueldan a la carcasa, la fibra se ensarta en ellos y se sujeta con arandelas o clips. La aleación depende de la temperatura en el perno: SS 304 hasta unos 816 °C, SS 310S hasta unos 927 °C e Inconel 601 por encima."
+      }
+    ],
+    "ctaTitle": "¿Quiere que revisemos su diseño de anclaje?",
+    "ctaText": "Envíe el diseño del revestimiento, las temperaturas y los planos; le recomendaremos tipo de anclaje, aleación y patrón, y cotizaremos con certificados EN 10204 3.1 e informes PMI.",
+    "ctaRfq": "Solicitar presupuesto",
+    "ctaContact": "Contactar con nuestro equipo"
   },
   "swPage": {
     "metaTitle": "Soldadura de espárragos para anclajes refractarios | Santura Engineering",

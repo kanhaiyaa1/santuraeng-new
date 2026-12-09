@@ -4,6 +4,7 @@ import { Link } from '@/i18n/navigation';
 import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { getProduct } from '@/content/products';
+import { productName } from '@/content/product-i18n';
 import { btnPrimary } from '@/lib/ui';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import ProductGallery from '@/components/products/ProductGallery';
@@ -117,7 +118,7 @@ export default async function CeramicGasketsPage({ params: { locale } }: Props) 
     { href: '/products/mineral-wool', name: categories('items.mineral-wool.name'), text: t('relatedMineralWool') },
     { href: '/products/insulation-pins', name: categories('items.insulation-pins.name'), text: t('relatedPins') },
     { href: '/refractory-anchors', name: categories('items.refractory-anchors.name'), text: t('relatedAnchors') },
-    ...(SEPL24 ? [{ href: `/products/${SEPL24.slug}`, name: `${SEPL24.code} ${SEPL24.name}`, text: t('relatedSepl24') }] : []),
+    ...(SEPL24 ? [{ href: `/products/${SEPL24.slug}`, name: `${SEPL24.code} ${productName(SEPL24, locale)}`, text: t('relatedSepl24') }] : []),
     { href: '/products/observation-peep-doors', name: categories('items.observation-peep-doors.name'), text: t('relatedDoors') }
   ];
 

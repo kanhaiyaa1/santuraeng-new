@@ -4,6 +4,7 @@ import { Link } from '@/i18n/navigation';
 import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { getProduct } from '@/content/products';
+import { productName } from '@/content/product-i18n';
 import { btnPrimary } from '@/lib/ui';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import ProductGallery from '@/components/products/ProductGallery';
@@ -118,7 +119,7 @@ export default async function InsulationPinsPage({ params: { locale } }: Props) 
     { href: '/products/calcium-silicate', name: categories('items.calcium-silicate.name'), text: t('relatedCalsil') },
     { href: '/products/ceramic-gaskets', name: categories('items.ceramic-gaskets.name'), text: t('relatedGaskets') },
     { href: '/refractory-anchors', name: categories('items.refractory-anchors.name'), text: t('relatedAnchors') },
-    ...(SEPL24 ? [{ href: `/products/${SEPL24.slug}`, name: `${SEPL24.code} ${SEPL24.name}`, text: t('relatedSepl24') }] : []),
+    ...(SEPL24 ? [{ href: `/products/${SEPL24.slug}`, name: `${SEPL24.code} ${productName(SEPL24, locale)}`, text: t('relatedSepl24') }] : []),
     { href: '/services/stud-welding-solutions', name: services('items.stud-welding-solutions.name'), text: t('relatedSw') },
     { href: '/products/washers', name: t('relatedWashersName'), text: t('relatedWashers') },
     { href: '/products/insulation-accessories', name: categories('items.insulation-accessories.name'), text: t('relatedAccessories') }

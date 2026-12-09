@@ -46,6 +46,27 @@ const nextConfig = {
         destination: '/:locale/services/bright-solution-annealing',
         permanent: true
       },
+      // Old-site cement pages (dev-reference.md 301 map).
+      { source: '/refractory-anchors-cement-plants.html', destination: '/industries/cement', permanent: true },
+      { source: '/Boosting-UAE-Cement-Kiln-Thermal-Performance.html', destination: '/industries/cement', permanent: true },
+      // Old-site oil & gas page, plus the slug the dev-reference map planned for it.
+      { source: '/refractory-anchors-oil-gas-petrochemical.html', destination: '/industries/oil-gas', permanent: true },
+      { source: '/industries/oil-gas-petrochemical', destination: '/industries/oil-gas', permanent: true },
+      // Old-site steel page, plus the slug the dev-reference map planned for it.
+      { source: '/refractory-anchors-steel-iron-plants.html', destination: '/industries/steel', permanent: true },
+      { source: '/industries/steel-iron', destination: '/industries/steel', permanent: true },
+      // Old-site power page, plus the slug the dev-reference map planned for it.
+      { source: '/refractory-anchors-power-plants-boilers.html', destination: '/industries/power', permanent: true },
+      { source: '/industries/power-boilers', destination: '/industries/power', permanent: true },
+      // Old-site calculator and guides, plus the slugs the dev-reference map planned for them.
+      { source: '/refractory-anchor-weight-calculator.html', destination: '/tools/anchor-weight-calculator', permanent: true },
+      { source: '/how-to-select-refractory-anchors.html', destination: '/guides/anchor-selection', permanent: true },
+      { source: '/guides/how-to-select-refractory-anchors', destination: '/guides/anchor-selection', permanent: true },
+      { source: '/ss304-vs-ss310-vs-inconel-refractory-anchors.html', destination: '/guides/alloy-comparison', permanent: true },
+      { source: '/guides/ss304-vs-ss310-vs-inconel', destination: '/guides/alloy-comparison', permanent: true },
+      { source: '/Chemical-Composition.html', destination: '/guides/alloy-comparison', permanent: true },
+      { source: '/chemical-composition-of-refractory-anchors.html', destination: '/guides/alloy-comparison', permanent: true },
+      { source: '/guides/alloy-chemical-composition', destination: '/guides/alloy-comparison', permanent: true },
       // Certificate PDFs moved out of the images folder (2026-11-26).
       { source: '/images/certificates/:file*', destination: '/documents/certificates/:file*', permanent: true },
       {

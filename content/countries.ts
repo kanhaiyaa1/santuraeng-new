@@ -31,6 +31,15 @@ export type CountryContent = {
   products: { slug: string; reason: string }[];
   shipping: { routes: { destination: string; route: string; transit: string }[]; notes: string[] };
   documents: string[];
+  /** Optional page title and H1 written for this market; otherwise the shared countryPage templates are used. */
+  metaTitle?: LocalizedText;
+  h1?: LocalizedText;
+  /** Optional FAQ (content language), rendered as a section with FAQPage structured data. */
+  faq?: { q: string; a: string }[];
+  /** Optional product category slugs (content/product-categories.ts) linked under the product cards. */
+  alsoSupplied?: string[];
+  /** Optional slugs of neighbouring country pages to link. */
+  nearby?: string[];
 };
 
 export type Country = CountryContent & {
@@ -245,6 +254,1514 @@ export const COUNTRIES: Country[] = [
       "Tests can be witnessed by the contractor or its inspection agency before dispatch",
       'Chemical test certificate and solution-annealing certificate',
       'Commercial invoice, packing list and Certificate of Origin for UAE customs clearance'
+    ]
+  },
+  {
+    // First Phase 2 market. Verified reference: KNPC Grassroot Refinery Project, 2016 (dev-reference.md, Client References).
+    // Market facts checked Dec 2026: Al-Zour (615,000 b/d) is operated by KIPIC, not KNPC; PIC's Shuaiba fertilizer plant closed in 2018.
+    slug: 'kuwait',
+    code: 'KW',
+    hreflang: [
+      { tag: 'ar-KW', locale: 'ar' },
+      { tag: 'en-KW', locale: 'en' }
+    ],
+    sentenceNameEn: 'Kuwait',
+    keywords: ['refractory anchors Kuwait', 'KNPC refractory anchors', 'castable anchor', 'ceramic fiber anchors'],
+    metaTitle: {
+      en: 'Refractory Anchors Supplier in Kuwait | Santura',
+      ar: 'مورّد المراسي الحرارية في الكويت | Santura',
+      de: 'Feuerfestanker-Lieferant für Kuwait | Santura',
+      tr: 'Kuveyt Refrakter Ankraj Tedarikçisi | Santura',
+      'pt-BR': 'Ancoragens Refratárias para o Kuwait | Santura',
+      es: 'Anclajes Refractarios para Kuwait | Santura',
+      it: 'Ancoraggi Refrattari per il Kuwait | Santura',
+      fr: 'Ancrages Réfractaires pour le Koweït | Santura',
+      pl: 'Kotwy Ogniotrwałe dla Kuwejtu | Santura',
+      nl: 'Leverancier Vuurvaste Ankers voor Koeweit | Santura'
+    },
+    h1: {
+      en: 'Refractory Anchors & Insulation Materials Supplier in Kuwait',
+      ar: 'مورّد المراسي الحرارية ومواد العزل في الكويت',
+      de: 'Lieferant für Feuerfestanker und Dämmstoffe in Kuwait',
+      tr: 'Kuveyt Refrakter Ankraj ve Yalıtım Malzemeleri Tedarikçisi',
+      'pt-BR': 'Fornecedor de Ancoragens Refratárias e Materiais de Isolamento para o Kuwait',
+      es: 'Proveedor de Anclajes Refractarios y Materiales de Aislamiento para Kuwait',
+      it: 'Fornitore di Ancoraggi Refrattari e Materiali Isolanti per il Kuwait',
+      fr: "Fournisseur d'Ancrages Réfractaires et de Matériaux d'Isolation pour le Koweït",
+      pl: 'Dostawca Kotew Ogniotrwałych i Materiałów Izolacyjnych dla Kuwejtu',
+      nl: 'Leverancier van Vuurvaste Ankers en Isolatiematerialen voor Koeweit'
+    },
+    metaDescription: {
+      en: "Refractory anchor manufacturer since 1980. Supplied anchors for 5 heaters on KNPC's Grassroot Refinery Project, Kuwait. Exporting to 25+ countries.",
+      ar: 'مصنّع مراسي حرارية منذ عام 1980. ورّدنا مراسي لعزل 5 أفران في مشروع مصفاة KNPC الجديدة في الكويت. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Hersteller von Feuerfestankern seit 1980. Anker für 5 Öfen im KNPC Grassroot Refinery Project, Kuwait, geliefert. Export in über 25 Länder.',
+      tr: "1980'den beri refrakter ankraj üreticisi. Kuveyt'te KNPC Grassroot Rafineri Projesi'nde 5 fırın için ankraj tedarik ettik. 25'ten fazla ülkeye ihracat.",
+      'pt-BR': 'Fabricante de ancoragens refratárias desde 1980. Fornecemos ancoragens para 5 fornos do projeto KNPC Grassroot Refinery, Kuwait. Exportamos a 25+ países.',
+      es: 'Fabricante de anclajes refractarios desde 1980. Suministramos anclajes para 5 hornos del proyecto KNPC Grassroot Refinery, Kuwait. 25+ países.',
+      it: 'Produttore di ancoraggi refrattari dal 1980. Abbiamo fornito ancoraggi per 5 forni del progetto KNPC Grassroot Refinery in Kuwait. Export in 25+ paesi.',
+      fr: "Fabricant d'ancrages réfractaires depuis 1980. Ancrages fournis pour 5 fours du projet KNPC Grassroot Refinery au Koweït. Export vers plus de 25 pays.",
+      pl: 'Producent kotew ogniotrwałych od 1980 roku. Dostarczyliśmy kotwy do 5 pieców w projekcie KNPC Grassroot Refinery w Kuwejcie. Eksport do ponad 25 krajów.',
+      nl: 'Fabrikant van vuurvaste ankers sinds 1980. Ankers geleverd voor 5 fornuizen van het KNPC Grassroot Refinery Project in Koeweit. Export naar 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Castable, ceramic fibre and brick-lining anchors for Kuwait's refineries, ethylene crackers, cement kilns and steel plant — manufactured to drawing in Mumbai and shipped to Shuwaikh and Shuaiba.",
+      ar: 'مراسي للبطانات القابلة للصب وبطانات الألياف الخزفية والطوب لمصافي النفط ووحدات تكسير الإيثيلين وأفران الإسمنت ومصنع الصلب في الكويت، تُصنع حسب الرسم في مومباي وتُشحن إلى الشويخ والشعيبة.'
+    },
+    intro: {
+      en: "In 2016 we supplied the refractory anchors for the insulation of five heaters on KNPC's Grassroot Refinery Project, our largest single supply to date. Heater work like this is typical of Kuwait: the anchor types, alloys and quantities come from the refractory contractor's drawings, delivery is tied to a construction or turnaround schedule, and every consignment is inspected against the project specification on arrival. We manufacture to your drawing, verify the alloy by PMI when the raw material arrives and again at final inspection, and ship with the mill certificates and test reports your inspector will ask for.",
+      ar: 'في عام 2016 ورّدنا المراسي الحرارية لعزل خمسة أفران في مشروع مصفاة KNPC الجديدة (Grassroot Refinery Project)، وهو أكبر توريد منفرد لنا حتى اليوم. وهذا النوع من الأعمال نموذجي في الكويت: تحدد رسومات مقاول الحراريات أنواع المراسي وسبائكها وكمياتها، ويرتبط التسليم بجدول الإنشاء أو الصيانة، ويُفحص كل شحن وفق مواصفات المشروع عند وصوله. نصنّع حسب رسمكم، ونتحقق من السبيكة بفحص PMI عند وصول المادة الخام ثم عند الفحص النهائي، ونشحن مع شهادات المصنع وتقارير الاختبار التي سيطلبها مفتشكم.'
+    },
+    verifiedClient: {
+      name: 'KNPC — Kuwait National Petroleum Company',
+      location: 'Kuwait',
+      address: 'Grassroot Refinery Project, 2016 — refractory anchors for the insulation of 5 heaters',
+      evidence: 'client'
+    },
+    spotlight: {
+      title: "Anchors for Kuwait's refinery projects",
+      paragraphs: [
+        "Refractory and insulation packages in Kuwait's refineries are specified by the operator — KNPC at Mina Al-Ahmadi and Mina Abdullah, KIPIC at Al-Zour — and carried out by EPC and maintenance contractors, who issue the anchor drawings and material requirements to their suppliers.",
+        'Send us the anchor detail or standard drawing with the material requirement, and we manufacture to it: shape, dimensions, alloy grade, corrugation and weld end, with EN 10204 3.1 mill test certificates and PMI reports ready for third-party inspection.',
+        "Kuwait's export crudes are sour, so sulphur recovery units and heater sections handling high-sulphur streams need an alloy chosen for the atmosphere at the anchor tip as well as for temperature. Tell us the unit and hot-face conditions and we confirm the grade against your specification.",
+        'Supplier qualification on KNPC and KIPIC work usually runs through the contractor. We provide the company registration and export documents they ask for, including our CIN, GSTIN and Importer-Exporter Code, and our ISO 9001:2015 certificate.'
+      ]
+    },
+    industries: [
+      {
+        name: 'Oil refining',
+        companies: ['KNPC', 'KIPIC'],
+        text: "KNPC operates the Mina Al-Ahmadi and Mina Abdullah refineries; KIPIC operates Al-Zour, rated at 615,000 barrels a day and one of the largest refineries in the Middle East. Crude distillation heaters, reformers, FCC units and sulphur recovery units all rely on anchored refractory linings."
+      },
+      {
+        name: 'Petrochemicals',
+        companies: ['EQUATE', 'The Kuwait Olefins Company'],
+        text: 'EQUATE and The Kuwait Olefins Company run ethane crackers at Shuaiba, producing ethylene for polyethylene and ethylene glycol. Cracker fireboxes are lined with ceramic fibre held by stud-welded anchors and ceramic ferrules.'
+      },
+      {
+        name: 'Cement',
+        companies: ['Kuwait Cement Company'],
+        text: "Kuwait Cement Company's integrated plant at Shuaiba has about 5 million tonnes a year of clinker capacity from kilns added in 2001 and 2014. Preheater cyclones, the calciner and the cooler use castable held by Y- and V-anchors."
+      },
+      {
+        name: 'Steel',
+        companies: ['United Steel Industrial Co. (Kuwait Steel)'],
+        text: 'Kuwait Steel operates an electric arc furnace steel plant in the Shuaiba Industrial Area, where ladles and reheating furnaces depend on anchored castable linings.'
+      }
+    ],
+    regions: [
+      { name: 'Shuaiba Industrial Area', text: 'EQUATE and The Kuwait Olefins Company, Kuwait Cement and Kuwait Steel, south of Kuwait City, with Shuaiba Port alongside.' },
+      { name: 'Mina Al-Ahmadi and Mina Abdullah', text: "KNPC's two refineries on the southern coast, near the town of Al-Ahmadi." },
+      { name: 'Al-Zour', text: "KIPIC's Al-Zour refinery in the far south of the country, near the border with Saudi Arabia." },
+      { name: 'Shuwaikh Port', text: 'Kuwait City’s commercial port, one of the two main entry points for general cargo and containers.' }
+    ],
+    products: [
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, suitable for stud and gun welding on heater walls, ducts and cement preheaters.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors suited to gun welding on large heater and boiler walls.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre blanket in heater and cracker fireboxes.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for light to very dense castables in lower-temperature ducts and convection sections.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for brick-lined walls such as sulphur recovery thermal reactors.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castable against cracking and thermal shock.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'ceramic-gaskets', 'insulation-pins', 'observation-peep-doors'],
+    nearby: ['saudi-arabia', 'uae', 'qatar', 'bahrain'],
+    shipping: {
+      routes: [
+        { destination: 'Shuwaikh (Kuwait City)', route: 'Nhava Sheva → Arabian Gulf', transit: QUOTED },
+        { destination: 'Shuaiba', route: 'Nhava Sheva → Arabian Gulf', transit: QUOTED }
+      ],
+      notes: ['For Mina Al-Ahmadi, Mina Abdullah and Al-Zour deliveries we agree the discharge port and onward trucking with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) for the wire and plate used',
+      'PMI certificate — alloy verified on receipt of raw material and again at final inspection',
+      'Hardness and mechanical test reports; corrosion, impact, tensile and proof-load tests where your specification calls for them',
+      'All tests open to witnessing by your nominated third-party inspection agency',
+      'Chemical test certificate and heat treatment / solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin for Kuwait customs clearance'
+    ],
+    faq: [
+      {
+        q: 'Has Santura Engineering supplied refractory anchors in Kuwait?',
+        a: "Yes. In 2016 we supplied the refractory anchors for the insulation of five heaters on KNPC's Grassroot Refinery Project. We manufacture castable, ceramic fibre and brick-lining anchors in stainless steels such as SS304 and SS310 and in nickel alloys such as Inconel, made to the contractor's drawing."
+      },
+      {
+        q: 'Which refractory anchors are used in refinery heaters?',
+        a: 'Castable linings on heater walls and floors are usually held by Y- or V-anchors in SS310/310S, and ceramic fibre linings by stud-welded fibre anchors with ceramic ferrule washers. The final choice follows the refractory drawing, lining thickness and hot-face temperature: SS310S/314 up to about 1050 °C, 253MA up to 1100 °C and Inconel 600 up to 1150 °C.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Kuwait?',
+        a: 'We pack the anchors in seaworthy, fumigated wooden cases at our Tarapur works and ship from Nhava Sheva (JNPT), Mumbai, to Shuwaikh or Shuaiba. Transit time and freight are quoted per shipment, and every consignment travels with its mill test certificates, PMI reports, invoice, packing list and certificate of origin.'
+      },
+      {
+        q: 'What standards and documents do Kuwaiti refinery projects require?',
+        a: "The operator's project specification, issued through the EPC or maintenance contractor, defines the anchor shape, alloy and testing. We supply EN 10204 3.1 mill test certificates, PMI and the other tests your specification calls for, open to third-party witnessing, under our ISO 9001:2015 quality system (certificate 136802/A/0001/UK/En, valid until 26 June 2027)."
+      },
+      {
+        q: 'Do you supply anchors for cement kilns in Kuwait?',
+        a: "Yes. We make Y- and V-anchors for preheater cyclones, calciners, kiln hoods and cooler walls, in SS310, 253MA or other grades chosen for each zone's temperature, to your lining drawing."
+      }
+    ]
+  },
+  {
+    // Second Phase 2 market. NO confirmed Santura project in Qatar: positioned on capability, with the KNPC Kuwait
+    // reference (2016) as the nearest Gulf track record. Market facts checked Dec 2026 (QatarEnergy, QatarEnergy LNG,
+    // CPChem, Reuters/OGJ via search): Trains 4 and 6 damaged in March 2026 strikes, ~3-year repair; NFE first train
+    // 1H 2027; 77 → 126 Mtpa after NFS, 142 Mtpa target 2030; Laffan Refinery 306,600 bpsd; RLP cracker ~2.08 Mt/y.
+    slug: 'qatar',
+    code: 'QA',
+    hreflang: [
+      { tag: 'ar-QA', locale: 'ar' },
+      { tag: 'en-QA', locale: 'en' }
+    ],
+    sentenceNameEn: 'Qatar',
+    keywords: ['refractory anchors Qatar', 'LNG refractory anchors', 'Ras Laffan refractory', 'ceramic fiber anchors'],
+    metaTitle: {
+      en: 'Refractory Anchors Supplier for Qatar | Santura',
+      ar: 'مورّد المراسي الحرارية في قطر | Santura',
+      de: 'Feuerfestanker-Lieferant für Katar | Santura',
+      tr: 'Katar Refrakter Ankraj Tedarikçisi | Santura',
+      'pt-BR': 'Ancoragens Refratárias para o Catar | Santura',
+      es: 'Anclajes Refractarios para Catar | Santura',
+      it: 'Ancoraggi Refrattari per il Qatar | Santura',
+      fr: 'Ancrages Réfractaires pour le Qatar | Santura',
+      pl: 'Kotwy Ogniotrwałe dla Kataru | Santura',
+      nl: 'Leverancier Vuurvaste Ankers voor Qatar | Santura'
+    },
+    h1: {
+      en: 'Refractory Anchors & Insulation Materials Supplier for Qatar',
+      ar: 'مورّد المراسي الحرارية ومواد العزل في قطر',
+      de: 'Lieferant für Feuerfestanker und Dämmstoffe für Katar',
+      tr: 'Katar Refrakter Ankraj ve Yalıtım Malzemeleri Tedarikçisi',
+      'pt-BR': 'Fornecedor de Ancoragens Refratárias e Materiais de Isolamento para o Catar',
+      es: 'Proveedor de Anclajes Refractarios y Materiales de Aislamiento para Catar',
+      it: 'Fornitore di Ancoraggi Refrattari e Materiali Isolanti per il Qatar',
+      fr: "Fournisseur d'Ancrages Réfractaires et de Matériaux d'Isolation pour le Qatar",
+      pl: 'Dostawca Kotew Ogniotrwałych i Materiałów Izolacyjnych dla Kataru',
+      nl: 'Leverancier van Vuurvaste Ankers en Isolatiematerialen voor Qatar'
+    },
+    metaDescription: {
+      en: "Refractory anchor manufacturer since 1980, making anchors for Qatar's LNG, petrochemical and steel plants at Ras Laffan and Mesaieed. 25+ countries.",
+      ar: 'مصنّع مراسي حرارية منذ عام 1980 لمصانع الغاز الطبيعي المسال والبتروكيماويات والصلب في قطر، في راس لفان ومسيعيد. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Hersteller von Feuerfestankern seit 1980 für LNG-, Petrochemie- und Stahlwerke in Katar, in Ras Laffan und Mesaieed. Export in über 25 Länder.',
+      tr: "1980'den beri refrakter ankraj üreticisi; Katar'ın Ras Laffan ve Mesaieed'deki LNG, petrokimya ve çelik tesisleri için. 25'ten fazla ülkeye ihracat.",
+      'pt-BR': 'Fabricante de ancoragens refratárias desde 1980 para plantas de GNL, petroquímica e aço do Catar, em Ras Laffan e Mesaieed. Exportação para 25+ países.',
+      es: 'Fabricante de anclajes refractarios desde 1980 para plantas de GNL, petroquímica y acero de Catar, en Ras Laffan y Mesaieed. Exportamos a 25+ países.',
+      it: 'Produttore di ancoraggi refrattari dal 1980 per impianti GNL, petrolchimici e siderurgici del Qatar, a Ras Laffan e Mesaieed. Export in oltre 25 paesi.',
+      fr: "Fabricant d'ancrages réfractaires depuis 1980 pour les usines GNL, pétrochimiques et sidérurgiques du Qatar, à Ras Laffan et Mesaieed. 25+ pays.",
+      pl: 'Producent kotew ogniotrwałych od 1980 roku dla zakładów LNG, petrochemicznych i hutniczych Kataru w Ras Laffan i Mesaieed. Eksport do ponad 25 krajów.',
+      nl: "Fabrikant van vuurvaste ankers sinds 1980 voor lng-, petrochemie- en staalfabrieken in Qatar, in Ras Laffan en Mesaieed. Export naar 25+ landen."
+    },
+    heroSubheading: {
+      en: "Castable, ceramic fibre and brick-lining anchors for Qatar's LNG trains, sulphur recovery units, crackers, GTL plants, steelworks and cement kilns — manufactured to drawing in Mumbai and shipped to Hamad Port and Mesaieed.",
+      ar: 'مراسي للبطانات القابلة للصب وبطانات الألياف الخزفية والطوب لخطوط إسالة الغاز ووحدات استخلاص الكبريت ووحدات التكسير ومصانع تحويل الغاز إلى سوائل ومصانع الصلب وأفران الإسمنت في قطر، تُصنع حسب الرسم في مومباي وتُشحن إلى ميناء حمد ومسيعيد.'
+    },
+    intro: {
+      en: "Qatar's refractory demand is driven by gas. Ras Laffan's liquefaction trains, the North Field expansion and the condensate refinery all run fired heaters, reformers and sulphur recovery units whose linings are held by anchors, and much of that work is planned years ahead and executed in tight construction or repair windows. We have not yet completed a project in Qatar; our nearest Gulf reference is in Kuwait, where in 2016 we supplied the refractory anchors for the insulation of five heaters on KNPC's Grassroot Refinery Project. We manufacture to the contractor's drawing, verify every alloy by PMI and ship with the certificates your inspector will ask for.",
+      ar: 'يقود الغاز الطلب على الحراريات في قطر. فخطوط الإسالة في راس لفان وتوسعة حقل الشمال ومصفاة المكثفات تشغّل أفراناً ومصلحات ووحدات لاستخلاص الكبريت تُثبَّت بطاناتها بالمراسي، ويُخطط لكثير من هذه الأعمال قبل سنوات وتُنفذ ضمن فترات إنشاء أو إصلاح قصيرة. لم ننفذ بعد مشروعاً في قطر؛ وأقرب مرجع خليجي لنا في الكويت، حيث ورّدنا في عام 2016 المراسي الحرارية لعزل خمسة أفران في مشروع مصفاة KNPC الجديدة. نصنّع حسب رسم المقاول، ونتحقق من كل سبيكة بفحص PMI، ونشحن مع الشهادات التي سيطلبها مفتشكم.'
+    },
+    spotlight: {
+      title: 'Anchors for LNG trains and sulphur recovery',
+      paragraphs: [
+        "An LNG train is not only cryogenic. Upstream of liquefaction, each train treats sour gas from the North Field: acid gas removal, regeneration heaters, hot oil heaters and sulphur recovery units all run hot, and their linings depend on the anchor system. The cryogenic sections themselves use cold insulation, not refractory.",
+        'Sulphur recovery thermal reactors combine brick and castable linings. Anchors there are chosen for the sulphur-bearing atmosphere at the anchor tip as well as for temperature, so the alloy grade follows your specification and the expected hot-face conditions.',
+        "Two large programmes run in parallel. North Field East adds four 8 Mtpa trains, with the first expected in the first half of 2027, and North Field South and West are planned to take capacity from 77 to 126 and then 142 Mtpa by 2030. Alongside them, two existing Ras Laffan trains damaged by strikes in March 2026 are being repaired over an expected three years. Both bring anchor packages with fixed delivery dates.",
+        "QatarEnergy issues RFQs and tenders only to vendors registered on its Mushtaryat portal with a SAP vendor code, and its Tawteen programme scores in-country value. In practice we supply through the registered EPC or maintenance contractor, with the company documents, mill certificates and PMI reports their qualification and inspection require."
+      ]
+    },
+    industries: [
+      {
+        name: 'LNG',
+        companies: ['QatarEnergy LNG'],
+        text: "Ras Laffan Industrial City hosts Qatar's liquefaction trains. The North Field East and South expansions add six 8 Mtpa trains, each with acid gas removal, sulphur recovery and fired heaters that need anchored linings."
+      },
+      {
+        name: 'Refining',
+        companies: ['Laffan Refinery', 'QatarEnergy (Mesaieed refinery)'],
+        text: 'Laffan Refinery processes North Field condensate, with a combined capacity of 306,600 barrels per stream day since its two units merged in 2023. The Mesaieed refinery serves the domestic market. Both run fired heaters and hydrogen units.'
+      },
+      {
+        name: 'Petrochemicals',
+        companies: ['QAPCO', 'Q-Chem', 'Ras Laffan Petrochemicals'],
+        text: 'QAPCO and Q-Chem operate ethylene crackers at Mesaieed, and the Ras Laffan Petrochemicals complex, designed for about 2.1 million tonnes a year of ethylene, is under construction. Cracker fireboxes use ceramic fibre held by stud-welded anchors and ceramic ferrules.'
+      },
+      {
+        name: 'Gas-to-liquids',
+        companies: ['ORYX GTL', 'Pearl GTL'],
+        text: 'The ORYX and Pearl GTL plants at Ras Laffan convert gas to liquid fuels; their reformers and fired heaters depend on anchored refractory.'
+      },
+      {
+        name: 'Steel',
+        companies: ['Qatar Steel'],
+        text: 'Qatar Steel in Mesaieed combines direct reduction with electric arc steelmaking. DRI reformers, ladles and reheating furnaces all use anchored castable.'
+      },
+      {
+        name: 'Cement',
+        companies: ['Qatar National Cement Company', 'Alkhalij Cement'],
+        text: 'Both producers run kiln lines at Umm Bab in western Qatar. Preheater cyclones, calciners and coolers use castable held by Y- and V-anchors.'
+      }
+    ],
+    regions: [
+      { name: 'Ras Laffan Industrial City', text: 'LNG trains, Laffan Refinery, the GTL plants and the Ras Laffan Petrochemicals project on the north-east coast, with its own industrial port.' },
+      { name: 'Mesaieed Industrial City', text: 'Qatar Steel, QAPCO, Q-Chem and the Mesaieed refinery south of Doha, served by Mesaieed Port.' },
+      { name: 'Umm Bab', text: "Qatar's cement district in the west of the country." },
+      { name: 'Hamad Port', text: "Qatar's main container port, south of Doha and close to Mesaieed." }
+    ],
+    products: [
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre blanket in fired heaters, reformers and cracker fireboxes.' },
+      { slug: 'sepl-25-threaded-studs', reason: 'Threaded studs for fibre modules and bolt-on repairs where shell access is limited.' },
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for heater floors, ducts, DRI reformers and cement preheaters.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors suited to gun welding on large heater and boiler walls.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for brick-lined sulphur recovery thermal reactors.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castable against cracking and thermal shock.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['kuwait', 'saudi-arabia', 'uae', 'oman', 'bahrain'],
+    shipping: {
+      routes: [
+        { destination: 'Hamad Port (Doha)', route: 'Nhava Sheva → Arabian Gulf', transit: QUOTED },
+        { destination: 'Mesaieed', route: 'Nhava Sheva → Arabian Gulf', transit: QUOTED }
+      ],
+      notes: ['For Ras Laffan deliveries we agree the discharge port and onward trucking with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) for every alloy supplied',
+      'PMI certificate covering incoming raw material and finished anchors',
+      'Hardness and mechanical test reports; corrosion, impact, tensile and proof-load tests where your specification calls for them',
+      'Tests open to witnessing by the contractor or its inspection agency before dispatch',
+      'Chemical test certificate and solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin; other conformity documents as your importer requires'
+    ],
+    faq: [
+      {
+        q: "Can Santura Engineering supply refractory anchors for Qatar's LNG and petrochemical plants?",
+        a: "Yes. We manufacture castable, ceramic fibre and brick-lining anchors to the contractor's drawing in stainless steels such as SS304 and SS310 and in nickel alloys such as Inconel. We have not yet completed a project in Qatar; our nearest Gulf reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait."
+      },
+      {
+        q: 'Which anchors are used in LNG plant heaters and sulphur recovery units?',
+        a: 'Castable linings are usually held by Y- or V-anchors in SS310/310S, and ceramic fibre linings by stud-welded fibre anchors with ceramic ferrule washers. Sulphur recovery thermal reactors combine brick supports with castable anchors in an alloy chosen for the sulphur-bearing atmosphere. As a guide, SS310S/314 suits hot faces up to about 1050 °C, 253MA up to 1100 °C and Inconel 600 up to 1150 °C.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Qatar?',
+        a: 'We pack the anchors in seaworthy, fumigated wooden cases at our Tarapur works and ship from Nhava Sheva (JNPT), Mumbai, to Hamad Port or Mesaieed. Transit time and freight are quoted per shipment, and each consignment travels with its mill test certificates, PMI reports, invoice, packing list and certificate of origin.'
+      },
+      {
+        q: 'How does QatarEnergy procurement work for refractory items?',
+        a: 'QatarEnergy issues RFQs and tenders only to vendors registered on its Mushtaryat portal, who receive a SAP vendor code, and its Tawteen programme assesses in-country value. For anchors we normally supply through the registered EPC or maintenance contractor and provide the documents their qualification and inspection require.'
+      },
+      {
+        q: "Do you supply anchors for Qatar's steel and cement plants?",
+        a: 'Yes. We make castable anchors for direct-reduction reformers, ladles and reheating furnaces, and Y- and V-anchors for cement preheaters, calciners and coolers, in grades chosen for each zone’s temperature, to your lining drawing.'
+      }
+    ]
+  },
+  {
+    // Third Phase 2 market. NO confirmed Santura project in Oman. Facts checked Dec 2026: India-Oman CEPA in force
+    // 1 June 2026, Oman duty-free on 98.08% of tariff lines (99.38% of India's export value) — no source confirms the
+    // treatment of anchors' HS code, so the page never promises duty-free anchors. Jindal Steel Oman 10 Mtpa target
+    // (CEO, Feb 2026), $390M Sohar mill (May 2026), Jindal Steel Duqm 2 × 2.5 Mtpa DRI; Oman LNG 3 trains 10.4 Mtpa,
+    // Train 4 3.8 Mtpa (KBR FEED, ~2029); Duqm Refinery (OQ8) 230,000 → 255,000 b/d; Sohar refinery 198,000 b/d;
+    // Sohar Aluminium owned by OQ, TAQA and Rio Tinto.
+    slug: 'oman',
+    code: 'OM',
+    hreflang: [
+      { tag: 'ar-OM', locale: 'ar' },
+      { tag: 'en-OM', locale: 'en' }
+    ],
+    sentenceNameEn: 'Oman',
+    keywords: ['refractory anchors Oman', 'India-Oman CEPA', 'DRI refractory anchors', 'castable anchor'],
+    metaTitle: {
+      en: 'Refractory Anchors Supplier for Oman | Santura',
+      ar: 'مورّد المراسي الحرارية في عُمان | Santura',
+      de: 'Feuerfestanker-Lieferant für Oman | Santura',
+      tr: 'Umman Refrakter Ankraj Tedarikçisi | Santura',
+      'pt-BR': 'Ancoragens Refratárias para Omã | Santura',
+      es: 'Anclajes Refractarios para Omán | Santura',
+      it: "Ancoraggi Refrattari per l'Oman | Santura",
+      fr: 'Ancrages Réfractaires pour Oman | Santura',
+      pl: 'Kotwy Ogniotrwałe dla Omanu | Santura',
+      nl: 'Leverancier Vuurvaste Ankers voor Oman | Santura'
+    },
+    h1: {
+      en: 'Refractory Anchors & Insulation Materials Supplier for Oman',
+      ar: 'مورّد المراسي الحرارية ومواد العزل في عُمان',
+      de: 'Lieferant für Feuerfestanker und Dämmstoffe für Oman',
+      tr: 'Umman Refrakter Ankraj ve Yalıtım Malzemeleri Tedarikçisi',
+      'pt-BR': 'Fornecedor de Ancoragens Refratárias e Materiais de Isolamento para Omã',
+      es: 'Proveedor de Anclajes Refractarios y Materiales de Aislamiento para Omán',
+      it: "Fornitore di Ancoraggi Refrattari e Materiali Isolanti per l'Oman",
+      fr: "Fournisseur d'Ancrages Réfractaires et de Matériaux d'Isolation pour Oman",
+      pl: 'Dostawca Kotew Ogniotrwałych i Materiałów Izolacyjnych dla Omanu',
+      nl: 'Leverancier van Vuurvaste Ankers en Isolatiematerialen voor Oman'
+    },
+    metaDescription: {
+      en: "Refractory anchor manufacturer since 1980, making anchors for Oman's steel, refinery and LNG plants, shipped under the India-Oman CEPA. 25+ countries.",
+      ar: 'مصنّع مراسي حرارية منذ عام 1980 لمصانع الصلب والتكرير والغاز المسال في عُمان، مع الشحن وفق اتفاقية CEPA بين الهند وعُمان. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Hersteller von Feuerfestankern seit 1980 für Stahl-, Raffinerie- und LNG-Anlagen in Oman, Lieferung unter dem Indien-Oman-CEPA. Export in über 25 Länder.',
+      tr: "1980'den beri refrakter ankraj üreticisi; Umman'ın çelik, rafineri ve LNG tesisleri için, Hindistan-Umman CEPA kapsamında sevkiyat. 25+ ülkeye ihracat.",
+      'pt-BR': 'Fabricante de ancoragens refratárias desde 1980 para usinas de aço, refinarias e GNL de Omã, com envio sob o CEPA Índia-Omã. Exportação para 25+ países.',
+      es: 'Fabricante de anclajes refractarios desde 1980 para plantas de acero, refino y GNL de Omán, con envío bajo el CEPA India-Omán. Exportamos a 25+ países.',
+      it: "Produttore di ancoraggi refrattari dal 1980 per impianti siderurgici, raffinerie e GNL dell'Oman, spediti nel quadro del CEPA India-Oman. 25+ paesi.",
+      fr: "Fabricant d'ancrages réfractaires depuis 1980 pour l'acier, le raffinage et le GNL à Oman, expédiés dans le cadre du CEPA Inde-Oman. Export vers 25+ pays.",
+      pl: 'Producent kotew ogniotrwałych od 1980 roku dla hut, rafinerii i zakładów LNG w Omanie, wysyłka w ramach umowy CEPA Indie-Oman. Eksport do ponad 25 krajów.',
+      nl: 'Fabrikant van vuurvaste ankers sinds 1980 voor staal-, raffinaderij- en lng-installaties in Oman, verzonden onder de CEPA India-Oman. 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Castable, ceramic fibre and brick-lining anchors for Oman's new steelworks, refineries, LNG trains, aluminium smelter and cement plants — manufactured to drawing in Mumbai, shipped to Sohar and Duqm, and documented for the India-Oman CEPA.",
+      ar: 'مراسي للبطانات القابلة للصب وبطانات الألياف الخزفية والطوب لمصانع الصلب الجديدة والمصافي وخطوط الغاز المسال ومصهر الألمنيوم ومصانع الإسمنت في عُمان، تُصنع حسب الرسم في مومباي وتُشحن إلى صحار والدقم مع مستندات اتفاقية الشراكة الاقتصادية بين الهند وعُمان.'
+    },
+    intro: {
+      en: "Much of Oman's refractory demand comes from new plants rather than turnarounds: Jindal's DRI and steelmaking expansion at Sohar and Duqm, a fourth LNG train at Qalhat, and a refinery at Duqm that has already been pushed beyond its original capacity. On new-build work the anchor system is specified at the engineering stage, from the plant builder's refractory drawings. Since 1 June 2026 shipments from India also travel under the India-Oman CEPA. We have not yet completed a project in Oman; our nearest Gulf reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait.",
+      ar: 'يأتي جزء كبير من الطلب على الحراريات في عُمان من مصانع جديدة لا من أعمال الصيانة: توسعة جندال للاختزال المباشر وصناعة الصلب في صحار والدقم، وخط رابع للغاز المسال في قلهات، ومصفاة في الدقم تجاوزت طاقتها الأصلية. وفي المشاريع الجديدة يُحدَّد نظام التثبيت في مرحلة الهندسة وفق رسومات الحراريات لدى بانية المصنع. ومنذ 1 يونيو 2026 تُشحن البضائع من الهند أيضاً وفق اتفاقية الشراكة الاقتصادية الشاملة بين الهند وعُمان. لم ننفذ بعد مشروعاً في عُمان؛ وأقرب مرجع خليجي لنا هو توريد مراسي خمسة أفران في مشروع مصفاة KNPC الجديدة في الكويت عام 2016.'
+    },
+    spotlight: {
+      title: 'Shipping under the India-Oman CEPA',
+      paragraphs: [
+        "The India-Oman Comprehensive Economic Partnership Agreement, signed in Muscat in December 2025, entered into force on 1 June 2026. From that day Oman removed customs duty on 98.08% of its tariff lines, covering 99.38% of the value of India's exports to Oman — up from 15.33% of exports that entered duty-free before.",
+        'The preferential rate applies to goods that meet the agreement’s rules of origin and travel with a CEPA certificate of origin issued in India. Our anchors are manufactured at our works in Tarapur; we prepare the certificate of origin with each shipment, and the tariff treatment of a specific item is confirmed against its HS code with your importer or customs broker.',
+        "On new-build plants the anchor package is fixed early, in the plant builder's refractory engineering. Send us the anchor details from those drawings — shape, alloy grade and weld end — and we manufacture to them, with mill test certificates and PMI reports ready for inspection.",
+        'Operators in the energy sector, such as OQ and Petroleum Development Oman, procure through registered contractors and evaluate in-country value. We supply through the EPC or plant contractor and provide the company and quality documents their registration requires.'
+      ]
+    },
+    industries: [
+      {
+        name: 'Steel',
+        companies: ['Jindal Steel Oman', 'Jindal Steel Duqm'],
+        text: 'Part of India’s Jindal group, Jindal Steel Oman runs gas-based direct reduction and electric arc steelmaking at Sohar and is building a further $390 million mill there. At Duqm, two 2.5 Mtpa hydrogen-ready DRI plants are planned, and the company has set a 10 Mtpa target in Oman. DRI reformers, ladles and reheating furnaces all depend on anchored castable.'
+      },
+      {
+        name: 'Refining',
+        companies: ['OQ8 (Duqm Refinery)', 'OQ'],
+        text: 'The Duqm Refinery, a joint venture of OQ and Kuwait Petroleum International, started up in 2023 at 230,000 barrels a day and has since been raised to about 255,000. OQ also runs the Sohar refinery (198,000 barrels a day) with its FCC unit and the older Mina Al Fahal refinery near Muscat.'
+      },
+      {
+        name: 'LNG',
+        companies: ['Oman LNG'],
+        text: 'Oman LNG operates three liquefaction trains at Qalhat near Sur, with a nameplate capacity of about 10.4 Mtpa. A fourth 3.8 Mtpa train is in front-end design, with completion expected around 2029.'
+      },
+      {
+        name: 'Aluminium',
+        companies: ['Sohar Aluminium'],
+        text: 'Sohar Aluminium, owned by OQ, TAQA and Rio Tinto, runs a smelter of about 395,000 tonnes a year at Sohar; anode baking furnaces and casthouse furnaces combine brick and castable linings.'
+      },
+      {
+        name: 'Petrochemicals',
+        companies: ['OQ (Liwa Plastics)'],
+        text: "OQ's Liwa Plastics complex at Sohar includes a steam cracker whose fireboxes use ceramic fibre held by stud-welded anchors."
+      },
+      {
+        name: 'Cement',
+        companies: ['Raysut Cement'],
+        text: 'Raysut Cement and other producers run kiln lines in Dhofar and northern Oman, with castable-lined preheaters, calciners and coolers held by Y- and V-anchors.'
+      }
+    ],
+    regions: [
+      { name: 'Sohar Port and Freezone', text: 'Jindal Steel, the Sohar refinery, Liwa Plastics and Sohar Aluminium on the Batinah coast north-west of Muscat.' },
+      { name: 'Duqm Special Economic Zone', text: 'The Duqm Refinery and the Jindal Steel Duqm green steel complex on the Arabian Sea, with the Port of Duqm.' },
+      { name: 'Sur and Qalhat', text: "Oman LNG's liquefaction trains at Qalhat, south-east of Muscat." },
+      { name: 'Salalah', text: 'Cement production in Dhofar, served by the Port of Salalah.' }
+    ],
+    products: [
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for DRI reformer casings, ducts, heater floors and cement preheaters.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castable in ladles and steel plant linings against cracking and thermal shock.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors suited to gun welding on large heater and boiler walls.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre blanket in fired heaters and cracker fireboxes.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for brick-lined anode baking furnaces and sulphur recovery reactors.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for light to very dense castables in lower-temperature ducts and convection sections.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['uae', 'saudi-arabia', 'qatar', 'kuwait', 'bahrain'],
+    shipping: {
+      routes: [
+        { destination: 'Sohar', route: 'Nhava Sheva → Gulf of Oman', transit: QUOTED },
+        { destination: 'Duqm', route: 'Nhava Sheva → Arabian Sea', transit: QUOTED },
+        { destination: 'Salalah', route: 'Nhava Sheva → Arabian Sea', transit: QUOTED }
+      ],
+      notes: ['Each shipment carries a CEPA certificate of origin issued in India, so your importer can claim the preferential rate where the item qualifies.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) for every alloy supplied',
+      'PMI certificate covering incoming raw material and finished anchors',
+      'Hardness and mechanical test reports; corrosion, impact, tensile and proof-load tests where your specification calls for them',
+      'Tests open to witnessing by the contractor or its inspection agency before dispatch',
+      'Chemical test certificate and solution-annealing certificate',
+      'Commercial invoice, packing list and CEPA certificate of origin'
+    ],
+    faq: [
+      {
+        q: "Can Santura Engineering supply refractory anchors for Oman's steel plants?",
+        a: "Yes. We manufacture castable, ceramic fibre and brick-lining anchors to the plant builder's drawing in stainless steels such as SS304 and SS310 and in nickel alloys such as Inconel. We have not yet completed a project in Oman; our nearest Gulf reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait."
+      },
+      {
+        q: 'Are refractory anchors from India duty-free in Oman?',
+        a: 'Under the India-Oman CEPA, in force since 1 June 2026, Oman removed customs duty on 98.08% of its tariff lines from the first day. The preferential rate applies to goods that meet the rules of origin and carry a CEPA certificate of origin, which we provide with each shipment. Confirm the tariff treatment of your item against its HS code with your importer or customs broker.'
+      },
+      {
+        q: 'Which anchors are used in DRI and steelmaking plants?',
+        a: 'Castable linings in DRI reformers, hot gas ducts and reheating furnaces are usually held by Y- or V-anchors in SS310/310S, while ladle and other steel plant castables are often reinforced with stainless steel fibres. Ceramic fibre linings use stud-welded fibre anchors. As a guide, SS310S/314 suits hot faces up to about 1050 °C, 253MA up to 1100 °C and Inconel 600 up to 1150 °C; the final grade follows your refractory specification.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Oman?',
+        a: 'We pack the anchors in seaworthy, fumigated wooden cases at our Tarapur works and ship from Nhava Sheva (JNPT), Mumbai, to Sohar, Duqm or Salalah. Transit time and freight are quoted per shipment, and each consignment travels with its mill test certificates, PMI reports, invoice, packing list and CEPA certificate of origin.'
+      },
+      {
+        q: "Do you supply anchors for Oman's refineries and LNG plants?",
+        a: "Yes. Refineries such as Duqm and Sohar run fired heaters, FCC units and sulphur recovery units with anchored linings, and Oman LNG's planned fourth train at Qalhat, now in front-end design, will need anchors for its heaters and sulphur recovery. We manufacture to the contractor's refractory drawings for both maintenance and new-build work."
+      }
+    ]
+  },
+  {
+    // Fourth Phase 2 market. NO confirmed Santura project in Bahrain. Facts checked Dec 2026: BMP ($7bn, inaugurated
+    // Dec 2024) took Sitra from 267,000 b/d to 405,000 b/d with 21 new operating units and 15 substations (Bapco), incl.
+    // a 65,000 b/d residue hydrocracker; refinery hit by strikes 5 Mar 2026, force majeure 9 Mar, recovering (Argus, Nov).
+    // Alba 1.623 Mtpa, Lines 1–3 (~19%) shut Mar 2026 (Hormuz disruption); Alba is at Askar. SULB (Foulath / Yamato
+    // Kogyo) at Hidd: 1.5 Mtpa Midrex DRI, EAF and caster rebuilt by SMS (2023). GPIC aromatics FEED (Fluor, Jul 2026):
+    // 1.2 Mtpa paraxylene, 0.5 Mtpa benzene. Public Bapco tenders run through the Bahrain Tender Board.
+    slug: 'bahrain',
+    code: 'BH',
+    hreflang: [
+      { tag: 'ar-BH', locale: 'ar' },
+      { tag: 'en-BH', locale: 'en' }
+    ],
+    sentenceNameEn: 'Bahrain',
+    keywords: ['refractory anchors Bahrain', 'Bapco refractory', 'anode baking furnace anchors', 'castable anchor'],
+    metaTitle: {
+      en: 'Refractory Anchors Supplier for Bahrain | Santura',
+      ar: 'مورّد المراسي الحرارية في البحرين | Santura',
+      de: 'Feuerfestanker-Lieferant für Bahrain | Santura',
+      tr: 'Bahreyn Refrakter Ankraj Tedarikçisi | Santura',
+      'pt-BR': 'Ancoragens Refratárias para o Bahrein | Santura',
+      es: 'Anclajes Refractarios para Baréin | Santura',
+      it: 'Ancoraggi Refrattari per il Bahrein | Santura',
+      fr: 'Ancrages Réfractaires pour Bahreïn | Santura',
+      pl: 'Kotwy Ogniotrwałe dla Bahrajnu | Santura',
+      nl: 'Leverancier Vuurvaste Ankers voor Bahrein | Santura'
+    },
+    h1: {
+      en: 'Refractory Anchors & Insulation Materials Supplier for Bahrain',
+      ar: 'مورّد المراسي الحرارية ومواد العزل في البحرين',
+      de: 'Lieferant für Feuerfestanker und Dämmstoffe für Bahrain',
+      tr: 'Bahreyn Refrakter Ankraj ve Yalıtım Malzemeleri Tedarikçisi',
+      'pt-BR': 'Fornecedor de Ancoragens Refratárias e Materiais de Isolamento para o Bahrein',
+      es: 'Proveedor de Anclajes Refractarios y Materiales de Aislamiento para Baréin',
+      it: 'Fornitore di Ancoraggi Refrattari e Materiali Isolanti per il Bahrein',
+      fr: "Fournisseur d'Ancrages Réfractaires et de Matériaux d'Isolation pour Bahreïn",
+      pl: 'Dostawca Kotew Ogniotrwałych i Materiałów Izolacyjnych dla Bahrajnu',
+      nl: 'Leverancier van Vuurvaste Ankers en Isolatiematerialen voor Bahrein'
+    },
+    metaDescription: {
+      en: "Refractory anchor manufacturer since 1980, making anchors for Bahrain's refinery, aluminium, steel and petrochemical plants. Exporting to 25+ countries.",
+      ar: 'مصنّع مراسي حرارية منذ عام 1980 لمصفاة البحرين ومصهر الألمنيوم ومصانع الصلب والبتروكيماويات. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Hersteller von Feuerfestankern seit 1980 für Raffinerie, Aluminiumhütte, Stahl- und Petrochemiewerke in Bahrain. Export in über 25 Länder.',
+      tr: "1980'den beri refrakter ankraj üreticisi; Bahreyn'in rafineri, alüminyum, çelik ve petrokimya tesisleri için. 25'ten fazla ülkeye ihracat.",
+      'pt-BR': 'Fabricante de ancoragens refratárias desde 1980 para a refinaria, a fundição de alumínio e as plantas de aço e petroquímica do Bahrein. 25+ países.',
+      es: 'Fabricante de anclajes refractarios desde 1980 para la refinería, la fundición de aluminio y las plantas de acero y petroquímica de Baréin. 25+ países.',
+      it: "Produttore di ancoraggi refrattari dal 1980 per raffineria, fonderia di alluminio e impianti siderurgici e petrolchimici del Bahrein. Export in 25+ paesi.",
+      fr: "Fabricant d'ancrages réfractaires depuis 1980 pour la raffinerie, l'aluminerie et les usines sidérurgiques et pétrochimiques de Bahreïn. 25+ pays.",
+      pl: 'Producent kotew ogniotrwałych od 1980 roku dla rafinerii, huty aluminium oraz zakładów stalowych i petrochemicznych Bahrajnu. Eksport do 25+ krajów.',
+      nl: 'Fabrikant van vuurvaste ankers sinds 1980 voor de raffinaderij, aluminiumsmelterij en staal- en petrochemiebedrijven van Bahrein. Export naar 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Castable, ceramic fibre and brick-lining anchors for Bahrain's modernised Sitra refinery, the Alba smelter's anode baking furnaces, SULB's direct-reduction steel plant and GPIC's reformers — manufactured to drawing in Mumbai and shipped to Khalifa Bin Salman Port.",
+      ar: 'مراسي للبطانات القابلة للصب وبطانات الألياف الخزفية والطوب لمصفاة سترة بعد تحديثها، وأفران خبز الأنودات في مصهر ألبا، ومصنع صلب سلب بالاختزال المباشر، ومصلحات جيبك، تُصنع حسب الرسم في مومباي وتُشحن إلى ميناء خليفة بن سلمان.'
+    },
+    intro: {
+      en: "Bahrain packs a refinery, the Alba smelter, a direct-reduction steel plant and a fertiliser and methanol complex into a small island, so one supplier can serve most of the market from a single port. The largest change is at Sitra: the Bapco Modernisation Programme added 21 new operating units, and as those new heaters, hydrogen units and sulphur recovery units go through their first turnarounds, their refractory will be inspected and repaired. We have not yet completed a project in Bahrain; our nearest Gulf reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait.",
+      ar: 'تجمع البحرين في جزيرة صغيرة مصفاة ومصهر ألبا ومصنع صلب بالاختزال المباشر ومجمعاً للأسمدة والميثانول، فيمكن لمورّد واحد أن يخدم معظم السوق عبر ميناء واحد. والتغيير الأكبر في سترة: أضاف برنامج تحديث بابكو 21 وحدة تشغيل جديدة، ومع خضوع أفرانها ووحدات الهيدروجين واستخلاص الكبريت الجديدة لأولى عمليات الصيانة، ستُفحص بطاناتها الحرارية وتُصلح. لم ننفذ بعد مشروعاً في البحرين؛ وأقرب مرجع خليجي لنا هو توريد مراسي خمسة أفران في مشروع مصفاة KNPC الجديدة في الكويت عام 2016.'
+    },
+    spotlight: {
+      title: 'Anchors for the modernised Sitra refinery',
+      paragraphs: [
+        "The Bapco Modernisation Programme, inaugurated in December 2024 at a cost of about $7 billion, raised the Sitra refinery from 267,000 to 405,000 barrels a day. It added 21 new operating units and 15 substations, including new crude distillation, a 65,000 barrels-a-day residue hydrocracker, hydrogen production and sulphur recovery.",
+        'New units bring new anchor requirements. Hydrogen plant reformers and their waste heat sections, sulphur recovery thermal reactors and the fired heaters of the hydrocrackers all have anchored linings, and their first turnarounds will call for inspection and replacement to the original refractory specification.',
+        'The refinery was hit by strikes in March 2026 and Bapco declared force majeure; operations have since been restored step by step. Repair work and planned turnarounds both bring anchor packages with fixed dates, so we manufacture to the existing anchor drawings and ship with the certificates the inspector will check.',
+        'Public Bapco tenders are published on the Bahrain Tender Board, and suppliers can take part without pre-registering. For anchors we usually supply through the refractory or maintenance contractor, with mill test certificates and PMI reports for every alloy.'
+      ]
+    },
+    industries: [
+      {
+        name: 'Oil refining',
+        companies: ['Bapco Refining'],
+        text: "Bahrain's only refinery, at Sitra, now rated at 405,000 barrels a day after the modernisation programme. Its heaters, reformers, hydrocrackers and sulphur recovery units all rely on anchored refractory linings."
+      },
+      {
+        name: 'Aluminium',
+        companies: ['Alba (Aluminium Bahrain)'],
+        text: 'Alba operates one of the world’s largest single-site smelters at Askar, with about 1.62 million tonnes a year of capacity across six reduction lines; Lines 1–3 were shut in March 2026 when supply was disrupted. Anode baking furnace flues, headwalls and casthouse furnaces combine brick and castable linings.'
+      },
+      {
+        name: 'Steel',
+        companies: ['SULB', 'Bahrain Steel'],
+        text: 'SULB, a joint venture of Foulath and Yamato Kogyo at Hidd, runs a 1.5 Mtpa Midrex direct-reduction plant feeding an electric arc furnace and section mill; the furnace and caster were rebuilt in 2023. Bahrain Steel operates iron ore pelletising alongside. DRI reformers, ladles and reheating furnaces use anchored castable.'
+      },
+      {
+        name: 'Petrochemicals and fertilisers',
+        companies: ['GPIC'],
+        text: 'GPIC produces ammonia, methanol and urea at Sitra from steam reformers with anchored refractory. A new aromatics complex for about 1.2 million tonnes a year of paraxylene and 500,000 tonnes of benzene entered front-end design in 2026.'
+      }
+    ],
+    regions: [
+      { name: 'Sitra', text: 'The Bapco refinery and the GPIC complex on the east coast, with their own marine terminals.' },
+      { name: 'Askar', text: "Alba's smelter, power stations and carbon plant in the south-east of the main island." },
+      { name: 'Hidd', text: 'SULB and Bahrain Steel on Muharraq, next to Khalifa Bin Salman Port.' },
+      { name: 'Khalifa Bin Salman Port', text: "Bahrain's main commercial port at Hidd, the entry point for containers and project cargo." }
+    ],
+    products: [
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre in hydrogen reformers, fired heaters and their convection sections.' },
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for heater floors, waste heat sections, DRI reformers and ducts.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for anode baking furnaces and brick-lined sulphur recovery reactors.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors suited to gun welding on large heater walls.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castable in ladles and steel plant linings against cracking and thermal shock.' },
+      { slug: 'sepl-25-threaded-studs', reason: 'Threaded studs for fibre modules and bolt-on repairs during short turnaround windows.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['saudi-arabia', 'qatar', 'kuwait', 'uae', 'oman'],
+    shipping: {
+      routes: [{ destination: 'Khalifa Bin Salman Port (Hidd)', route: 'Nhava Sheva → Arabian Gulf', transit: QUOTED }],
+      notes: ['For Sitra and Askar deliveries we agree onward trucking with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) for every alloy supplied',
+      'PMI certificate covering incoming raw material and finished anchors',
+      'Hardness and mechanical test reports; corrosion, impact, tensile and proof-load tests where your specification calls for them',
+      'Tests open to witnessing by the contractor or its inspection agency before dispatch',
+      'Chemical test certificate and solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin for Bahrain customs clearance'
+    ],
+    faq: [
+      {
+        q: "Can Santura Engineering supply refractory anchors for Bahrain's refinery?",
+        a: "Yes. We manufacture castable, ceramic fibre and brick-lining anchors to the contractor's drawing in stainless steels such as SS304 and SS310 and in nickel alloys such as Inconel, for heaters, hydrogen reformers and sulphur recovery units. We have not yet completed a project in Bahrain; our nearest Gulf reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait."
+      },
+      {
+        q: 'Which anchors are used in hydrogen plant reformers?',
+        a: 'Reformer fireboxes lined with ceramic fibre use stud-welded fibre anchors with ceramic ferrule washers, while castable floors, outlet sections and waste heat ducts are held by Y- or V-anchors in SS310/310S. As a guide, SS310S/314 suits hot faces up to about 1050 °C, 253MA up to 1100 °C and Inconel 600 up to 1150 °C; the final grade follows your refractory specification.'
+      },
+      {
+        q: 'Do you supply anchors for aluminium smelter anode baking furnaces?',
+        a: 'Yes. Anode baking furnace flue walls and headwalls combine brick and castable linings, which use brick supports, consoles and castable anchors in heat-resisting stainless steel. We manufacture them to the furnace builder’s drawing.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Bahrain?',
+        a: 'We pack the anchors in seaworthy, fumigated wooden cases at our Tarapur works and ship from Nhava Sheva (JNPT), Mumbai, to Khalifa Bin Salman Port. Transit time and freight are quoted per shipment, and each consignment travels with its mill test certificates, PMI reports, invoice, packing list and certificate of origin.'
+      },
+      {
+        q: 'How does Bapco procurement work for refractory items?',
+        a: 'Bapco publishes its public tenders on the Bahrain Tender Board, and suppliers can take part without pre-registering with Bapco. Much refractory work is also bought through the refractory and maintenance contractors, to whom we supply anchors with the documents their qualification and inspection require.'
+      }
+    ]
+  },
+  {
+    // First non-Gulf Phase 2 market. NO confirmed Santura project in the US. Slug matches the planned redirect of the
+    // old site's USA page (dev-reference.md, 301 map → /usa). Facts checked Dec 2026: Section 232 Proclamation 11021
+    // (2 Apr 2026, effective 6 Apr) — full customs value, 50% for steel articles and Annex I-A derivatives, 25% for
+    // Annex I-B; the annex for anchor HTS codes is NOT confirmed, so the page gives no anchor-specific rate. EAF 69% of
+    // US steel in 2024; SDI Sinton 3.0 Mt; Nucor Convent DRI 2.5 Mt; Golden Pass first LNG 30 Mar 2026 (18.1 Mtpa);
+    // Valero to buy the idled LyondellBasell Houston refinery ($320.5M, Oct 2026), restart 165,000 b/d by end-2027.
+    slug: 'usa',
+    code: 'US',
+    hreflang: [{ tag: 'en-US', locale: 'en' }],
+    sentenceNameEn: 'the United States',
+    keywords: ['refractory anchors USA', 'refractory anchor manufacturer', 'Inconel refractory anchors', 'API 936 refractory'],
+    metaTitle: {
+      en: 'Refractory Anchors Supplier for the USA | Santura',
+      ar: 'مورّد المراسي الحرارية للولايات المتحدة | Santura',
+      de: 'Feuerfestanker-Hersteller für die USA | Santura',
+      tr: 'ABD Refrakter Ankraj Tedarikçisi | Santura',
+      'pt-BR': 'Ancoragens Refratárias para os EUA | Santura',
+      es: 'Anclajes Refractarios para EE. UU. | Santura',
+      it: 'Ancoraggi Refrattari per gli USA | Santura',
+      fr: 'Ancrages Réfractaires pour les États-Unis | Santura',
+      pl: 'Kotwy Ogniotrwałe dla USA | Santura',
+      nl: 'Fabrikant Vuurvaste Ankers voor de VS | Santura'
+    },
+    h1: {
+      en: 'Refractory Anchors & Steel Fibre Supplier for the United States',
+      ar: 'مورّد المراسي الحرارية والألياف الفولاذية للولايات المتحدة',
+      de: 'Hersteller von Feuerfestankern und Stahlfasern für die USA',
+      tr: 'ABD Refrakter Ankraj ve Çelik Lif Tedarikçisi',
+      'pt-BR': 'Fabricante de Ancoragens Refratárias e Fibras de Aço para os EUA',
+      es: 'Fabricante de Anclajes Refractarios y Fibras de Acero para EE. UU.',
+      it: "Produttore di Ancoraggi Refrattari e Fibre d'Acciaio per gli USA",
+      fr: "Fabricant d'Ancrages Réfractaires et de Fibres d'Acier pour les États-Unis",
+      pl: 'Producent Kotew Ogniotrwałych i Włókien Stalowych dla USA',
+      nl: 'Fabrikant van Vuurvaste Ankers en Staalvezels voor de VS'
+    },
+    metaDescription: {
+      en: 'Refractory anchor and steel fibre manufacturer since 1980 for US refineries, steel mills and cement plants, in stainless and Inconel. 25+ countries.',
+      ar: 'مصنّع مراسي حرارية وألياف فولاذية منذ عام 1980 لمصافي ومصانع الصلب والإسمنت الأمريكية، بسبائك الفولاذ المقاوم للصدأ والإنكونيل. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Hersteller von Feuerfestankern und Stahlfasern seit 1980 für US-Raffinerien, Stahl- und Zementwerke, in Edelstahl und Inconel. Export in über 25 Länder.',
+      tr: "1980'den beri ABD rafinerileri, çelik ve çimento tesisleri için paslanmaz ve Inconel refrakter ankraj ve çelik lif üreticisi. 25'ten fazla ülkeye ihracat.",
+      'pt-BR': 'Fabricante de ancoragens refratárias e fibras de aço desde 1980 para refinarias, siderúrgicas e cimenteiras dos EUA, em inox e Inconel. 25+ países.',
+      es: 'Fabricante de anclajes refractarios y fibras de acero desde 1980 para refinerías, acerías y cementeras de EE. UU., en inoxidable e Inconel. 25+ países.',
+      it: "Produttore di ancoraggi refrattari e fibre d'acciaio dal 1980 per raffinerie, acciaierie e cementifici USA, in inox e Inconel. Export in oltre 25 paesi.",
+      fr: "Fabricant d'ancrages réfractaires et de fibres d'acier depuis 1980 pour raffineries, aciéries et cimenteries américaines, en inox et Inconel. 25+ pays.",
+      pl: 'Producent kotew ogniotrwałych i włókien stalowych od 1980 roku dla rafinerii, hut i cementowni w USA, ze stali nierdzewnej i Inconelu. 25+ krajów.',
+      nl: 'Fabrikant van vuurvaste ankers en staalvezels sinds 1980 voor Amerikaanse raffinaderijen, staal- en cementfabrieken, in rvs en Inconel. 25+ landen.'
+    },
+    heroSubheading: {
+      en: 'Castable, ceramic fibre and brick-lining anchors and stainless steel fibres for US refineries, EAF and DRI steel plants, cement kilns and LNG plants — manufactured to drawing in Mumbai and shipped to Houston, with the documentation API 936 inspection calls for.'
+    },
+    intro: {
+      en: "The United States has the world's largest refining base, concentrated on the Texas and Louisiana Gulf Coast, and its steel industry is now mostly electric: electric arc furnaces made 69% of US steel in 2024. Both run on scheduled turnarounds and relines that consume anchors in volume, usually bought through refractory installation contractors. We have not yet completed a project in the United States; our nearest refinery reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait. We are open about the Section 232 steel tariff below, and we are most useful where you need anchors made to drawing in specific alloys, complete documentation, or extra capacity when domestic supply is stretched."
+    },
+    spotlight: {
+      title: 'Supplying US projects: tariffs, API 936 and contractors',
+      paragraphs: [
+        'Since 6 April 2026 the Section 232 measures charge duty on the full customs value of imported steel articles and steel derivative products: 50% for steel articles and most listed derivatives, 25% for some derivatives, regardless of country of origin. India has no exemption. The rate for a particular anchor depends on its HTS classification, so confirm it with a licensed US customs broker before you compare quotations; we provide the material and composition details they need.',
+        'With that duty, we do not expect to win on price alone. Where we help is with anchors made to your drawing in heat-resisting grades such as SS310, 253MA and Inconel 600/601, with complete documentation, and as additional capacity when turnaround seasons stretch domestic supply.',
+        'API RP 936 sets the installation quality control for monolithic refractory linings in US refineries and petrochemical plants, and the inspector checks anchor material, dimensions and attachment. Every consignment carries EN 10204 3.1 mill test certificates with heat numbers, PMI reports and dimensional inspection records, so the anchors can be traced through that inspection.',
+        'Most owners buy anchors as part of a refractory lining package from the installation contractor rather than directly. We work with those contractors, quoting to their drawings and schedules.'
+      ]
+    },
+    industries: [
+      {
+        name: 'Oil refining',
+        companies: ['Motiva', 'ExxonMobil', 'Marathon', 'Valero', 'Phillips 66', 'CITGO'],
+        text: "The Gulf Coast refineries at Port Arthur, Beaumont, Baytown, Texas City, Lake Charles, Baton Rouge and Garyville are among the largest in the world. In October 2026 Valero agreed to buy the idled LyondellBasell Houston refinery and plans to restart 165,000 barrels a day by the end of 2027. Fired heaters, FCC units, cokers, reformers and sulphur recovery units are relined at every turnaround."
+      },
+      {
+        name: 'Electric arc and DRI steel',
+        companies: ['Nucor', 'Steel Dynamics', 'Cleveland-Cliffs'],
+        text: "Electric arc furnaces made 69% of US steel in 2024. Steel Dynamics' 3-million-ton flat roll mill at Sinton, Texas, and Nucor's 2.5 Mtpa direct-reduction plant at Convent, Louisiana, are typical of the newer plants. DRI reformers, ladles, reheating furnaces and EAF ancillaries use anchored and fibre-reinforced castables."
+      },
+      {
+        name: 'Cement',
+        companies: ['Holcim', 'CEMEX', 'Heidelberg Materials', 'Buzzi', 'GCC', 'Eagle Materials'],
+        text: 'Kiln lines in Texas, California, Pennsylvania, Missouri and Alabama, among others, are relined regularly. Kiln nose rings, preheater cyclones, calciners and cooler walls use castable held by Y- and V-anchors.'
+      },
+      {
+        name: 'LNG',
+        companies: ['Cheniere', 'Golden Pass LNG', 'Venture Global', 'Cameron LNG', 'Freeport LNG'],
+        text: 'Gulf Coast export terminals keep growing: Golden Pass shipped its first cargo in April 2026 and is building up to 18.1 Mtpa. Pretreatment heaters, acid gas removal and sulphur recovery need anchored linings, while the cryogenic sections use cold insulation.'
+      },
+      {
+        name: 'Petrochemicals and hydrogen',
+        companies: ['ExxonMobil', 'Dow', 'Chevron Phillips Chemical', 'Formosa Plastics'],
+        text: 'Ethylene crackers and steam methane reformers along the Texas and Louisiana coast use ceramic fibre and castable linings held by stud-welded and castable anchors.'
+      }
+    ],
+    regions: [
+      { name: 'Houston Ship Channel and Texas City', text: 'Refineries and petrochemical plants around the Port of Houston, the natural entry point for Gulf Coast deliveries.' },
+      { name: 'Beaumont, Port Arthur and Lake Charles', text: 'Some of the largest US refineries and LNG terminals on the Texas–Louisiana border.' },
+      { name: 'Mississippi River corridor', text: 'Refineries, chemical plants and direct-reduction steel between Baton Rouge and New Orleans.' },
+      { name: 'Corpus Christi and South Texas', text: 'Refining, LNG export and steel, including the Sinton flat roll mill.' }
+    ],
+    products: [
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for heater floors, FCC and coker linings, DRI reformers and cement preheaters.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre in fired heaters, reformers and cracker fireboxes.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castables in ladles, EAF ancillaries and kiln nose rings.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors suited to gun welding on large heater and boiler walls.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for brick-lined sulphur recovery reactors and furnaces.' },
+      { slug: 'sepl-25-threaded-studs', reason: 'Threaded studs for fibre modules and bolt-on repairs during short turnaround windows.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['canada', 'mexico'],
+    shipping: {
+      routes: [{ destination: 'Houston, Texas', route: 'Nhava Sheva → Suez Canal → Atlantic → Gulf of Mexico', transit: QUOTED }],
+      notes: [
+        'Section 232 duty is assessed on the full customs value at entry; your customs broker confirms the HTS classification and rate.',
+        PACKING
+      ]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) with heat numbers for every alloy supplied',
+      'PMI certificate covering incoming raw material and finished anchors',
+      'Dimensional inspection report against your drawing',
+      'Hardness and mechanical test reports; corrosion, impact, tensile and proof-load tests where your specification calls for them',
+      'Tests open to witnessing by your contractor or third-party inspector before dispatch',
+      'Commercial invoice, packing list, certificate of origin and composition details for HTS classification'
+    ],
+    faq: [
+      {
+        q: 'Can Santura Engineering supply refractory anchors for US refineries?',
+        a: "Yes. We manufacture castable, ceramic fibre and brick-lining anchors to the contractor's drawing in stainless steels such as SS304 and SS310 and in heat-resisting alloys such as 253MA and Inconel, with mill test certificates and PMI reports that support API 936 inspection. We have not yet completed a project in the United States; our nearest refinery reference is the 2016 supply of anchors for five heaters on KNPC's Grassroot Refinery Project in Kuwait."
+      },
+      {
+        q: 'Which anchors are used in EAF and DRI steel plants?',
+        a: 'DRI reformers, hot gas ducts and reheating furnaces use castable held by Y- or V-anchors, usually in SS310/310S, and ladle and other steel plant castables are often reinforced with stainless steel fibres. As a guide, SS310S/314 suits hot faces up to about 1050 °C, 253MA up to 1100 °C and Inconel 600 up to 1150 °C; the final grade follows your refractory specification.'
+      },
+      {
+        q: 'What import duty applies to refractory anchors shipped to the USA?',
+        a: 'Since 6 April 2026 the Section 232 measures charge duty on the full customs value of steel articles and steel derivative products — 50% for steel articles and most listed derivatives, 25% for some — regardless of origin, and India has no exemption. The rate for a specific anchor depends on its HTS classification, so confirm it with a licensed US customs broker; we supply the composition and material details they need.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to the United States?',
+        a: 'We pack the anchors in seaworthy, fumigated wooden cases at our Tarapur works and ship from Nhava Sheva (JNPT), Mumbai, to Houston. Transit time and freight are quoted per shipment, and each consignment travels with its mill test certificates, PMI reports, inspection records, invoice, packing list and certificate of origin.'
+      },
+      {
+        q: 'Do you supply anchors for US cement kilns?',
+        a: "Yes. We make Y- and V-anchors for kiln nose rings, preheater cyclones, calciners and cooler walls, in SS310, 253MA or other grades chosen for each zone's temperature, to your lining drawing."
+      }
+    ]
+  },
+  {
+    // Phase 2 market. NO confirmed Santura project in Austria; European references (CEMEX) shown as on other EU pages.
+    // Facts checked Dec 2026: voestalpine EAFs — Linz 1.6 Mt (1H 2027), Donawitz 0.85 Mt (2027), next blast furnaces
+    // replaced by 2030; CBAM's iron and steel scope already lists CN 7318 and 7326 (so anchors are NOT outside CBAM);
+    // India-EU FTA concluded 27 Jan 2026, not in force, no CBAM exemption; EU steel regulation 2026/1384 from 1 Jul 2026,
+    // 50% out-of-quota duty; OMV 140 MW electrolyser at Bruck an der Leitha (end-2027, 22 km pipeline to Schwechat) and
+    // 10 MW at Schwechat (Apr 2025). REACH declarations and Koper transit days are not verified, so not claimed.
+    slug: 'austria',
+    code: 'AT',
+    hreflang: [{ tag: 'de-AT', locale: 'de' }],
+    sentenceNameEn: 'Austria',
+    keywords: ['refractory anchors Austria', 'Feuerfestanker Österreich', 'EN 10204 3.1', 'castable anchor'],
+    metaTitle: {
+      en: 'Refractory Anchors Austria | Santura Engineering',
+      ar: 'المراسي الحرارية في النمسا | Santura Engineering',
+      de: 'Feuerfestanker Österreich | Santura Engineering',
+      tr: 'Refrakter Ankrajlar Avusturya | Santura Engineering',
+      'pt-BR': 'Ancoragens Refratárias Áustria | Santura Engineering',
+      es: 'Anclajes Refractarios Austria | Santura Engineering',
+      it: 'Ancoraggi Refrattari Austria | Santura Engineering',
+      fr: 'Ancrages Réfractaires Autriche | Santura Engineering',
+      pl: 'Kotwy Ogniotrwałe Austria | Santura Engineering',
+      nl: 'Vuurvaste Ankers Oostenrijk | Santura Engineering'
+    },
+    h1: {
+      en: "Refractory Anchors for Austria's Steel & Cement Industries",
+      ar: 'مراسي حرارية لصناعتي الصلب والإسمنت في النمسا',
+      de: 'Feuerfestanker für Österreichs Stahl- und Zementindustrie',
+      tr: 'Avusturya Çelik ve Çimento Sanayisi için Refrakter Ankrajlar',
+      'pt-BR': 'Ancoragens Refratárias para a Siderurgia e a Indústria de Cimento da Áustria',
+      es: 'Anclajes Refractarios para la Siderurgia y la Industria Cementera de Austria',
+      it: "Ancoraggi Refrattari per l'Industria Siderurgica e Cementiera Austriaca",
+      fr: "Ancrages Réfractaires pour l'Industrie Sidérurgique et Cimentière Autrichienne",
+      pl: 'Kotwy Ogniotrwałe dla Austriackiego Przemysłu Stalowego i Cementowego',
+      nl: 'Vuurvaste Ankers voor de Oostenrijkse Staal- en Cementindustrie'
+    },
+    metaDescription: {
+      en: "Refractory anchors since 1980 for Austria's steelworks, cement and chemical plants, with EN 10204 3.1 certificates, shipped via Koper. 25+ countries.",
+      ar: 'مراسي حرارية منذ عام 1980 لمصانع الصلب والإسمنت والكيماويات في النمسا، مع شهادات EN 10204 3.1 والشحن عبر كوبر. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Feuerfestanker seit 1980 für Stahl-, Zement- und Chemiewerke in Österreich, mit Abnahmeprüfzeugnis 3.1, Lieferung über Koper. Export in über 25 Länder.',
+      tr: "1980'den beri Avusturya'nın çelik, çimento ve kimya tesisleri için EN 10204 3.1 belgeli refrakter ankrajlar, Koper üzerinden sevkiyat. 25+ ülkeye ihracat.",
+      'pt-BR': 'Ancoragens refratárias desde 1980 para siderúrgicas, cimenteiras e plantas químicas da Áustria, com certificados EN 10204 3.1, via Koper. 25+ países.',
+      es: 'Anclajes refractarios desde 1980 para acerías, cementeras y plantas químicas de Austria, con certificados EN 10204 3.1 y envío vía Koper. 25+ países.',
+      it: 'Ancoraggi refrattari dal 1980 per acciaierie, cementifici e impianti chimici austriaci, con EN 10204 3.1, via Capodistria. Export in 25+ paesi.',
+      fr: "Ancrages réfractaires depuis 1980 pour aciéries, cimenteries et sites chimiques d'Autriche, certificats EN 10204 3.1, via Koper. Export vers 25+ pays.",
+      pl: 'Kotwy ogniotrwałe od 1980 roku dla hut, cementowni i zakładów chemicznych w Austrii, z atestami EN 10204 3.1, wysyłka przez Koper. Eksport do 25+ krajów.',
+      nl: 'Vuurvaste ankers sinds 1980 voor Oostenrijkse staal-, cement- en chemiebedrijven, met EN 10204 3.1-certificaten, via Koper. Export naar 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Refractory anchors with EN 10204 3.1 certificates for voestalpine's move to electric arc steelmaking, Austria's cement kilns and the Schwechat refinery and cracker — manufactured to drawing in India and delivered through Koper.",
+      de: 'Feuerfestanker mit Abnahmeprüfzeugnis 3.1 nach EN 10204 für den Umstieg der voestalpine auf Elektrostahl, für Österreichs Zementöfen sowie für Raffinerie und Steamcracker in Schwechat — nach Zeichnung in Indien gefertigt und über Koper geliefert.'
+    },
+    intro: {
+      en: "Austria is a small but demanding market. Its steel industry is in the middle of a once-in-a-generation change, as voestalpine replaces blast furnaces with electric arc furnaces at Linz and Donawitz from 2027, and its cement plants reline their kilns on a steady cycle. It is also home to RHI Magnesita, the world's largest refractory producer, and most lining work is bought as complete packages. We make anchors only, not bricks or monolithics, and offer them as an independent second source: anchors to your drawing and material number, with 3.1 certificates. We have not yet completed a project in Austria; our European references are with CEMEX.",
+      de: 'Österreich ist ein kleiner, aber anspruchsvoller Markt. Die Stahlindustrie steht mitten in einem Umbruch, wie es ihn nur einmal in einer Generation gibt: Die voestalpine ersetzt ab 2027 in Linz und Donawitz Hochöfen durch Elektrolichtbogenöfen, und die Zementwerke erneuern die Ausmauerung ihrer Öfen in regelmäßigen Zyklen. Zugleich ist Österreich Sitz von RHI Magnesita, dem weltweit größten Feuerfesthersteller, und Zustellungen werden meist als Gesamtpaket vergeben. Wir fertigen ausschließlich Anker, keine Steine oder Massen, und bieten sie als unabhängige Zweitquelle an: nach Ihrer Zeichnung und Werkstoffnummer, mit Abnahmeprüfzeugnis 3.1. Ein Projekt in Österreich haben wir noch nicht abgeschlossen; unsere europäischen Referenzen bestehen mit CEMEX.'
+    },
+    regionalReferences: EUROPE_REFS,
+    spotlight: {
+      title: 'Supplying Austria: EU trade rules and the second-source role',
+      paragraphs: [
+        "voestalpine's greentec steel programme brings two new electric arc furnaces into operation: 1.6 million tonnes a year at Linz in the first half of 2027 and about 850,000 tonnes at Donawitz in 2027, with a further blast furnace at each site to be replaced from 2030. New furnaces, ladles and secondary metallurgy start with new refractory linings, including anchored castable in roofs, ducts and ancillary equipment.",
+        "Iron and steel articles, including the CN headings 7318 and 7326 under which anchors are usually classified, are within the scope of the EU Carbon Border Adjustment Mechanism, which has been in its definitive phase since January 2026. Your declarant reports the embedded emissions of the goods, so tell us early what data they need. Customs duty and the classification of each item should be confirmed with your customs broker.",
+        "The India–EU free trade agreement was concluded on 27 January 2026 but is not yet in force, and it does not exempt Indian goods from CBAM. Separately, since 1 July 2026 a new EU steel regulation sets quotas with a 50% out-of-quota duty for the steel product categories it lists.",
+        'Austrian plants usually buy anchors within lining packages from the major refractory companies and installation contractors. We fit in as a second source for specific anchor shapes and grades, as a price check, and as backup capacity when lead times slip — always with the original 3.1 mill certificate and PMI report.'
+      ]
+    },
+    industries: [
+      {
+        name: 'Steel',
+        companies: ['voestalpine'],
+        text: 'Integrated steelworks at Linz and Donawitz, moving to electric arc steelmaking from 2027 with a combined capacity of about 2.5 million tonnes a year in the first phase. Ladles, reheating furnaces and EAF ancillary equipment all use refractory linings.'
+      },
+      {
+        name: 'Cement',
+        companies: ['Lafarge', 'w&p Zement', 'Kirchdorfer', 'Rohrdorfer'],
+        text: "Kiln lines in Lower Austria, Styria, Carinthia, Upper Austria and Tyrol are relined on a steady cycle. Preheater cyclones, calciners, kiln hoods and coolers use castable held by Y- and V-anchors; a carbon capture project has been studied at Lafarge's Mannersdorf plant."
+      },
+      {
+        name: 'Refining and petrochemicals',
+        companies: ['OMV', 'Borealis'],
+        text: "OMV's Schwechat refinery near Vienna is Austria's only refinery, alongside Borealis' steam cracker. A 10 MW electrolyser runs at Schwechat, and a 140 MW plant at Bruck an der Leitha, linked by a 22 km pipeline, is due at the end of 2027. Heaters, FCC and cracker fireboxes use anchored castable and ceramic fibre."
+      },
+      {
+        name: 'Aluminium and other industries',
+        companies: ['AMAG'],
+        text: "AMAG's rolling, casting and recycling site at Ranshofen runs melting and holding furnaces; glass works, lime kilns, waste-to-energy and biomass plants add further refractory demand."
+      }
+    ],
+    regions: [
+      { name: 'Upper Austria (Linz, Ranshofen, Kirchdorf)', text: 'voestalpine Linz, AMAG and cement production, reached by rail from Koper or the North Sea ports.' },
+      { name: 'Styria (Donawitz, Peggau, Retznei)', text: 'voestalpine Donawitz and Styrian cement plants — the closest industrial region to Koper.' },
+      { name: 'Vienna region (Schwechat, Mannersdorf)', text: 'The OMV refinery, the Borealis cracker and Lower Austrian cement.' },
+      { name: 'Port of Koper (Slovenia)', text: "Austria's main seaport by volume, with rail links into Styria, Carinthia and Upper Austria." }
+    ],
+    products: [
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for ladle covers, ducts, heater floors and cement preheaters.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for kiln hoods, coolers and lower-temperature ducts.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors for preheater cyclones and other high-turbulence zones.' },
+      { slug: 'sepl-08-corrugated-bullhorn-anchors', reason: 'Corrugated bullhorn anchors for FCC units and heater boxes in the refinery.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre in cracker fireboxes and fired heaters.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castables in ladles and steel plant linings.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['germany', 'italy', 'poland', 'czechia'],
+    shipping: {
+      routes: [
+        { destination: 'Styria · Carinthia · Upper Austria', route: 'Nhava Sheva → Suez Canal → Koper, then rail or road', transit: QUOTED },
+        { destination: 'Upper and Lower Austria', route: 'Nhava Sheva → Hamburg or Rotterdam, then rail or road', transit: QUOTED }
+      ],
+      notes: ['Austria is landlocked; we agree the seaport and onward rail or truck leg with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) giving the material number to EN 10088',
+      'PMI certificate — alloy verified on receipt of raw material and again at final inspection',
+      'Dimensional inspection report against your drawing',
+      'Hardness and mechanical test reports; further tests where your specification calls for them, open to witnessing by your inspection body',
+      'Solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin'
+    ],
+    faq: [
+      {
+        q: 'Can Santura Engineering supply refractory anchors in Austria, where RHI Magnesita is based?',
+        a: 'Yes. We make anchors only, not bricks, monolithics or complete linings, so we work alongside the refractory majors and installation contractors rather than against their packages: as a second source for specific shapes and grades, a price check, or backup capacity. We have not yet completed a project in Austria; our European references are cement plant supplies to CEMEX in Croatia, Spain and the Czech Republic.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Austria?',
+        a: 'Austria is landlocked, so we ship from Nhava Sheva (JNPT), Mumbai, to Koper in Slovenia — the usual route for Styria, Carinthia and Upper Austria — or to Hamburg or Rotterdam, followed by rail or truck. Transit time and freight are quoted per shipment, and every consignment carries its 3.1 certificates, PMI reports and certificate of origin.'
+      },
+      {
+        q: 'Do EU duties and CBAM apply to refractory anchors from India?',
+        a: 'Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, in its definitive phase since January 2026; your declarant reports the embedded emissions. The India–EU free trade agreement was concluded in January 2026 but is not yet in force and gives no CBAM exemption. Confirm the classification and customs duty of each item with your customs broker.'
+      },
+      {
+        q: 'Which Austrian industries use refractory anchors?',
+        a: 'Steel (voestalpine at Linz and Donawitz), cement (plants operated by Lafarge, w&p Zement, Kirchdorfer and Rohrdorfer), refining and petrochemicals (OMV and Borealis at Schwechat), aluminium casting and recycling (AMAG at Ranshofen), and glass, lime, waste-to-energy and biomass plants.'
+      },
+      {
+        q: "Why does voestalpine's switch to electric arc furnaces matter for anchor supply?",
+        a: 'The new electric arc furnaces at Linz (1.6 million tonnes a year, first half of 2027) and Donawitz (about 850,000 tonnes, 2027), together with their ladles and secondary metallurgy, start with new refractory linings, including anchored castable in roofs, ducts and ancillary equipment. A second phase is planned from 2030, replacing a further blast furnace at each site.'
+      }
+    ]
+  },
+  {
+    // Phase 2 market. Verified reference: CEMEX Czech Republic s.r.o. — cement plant maintenance / relining, client
+    // confirmed (dev-reference.md, Client References); no specific plant is confirmed, so none is named.
+    // Facts checked Dec 2026: Třinec BF4 42-day overhaul (< CZK 700M) restarted 6 Oct 2025, separate SMS partial hearth
+    // repair Jan 2026, 2.425 Mt crude steel in 2024; RHI Magnesita closed the P-D Refractories purchase 3 Oct 2023 (€45M);
+    // Liberty Ostrava passed to NH Ostrava 1 Oct 2025 (CZK 3.01bn), primary steelmaking idle; Heidelberg Mokrá new line
+    // 70.8% complete, completion 2027. NOT confirmed (so not used): Třinec EAF postponement, CBMI as Mokrá EPC, Holcim
+    // Čížkovice calcined clay line, Kralupy turnaround details. No Czech (cs) locale exists, so hreflang is en-CZ.
+    slug: 'czechia',
+    code: 'CZ',
+    hreflang: [{ tag: 'en-CZ', locale: 'en' }],
+    sentenceNameEn: 'Czechia',
+    keywords: ['refractory anchors Czech Republic', 'žáruvzdorné kotvy', 'EN 10204 3.1', 'castable anchor'],
+    metaTitle: {
+      en: 'Refractory Anchors Czech Republic | Santura Engineering',
+      ar: 'المراسي الحرارية في التشيك | Santura Engineering',
+      de: 'Feuerfestanker Tschechien | Santura Engineering',
+      tr: 'Refrakter Ankrajlar Çekya | Santura Engineering',
+      'pt-BR': 'Ancoragens Refratárias Tchéquia | Santura Engineering',
+      es: 'Anclajes Refractarios Chequia | Santura Engineering',
+      it: 'Ancoraggi Refrattari Cechia | Santura Engineering',
+      fr: 'Ancrages Réfractaires Tchéquie | Santura Engineering',
+      pl: 'Kotwy Ogniotrwałe Czechy | Santura Engineering',
+      nl: 'Vuurvaste Ankers Tsjechië | Santura Engineering'
+    },
+    h1: {
+      en: 'Refractory Anchors for Czech Steel & Cement Industries',
+      ar: 'مراسي حرارية لصناعتي الصلب والإسمنت في التشيك',
+      de: 'Feuerfestanker für Tschechiens Stahl- und Zementindustrie',
+      tr: 'Çek Çelik ve Çimento Sanayisi için Refrakter Ankrajlar',
+      'pt-BR': 'Ancoragens Refratárias para a Siderurgia e a Indústria de Cimento da Tchéquia',
+      es: 'Anclajes Refractarios para la Siderurgia y la Industria Cementera de Chequia',
+      it: "Ancoraggi Refrattari per l'Industria Siderurgica e Cementiera Ceca",
+      fr: "Ancrages Réfractaires pour l'Industrie Sidérurgique et Cimentière Tchèque",
+      pl: 'Kotwy Ogniotrwałe dla Czeskiego Przemysłu Stalowego i Cementowego',
+      nl: 'Vuurvaste Ankers voor de Tsjechische Staal- en Cementindustrie'
+    },
+    metaDescription: {
+      en: 'Refractory anchors since 1980 for Czech steelworks, cement plants and refineries, with EN 10204 3.1. Supplied CEMEX Czech Republic. 25+ countries.',
+      ar: 'مراسي حرارية منذ عام 1980 لمصانع الصلب والإسمنت والمصافي في التشيك، مع شهادات EN 10204 3.1. ورّدنا إلى CEMEX التشيك. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Feuerfestanker seit 1980 für tschechische Stahl-, Zementwerke und Raffinerien, mit Zeugnis 3.1 nach EN 10204. Lieferant für CEMEX Tschechien. 25+ Länder.',
+      tr: "1980'den beri Çek çelik, çimento tesisleri ve rafinerileri için EN 10204 3.1 belgeli refrakter ankrajlar. CEMEX Çekya'ya tedarik. 25+ ülkeye ihracat.",
+      'pt-BR': 'Ancoragens refratárias desde 1980 para siderúrgicas, cimenteiras e refinarias tchecas, com EN 10204 3.1. Fornecemos à CEMEX Tchéquia. 25+ países.',
+      es: 'Anclajes refractarios desde 1980 para acerías, cementeras y refinerías checas, con certificados EN 10204 3.1. Proveedor de CEMEX Chequia. 25+ países.',
+      it: 'Ancoraggi refrattari dal 1980 per acciaierie, cementifici e raffinerie cechi, con certificati EN 10204 3.1. Fornitore di CEMEX Repubblica Ceca. 25+ paesi.',
+      fr: "Ancrages réfractaires depuis 1980 pour aciéries, cimenteries et raffineries tchèques, certificats EN 10204 3.1. Fournisseur de CEMEX Tchéquie. 25+ pays.",
+      pl: 'Kotwy ogniotrwałe od 1980 roku dla czeskich hut, cementowni i rafinerii, z atestami EN 10204 3.1. Dostawca CEMEX Czechy. Eksport do ponad 25 krajów.',
+      nl: 'Vuurvaste ankers sinds 1980 voor Tsjechische staal- en cementfabrieken en raffinaderijen, met EN 10204 3.1. Leverancier van CEMEX Tsjechië. 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Refractory anchors with EN 10204 3.1 certificates for Czechia's integrated steelworks, cement kilns, refineries and waste-to-energy plants — manufactured to drawing in India and delivered through Koper or Hamburg."
+    },
+    intro: {
+      en: "We already supply the Czech cement industry: CEMEX Czech Republic is a client for cement plant maintenance and relining, alongside CEMEX plants in Croatia and Spain. Czech demand is concentrated in a few large sites — the Třinec integrated steelworks, cement plants in Moravia and Bohemia, and ORLEN Unipetrol's refineries — and most refractory work is bought as packages from the major refractory companies, including RHI Magnesita, which acquired the Czech producer P-D Refractories in 2023. We make anchors only, and offer them as an independent source: to your drawing and material number, with 3.1 certificates and PMI reports."
+    },
+    verifiedClient: {
+      name: 'CEMEX Czech Republic s.r.o.',
+      location: 'Czech Republic',
+      address: 'Cement plant maintenance and relining',
+      evidence: 'client'
+    },
+    regionalReferences: EUROPE_REFS.filter((r) => !r.name.includes('Czech')),
+    spotlight: {
+      title: 'Supplying Czechia: steelworks, cement kilns and EU trade rules',
+      paragraphs: [
+        "Třinecké železárny, Czechia's integrated steelworks, produced 2.425 million tonnes of crude steel in 2024. Its blast furnace No. 4 was restarted on 6 October 2025 after a 42-day reconstruction, followed by a partial hearth repair in January 2026. Blast furnaces, hot stoves, hot blast mains, ladles and reheating furnaces combine brick with anchored castable, so every reline and repair brings anchor packages with fixed dates.",
+        "In cement, Heidelberg Materials is building a new clinker line at Mokrá with kiln, cooler and preheater, scheduled for completion in 2027. A new line starts with complete new linings, and the existing kilns at other plants are relined on a regular cycle.",
+        'Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, in its definitive phase since January 2026; your declarant reports the embedded emissions. The India–EU free trade agreement was concluded on 27 January 2026 but is not yet in force and gives no CBAM exemption. Confirm classification and customs duty with your customs broker.',
+        'Czech plants usually buy anchors within lining packages from refractory companies and installation contractors. We work as an independent second source for specific shapes and grades, as a price check, and as backup capacity — always with the original 3.1 mill certificate.'
+      ]
+    },
+    industries: [
+      {
+        name: 'Steel',
+        companies: ['Třinecké železárny', 'NH Ostrava'],
+        text: "Třinecké železárny runs Czechia's integrated steelworks with blast furnaces and an oxygen steel plant. At Ostrava, the former Liberty site passed to NH Ostrava in October 2025; its primary steelmaking is idle, while downstream processing continues."
+      },
+      {
+        name: 'Cement',
+        companies: ['Heidelberg Materials', 'CEMEX', 'Holcim', 'Buzzi (Cement Hranice)'],
+        text: 'Kiln lines at Mokrá, Radotín, Prachovice, Čížkovice and Hranice, among others. Preheater cyclones, calciners, kiln hoods and coolers use castable held by Y- and V-anchors.'
+      },
+      {
+        name: 'Refining and petrochemicals',
+        companies: ['ORLEN Unipetrol'],
+        text: 'Refineries at Kralupy nad Vltavou and Litvínov, with the ethylene cracker at Litvínov. FCC units, heaters and cracker fireboxes use anchored castable and ceramic fibre, relined at each turnaround.'
+      },
+      {
+        name: 'Waste-to-energy',
+        companies: ['SAKO Brno', 'ZEVO Plzeň', 'Termizo Liberec'],
+        text: 'Waste incineration plants use refractory-lined combustion chambers and boiler walls, protected by anchored castable and refractory tiles.'
+      }
+    ],
+    regions: [
+      { name: 'Moravian-Silesian Region (Třinec, Ostrava)', text: 'The steel and coke industry in the north-east, closest to the Polish border.' },
+      { name: 'Central and South Moravia (Mokrá, Hranice, Brno)', text: 'Cement plants and waste-to-energy around Brno and Hranice.' },
+      { name: 'Central and North Bohemia (Kralupy, Litvínov, Radotín, Čížkovice)', text: 'The ORLEN Unipetrol refineries and Bohemian cement plants around Prague and Ústí nad Labem.' },
+      { name: 'Ports: Koper and Hamburg', text: 'Koper for Moravia-Silesia; Hamburg, with Elbe and rail links, for Bohemia.' }
+    ],
+    products: [
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for hot blast mains, ladle covers, ducts and cement preheaters.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for kiln hoods, coolers and lower-temperature ducts.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors for preheater cyclones and other high-turbulence zones.' },
+      { slug: 'sepl-08-corrugated-bullhorn-anchors', reason: 'Corrugated bullhorn anchors for FCC units and heater boxes.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre in cracker fireboxes and fired heaters.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castables in ladles and steel plant linings.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['austria', 'germany', 'poland'],
+    shipping: {
+      routes: [
+        { destination: 'Moravia-Silesia (Ostrava, Třinec)', route: 'Nhava Sheva → Suez Canal → Koper, then rail', transit: QUOTED },
+        { destination: 'Bohemia (Prague, Kralupy, Litvínov)', route: 'Nhava Sheva → Hamburg, then rail or road', transit: QUOTED }
+      ],
+      notes: ['Czechia is landlocked; we agree the seaport and onward rail or truck leg with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) giving the material number to EN 10088',
+      'PMI certificate — alloy verified on receipt of raw material and again at final inspection',
+      'Dimensional inspection report against your drawing',
+      'Hardness and mechanical test reports; further tests where your specification calls for them, open to witnessing by your inspection body',
+      'Solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin'
+    ],
+    faq: [
+      {
+        q: 'Has Santura Engineering supplied refractory anchors in the Czech Republic?',
+        a: 'Yes. CEMEX Czech Republic s.r.o. is a client for cement plant maintenance and relining, and we also supply CEMEX in Croatia and Spain. We manufacture castable, ceramic fibre and brick-lining anchors to the customer’s drawing, with EN 10204 3.1 certificates and PMI reports.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to the Czech Republic?',
+        a: 'Czechia is landlocked. For Moravia-Silesia we usually ship from Nhava Sheva (JNPT), Mumbai, to Koper in Slovenia and on by rail; for Bohemia, Hamburg with rail or road onward is shorter overland. Transit time and freight are quoted per shipment, and every consignment carries its 3.1 certificates, PMI reports and certificate of origin.'
+      },
+      {
+        q: 'Do EU duties and CBAM apply to refractory anchors from India?',
+        a: 'Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, in its definitive phase since January 2026; your declarant reports the embedded emissions. The India–EU free trade agreement was concluded in January 2026 but is not yet in force and gives no CBAM exemption. Confirm the classification and customs duty of each item with your customs broker.'
+      },
+      {
+        q: 'Which Czech industries use refractory anchors?',
+        a: 'Integrated steelmaking (Třinecké železárny), cement (plants operated by Heidelberg Materials, CEMEX, Holcim and Buzzi), refining and petrochemicals (ORLEN Unipetrol at Kralupy and Litvínov) and waste-to-energy plants such as SAKO Brno and ZEVO Plzeň.'
+      },
+      {
+        q: 'Is there a refractory producer in the Czech Republic?',
+        a: 'The largest Czech refractory producer, P-D Refractories, with production at Velké Opatovice, has been part of RHI Magnesita since October 2023. We make refractory anchors only and supply them independently of the lining packages, to your drawing and material number.'
+      }
+    ]
+  },
+  {
+    // Phase 2 market. NO confirmed Santura project in Sweden; European references (CEMEX) shown as on other EU pages.
+    // Facts checked Dec 2026: Oxelösund EAF 1.2 Mt production start Q2 2027 (SSAB; appeals withdrawn) — the 19 Oct 2026
+    // blast furnace shutdown date has a single source, so no date is given; Luleå mini-mill (2.5 Mt, two EAFs, €4.5bn)
+    // start end-2029; LKAB/HYBRIT Gällivare demo plant ~1.3 Mt, LKAB warns of delay into 2028; Boliden Rönnskär tankhouse
+    // first section producing late Oct 2026, full Q1 2027, ~230 kt; Cementa Slite 30-year permit legally binding;
+    // Preem Lysekil 220,000 b/d, group ~345,000 b/cd. Borealis cracker figures not confirmed. No Swedish (sv) locale.
+    slug: 'sweden',
+    code: 'SE',
+    hreflang: [{ tag: 'en-SE', locale: 'en' }],
+    sentenceNameEn: 'Sweden',
+    keywords: ['refractory anchors Sweden', 'eldfasta ankare', 'EAF refractory anchors', 'EN 10204 3.1'],
+    metaTitle: {
+      en: 'Refractory Anchors Sweden | Santura Engineering',
+      ar: 'المراسي الحرارية في السويد | Santura Engineering',
+      de: 'Feuerfestanker Schweden | Santura Engineering',
+      tr: 'Refrakter Ankrajlar İsveç | Santura Engineering',
+      'pt-BR': 'Ancoragens Refratárias Suécia | Santura Engineering',
+      es: 'Anclajes Refractarios Suecia | Santura Engineering',
+      it: 'Ancoraggi Refrattari Svezia | Santura Engineering',
+      fr: 'Ancrages Réfractaires Suède | Santura Engineering',
+      pl: 'Kotwy Ogniotrwałe Szwecja | Santura Engineering',
+      nl: 'Vuurvaste Ankers Zweden | Santura Engineering'
+    },
+    h1: {
+      en: "Refractory Anchors for Sweden's Green Steel Transition & Heavy Industry",
+      ar: 'مراسي حرارية لتحوّل الصلب الأخضر والصناعات الثقيلة في السويد',
+      de: 'Feuerfestanker für Schwedens grüne Stahlwende und Schwerindustrie',
+      tr: "İsveç'in Yeşil Çelik Dönüşümü ve Ağır Sanayisi için Refrakter Ankrajlar",
+      'pt-BR': 'Ancoragens Refratárias para a Transição do Aço Verde e a Indústria Pesada da Suécia',
+      es: 'Anclajes Refractarios para la Transición del Acero Verde y la Industria Pesada de Suecia',
+      it: "Ancoraggi Refrattari per la Transizione dell'Acciaio Verde e l'Industria Pesante Svedese",
+      fr: "Ancrages Réfractaires pour la Transition de l'Acier Vert et l'Industrie Lourde Suédoise",
+      pl: 'Kotwy Ogniotrwałe dla Zielonej Transformacji Stali i Przemysłu Ciężkiego Szwecji',
+      nl: 'Vuurvaste Ankers voor de Groene Staaltransitie en Zware Industrie van Zweden'
+    },
+    metaDescription: {
+      en: "Refractory anchors since 1980 for Sweden's new EAF steelworks, smelters, pellet plants, refineries and cement kilns, with EN 10204 3.1. 25+ countries.",
+      ar: 'مراسي حرارية منذ عام 1980 لمصانع الصلب الكهربائية الجديدة والمصاهر ومصانع الكريات والمصافي وأفران الإسمنت في السويد، مع EN 10204 3.1. أكثر من 25 دولة.',
+      de: 'Feuerfestanker seit 1980 für Schwedens neue Elektrostahlwerke, Hütten, Pelletanlagen, Raffinerien und Zementöfen, mit Zeugnis 3.1. Export in 25+ Länder.',
+      tr: "1980'den beri İsveç'in yeni EAF çelik tesisleri, izabe tesisleri, pelet tesisleri, rafinerileri ve çimento fırınları için refrakter ankrajlar. 25+ ülke.",
+      'pt-BR': 'Ancoragens refratárias desde 1980 para as novas aciarias elétricas, fundições, usinas de pelotas, refinarias e fornos de cimento da Suécia. 25+ países.',
+      es: 'Anclajes refractarios desde 1980 para las nuevas acerías eléctricas, fundiciones, plantas de pellets, refinerías y cementeras de Suecia. 25+ países.',
+      it: 'Ancoraggi refrattari dal 1980 per le nuove acciaierie elettriche, fonderie, impianti di pellet, raffinerie e forni da cemento svedesi. 25+ paesi.',
+      fr: 'Ancrages réfractaires depuis 1980 pour les nouvelles aciéries électriques, fonderies, usines de boulettes, raffineries et cimenteries de Suède. 25+ pays.',
+      pl: 'Kotwy ogniotrwałe od 1980 roku dla nowych stalowni elektrycznych, hut metali, peleciarni, rafinerii i pieców cementowych w Szwecji. Eksport do 25+ krajów.',
+      nl: 'Vuurvaste ankers sinds 1980 voor de nieuwe elektrostaalfabrieken, smelterijen, pelletfabrieken, raffinaderijen en cementovens van Zweden. 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Refractory anchors with EN 10204 3.1 certificates for Sweden's new electric arc steelworks and sponge iron plants, and for the smelters, pellet plants, refineries, cracker and cement kilns that keep running — manufactured to drawing in India and shipped to Gothenburg."
+    },
+    intro: {
+      en: "Sweden is where the move from blast furnaces to fossil-free steel is furthest advanced, and it changes the kind of refractory work the country needs. Blast furnace relines are coming to an end; in their place come new electric arc furnaces at Oxelösund and Luleå and new sponge iron plants, each starting with complete new linings. Around them, the copper smelter at Rönnskär, LKAB's pellet plants, the Preem refineries, the Stenungsund cracker, the cement kilns and the country's waste-to-energy plants keep a steady maintenance demand. We have not yet completed a project in Sweden; our European references are with CEMEX."
+    },
+    regionalReferences: EUROPE_REFS,
+    spotlight: {
+      title: "Sweden's green steel timeline and what it means for refractory work",
+      paragraphs: [
+        "SSAB is replacing its blast furnaces with electric arc furnaces fed by fossil-free sponge iron from LKAB and recycled scrap. Each step ends one kind of refractory demand and starts another: blast furnace and coke plant relines stop, while new furnaces, ladles and secondary metallurgy are built with complete new linings.",
+        'Because no Swedish refractory producer of size exists, lining packages are supplied by the international refractory companies and their contractors. We supply anchors only, to the package specification, with the original 3.1 mill certificate and PMI report.',
+        "Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, in its definitive phase since January 2026; your declarant reports the embedded emissions. The India–EU free trade agreement was concluded on 27 January 2026 but is not yet in force and gives no CBAM exemption. Confirm classification and customs duty with your customs broker."
+      ],
+      table: {
+        head: ['When', 'Site', 'Change', 'Refractory work'],
+        rows: [
+          ['Q2 2027', 'SSAB Oxelösund', 'Electric arc furnace (1.2 Mt a year) replaces the blast furnace and coke plant', 'New EAF, ladle and secondary metallurgy linings'],
+          ['Around 2028', 'LKAB / HYBRIT, Gällivare', 'Fossil-free sponge iron demonstration plant, about 1.3 Mt a year', 'New reduction and hot gas equipment'],
+          ['End of 2029', 'SSAB Luleå', 'Mini-mill with two electric arc furnaces (2.5 Mt a year); the blast furnace then closes', 'New EAF and ladle linings; blast furnace relines end'],
+          ['Ongoing', 'Smelting, pellets, refining, cement, waste-to-energy', 'Boliden Rönnskär, LKAB pellet plants, Preem, Borealis, Heidelberg Materials (Cementa)', 'Regular maintenance and relining']
+        ]
+      }
+    },
+    industries: [
+      {
+        name: 'Steel',
+        companies: ['SSAB', 'Outokumpu', 'Ovako', 'Sandvik'],
+        text: 'SSAB is building electric arc furnaces at Oxelösund (from Q2 2027) and Luleå (end of 2029). Outokumpu at Avesta, Ovako and Sandvik run stainless, engineering steel and special alloy plants with their own furnaces, ladles and reheating lines.'
+      },
+      {
+        name: 'Iron ore and sponge iron',
+        companies: ['LKAB', 'HYBRIT'],
+        text: 'LKAB runs pelletising plants at Kiruna, Malmberget and Svappavaara whose induration furnaces are refractory-lined and continuously maintained, and is building a fossil-free sponge iron demonstration plant at Gällivare.'
+      },
+      {
+        name: 'Non-ferrous smelting',
+        companies: ['Boliden'],
+        text: "Boliden's Rönnskär smelter near Skellefteå produces copper, lead, zinc and precious metals. Its new tankhouse, about 230,000 tonnes a year of copper cathode, started its first section in October 2026; smelting furnaces, converters and anode furnaces bring steady refractory work."
+      },
+      {
+        name: 'Refining and petrochemicals',
+        companies: ['Preem', 'Borealis', 'Nynas'],
+        text: "Preem's Lysekil refinery (220,000 barrels a day) is the largest in Scandinavia, and together with Gothenburg gives Preem about 345,000 barrels a day. Borealis runs the Stenungsund cracker and Nynas a specialty refinery at Nynäshamn. Heaters, FCC and cracker fireboxes use anchored castable and ceramic fibre."
+      },
+      {
+        name: 'Cement',
+        companies: ['Heidelberg Materials (Cementa)'],
+        text: "Cementa's Slite plant on Gotland, Sweden's largest, now holds a legally binding 30-year quarry permit; Skövde is the other main plant. Preheater cyclones, calciners and coolers use castable held by Y- and V-anchors."
+      },
+      {
+        name: 'Metal powders and waste-to-energy',
+        companies: ['Höganäs', 'Stockholm Exergi', 'Sysav', 'Renova'],
+        text: "Höganäs' metal powder furnaces and Sweden's waste-to-energy plants, including Högdalen in Stockholm, Sysav in Malmö and Renova in Gothenburg, need regular refractory maintenance of grates, boilers and combustion chambers."
+      }
+    ],
+    regions: [
+      { name: 'Norrbotten and Västerbotten (Luleå, Gällivare, Kiruna, Skellefteå)', text: 'SSAB Luleå, LKAB mines and pellet plants, the Gällivare sponge iron plant and Boliden Rönnskär in the north.' },
+      { name: 'West coast (Gothenburg, Lysekil, Stenungsund)', text: 'The Preem refineries and the Borealis cracker, next to the Port of Gothenburg.' },
+      { name: 'Södermanland and Bergslagen (Oxelösund, Avesta, Hofors)', text: 'SSAB Oxelösund and the special steel plants of central Sweden.' },
+      { name: 'Port of Gothenburg', text: "Scandinavia's largest port, with rail connections to the industrial north and centre." }
+    ],
+    products: [
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for ladle covers, EAF ancillaries, ducts and cement preheaters.' },
+      { slug: 'sepl-27-melt-extract-needles', reason: 'Melt extract stainless steel fibres that reinforce castables in ladles and steel plant linings.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for kiln hoods, coolers and lower-temperature ducts.' },
+      { slug: 'sepl-08-corrugated-bullhorn-anchors', reason: 'Corrugated bullhorn anchors for FCC units and heater boxes in the refineries.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre in cracker fireboxes and fired heaters.' },
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors for smelter off-gas ducts, preheater cyclones and other high-turbulence zones.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['norway', 'finland', 'germany', 'poland', 'netherlands'],
+    shipping: {
+      routes: [
+        { destination: 'Gothenburg (west coast)', route: 'Nhava Sheva → Suez Canal → North Sea', transit: QUOTED },
+        { destination: 'Northern Sweden (Luleå, Skellefteå)', route: 'Via Gothenburg by rail, or via Hamburg and a Baltic feeder', transit: QUOTED }
+      ],
+      notes: ['We agree the port and onward leg to northern sites with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) giving the material number to EN 10088',
+      'PMI certificate — alloy verified on receipt of raw material and again at final inspection',
+      'Dimensional inspection report against your drawing',
+      'Hardness and mechanical test reports; further tests where your specification calls for them, open to witnessing by your inspection body',
+      'Solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin; documentation in English'
+    ],
+    faq: [
+      {
+        q: "How does Sweden's green steel transition affect refractory anchor demand?",
+        a: 'It shifts the demand rather than ending it. Blast furnace relines come to an end as SSAB brings electric arc furnaces into production at Oxelösund (from Q2 2027) and Luleå (end of 2029), and each new furnace, ladle and secondary metallurgy unit starts with new refractory linings. LKAB pellet plants, the Rönnskär smelter, the refineries and cement kilns continue to need regular maintenance.'
+      },
+      {
+        q: 'Can Santura Engineering supply anchors for new electric arc furnace plants in Sweden?',
+        a: 'Yes. We manufacture castable and ceramic fibre anchors and stainless steel fibres to the lining specification, with EN 10204 3.1 certificates and PMI reports, typically through the refractory company or installation contractor. We have not yet completed a project in Sweden; our European references are cement plant supplies to CEMEX in Croatia, Spain and the Czech Republic.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Sweden?',
+        a: 'We ship from Nhava Sheva (JNPT), Mumbai, to Gothenburg, which serves the west-coast refineries and cracker directly; northern sites such as Luleå and Skellefteå are reached by rail from Gothenburg or by Baltic feeder from Hamburg. Transit time and freight are quoted per shipment.'
+      },
+      {
+        q: 'Which Swedish industries use refractory anchors?',
+        a: 'Steel (SSAB, Outokumpu Avesta, Ovako, Sandvik), iron ore pelletising (LKAB), copper smelting (Boliden Rönnskär), cement (Cementa Slite and Skövde), refining and petrochemicals (Preem, Borealis, Nynas), metal powders (Höganäs) and waste-to-energy plants.'
+      },
+      {
+        q: 'Do EU duties and CBAM apply to refractory anchors from India?',
+        a: 'Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, in its definitive phase since January 2026; your declarant reports the embedded emissions. The India–EU free trade agreement was concluded in January 2026 but is not yet in force and gives no CBAM exemption. Confirm classification, customs duty and VAT treatment with your customs broker.'
+      }
+    ]
+  },
+  {
+    // Phase 2 market. NO confirmed Santura project in Norway; European references (CEMEX) shown as on other EU pages.
+    // Norway is EEA/EFTA, not EU. Facts checked Dec 2026: Norwegian Customs — most goods duty-free, duties only on
+    // foodstuffs and textiles (so steel anchors already enter at 0% and TEPA gives no anchor-specific tariff gain);
+    // India-EFTA TEPA in force 1 Oct 2025; CBAM extended to Norway by EEA JC Decision 283/2026 (in force 18 Nov 2026),
+    // applying from 1 Jan 2027, and CN 7318/7326 are in CBAM scope; Brevik CCS inaugurated 18 Jun 2025, ~400 kt CO2/yr
+    // to Northern Lights; Hydro Sunndal is Europe's largest primary aluminium plant; Mongstad ~226,000 b/d. Per-plant
+    // smelter and ferroalloy capacities, the Elkem curtailment and Klemetsrud CCS status not confirmed — not used.
+    slug: 'norway',
+    code: 'NO',
+    hreflang: [{ tag: 'en-NO', locale: 'en' }],
+    sentenceNameEn: 'Norway',
+    keywords: ['refractory anchors Norway', 'ildfaste ankere', 'ferroalloy furnace anchors', 'aluminium smelter refractory'],
+    metaTitle: {
+      en: 'Refractory Anchors Norway | Santura Engineering',
+      ar: 'المراسي الحرارية في النرويج | Santura Engineering',
+      de: 'Feuerfestanker Norwegen | Santura Engineering',
+      tr: 'Refrakter Ankrajlar Norveç | Santura Engineering',
+      'pt-BR': 'Ancoragens Refratárias Noruega | Santura Engineering',
+      es: 'Anclajes Refractarios Noruega | Santura Engineering',
+      it: 'Ancoraggi Refrattari Norvegia | Santura Engineering',
+      fr: 'Ancrages Réfractaires Norvège | Santura Engineering',
+      pl: 'Kotwy Ogniotrwałe Norwegia | Santura Engineering',
+      nl: 'Vuurvaste Ankers Noorwegen | Santura Engineering'
+    },
+    h1: {
+      en: "Refractory Anchors for Norway's Smelters, Ferroalloy Plants & CCS-Equipped Cement Industry",
+      ar: 'مراسي حرارية لمصاهر النرويج ومصانع السبائك الحديدية وصناعة الإسمنت المزودة باحتجاز الكربون',
+      de: 'Feuerfestanker für Norwegens Hütten, Ferrolegierungswerke und Zementindustrie mit CO₂-Abscheidung',
+      tr: "Norveç'in İzabe Tesisleri, Ferroalaşım Fabrikaları ve Karbon Yakalamalı Çimento Sanayisi için Refrakter Ankrajlar",
+      'pt-BR': 'Ancoragens Refratárias para Fundições, Ferroligas e Indústria de Cimento com Captura de Carbono da Noruega',
+      es: 'Anclajes Refractarios para Fundiciones, Ferroaleaciones y la Industria Cementera con Captura de Carbono de Noruega',
+      it: 'Ancoraggi Refrattari per Fonderie, Impianti di Ferroleghe e Cemento con Cattura del Carbonio della Norvegia',
+      fr: 'Ancrages Réfractaires pour les Fonderies, les Ferroalliages et la Cimenterie avec Captage du Carbone en Norvège',
+      pl: 'Kotwy Ogniotrwałe dla Norweskich Hut, Zakładów Żelazostopów i Cementowni z Wychwytem CO₂',
+      nl: 'Vuurvaste Ankers voor de Noorse Smelterijen, Ferrolegeringsfabrieken en Cementindustrie met CO₂-afvang'
+    },
+    metaDescription: {
+      en: "Refractory anchors since 1980 for Norway's aluminium smelters, ferroalloy furnaces, cement kilns and refinery, with EN 10204 3.1. Export to 25+ countries.",
+      ar: 'مراسي حرارية منذ عام 1980 لمصاهر الألمنيوم وأفران السبائك الحديدية وأفران الإسمنت والمصفاة في النرويج، مع EN 10204 3.1. نصدّر إلى أكثر من 25 دولة.',
+      de: 'Feuerfestanker seit 1980 für Norwegens Aluminiumhütten, Ferrolegierungsöfen, Zementöfen und Raffinerie, mit Zeugnis 3.1. Export in über 25 Länder.',
+      tr: "1980'den beri Norveç'in alüminyum izabe tesisleri, ferroalaşım fırınları, çimento fırınları ve rafinerisi için EN 10204 3.1 belgeli ankrajlar. 25+ ülke.",
+      'pt-BR': 'Ancoragens refratárias desde 1980 para fundições de alumínio, fornos de ferroligas, cimenteiras e a refinaria da Noruega, com EN 10204 3.1. 25+ países.',
+      es: 'Anclajes refractarios desde 1980 para fundiciones de aluminio, hornos de ferroaleaciones, cementeras y la refinería de Noruega. EN 10204 3.1. 25+ países.',
+      it: 'Ancoraggi refrattari dal 1980 per fonderie di alluminio, forni per ferroleghe, cementifici e la raffineria norvegese, con EN 10204 3.1. 25+ paesi.',
+      fr: "Ancrages réfractaires depuis 1980 pour alumineries, fours de ferroalliages, fours à ciment et raffinerie de Norvège, certificats EN 10204 3.1. 25+ pays.",
+      pl: 'Kotwy ogniotrwałe od 1980 roku dla norweskich hut aluminium, pieców żelazostopów, pieców cementowych i rafinerii, z atestami EN 10204 3.1. 25+ krajów.',
+      nl: 'Vuurvaste ankers sinds 1980 voor Noorse aluminiumsmelterijen, ferrolegeringsovens, cementovens en de raffinaderij, met EN 10204 3.1. 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Refractory anchors with EN 10204 3.1 certificates for Norway's aluminium smelters, ferroalloy and silicon furnaces, cement kilns and petroleum plants — manufactured to drawing in India and shipped to Norway's west-coast and northern ports."
+    },
+    intro: {
+      en: "Norway's refractory demand comes from density rather than scale: along a single coastline sit Hydro's and Alcoa's aluminium smelters, a belt of ferroalloy and silicon smelters run by Elkem, Eramet, Finnfjord, Wacker and TiZir, the Brevik cement plant with the world's first industrial-scale cement carbon capture, the Mongstad refinery and the country's gas processing and LNG plants. Each runs furnaces and kilns that are relined on a regular cycle, usually through the international refractory companies and their contractors. We have not yet completed a project in Norway; our European references are with CEMEX."
+    },
+    regionalReferences: EUROPE_REFS,
+    spotlight: {
+      title: "Norway's smelter belt and what it means for refractory work",
+      paragraphs: [
+        'Aluminium smelters need anchors mainly in anode baking furnaces and casthouse furnaces, not in the electrolysis cells themselves. Ferroalloy and silicon smelters run submerged arc furnaces whose roofs, hoods, tapping launders and ladles use anchored castable, and every furnace reline brings an anchor package with fixed dates.',
+        "Norway is in the EEA and EFTA, not the EU. Norwegian Customs charges duty mainly on foodstuffs and textiles, so steel articles such as anchors generally enter duty-free, with 25% import VAT. The India–EFTA Trade and Economic Partnership Agreement (TEPA) has been in force since 1 October 2025; the India–EU agreement does not cover Norway.",
+        'From 1 January 2027 the EU Carbon Border Adjustment Mechanism also applies to imports into Norway, under EEA Joint Committee Decision No 283/2026. Anchors are usually classified under CN headings 7318 or 7326, which are within CBAM scope, so your declarant will report the embedded emissions. Confirm classification with your customs broker.'
+      ],
+      table: {
+        head: ['Sector', 'Plants', 'Where anchors are used'],
+        rows: [
+          ['Aluminium', 'Hydro Sunndal, Karmøy, Årdal, Husnes and Høyanger; Alcoa Mosjøen and Lista', 'Anode baking furnaces, casthouse melting and holding furnaces'],
+          ['Ferroalloys and silicon', 'Elkem (Salten, Thamshavn, Rana, Bjølvefossen, Bremanger), Eramet (Sauda, Porsgrunn, Kvinesdal), Finnfjord, Wacker Holla, TiZir Tyssedal', 'Furnace roofs and hoods, tapping launders, ladles, off-gas ducts'],
+          ['Cement', 'Norcem Brevik and Kjøpsvik (Heidelberg Materials)', 'Preheater cyclones, calciners, kiln hoods, coolers'],
+          ['Refining and gas', 'Equinor Mongstad, Kårstø, Nyhamna, Tjeldbergodden methanol, Hammerfest LNG', 'Fired heaters, reformers, sulphur recovery units'],
+          ['Waste-to-energy', 'Oslo (Klemetsrud), Bergen, Trondheim and others', 'Grates, boiler walls, combustion chambers']
+        ]
+      }
+    },
+    industries: [
+      {
+        name: 'Aluminium',
+        companies: ['Hydro', 'Alcoa'],
+        text: "Hydro runs five Norwegian smelters, with Sunndal the largest primary aluminium plant in Europe, and Alcoa runs Mosjøen and Lista. Anode baking furnaces at Årdal and Sunndal and the casthouses bring steady, non-cyclical refractory work."
+      },
+      {
+        name: 'Ferroalloys and silicon',
+        companies: ['Elkem', 'Eramet', 'Finnfjord', 'Wacker', 'TiZir'],
+        text: 'Ferrosilicon, silicon metal, manganese alloys and ilmenite smelting in submerged arc furnaces, with continuous refractory campaigns. Capacities quoted by producers are nameplate; output follows the European market.'
+      },
+      {
+        name: 'Cement',
+        companies: ['Heidelberg Materials (Norcem)'],
+        text: 'Norcem Brevik, where the world’s first industrial-scale cement carbon capture plant was inaugurated in June 2025 and captures about 400,000 tonnes of CO₂ a year for storage by Northern Lights, and Norcem Kjøpsvik in Nordland. The kilns themselves continue to need regular relining.'
+      },
+      {
+        name: 'Refining, gas and methanol',
+        companies: ['Equinor', 'Gassco', 'Shell'],
+        text: "Equinor's Mongstad refinery (about 226,000 barrels a day) is Norway's only crude oil refinery. The Kårstø and Nyhamna gas plants, the Tjeldbergodden methanol plant and Hammerfest LNG run heaters, reformers and sulphur recovery units with anchored linings."
+      },
+      {
+        name: 'Waste-to-energy and biorefining',
+        companies: ['Hafslund Celsio', 'BIR', 'Borregaard'],
+        text: "Waste-to-energy plants in Oslo, Bergen and Trondheim and Borregaard's biorefinery in Sarpsborg operate boilers and combustion chambers that need regular refractory maintenance."
+      }
+    ],
+    regions: [
+      { name: 'Western Norway (Sunndal, Årdal, Høyanger, Husnes, Karmøy, Sauda, Tyssedal, Mongstad)', text: 'The core of the aluminium and ferroalloy belt and the Mongstad refinery, reached through Bergen and other west-coast ports.' },
+      { name: 'Southern and eastern Norway (Brevik, Porsgrunn, Kvinesdal, Lista, Oslo)', text: 'Norcem Brevik, Eramet Porsgrunn and Kvinesdal, Alcoa Lista and the Oslo waste-to-energy plants.' },
+      { name: 'Mid and northern Norway (Thamshavn, Rana, Mosjøen, Salten, Finnsnes, Kjøpsvik, Hammerfest)', text: 'Elkem, Alcoa Mosjøen, Finnfjord, Norcem Kjøpsvik and Hammerfest LNG, served by coastal shipping.' },
+      { name: 'Ports', text: 'Deep-water ports along the whole coast; Bergen for the west-coast smelters, Oslo and the Grenland ports for the south-east.' }
+    ],
+    products: [
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors for ferroalloy furnace hoods, off-gas ducts and preheater cyclones.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for brick-lined anode baking furnaces and smelter walls.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for cement kiln hoods, coolers and lower-temperature ducts.' },
+      { slug: 'sepl-08-corrugated-bullhorn-anchors', reason: 'Corrugated bullhorn anchors for refinery heaters and reformer boxes.' },
+      { slug: 'sepl-24-fiber-stud-anchors', reason: 'Stud-welded anchors for ceramic fibre in reformers and fired heaters.' },
+      { slug: 'sepl-16-shear-connectors', reason: 'Shear connectors that hold refractory tiles on waste-to-energy boiler walls.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['sweden', 'finland', 'germany', 'netherlands'],
+    shipping: {
+      routes: [
+        { destination: 'Bergen and west-coast ports', route: 'Nhava Sheva → Suez Canal → North Sea', transit: QUOTED },
+        { destination: 'Oslo and the south-east', route: 'Nhava Sheva → Suez Canal → North Sea → Skagerrak', transit: QUOTED },
+        { destination: 'Mid and northern Norway', route: 'Via Bergen or Hamburg, then coastal feeder or road', transit: QUOTED }
+      ],
+      notes: ['We agree the port and coastal or road leg with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) giving the material number to EN 10088',
+      'PMI certificate — alloy verified on receipt of raw material and again at final inspection',
+      'Dimensional inspection report against your drawing',
+      'Hardness and mechanical test reports; further tests where your specification calls for them, open to witnessing by your inspection body',
+      'Solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin; documentation in English'
+    ],
+    faq: [
+      {
+        q: "Why are Norway's ferroalloy and aluminium smelters important for refractory anchors?",
+        a: 'Ferroalloy and silicon smelters run submerged arc furnaces whose roofs, hoods, tapping launders and ladles use anchored castable, relined in regular campaigns. Aluminium smelters need anchors mainly in anode baking furnaces and casthouse furnaces. With Hydro, Alcoa, Elkem, Eramet, Finnfjord, Wacker and TiZir along one coastline, Norway has one of Europe’s densest concentrations of this work.'
+      },
+      {
+        q: 'What duty applies to refractory anchors from India imported into Norway?',
+        a: 'Norway charges customs duty mainly on foodstuffs and textiles, so steel articles such as anchors generally enter duty-free; 25% import VAT applies. The India–EFTA Trade and Economic Partnership Agreement (TEPA) has been in force since 1 October 2025, and the India–EU agreement does not cover Norway. Confirm the tariff line with your customs broker.'
+      },
+      {
+        q: 'Does CBAM apply to refractory anchor imports into Norway?',
+        a: 'Yes, from 1 January 2027. EEA Joint Committee Decision No 283/2026 extends the EU Carbon Border Adjustment Mechanism to Norway and Iceland. Anchors are usually classified under CN headings 7318 or 7326, which are within CBAM scope, so the importer’s declarant reports the embedded emissions.'
+      },
+      {
+        q: 'What is the Brevik carbon capture plant?',
+        a: 'Norcem Brevik, owned by Heidelberg Materials, is the world’s first industrial-scale carbon capture plant in the cement industry. It was inaugurated in June 2025, captures about 400,000 tonnes of CO₂ a year and ships it to Northern Lights for storage under the North Sea. The cement kiln itself continues to need regular refractory maintenance.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Norway?',
+        a: 'We ship from Nhava Sheva (JNPT), Mumbai, to Bergen for the west-coast smelters or to Oslo for the south-east, with coastal feeder or road transport to mid and northern Norway. Transit time and freight are quoted per shipment, and every consignment carries its 3.1 certificates, PMI reports and certificate of origin. We have not yet completed a project in Norway; our European references are with CEMEX.'
+      }
+    ]
+  },
+  {
+    // Phase 2 market. NO confirmed Santura project in Finland; European references (CEMEX) shown as on other EU pages.
+    // Facts checked Dec 2026: Outokumpu Tornio is the world's only fully integrated stainless steel site (Kemi chrome
+    // mine → ferrochrome → two melt shop lines → hot and cold rolling); biocoke agglomeration plant inaugurated
+    // 14 Aug 2026, up to 82,000 t CO2/yr. Boliden Harjavalta 2025: 162 kt copper, 34 kt nickel (Boliden site page);
+    // flash smelting was first applied at Harjavalta. SSAB Raahe: the planned new mini-mill was dropped (Yle); SSAB
+    // intends to convert the existing blast furnace plant to EAF, no investment decision or timetable — brief's
+    // "massive new-installation demand" not used. Neste Porvoo is Finland's only crude refinery (Naantali closed);
+    // turnaround Aug–Oct 2026. Borealis Porvoo cracker 430 kt ethylene / 263 kt propylene nameplate (Borealis 2024).
+    // Finnsementti (CRH): kilns at Parainen and Lappeenranta, slag grinding at Raahe. Metsä Fibre Kemi 1.5 Mt pulp.
+    // Finnish VAT 25.5% since 1 Sep 2024. CN 7318/7326 ARE in CBAM scope (brief wrong). Not used (unconfirmed or
+    // contradicted): Tornio 1.5 Mt/1,200 kt figures, Äänekoski 1.3 Mt, St1 methanol/Lappeenranta CCS status,
+    // "Western Europe's only nickel smelter", 30–35 day transit, REACH, "44 years", EN 993 / EN ISO 13765. No fi locale.
+    slug: 'finland',
+    code: 'FI',
+    hreflang: [{ tag: 'en-FI', locale: 'en' }],
+    sentenceNameEn: 'Finland',
+    keywords: ['refractory anchors Finland', 'tulenkestävät ankkurit', 'stainless steel EAF anchors', 'smelter refractory anchors'],
+    metaTitle: {
+      en: 'Refractory Anchors Finland | Santura Engineering',
+      ar: 'المراسي الحرارية في فنلندا | Santura Engineering',
+      de: 'Feuerfestanker Finnland | Santura Engineering',
+      tr: 'Refrakter Ankrajlar Finlandiya | Santura Engineering',
+      'pt-BR': 'Ancoragens Refratárias Finlândia | Santura Engineering',
+      es: 'Anclajes Refractarios Finlandia | Santura Engineering',
+      it: 'Ancoraggi Refrattari Finlandia | Santura Engineering',
+      fr: 'Ancrages Réfractaires Finlande | Santura Engineering',
+      pl: 'Kotwy Ogniotrwałe Finlandia | Santura Engineering',
+      nl: 'Vuurvaste Ankers Finland | Santura Engineering'
+    },
+    h1: {
+      en: "Refractory Anchors for Finland's Stainless Steel, Smelting & Heavy Industry",
+      ar: 'مراسي حرارية لصناعة الفولاذ المقاوم للصدأ والصهر والصناعات الثقيلة في فنلندا',
+      de: 'Feuerfestanker für Finnlands Edelstahl-, Hütten- und Schwerindustrie',
+      tr: "Finlandiya'nın Paslanmaz Çelik, İzabe ve Ağır Sanayisi için Refrakter Ankrajlar",
+      'pt-BR': 'Ancoragens Refratárias para o Aço Inoxidável, as Fundições e a Indústria Pesada da Finlândia',
+      es: 'Anclajes Refractarios para el Acero Inoxidable, las Fundiciones y la Industria Pesada de Finlandia',
+      it: "Ancoraggi Refrattari per l'Acciaio Inox, le Fonderie e l'Industria Pesante della Finlandia",
+      fr: "Ancrages Réfractaires pour l'Acier Inoxydable, les Fonderies et l'Industrie Lourde de Finlande",
+      pl: 'Kotwy Ogniotrwałe dla Fińskiego Przemysłu Stali Nierdzewnej, Hutnictwa i Przemysłu Ciężkiego',
+      nl: 'Vuurvaste Ankers voor de Finse Roestvaststaal-, Smelt- en Zware Industrie'
+    },
+    metaDescription: {
+      en: "Refractory anchors since 1980 for Finland's stainless steel plant, copper-nickel smelter, refinery and cement kilns, with EN 10204 3.1. 25+ countries.",
+      ar: 'مراسي حرارية منذ عام 1980 لمصنع الفولاذ المقاوم للصدأ ومصهر النحاس والنيكل والمصفاة وأفران الإسمنت في فنلندا، مع EN 10204 3.1. أكثر من 25 دولة.',
+      de: 'Feuerfestanker seit 1980 für Finnlands Edelstahlwerk, Kupfer- und Nickelhütte, Stahlwerk, Raffinerie und Zementöfen, mit Zeugnis 3.1. 25+ Exportländer.',
+      tr: "1980'den beri Finlandiya'nın paslanmaz çelik tesisi, bakır-nikel izabesi, rafinerisi ve çimento fırınları için EN 10204 3.1 belgeli ankrajlar. 25+ ülke.",
+      'pt-BR': 'Ancoragens refratárias desde 1980 para a aciaria inox, a fundição de cobre e níquel, a refinaria e cimenteiras da Finlândia. EN 10204 3.1. 25+ países.',
+      es: 'Anclajes refractarios desde 1980 para la acería inox, la fundición de cobre y níquel, la refinería y cementeras de Finlandia. EN 10204 3.1. 25+ países.',
+      it: "Ancoraggi refrattari dal 1980 per l'acciaieria inox, la fonderia di rame e nichel, la raffineria e i cementifici finlandesi, con EN 10204 3.1. 25+ paesi.",
+      fr: "Ancrages réfractaires depuis 1980 pour l'aciérie inox, la fonderie cuivre-nickel, la raffinerie et les cimenteries de Finlande. EN 10204 3.1. 25+ pays.",
+      pl: 'Kotwy ogniotrwałe od 1980 roku dla fińskiej stalowni nierdzewnej, huty miedzi i niklu, rafinerii i cementowni, z atestami EN 10204 3.1. Ponad 25 krajów.',
+      nl: 'Vuurvaste ankers sinds 1980 voor de Finse roestvaststaalfabriek, koper- en nikkelsmelterij, raffinaderij en cementovens, met EN 10204 3.1. 25+ landen.'
+    },
+    heroSubheading: {
+      en: "Refractory anchors with EN 10204 3.1 certificates for Finland's integrated stainless steel plant, copper and nickel smelter, blast furnace steelworks, refinery, cracker, cement kilns and pulp mills — manufactured to drawing in India in the same austenitic grades Finland's stainless industry produces."
+    },
+    intro: {
+      en: "Finland's refractory demand is concentrated in a handful of large, continuously running sites: Outokumpu's integrated stainless steel plant at Tornio, Boliden's copper and nickel smelter at Harjavalta, SSAB's blast furnace steelworks at Raahe, Neste's Porvoo refinery with the neighbouring steam cracker, Finnsementti's cement kilns at Parainen and Lappeenranta, and the country's pulp mills and waste-to-energy plants. There is no Finnish refractory anchor manufacturer, so anchors reach these sites through the international refractory companies and their installation contractors. We have not yet completed a project in Finland; our European references are with CEMEX."
+    },
+    regionalReferences: EUROPE_REFS,
+    spotlight: {
+      title: "Finland's stainless steel and smelting cluster and what it means for refractory work",
+      paragraphs: [
+        "Outokumpu's Tornio site is the only fully integrated stainless steel plant in the world: chrome ore from the Kemi mine is smelted into ferrochrome, which goes molten into the stainless steel melt shop, followed by hot and cold rolling at the same site. Ferrochrome furnaces, electric arc furnaces, AOD converters, ladles and tundishes all use anchored refractory linings. The austenitic grades that Tornio produces, such as 304 and 310 types, are the same grade families our stainless steel anchors are made from.",
+        "SSAB plans to replace the blast furnaces at Raahe with electric arc furnaces as the third step of its Nordic transformation, after Oxelösund and Luleå in Sweden, but no investment decision or timetable has been announced. Until then, the blast furnaces, converters, ladles and casters continue to need regular relining.",
+        'Finland is an EU member state. Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, in its definitive phase since January 2026; your declarant reports the embedded emissions. The India–EU free trade agreement was concluded on 27 January 2026 but is not yet in force and gives no CBAM exemption. Import VAT in Finland is 25.5%. Confirm classification and customs duty with your customs broker.'
+      ],
+      table: {
+        head: ['Sector', 'Plants', 'Where anchors are used'],
+        rows: [
+          ['Stainless steel and ferrochrome', 'Outokumpu Tornio', 'Ferrochrome furnaces, EAF roofs and ancillaries, AOD converters, ladles, tundishes'],
+          ['Copper and nickel smelting', 'Boliden Harjavalta', 'Flash smelting furnaces, converters, anode and electric furnaces, off-gas ducts'],
+          ['Steel', 'SSAB Raahe', 'Blast furnace ancillaries, converters, ladles, casters, reheating furnaces'],
+          ['Refining and petrochemicals', 'Neste Porvoo refinery; Porvoo steam cracker (Borealis)', 'Fired heaters, FCC units, cracker fireboxes'],
+          ['Cement', 'Finnsementti (CRH) Parainen and Lappeenranta', 'Preheater cyclones, calciners, kiln hoods, coolers'],
+          ['Pulp and energy', 'Metsä Fibre, UPM and Stora Enso pulp mills; waste-to-energy plants', 'Lime kilns, recovery and power boilers, combustion chambers']
+        ]
+      }
+    },
+    industries: [
+      {
+        name: 'Stainless steel and ferrochrome',
+        companies: ['Outokumpu'],
+        text: "Tornio combines the Kemi chrome mine, ferrochrome smelting and two stainless steel melt shop lines at one site. A biocoke agglomeration plant inaugurated in August 2026, cutting up to 82,000 tonnes of CO₂ a year, shows the site's continuing investment."
+      },
+      {
+        name: 'Copper and nickel smelting',
+        companies: ['Boliden'],
+        text: 'Harjavalta, where flash smelting was first applied industrially, produced about 162,000 tonnes of copper and 34,000 tonnes of nickel in 2025. Flash smelting furnaces, converters and anode furnaces run at very high temperatures and are relined on a regular cycle.'
+      },
+      {
+        name: 'Steel',
+        companies: ['SSAB'],
+        text: "SSAB Raahe is Finland's blast furnace steelworks, producing heavy plate and strip. SSAB intends to move it to electric arc furnaces later, with no investment decision yet; meanwhile blast furnace, converter and ladle relining continues."
+      },
+      {
+        name: 'Refining and petrochemicals',
+        companies: ['Neste', 'Borealis'],
+        text: "Neste's Porvoo refinery is Finland's only crude oil refinery since Naantali closed, and completed a major turnaround in autumn 2026. The neighbouring steam cracker, with a nameplate capacity of 430,000 tonnes of ethylene a year, uses anchored linings in its furnaces."
+      },
+      {
+        name: 'Cement',
+        companies: ['Finnsementti (CRH)'],
+        text: "Finnsementti, part of CRH, runs Finland's cement kilns at Parainen and Lappeenranta and a slag grinding plant at Raahe. Preheater cyclones, calciners, kiln hoods and coolers use castable held by Y- and V-anchors."
+      },
+      {
+        name: 'Pulp and waste-to-energy',
+        companies: ['Metsä Fibre', 'UPM', 'Stora Enso'],
+        text: "Finland's pulp mills, including Metsä Fibre's Kemi bioproduct mill (1.5 million tonnes of pulp a year) and Äänekoski, run lime kilns and recovery and power boilers with refractory linings, alongside the country's waste-to-energy plants."
+      }
+    ],
+    regions: [
+      { name: 'Lapland and the Bothnian Bay (Tornio, Kemi, Raahe, Oulu)', text: 'Outokumpu Tornio, the Kemi mine and pulp mill, and SSAB Raahe, served by the northern Gulf of Bothnia ports.' },
+      { name: 'Satakunta and the west coast (Harjavalta, Pori, Rauma)', text: 'Boliden Harjavalta and west-coast pulp and paper mills, reached through the ports of Pori and Rauma.' },
+      { name: 'Uusimaa and the south-east (Porvoo, Lappeenranta, Kotka)', text: 'The Porvoo refinery and cracker, the Lappeenranta cement plant and south-eastern pulp mills, near the ports of Helsinki and HaminaKotka.' },
+      { name: 'Southwest Finland (Parainen, Turku)', text: 'The Parainen cement plant, reached through the port of Turku.' }
+    ],
+    products: [
+      { slug: 'sepl-13-corrugated-v-round-anchors', reason: 'Corrugated round anchors for ferrochrome furnace hoods, EAF ancillaries and smelter off-gas ducts.' },
+      { slug: 'sepl-02-brick-supports-consoles', reason: 'Consoles and brick supports for brick-lined smelter and furnace walls.' },
+      { slug: 'sepl-06-split-y-anchors', reason: 'The most widely used castable anchor, for ladle covers, blast furnace ancillaries, ducts and cement preheaters.' },
+      { slug: 'sepl-07-v-anchors', reason: 'Simple V-anchors for cement kiln hoods, coolers and lime kiln hoods.' },
+      { slug: 'sepl-08-corrugated-bullhorn-anchors', reason: 'Corrugated bullhorn anchors for refinery heaters, FCC units and cracker furnaces.' },
+      { slug: 'sepl-16-shear-connectors', reason: 'Shear connectors that hold refractory on boiler walls in power and waste-to-energy boilers.' }
+    ],
+    alsoSupplied: ['refractory-anchors', 'steel-fibres', 'mineral-wool', 'insulation-pins', 'ceramic-gaskets', 'observation-peep-doors'],
+    nearby: ['sweden', 'norway', 'germany', 'poland'],
+    shipping: {
+      routes: [
+        { destination: 'Helsinki and HaminaKotka (south)', route: 'Nhava Sheva → Suez Canal → North European hub → Baltic feeder', transit: QUOTED },
+        { destination: 'Pori and Rauma (west coast)', route: 'Via a North European hub and Baltic feeder', transit: QUOTED },
+        { destination: 'Northern Finland (Tornio, Kemi, Oulu, Raahe)', route: 'Via a Gulf of Bothnia port, or a southern port and rail', transit: QUOTED }
+      ],
+      notes: ['We agree the port and onward leg to northern sites with your freight forwarder.', PACKING]
+    },
+    documents: [
+      'Original mill test certificates (EN 10204 3.1) giving the material number to EN 10088',
+      'PMI certificate — alloy verified on receipt of raw material and again at final inspection',
+      'Dimensional inspection report against your drawing',
+      'Hardness and mechanical test reports; further tests where your specification calls for them, open to witnessing by your inspection body',
+      'Solution-annealing certificate',
+      'Commercial invoice, packing list and Certificate of Origin; documentation in English'
+    ],
+    faq: [
+      {
+        q: "Why is Finland's stainless steel industry relevant to refractory anchors?",
+        a: "Outokumpu Tornio is the world's only fully integrated stainless steel plant, running ferrochrome furnaces, electric arc furnaces, AOD converters, ladles and tundishes that all use anchored refractory linings. Stainless steel anchors are made from austenitic grades such as 304 and 310 types, the same grade families Tornio produces, and each of our deliveries carries the original 3.1 mill certificate and a PMI report."
+      },
+      {
+        q: 'What duties and rules apply to refractory anchors imported from India into Finland?',
+        a: 'Finland applies the EU Common Customs Tariff. Anchors are usually classified under CN headings 7318 or 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism, so your declarant reports the embedded emissions. The India–EU free trade agreement was concluded in January 2026 but is not yet in force; until it is, standard EU duty rates apply. Confirm the tariff line with your customs broker.'
+      },
+      {
+        q: 'What makes Boliden Harjavalta important for refractory work?',
+        a: 'Harjavalta is where flash smelting was first applied industrially, and in 2025 it produced about 162,000 tonnes of copper and 34,000 tonnes of nickel. Flash smelting furnaces, converters, anode furnaces and off-gas ducts run at very high temperatures in aggressive conditions and are relined on a regular cycle, using anchored castable and brick supports.'
+      },
+      {
+        q: 'How are refractory anchors shipped from India to Finland?',
+        a: 'We ship from Nhava Sheva (JNPT), Mumbai, via the Suez Canal to a North European hub, then by Baltic feeder to Helsinki or HaminaKotka in the south, Pori or Rauma on the west coast, or a Gulf of Bothnia port for Tornio, Kemi and Raahe. Transit time and freight are quoted per shipment. We have not yet completed a project in Finland; our European references are with CEMEX.'
+      },
+      {
+        q: "What is Finland's VAT rate on imported refractory anchors?",
+        a: "Finland's standard VAT rate is 25.5%, raised from 24% on 1 September 2024, and it applies to imports. VAT-registered businesses can normally deduct import VAT in their periodic VAT return. Confirm the treatment for your company with your customs broker or tax adviser."
+      }
     ]
   },
   {

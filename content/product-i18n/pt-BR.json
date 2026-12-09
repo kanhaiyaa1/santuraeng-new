@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Grampos para tijolos",
+    "sepl-02-brick-supports-consoles": "Suportes para tijolos / consoles",
+    "sepl-03-brick-claws": "Garras para tijolos",
+    "sepl-04-scissor-clips": "Clipes tesoura",
+    "sepl-05-tie-back-anchors": "Ancoragens de amarração",
+    "sepl-06-split-y-anchors": "Ancoragens Y bipartidas",
+    "sepl-07-v-anchors": "Ancoragens V",
+    "sepl-08-corrugated-bullhorn-anchors": "Ancoragens bullhorn corrugadas",
+    "sepl-09-corrugated-h-anchors": "Ancoragens H corrugadas",
+    "sepl-10-y-anchors-flat": "Ancoragens Y (planas)",
+    "sepl-11-flat-sectioned-anchors": "Ancoragens de seção plana",
+    "sepl-13-corrugated-v-round-anchors": "Ancoragens V redondas corrugadas",
+    "sepl-14-multipurpose-anchors": "Ancoragens multiuso",
+    "sepl-15-moveable-anchors": "Ancoragens móveis",
+    "sepl-16-shear-connectors": "Conectores de cisalhamento",
+    "sepl-17-round-y-anchors": "Ancoragens Y redondas",
+    "sepl-18-strip-corrugated-anchors": "Ancoragens de fita corrugada",
+    "sepl-19-miscellaneous-anchors": "Ancoragens diversas",
+    "sepl-20-dual-pin-anchors": "Ancoragens de pino duplo",
+    "sepl-21-v-anchor-with-nut": "Ancoragem V com porca",
+    "sepl-22-screw-on-anchors": "Ancoragens rosqueadas",
+    "sepl-23-slit-stud-anchors": "Pinos fendidos",
+    "sepl-24-fiber-stud-anchors": "Pinos para fibra",
+    "sepl-25-threaded-studs": "Pinos roscados",
+    "sepl-26-ceramic-ferrule-washers": "Arruelas férula cerâmicas",
+    "sepl-27-melt-extract-needles": "Agulhas de extração por fusão",
+    "sepl-28-cold-drawn-needles-straight": "Agulhas trefiladas a frio (retas)",
+    "sepl-29-cold-drawn-needles-hooked": "Agulhas trefiladas a frio (com ganchos)",
+    "sepl-30-cold-drawn-needles-wavy": "Agulhas trefiladas a frio (onduladas)",
+    "washers": "Arruelas, placas e clipes de montagem"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Nossas ancoragens refratárias seguram muito bem o tijolo isolante. Para tijolos de alta densidade, podem ser usadas ancoragens mais pesadas." },
+      { "type": "paragraph", "text": "Nos desenhos abaixo você vê ancoragens com pontas afiadas e com pontas normais. As pontas afiadas são usadas quando a ancoragem é cravada a martelo no tijolo. As pontas normais são usadas em tijolos com furos já feitos." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "A Santura Engineering fabrica ancoragens refratárias sob medida conforme as exigências dos clientes. Garantimos que os desenhos estejam bem compreendidos antes de iniciar a fabricação. Essas peças têm muitos nomes, como consoles, suportes para tijolos, «sharks» e cantoneiras de apoio. A Santura Engineering tem anos de experiência em fabricação e na otimização do fluxo de produção para entregar o melhor resultado." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "As garras para tijolos distribuem a carga de forma uniforme sobre a cabeça da ancoragem. Estão disponíveis com até 80 mm de largura e 9 mm de espessura. No modelo reto, oferecemos larguras de até 122 mm e espessuras de até 11 mm. Naturalmente, também fabricamos conforme os projetos dos clientes." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Essas ancoragens refratárias são usadas quando o tijolo é posicionado a partir da parede ou do teto." },
+      { "type": "paragraph", "text": "Os desenhos estão abaixo." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "As ancoragens de amarração são ótimas para pendurar o isolamento de tijolos no revestimento. Uma base robusta dá apoio firme ao material refratário." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "As ancoragens Y são os sistemas de ancoragem mais comuns e muito usados pelo baixo custo e pela disponibilidade. Servem para refratários leves a densos. Podem ser soldadas com pistola, o que reduz muito o tempo de instalação. Em larguras acima de 16 mm, a base é reduzida." },
+      { "type": "paragraph", "text": "As ancoragens Y geralmente são corrugadas para segurar melhor o refratário. Podem ser feitos diferentes tipos de corrugação. Abaixo há exemplos dessas ancoragens." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Esta ancoragem refratária em forma de V é um sistema de ancoragem simples e padrão. É usada com refratários leves a muito densos. Em aplicações com choque térmico, recomenda-se fortemente adicionar fibras de aço inoxidável ao material refratário. Essas ancoragens foram projetadas para os métodos tradicionais de soldagem." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Essas ancoragens refratárias são corrugadas e usadas com refratários de densidade leve e média. São típicas da indústria de cimento e da indústria de metais ferrosos e não ferrosos. Algumas dessas ancoragens podem ser soldadas com pistola; as demais são soldadas manualmente." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Essas ancoragens refratárias foram projetadas especialmente para soldagem manual e podem ser usadas com refratários leves a densos." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Essas ancoragens refratárias têm seção plana para diversas aplicações, principalmente com refratários leves a médios. Podem ser feitas com duas ou três pontas. Após a soldagem e a instalação, as pontas são dobradas para fora a partir do centro. Recomenda-se adicionar fibras de reforço ao material refratário." },
+      { "type": "paragraph", "text": "As ancoragens podem ser soldadas manualmente ou com pistola na carcaça de aço. Após a soldagem, uma camada isolante pode ser passada sobre as pontas até a carcaça. Em seguida, as pontas podem ser abertas, o que melhora a transmissão de esforços do concreto refratário para as ancoragens." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "As ancoragens de seção plana são usadas em diversas aplicações, principalmente com refratários leves a médios. Podem ser feitas com duas ou três pontas. Após a soldagem e a instalação, as pontas são dobradas para fora a partir do centro. Recomenda-se adicionar fibras de reforço ao material refratário." },
+      { "type": "paragraph", "text": "As ancoragens podem ser soldadas manualmente ou com pistola na carcaça de aço. Após a soldagem, uma camada isolante pode ser passada sobre as pontas até a carcaça. Em seguida, as pontas podem ser abertas, o que melhora a transmissão de esforços do concreto refratário para as ancoragens." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Essas ancoragens têm seção redonda e são corrugadas para aumentar a fixação no refratário. São adequadas para soldagem com pistola e usadas com refratários de densidade leve, média e alta." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Essas ancoragens servem para todos os tipos de refratários. São soldadas de forma tradicional e também são ideais como ancoragens móveis em fornos rotativos. Recomendam-se fibras de reforço para resistência ao choque térmico." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "As ancoragens refratárias móveis são muito usadas em fornos rotativos, onde as tensões no refratário provocam movimentos. Essas ancoragens ficam fixas durante a instalação, mas se tornam móveis em operação. Assim, acompanham o material refratário quando ele se desloca durante a operação, o que reduz as tensões no refratário." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Os conectores de cisalhamento sustentam as placas cerâmicas refratárias que protegem as paredes de tubos do forno em incineradores. A Santura Engineering oferece conectores de cisalhamento em vários formatos e tamanhos e em diferentes ligas." },
+      { "type": "paragraph", "text": "Conector de cisalhamento com fluxo de alumínio para soldagem de pinos" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Essas ancoragens refratárias foram projetadas para soldagem com pistola nas paredes de tubos de caldeiras. O formato plano sustenta melhor o concreto em áreas com material pesado." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "Esta seção reúne uma seleção de ancoragens refratárias comuns usadas em diversas aplicações." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "A ancoragem de pino duplo é uma ancoragem refratária redonda usada na camada isolante. É econômica e versátil. Pode ser fabricada reta ou corrugada para refratários de densidade leve a média. Pode ser soldada manualmente, aparafusada ou enganchada, e soldada por pino na placa." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Este sistema é uma ancoragem refratária em V soldada a uma porca, o que permite rosqueá-la sobre uma camada isolante de concreto. Quase todas as ancoragens podem ser soldadas a porcas de vários tamanhos." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Essas ancoragens refratárias são chamadas de ancoragens rosqueadas. Suas vantagens são instalação rápida, baixo custo e pronta disponibilidade." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Os pinos fendidos são ancoragens muito práticas e econômicas para concretos leves e são adequados para soldagem a arco rápida." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "Os pinos para fibra SEPL-24 são a principal fixação mecânica dos revestimentos de manta e módulos de fibra cerâmica contra a face interna de carcaças de fornos, paredes de fornos de processo e invólucros de vasos. A ancoragem é um pino cilíndrico, de seção redonda e dimensionalmente estável sob ciclos térmicos repetidos, soldado diretamente na chapa em uma única descarga de arco. Sem furação prévia, sem rosca e sem parafusos. O resultado é uma malha de ancoragens rápida, uniforme e densa, que segura firmemente várias camadas de isolamento de fibra cerâmica contra a face quente sem que a fibra ceda, descole ou seja arrancada pelas variações de tiragem e pressão em operação." },
+      { "type": "paragraph", "text": "Cada pino SEPL-24 é usado com uma arruela férula cerâmica, encaixada na ponta do pino depois que as camadas de fibra são espetadas. O corpo cerâmico da férula interrompe a condução de calor entre a fibra do lado quente e o pino metálico, eliminando a ponte térmica no ponto de ancoragem. Se não for tratada, essa ponte térmica cria pontos quentes na carcaça externa e acelera sua corrosão." },
+      { "type": "paragraph", "text": "Os pinos para fibra SEPL-24 são trefilados e usinados a partir de fio-máquina nas ligas abaixo. A escolha da liga depende da temperatura de operação do forno, da atmosfera na face quente (oxidante, redutora, carburizante, sulfetante) e da vida útil exigida." },
+      { "type": "paragraph", "text": "Ligas especiais, como Alloy 601, Haynes 230 e outras de alto desempenho, estão disponíveis sob consulta. Envie suas condições de operação à nossa equipe técnica para uma recomendação de liga." },
+      { "type": "paragraph", "text": "Um sistema completo de revestimento de fibra cerâmica SEPL-24 é instalado nesta sequência:" },
+      { "type": "list", "items": [
+        "Preparação da carcaça: a carcaça do forno ou o invólucro de aço é limpo até o metal nu nas zonas de ancoragem. A malha de pinos é marcada conforme a densidade de ancoragem necessária (normalmente 400–900 pinos/m², dependendo do peso da manta e das condições de operação).",
+        "Soldagem dos pinos: cada pino SEPL-24 é colocado em uma pistola de soldagem de pinos. A pistola é encostada na carcaça e acionada; o pino é soldado em menos de um segundo por arco elevado. A solda é de penetração total: o pino passa a fazer parte da carcaça e não é uma fixação superficial. Não são necessárias ferramentas especiais nem furos na carcaça.",
+        "Espetagem da fibra: tiras de manta ou módulos pré-cortados de fibra cerâmica são espetados na malha de pinos, camada por camada, até a espessura de isolamento desejada. O pino mantém as camadas alinhadas e impede que a manta ceda antes da colocação da férula.",
+        "Colocação da férula: uma arruela férula cerâmica é empurrada sobre a ponta do pino e assentada contra a face externa da última camada de fibra, travando todo o conjunto sob compressão. O corpo cerâmico isola o pino metálico das temperaturas máximas da face quente e retém mecanicamente todo o pacote de fibra.",
+        "Capa plástica opcional: durante o transporte e a obra, pode ser colocada uma capa plástica em cada pino para proteger as pessoas e a ponta do pino antes da instalação das camadas de fibra."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "Os pinos roscados SEPL-25 são usados quando a ancoragem precisa atravessar módulos de fibra cerâmica pré-formados em vez de manta solta. Há duas variantes de haste: lisa, para pacotes de manta padrão, e corrugada, cuja superfície ondulada cria travamento mecânico com a fibra ao redor e reduz o risco de arrancamento por vibração ou picos de pressão." },
+      { "type": "paragraph", "text": "A ponta recartilhada na extremidade livre segura melhor a arruela férula cerâmica e evita que ela suba ou se solte em operação. Os pinos estão disponíveis para aparafusar (em uma porca-base soldada previamente) e para soldar, servindo tanto para obras novas quanto para manutenções com acesso limitado à carcaça." },
+      { "type": "list", "items": [
+        "Variantes: haste lisa, haste corrugada, ponta recartilhada",
+        "Fixação: aparafusada (rosca M10, M12, M16) ou soldada por pino",
+        "Ligas: SS304, SS310, Inconel 600",
+        "Aplicações: módulos de fibra cerâmica, risers de unidades FCC, revestimentos de dutos de caldeiras, ciclones de pré-aquecedores de cimento"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "As agulhas de extração por fusão são as fibras mais usadas na indústria de refratários, por serem amplamente aceitas e econômicas. São oferecidas em várias ligas, comprimentos e diâmetros e escoam facilmente pelas mangueiras." },
+      { "type": "paragraph", "text": "Vantagens das fibras de reforço:" },
+      { "type": "list", "items": [
+        "Alta resistência ao choque térmico",
+        "Limitação de trincas",
+        "Alta resistência ao estouro",
+        "Alta resistência à vibração",
+        "Maior capacidade de carga em seções monolíticas"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "As agulhas trefiladas a frio são conhecidas pela resistência, obtida com a trefilação a frio. O aço inoxidável não pode ser endurecido por tratamento térmico, por isso a trefilação a frio é a solução. São obtidas por corte e se incorporam facilmente ao material. Medidas usuais: comprimento 25–35 mm, diâmetro 0,3–0,7 mm, resistência à tração acima de 650 MPa." },
+      { "type": "paragraph", "text": "Vantagens das fibras de reforço:" },
+      { "type": "list", "items": [
+        "Alta resistência ao choque térmico",
+        "Limitação de trincas",
+        "Alta resistência ao estouro",
+        "Alta resistência à vibração",
+        "Maior capacidade de carga em seções monolíticas"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "As fibras de aço com pontas em gancho são feitas com arame de aço de baixo carbono de alta qualidade, o que garante boa tenacidade a preço baixo." },
+      { "type": "paragraph", "text": "Vantagens das fibras de reforço:" },
+      { "type": "list", "items": [
+        "Alta resistência ao choque térmico",
+        "Limitação de trincas",
+        "Alta resistência ao estouro",
+        "Alta resistência à vibração",
+        "Maior capacidade de carga em seções monolíticas"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Essas fibras têm as mesmas características das agulhas retas trefiladas a frio, mas são onduladas para dar a maior resistência ao refratário." },
+      { "type": "paragraph", "text": "Vantagens das fibras de reforço:" },
+      { "type": "list", "items": [
+        "Alta resistência ao choque térmico",
+        "Limitação de trincas",
+        "Alta resistência ao estouro",
+        "Alta resistência à vibração",
+        "Maior capacidade de carga em seções monolíticas"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "A Santura Engineering fornece muitos tipos de arruelas, placas e clipes para ancoragens refratárias e aplicações gerais." },
+      { "type": "paragraph", "text": "Fabricamos arruelas redondas e quadradas (com e sem rosca), arruelas retangulares, arruelas retangulares roscadas e clipes de montagem que são encaixados sobre os pinos para segurar o revestimento durante a instalação." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Isolamento de baixa temperatura, ancoragens do lado frio",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Uso geral em temperatura média, atmosferas não agressivas",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Atmosferas oxidantes; ciclos intermitentes em alta temperatura",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Fornos de processo, seções radiantes de reformadores, instalações padrão de fibra cerâmica",
+    "High-temperature oxidising service with excellent creep resistance": "Serviço oxidante em alta temperatura com excelente resistência à fluência",
+    "Corrosive or mildly reducing process atmospheres": "Atmosferas de processo corrosivas ou levemente redutoras",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Atmosferas carburizantes: fornos de craqueamento petroquímico, fornos de carbonização",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Reformadores de alta temperatura, fornos de craqueamento de etileno, serviço fortemente oxidante",
+    "High-temperature applications with creep loading; hydrogen service": "Aplicações de alta temperatura com carga de fluência; serviço com hidrogênio"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Cerâmica de alta alumina (Al₂O₃ ≥ 60 %)"
+  }
+}

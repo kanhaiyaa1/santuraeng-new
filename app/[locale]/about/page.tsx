@@ -8,6 +8,7 @@ import PageHeader from '@/components/PageHeader';
 import Image from 'next/image';
 import { ABOUT_GALLERY, PHOTOS } from '@/lib/photos';
 import PhotoGrid from '@/components/PhotoGrid';
+import CountrySelector from '@/components/home/CountrySelector';
 
 type Props = { params: { locale: string } };
 type Milestone = { year: string; title: string; text: string };
@@ -138,6 +139,9 @@ export default async function AboutPage({ params: { locale } }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Country landing pages (same section that used to be on the home page) */}
+      <CountrySelector />
     </main>
   );
 }

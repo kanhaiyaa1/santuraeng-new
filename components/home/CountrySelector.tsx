@@ -14,18 +14,18 @@ export default function CountrySelector() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
         <ul className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {PHASE1_COUNTRIES.map((c) => {
+          {/* One card per country: Belgium and Canada keep their first (default) language entry. */}
+          {PHASE1_COUNTRIES.filter((c, i, all) => all.findIndex((x) => x.code === c.code) === i).map((c) => {
             const label = (
               <>
                 <span className={`fi fi-${c.code.toLowerCase()} shrink-0 rounded-sm text-2xl shadow-sm`} aria-hidden="true" />
                 <span className="min-w-0">
                   <span className="block truncate font-semibold text-ink">{t(`names.${c.code}`)}</span>
-                  {c.language && <span className="block text-xs text-ink-muted">{t(`languages.${c.language}`)}</span>}
                 </span>
               </>
             );
             return (
-              <li key={`${c.code}-${c.locale}`}>
+              <li key={c.code}>
                 {getCountry(c.slug) ? (
                   <Link
                     href={`/${c.slug}`}

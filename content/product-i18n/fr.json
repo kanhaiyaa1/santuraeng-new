@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Agrafes pour briques",
+    "sepl-02-brick-supports-consoles": "Supports pour briques / consoles",
+    "sepl-03-brick-claws": "Griffes pour briques",
+    "sepl-04-scissor-clips": "Clips ciseaux",
+    "sepl-05-tie-back-anchors": "Ancrages de retenue",
+    "sepl-06-split-y-anchors": "Ancrages Y fendus",
+    "sepl-07-v-anchors": "Ancrages V",
+    "sepl-08-corrugated-bullhorn-anchors": "Ancrages bullhorn ondulés",
+    "sepl-09-corrugated-h-anchors": "Ancrages H ondulés",
+    "sepl-10-y-anchors-flat": "Ancrages Y (plats)",
+    "sepl-11-flat-sectioned-anchors": "Ancrages en section plate",
+    "sepl-13-corrugated-v-round-anchors": "Ancrages V ronds ondulés",
+    "sepl-14-multipurpose-anchors": "Ancrages polyvalents",
+    "sepl-15-moveable-anchors": "Ancrages mobiles",
+    "sepl-16-shear-connectors": "Connecteurs de cisaillement",
+    "sepl-17-round-y-anchors": "Ancrages Y ronds",
+    "sepl-18-strip-corrugated-anchors": "Ancrages en feuillard ondulé",
+    "sepl-19-miscellaneous-anchors": "Ancrages divers",
+    "sepl-20-dual-pin-anchors": "Ancrages à double broche",
+    "sepl-21-v-anchor-with-nut": "Ancrage V avec écrou",
+    "sepl-22-screw-on-anchors": "Ancrages vissés",
+    "sepl-23-slit-stud-anchors": "Goujons fendus",
+    "sepl-24-fiber-stud-anchors": "Goujons pour fibre",
+    "sepl-25-threaded-studs": "Goujons filetés",
+    "sepl-26-ceramic-ferrule-washers": "Rondelles-viroles céramiques",
+    "sepl-27-melt-extract-needles": "Aiguilles par extraction de fusion",
+    "sepl-28-cold-drawn-needles-straight": "Aiguilles tréfilées à froid (droites)",
+    "sepl-29-cold-drawn-needles-hooked": "Aiguilles tréfilées à froid (à crochets)",
+    "sepl-30-cold-drawn-needles-wavy": "Aiguilles tréfilées à froid (ondulées)",
+    "washers": "Rondelles, plaques et clips de montage"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Nos ancrages réfractaires assurent une excellente tenue des briques isolantes. Pour les briques à forte densité, des ancrages plus lourds peuvent être utilisés." },
+      { "type": "paragraph", "text": "Les plans ci-dessous montrent des ancrages à extrémités pointues et à extrémités normales. Les extrémités pointues servent lorsque l'ancrage est enfoncé au marteau dans la brique. Les extrémités normales servent pour les briques déjà percées." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering fabrique des ancrages réfractaires sur mesure selon les exigences de ses clients. Nous nous assurons que les plans sont bien compris avant de lancer la fabrication. Ces pièces portent de nombreux noms : consoles, supports pour briques, « sharks » et équerres de support. Santura Engineering possède une longue expérience de la fabrication et de l'optimisation des flux de production pour vous offrir le meilleur résultat." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Les griffes pour briques répartissent uniformément la charge sur la tête de l'ancrage. Elles sont disponibles jusqu'à 80 mm de large et 9 mm d'épaisseur. En version droite, nous proposons des largeurs jusqu'à 122 mm et des épaisseurs jusqu'à 11 mm. Nous fabriquons bien entendu aussi selon les plans de nos clients." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Ces ancrages réfractaires sont utilisés lorsque la brique est positionnée depuis la paroi ou le plafond." },
+      { "type": "paragraph", "text": "Les plans sont présentés ci-dessous." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Les ancrages de retenue sont parfaits pour suspendre une isolation en briques au revêtement. Une base épaisse assure un maintien solide du matériau réfractaire." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Les ancrages Y sont les systèmes d'ancrage les plus courants, très utilisés pour leur faible coût et leur disponibilité. Ils conviennent aux réfractaires légers à denses. Ils peuvent être soudés au pistolet, ce qui réduit fortement le temps de pose. Au-delà de 16 mm de largeur, la base est réduite." },
+      { "type": "paragraph", "text": "Les ancrages Y sont généralement ondulés pour mieux tenir dans le réfractaire. Différentes formes d'ondulation sont possibles. Des exemples de ces ancrages sont présentés ci-dessous." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Cet ancrage réfractaire en forme de V est un système d'ancrage simple et standard. Il convient aux réfractaires légers à très denses. Pour les applications soumises aux chocs thermiques, il est vivement conseillé d'ajouter des fibres d'acier inoxydable au matériau réfractaire. Ces ancrages sont conçus pour les méthodes de soudage traditionnelles." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Ces ancrages réfractaires sont ondulés et s'utilisent avec des réfractaires de densité légère à moyenne. Ils servent typiquement dans les cimenteries et dans l'industrie des métaux ferreux et non ferreux. Certains de ces ancrages peuvent être soudés au pistolet, les autres sont soudés manuellement." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Ces ancrages réfractaires sont spécialement conçus pour le soudage manuel et conviennent aux réfractaires légers à denses." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Ces ancrages réfractaires ont une section plate pour diverses applications, principalement avec des réfractaires légers à moyens. Ils peuvent être fabriqués à deux ou trois branches. Les branches sont écartées depuis le centre après soudage et pose. Il est conseillé d'ajouter des fibres de renfort au matériau réfractaire." },
+      { "type": "paragraph", "text": "Les ancrages peuvent être soudés manuellement ou au pistolet sur la tôle d'acier. Après soudage, une couche isolante peut être enfilée sur les branches jusqu'à la tôle. Les branches peuvent ensuite être écartées, ce qui améliore la transmission des efforts du béton réfractaire vers les ancrages." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Les ancrages en section plate servent à diverses applications, principalement avec des réfractaires légers à moyens. Ils peuvent être fabriqués à deux ou trois branches. Les branches sont écartées depuis le centre après soudage et pose. Il est conseillé d'ajouter des fibres de renfort au matériau réfractaire." },
+      { "type": "paragraph", "text": "Les ancrages peuvent être soudés manuellement ou au pistolet sur la tôle d'acier. Après soudage, une couche isolante peut être enfilée sur les branches jusqu'à la tôle. Les branches peuvent ensuite être écartées, ce qui améliore la transmission des efforts du béton réfractaire vers les ancrages." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Ces ancrages ont une section ronde et sont ondulés pour augmenter leur tenue dans le réfractaire. Ils se prêtent au soudage au pistolet et s'utilisent avec des réfractaires de densité légère, moyenne et élevée." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Ces ancrages conviennent à tous les types de réfractaires. Ils se soudent de manière traditionnelle et sont aussi idéaux comme ancrages mobiles dans les fours rotatifs. Des fibres de renfort sont conseillées pour la résistance aux chocs thermiques." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Les ancrages réfractaires mobiles sont couramment utilisés dans les fours rotatifs, où les contraintes dans le réfractaire provoquent des mouvements. Ces ancrages sont fixes pendant la pose mais deviennent mobiles en service. Ils peuvent ainsi suivre le matériau réfractaire lorsqu'il se déplace en fonctionnement, ce qui réduit les contraintes dans le réfractaire." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Les connecteurs de cisaillement supportent les tuiles céramiques réfractaires qui protègent les parois tubulaires des fours d'incinérateurs. Santura Engineering propose des connecteurs de cisaillement de formes et de tailles variées, dans différents alliages." },
+      { "type": "paragraph", "text": "Connecteur de cisaillement avec flux aluminium pour soudage de goujons" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Ces ancrages réfractaires sont conçus pour être soudés au pistolet sur les parois tubulaires des chaudières. Leur forme plate soutient mieux le béton dans les zones où le matériau est lourd." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "Cette section regroupe une sélection d'ancrages réfractaires courants utilisés pour diverses applications." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "L'ancrage à double broche est un ancrage réfractaire rond utilisé dans la couche isolante. Il est économique et polyvalent. Il peut être fabriqué droit ou ondulé pour des réfractaires de densité légère à moyenne. Il peut être soudé manuellement, boulonné ou accroché, et soudé par goujon sur la plaque." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Ce système est un ancrage réfractaire en V soudé sur un écrou, ce qui permet de le visser sur une couche isolante en béton. Presque tous les ancrages peuvent être soudés sur des écrous de différentes tailles." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Ces ancrages réfractaires sont appelés ancrages vissés. Leurs avantages sont une pose rapide, un faible coût et une disponibilité rapide." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Les goujons fendus sont des ancrages très pratiques et économiques pour les bétons légers et conviennent au soudage à l'arc rapide." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "Les goujons pour fibre SEPL-24 sont la principale fixation mécanique des revêtements en nappes et modules de fibre céramique contre la face interne des tôles de fours, des parois de fours de procédé et des enveloppes de cuves. L'ancrage est un goujon cylindrique, de section ronde et dimensionnellement stable sous cycles thermiques répétés, soudé directement sur la tôle en une seule décharge d'arc. Ni perçage préalable, ni filetage, ni boulons. Le résultat est un réseau d'ancrages rapide à poser, régulier et dense, qui maintient fermement plusieurs couches d'isolation en fibre céramique contre la face chaude sans que la fibre ne s'affaisse, ne se décolle ou ne soit arrachée par les variations de tirage et de pression en service." },
+      { "type": "paragraph", "text": "Chaque goujon SEPL-24 s'utilise avec une rondelle-virole céramique qui se clipse sur la pointe du goujon une fois les couches de fibre enfilées. Le corps céramique de la virole coupe la conduction thermique entre la fibre côté chaud et le goujon métallique, ce qui supprime le pont thermique au point d'ancrage. Non traité, ce pont thermique crée des points chauds sur la tôle extérieure et accélère sa corrosion." },
+      { "type": "paragraph", "text": "Les goujons pour fibre SEPL-24 sont tréfilés et usinés à partir de fil machine dans les alliages suivants. Le choix de la nuance dépend de la température de service du four, de l'atmosphère côté chaud (oxydante, réductrice, carburante, sulfurante) et de la durée de vie recherchée." },
+      { "type": "paragraph", "text": "Des alliages spéciaux, dont l'Alloy 601, le Haynes 230 et d'autres nuances hautes performances, sont disponibles sur demande. Communiquez vos conditions de service à notre équipe technique pour une recommandation de nuance." },
+      { "type": "paragraph", "text": "Un système complet de revêtement en fibre céramique SEPL-24 se met en œuvre dans l'ordre suivant :" },
+      { "type": "list", "items": [
+        "Préparation de la tôle : la tôle du four ou l'enveloppe en acier est mise à nu dans les zones d'ancrage. Le calepinage des goujons est tracé selon la densité d'ancrage requise (généralement 400 à 900 goujons/m² selon le poids des nappes et les conditions de service).",
+        "Soudage des goujons : chaque goujon SEPL-24 est chargé dans un pistolet de soudage de goujons. Le pistolet est appliqué contre la tôle et déclenché ; le goujon est soudé en moins d'une seconde par arc tiré. La soudure est à pleine pénétration : le goujon fait partie intégrante de la tôle et n'est pas une simple fixation en surface. Aucun outillage spécial ni percement de la tôle n'est nécessaire.",
+        "Embrochage de la fibre : les bandes de nappe ou les modules prédécoupés en fibre céramique sont embrochés sur le réseau de goujons, couche par couche, jusqu'à l'épaisseur d'isolation voulue. Le goujon maintient les couches alignées et empêche la nappe de s'affaisser avant la pose de la virole.",
+        "Pose de la virole : une rondelle-virole céramique est enfoncée sur la pointe du goujon et appliquée contre la face extérieure de la dernière couche de fibre, ce qui maintient l'ensemble en compression. Le corps céramique protège le goujon métallique des températures maximales de la face chaude et retient mécaniquement tout l'empilement de fibre.",
+        "Capuchon plastique en option : pendant le transport et les phases de chantier, un capuchon plastique peut être posé sur chaque goujon pour protéger le personnel et la pointe du goujon avant la pose des couches de fibre."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "Les goujons filetés SEPL-25 s'utilisent lorsque l'ancrage doit traverser des modules de fibre céramique préformés plutôt que des nappes libres. Deux types de tige existent : tige lisse pour les empilements de nappes standard, et tige ondulée dont la surface crée un verrouillage mécanique avec la fibre environnante, ce qui réduit le risque d'arrachement sous vibrations ou à-coups de pression." },
+      { "type": "paragraph", "text": "La pointe moletée à l'extrémité libre améliore la prise de la rondelle-virole céramique et l'empêche de remonter ou de se desserrer en service. Les goujons existent en version vissée (sur un écrou de base soudé au préalable) et en version soudée, ce qui les rend adaptés aux constructions neuves comme aux rénovations où l'accès à la tôle est limité." },
+      { "type": "list", "items": [
+        "Variantes : tige lisse, tige ondulée, pointe moletée",
+        "Fixation : vissée (filetage M10, M12, M16) ou soudée par goujon",
+        "Alliages : SS304, SS310, Inconel 600",
+        "Applications : modules de fibre céramique, risers d'unités FCC, revêtements de gaines de chaudières, cyclones de préchauffeurs de cimenterie"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Les aiguilles par extraction de fusion sont les fibres les plus utilisées dans l'industrie réfractaire, car elles sont largement reconnues et économiques. Elles sont proposées dans de nombreux alliages, longueurs et diamètres, et circulent facilement dans les flexibles de projection." },
+      { "type": "paragraph", "text": "Les avantages des fibres de renfort :" },
+      { "type": "list", "items": [
+        "Haute résistance aux chocs thermiques",
+        "Limitation de la fissuration",
+        "Haute résistance à l'éclatement",
+        "Haute résistance aux vibrations",
+        "Meilleure capacité portante des sections monolithiques"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Les aiguilles tréfilées à froid sont réputées pour leur résistance, due au tréfilage à froid. L'acier inoxydable ne peut pas être durci par traitement thermique ; le tréfilage à froid est donc la solution. Les aiguilles sont obtenues par découpe et s'intègrent facilement au matériau. Dimensions courantes : longueur 25–35 mm, diamètre 0,3–0,7 mm, résistance à la traction supérieure à 650 MPa." },
+      { "type": "paragraph", "text": "Les avantages des fibres de renfort :" },
+      { "type": "list", "items": [
+        "Haute résistance aux chocs thermiques",
+        "Limitation de la fissuration",
+        "Haute résistance à l'éclatement",
+        "Haute résistance aux vibrations",
+        "Meilleure capacité portante des sections monolithiques"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Les fibres d'acier à crochets sont fabriquées à partir de fil d'acier bas carbone de haute qualité, ce qui garantit une bonne ténacité à un prix modéré." },
+      { "type": "paragraph", "text": "Les avantages des fibres de renfort :" },
+      { "type": "list", "items": [
+        "Haute résistance aux chocs thermiques",
+        "Limitation de la fissuration",
+        "Haute résistance à l'éclatement",
+        "Haute résistance aux vibrations",
+        "Meilleure capacité portante des sections monolithiques"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Ces fibres ont les mêmes caractéristiques que les aiguilles droites tréfilées à froid, mais elles sont ondulées pour donner la plus grande résistance au réfractaire." },
+      { "type": "paragraph", "text": "Les avantages des fibres de renfort :" },
+      { "type": "list", "items": [
+        "Haute résistance aux chocs thermiques",
+        "Limitation de la fissuration",
+        "Haute résistance à l'éclatement",
+        "Haute résistance aux vibrations",
+        "Meilleure capacité portante des sections monolithiques"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering fournit de nombreux types de rondelles, plaques et clips pour ancrages réfractaires et applications générales." },
+      { "type": "paragraph", "text": "Nous fabriquons des rondelles rondes et carrées (avec ou sans filetage), des rondelles rectangulaires, des rondelles rectangulaires filetées et des clips de montage qui s'enfilent sur les goujons pour maintenir le revêtement pendant la pose." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Isolation basse température, ancrages côté froid",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Usage général à température moyenne, atmosphères non agressives",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Atmosphères oxydantes ; cycles intermittents à haute température",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Fours de procédé, zones radiantes de reformeurs, revêtements standard en fibre céramique",
+    "High-temperature oxidising service with excellent creep resistance": "Service oxydant à haute température avec excellente tenue au fluage",
+    "Corrosive or mildly reducing process atmospheres": "Atmosphères de procédé corrosives ou légèrement réductrices",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Atmosphères carburantes : vapocraqueurs pétrochimiques, fours de carbonisation",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Reformeurs haute température, vapocraqueurs d'éthylène, service fortement oxydant",
+    "High-temperature applications with creep loading; hydrogen service": "Applications haute température sous fluage ; service hydrogène"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Céramique à haute teneur en alumine (Al₂O₃ ≥ 60 %)"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Graffe per mattoni",
+    "sepl-02-brick-supports-consoles": "Supporti per mattoni / mensole",
+    "sepl-03-brick-claws": "Artigli per mattoni",
+    "sepl-04-scissor-clips": "Clip a forbice",
+    "sepl-05-tie-back-anchors": "Ancoraggi di ritegno",
+    "sepl-06-split-y-anchors": "Ancoraggi Y divisi",
+    "sepl-07-v-anchors": "Ancoraggi V",
+    "sepl-08-corrugated-bullhorn-anchors": "Ancoraggi bullhorn corrugati",
+    "sepl-09-corrugated-h-anchors": "Ancoraggi H corrugati",
+    "sepl-10-y-anchors-flat": "Ancoraggi Y (piatti)",
+    "sepl-11-flat-sectioned-anchors": "Ancoraggi a sezione piatta",
+    "sepl-13-corrugated-v-round-anchors": "Ancoraggi V tondi corrugati",
+    "sepl-14-multipurpose-anchors": "Ancoraggi multiuso",
+    "sepl-15-moveable-anchors": "Ancoraggi mobili",
+    "sepl-16-shear-connectors": "Connettori a taglio",
+    "sepl-17-round-y-anchors": "Ancoraggi Y tondi",
+    "sepl-18-strip-corrugated-anchors": "Ancoraggi a nastro corrugato",
+    "sepl-19-miscellaneous-anchors": "Ancoraggi vari",
+    "sepl-20-dual-pin-anchors": "Ancoraggi a doppio perno",
+    "sepl-21-v-anchor-with-nut": "Ancoraggio V con dado",
+    "sepl-22-screw-on-anchors": "Ancoraggi a vite",
+    "sepl-23-slit-stud-anchors": "Perni a fessura",
+    "sepl-24-fiber-stud-anchors": "Perni per fibra",
+    "sepl-25-threaded-studs": "Perni filettati",
+    "sepl-26-ceramic-ferrule-washers": "Rondelle ceramiche a ghiera",
+    "sepl-27-melt-extract-needles": "Aghi da estrazione per fusione",
+    "sepl-28-cold-drawn-needles-straight": "Aghi trafilati a freddo (dritti)",
+    "sepl-29-cold-drawn-needles-hooked": "Aghi trafilati a freddo (uncinati)",
+    "sepl-30-cold-drawn-needles-wavy": "Aghi trafilati a freddo (ondulati)",
+    "washers": "Rondelle, piastre e clip di montaggio"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "I nostri ancoraggi refrattari trattengono molto bene i mattoni isolanti. Per mattoni ad alta densità si possono usare ancoraggi più pesanti." },
+      { "type": "paragraph", "text": "Nei disegni qui sotto si vedono ancoraggi con estremità appuntite e normali. Le estremità appuntite si usano quando l'ancoraggio viene piantato a martello nel mattone. Le estremità normali si usano nei mattoni già forati." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering realizza ancoraggi refrattari su misura secondo le esigenze dei clienti. Prima di avviare la produzione ci assicuriamo che i disegni siano compresi a fondo. Questi pezzi sono noti con molti nomi, come mensole, supporti per mattoni, «sharks» e staffe di supporto. Santura Engineering ha anni di esperienza nella fabbricazione e nell'ottimizzazione del flusso produttivo per offrirvi il miglior risultato." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Gli artigli per mattoni distribuiscono il carico in modo uniforme sulla testa dell'ancoraggio. Sono disponibili fino a 80 mm di larghezza e 9 mm di spessore. Nella versione dritta offriamo larghezze fino a 122 mm e spessori fino a 11 mm. Naturalmente realizziamo anche su disegno del cliente." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Questi ancoraggi refrattari si usano quando il mattone viene posizionato dalla parete o dal soffitto." },
+      { "type": "paragraph", "text": "I disegni sono riportati qui sotto." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Gli ancoraggi di ritegno sono ideali per appendere l'isolamento in mattoni al rivestimento. Una base robusta dà un sostegno solido al materiale refrattario." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Gli ancoraggi Y sono i sistemi di ancoraggio più comuni, molto usati per il basso costo e la disponibilità. Sono adatti a refrattari da leggeri a densi. Possono essere saldati a pistola, riducendo molto i tempi di installazione. Oltre i 16 mm di larghezza la base è ridotta." },
+      { "type": "paragraph", "text": "Gli ancoraggi Y sono di solito corrugati per una presa migliore nel refrattario. Sono possibili diversi tipi di corrugatura. Qui sotto trovate alcuni esempi." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Questo ancoraggio refrattario a V è un sistema di ancoraggio semplice e standard. Si usa con refrattari da leggeri a molto densi. Nelle applicazioni soggette a shock termico si consiglia vivamente di aggiungere fibre d'acciaio inossidabile al materiale refrattario. Questi ancoraggi sono progettati per i metodi di saldatura tradizionali." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Questi ancoraggi refrattari sono corrugati e si usano con refrattari di densità leggera e media. Sono tipici dell'industria del cemento e dell'industria dei metalli ferrosi e non ferrosi. Alcuni di questi ancoraggi possono essere saldati a pistola, gli altri vengono saldati a mano." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Questi ancoraggi refrattari sono progettati appositamente per la saldatura manuale e si possono usare con refrattari da leggeri a densi." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Questi ancoraggi refrattari hanno sezione piatta per varie applicazioni, soprattutto con refrattari da leggeri a medi. Possono essere a due o tre rebbi. Dopo la saldatura e l'installazione i rebbi vengono piegati verso l'esterno dal centro. Si consiglia di aggiungere fibre di rinforzo al materiale refrattario." },
+      { "type": "paragraph", "text": "Gli ancoraggi possono essere saldati a mano o a pistola sulla lamiera d'acciaio. Dopo la saldatura si può infilare uno strato isolante sopra i rebbi fino alla lamiera. I rebbi possono poi essere aperti, migliorando la trasmissione delle forze dal calcestruzzo refrattario agli ancoraggi." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Gli ancoraggi a sezione piatta si usano in varie applicazioni, soprattutto con refrattari da leggeri a medi. Possono essere a due o tre rebbi. Dopo la saldatura e l'installazione i rebbi vengono piegati verso l'esterno dal centro. Si consiglia di aggiungere fibre di rinforzo al materiale refrattario." },
+      { "type": "paragraph", "text": "Gli ancoraggi possono essere saldati a mano o a pistola sulla lamiera d'acciaio. Dopo la saldatura si può infilare uno strato isolante sopra i rebbi fino alla lamiera. I rebbi possono poi essere aperti, migliorando la trasmissione delle forze dal calcestruzzo refrattario agli ancoraggi." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Questi ancoraggi hanno sezione tonda e sono corrugati per aumentare la tenuta nel refrattario. Sono adatti alla saldatura a pistola e si usano con refrattari di densità leggera, media ed elevata." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Questi ancoraggi sono adatti a tutti i tipi di refrattari. Si saldano in modo tradizionale e sono ideali anche come ancoraggi mobili nei forni rotanti. Per la resistenza allo shock termico si consigliano fibre di rinforzo." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Gli ancoraggi refrattari mobili si usano comunemente nei forni rotanti, dove le tensioni nel refrattario causano movimenti. Questi ancoraggi sono fissi durante l'installazione ma diventano mobili in esercizio. Possono così muoversi insieme al materiale refrattario quando questo si sposta durante il funzionamento, riducendo le tensioni nel refrattario." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "I connettori a taglio sostengono le piastrelle ceramiche refrattarie che proteggono le pareti tubiere del forno negli inceneritori. Santura Engineering offre connettori a taglio in molte forme e dimensioni e in diverse leghe." },
+      { "type": "paragraph", "text": "Connettore a taglio con flussante di alluminio per saldatura di perni" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Questi ancoraggi refrattari sono progettati per la saldatura a pistola sulle pareti tubiere delle caldaie. La forma piatta sostiene meglio il calcestruzzo nelle zone con materiale pesante." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "Questa sezione raccoglie una selezione di ancoraggi refrattari comuni usati in varie applicazioni." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "L'ancoraggio a doppio perno è un ancoraggio refrattario tondo usato nello strato isolante. È economico e versatile. Può essere realizzato dritto o corrugato per refrattari di densità da leggera a media. Può essere saldato a mano, imbullonato o agganciato e saldato a perno sulla piastra." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Questo sistema è un ancoraggio refrattario a V saldato su un dado, che consente di avvitarlo su uno strato isolante in calcestruzzo. Quasi tutti gli ancoraggi possono essere saldati su dadi di varie misure." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Questi ancoraggi refrattari si chiamano ancoraggi a vite. I loro vantaggi sono installazione rapida, basso costo e pronta disponibilità." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "I perni a fessura sono ancoraggi molto pratici ed economici per calcestruzzi leggeri e sono adatti alla saldatura ad arco rapida." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "I perni per fibra SEPL-24 sono il principale fissaggio meccanico dei rivestimenti in materassini e moduli di fibra ceramica contro la faccia interna delle lamiere dei forni, delle pareti dei forni di processo e degli involucri dei recipienti. L'ancoraggio è un perno cilindrico, a sezione tonda e dimensionalmente stabile anche con cicli termici ripetuti, saldato direttamente sulla lamiera con una sola scarica d'arco. Niente preforatura, filettature o bulloni. Il risultato è una maglia di ancoraggi rapida, uniforme e fitta che trattiene saldamente più strati di isolamento in fibra ceramica contro la faccia calda, senza che la fibra si afflosci, si stacchi o venga strappata dalle variazioni di tiraggio e pressione in esercizio." },
+      { "type": "paragraph", "text": "Ogni perno SEPL-24 si usa con una rondella ceramica a ghiera che si aggancia sulla punta del perno dopo aver infilato gli strati di fibra. Il corpo ceramico della ghiera interrompe la conduzione termica tra la fibra lato caldo e il perno metallico, eliminando il ponte termico nel punto di ancoraggio. Se trascurato, questo ponte termico crea punti caldi sulla lamiera esterna e ne accelera la corrosione." },
+      { "type": "paragraph", "text": "I perni per fibra SEPL-24 sono trafilati e lavorati da vergella nelle leghe seguenti. La scelta della lega dipende dalla temperatura di esercizio del forno, dall'atmosfera lato caldo (ossidante, riducente, carburante, solforante) e dalla durata richiesta." },
+      { "type": "paragraph", "text": "Su richiesta sono disponibili leghe speciali come Alloy 601, Haynes 230 e altri materiali ad alte prestazioni. Inviate al nostro team tecnico le condizioni di esercizio per una raccomandazione sulla lega." },
+      { "type": "paragraph", "text": "Un sistema completo di rivestimento in fibra ceramica SEPL-24 si installa in questa sequenza:" },
+      { "type": "list", "items": [
+        "Preparazione della lamiera: la lamiera del forno o l'involucro in acciaio viene pulito fino al metallo nudo nelle zone di ancoraggio. Si traccia lo schema dei perni in base alla densità di ancoraggio richiesta (tipicamente 400–900 perni/m², secondo il peso del materassino e le condizioni di esercizio).",
+        "Saldatura dei perni: ogni perno SEPL-24 viene caricato in una pistola per saldatura di perni. La pistola viene appoggiata alla lamiera e azionata; il perno viene saldato in meno di un secondo con arco a sollevamento. La saldatura è a piena penetrazione: il perno diventa parte integrante della lamiera e non è un semplice fissaggio superficiale. Non servono attrezzi speciali né forature della lamiera.",
+        "Infilaggio della fibra: le strisce di materassino o i moduli pretagliati in fibra ceramica vengono infilati sulla maglia di perni, strato dopo strato, fino allo spessore di isolamento richiesto. Il perno mantiene allineati gli strati e impedisce al materassino di afflosciarsi prima del montaggio della ghiera.",
+        "Montaggio della ghiera: una rondella ceramica a ghiera viene spinta sulla punta del perno e appoggiata contro la faccia esterna dell'ultimo strato di fibra, bloccando tutto il pacchetto in compressione. Il corpo ceramico isola il perno metallico dalle temperature massime della faccia calda e trattiene meccanicamente l'intero pacchetto di fibra.",
+        "Cappuccio in plastica opzionale: durante il trasporto e le fasi di cantiere si può montare un cappuccio in plastica su ogni perno per proteggere il personale e la punta del perno prima di installare gli strati di fibra."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "I perni filettati SEPL-25 si usano quando l'ancoraggio deve attraversare moduli di fibra ceramica preformati anziché materassini sciolti. Sono disponibili due varianti di gambo: liscio, per pacchetti di materassini standard, e corrugato, la cui superficie ondulata crea un incastro meccanico con la fibra circostante e riduce il rischio di sfilamento per vibrazioni o colpi di pressione." },
+      { "type": "paragraph", "text": "La punta zigrinata all'estremità libera migliora la presa della rondella ceramica a ghiera e ne impedisce lo spostamento o l'allentamento in esercizio. I perni sono disponibili in versione avvitata (su un dado di base saldato in precedenza) e saldata, quindi adatti sia alle nuove costruzioni sia agli interventi di manutenzione con accesso limitato alla lamiera." },
+      { "type": "list", "items": [
+        "Varianti: gambo liscio, gambo corrugato, punta zigrinata",
+        "Fissaggio: avvitato (filettatura M10, M12, M16) o saldato a perno",
+        "Leghe: SS304, SS310, Inconel 600",
+        "Applicazioni: moduli in fibra ceramica, riser di unità FCC, rivestimenti di condotti di caldaie, cicloni di preriscaldatori da cemento"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Gli aghi da estrazione per fusione sono le fibre più usate nell'industria dei refrattari, perché ampiamente accettati ed economici. Sono offerti in molte leghe, lunghezze e diametri e scorrono facilmente nei tubi di pompaggio." },
+      { "type": "paragraph", "text": "I vantaggi delle fibre di rinforzo:" },
+      { "type": "list", "items": [
+        "Elevata resistenza agli shock termici",
+        "Limitazione della fessurazione",
+        "Elevata resistenza allo scoppio",
+        "Elevata resistenza alle vibrazioni",
+        "Maggiore capacità portante delle sezioni monolitiche"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Gli aghi trafilati a freddo sono noti per la loro resistenza, dovuta alla trafilatura a freddo. L'acciaio inossidabile non può essere indurito con trattamento termico, quindi la trafilatura a freddo è la soluzione. Gli aghi sono ottenuti per taglio e si integrano facilmente nel materiale. Misure comuni: lunghezza 25–35 mm, diametro 0,3–0,7 mm, resistenza a trazione superiore a 650 MPa." },
+      { "type": "paragraph", "text": "I vantaggi delle fibre di rinforzo:" },
+      { "type": "list", "items": [
+        "Elevata resistenza agli shock termici",
+        "Limitazione della fessurazione",
+        "Elevata resistenza allo scoppio",
+        "Elevata resistenza alle vibrazioni",
+        "Maggiore capacità portante delle sezioni monolitiche"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Le fibre d'acciaio con estremità uncinate sono prodotte con filo d'acciaio a basso tenore di carbonio di alta qualità, che garantisce buona tenacità a prezzo contenuto." },
+      { "type": "paragraph", "text": "I vantaggi delle fibre di rinforzo:" },
+      { "type": "list", "items": [
+        "Elevata resistenza agli shock termici",
+        "Limitazione della fessurazione",
+        "Elevata resistenza allo scoppio",
+        "Elevata resistenza alle vibrazioni",
+        "Maggiore capacità portante delle sezioni monolitiche"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Queste fibre hanno le stesse caratteristiche degli aghi dritti trafilati a freddo, ma sono ondulate per dare la massima resistenza al refrattario." },
+      { "type": "paragraph", "text": "I vantaggi delle fibre di rinforzo:" },
+      { "type": "list", "items": [
+        "Elevata resistenza agli shock termici",
+        "Limitazione della fessurazione",
+        "Elevata resistenza allo scoppio",
+        "Elevata resistenza alle vibrazioni",
+        "Maggiore capacità portante delle sezioni monolitiche"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering fornisce molti tipi di rondelle, piastre e clip per ancoraggi refrattari e applicazioni generali." },
+      { "type": "paragraph", "text": "Realizziamo rondelle tonde e quadrate (con e senza filettatura), rondelle rettangolari, rondelle rettangolari filettate e clip di montaggio che si infilano sui perni per trattenere il rivestimento durante l'installazione." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Isolamento a bassa temperatura, ancoraggi lato freddo",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Uso generale a media temperatura, atmosfere non aggressive",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Atmosfere ossidanti; cicli intermittenti ad alta temperatura",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Forni di processo, sezioni radianti dei reformer, installazioni standard in fibra ceramica",
+    "High-temperature oxidising service with excellent creep resistance": "Servizio ossidante ad alta temperatura con eccellente resistenza allo scorrimento",
+    "Corrosive or mildly reducing process atmospheres": "Atmosfere di processo corrosive o leggermente riducenti",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Atmosfere carburanti: forni di cracking petrolchimici, forni di carbonizzazione",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Reformer ad alta temperatura, forni di cracking dell'etilene, servizio fortemente ossidante",
+    "High-temperature applications with creep loading; hydrogen service": "Applicazioni ad alta temperatura con carico di scorrimento; servizio a idrogeno"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Ceramica ad alto tenore di allumina (Al₂O₃ ≥ 60 %)"
+  }
+}

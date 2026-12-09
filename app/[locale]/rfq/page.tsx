@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { buildAlternates } from '@/lib/seo';
 import { PRODUCTS, productTitle } from '@/content/products';
+import { localizeProduct } from '@/content/product-i18n';
 import { getCountry } from '@/content/countries';
 import { getCategory } from '@/content/product-categories';
 import { getService } from '@/content/services';
@@ -35,7 +36,7 @@ export default async function RfqPage({ params: { locale }, searchParams }: Prop
   const service = serviceSlug ? getService(serviceSlug) : undefined;
   const services = await getTranslations({ locale, namespace: 'services' });
   const requestedName = product
-    ? productTitle(product)
+    ? productTitle(localizeProduct(product, locale))
     : category
       ? categories(`items.${category.slug}.name`)
       : service

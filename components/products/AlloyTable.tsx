@@ -23,7 +23,7 @@ export default function AlloyTable({ product }: { product: Product }) {
               <tr key={r.grade}>
                 <th scope="row" dir="auto" className={`${td} text-start font-semibold text-ink`}>{r.grade}</th>
                 <td dir="auto" className={`${td} whitespace-nowrap`}>{r.maxTemp}</td>
-                <td dir="auto" lang="en" className={td}>{r.use}</td>
+                <td dir="auto" className={td}>{r.use}</td>
               </tr>
             ))}
           </tbody>

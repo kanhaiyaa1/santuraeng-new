@@ -145,6 +145,10 @@
     "names": {
       "AE": "United Arab Emirates",
       "SA": "Saudi Arabia",
+      "KW": "Kuwait",
+      "QA": "Qatar",
+      "OM": "Oman",
+      "BH": "Bahrain",
       "DE": "Germany",
       "TR": "Türkiye",
       "BR": "Brazil",
@@ -156,7 +160,13 @@
       "ES": "Spain",
       "MX": "Mexico",
       "GB": "United Kingdom",
-      "CA": "Canada"
+      "CA": "Canada",
+      "US": "United States",
+      "AT": "Austria",
+      "CZ": "Czechia",
+      "SE": "Sweden",
+      "NO": "Norway",
+      "FI": "Finland"
     },
     "languages": {
       "en": "English",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} for {lining}. Made to drawing by Santura Engineering, refractory anchor manufacturer in Mumbai, India.",
       "fibre": "{title} for refractory reinforcement, from Santura Engineering, refractory anchor and steel fibre manufacturer in Mumbai, India.",
@@ -235,7 +246,6 @@
       "ceramic": "Ceramic"
     },
     "description": "Description",
-    "technicalEnglish": "Technical descriptions are provided in English.",
     "alloys": "Available alloys",
     "grade": "Grade",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Verified references in Europe",
     "referencesNote": "Cement plant supply confirmed by each client.",
     "clientNoteConfirmed": "Supply confirmed by the client.",
-    "qualityTitle": "Quality approvals"
+    "qualityTitle": "Quality approvals",
+    "faqTitle": "Frequently asked questions",
+    "alsoSuppliedTitle": "Also supplied for {country}",
+    "nearbyTitle": "Nearby markets"
   },
   "contactPage": {
     "metaTitle": "Contact Santura Engineering | Refractory Anchor Manufacturer, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "A PMI test report with the measured element percentages, confirmation of the alloy grade against the specification, and heat number traceability back to the original mill certificate."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Refractory Anchors for Cement & Lime | Santura",
+    "metaDescription": "Refractory anchors since 1980 for cement kilns, preheaters, calciners and coolers: V, Y and corrugated types, mostly in AISI 310. Export to 25+ countries.",
+    "navLabel": "Cement & lime industry",
+    "breadcrumb": "Cement & Lime",
+    "eyebrow": "Industries · Cement & Lime",
+    "h1": "Refractory Anchors for Cement Kilns, Preheater Towers, Coolers & Calciners",
+    "subheading": "Cement plants use anchored castable linings from the preheater cyclones to the kiln hood and clinker cooler. We manufacture V, Y, corrugated and brick support anchors for cement and lime plants, mostly in AISI 310 with EN 10204 3.1 certificates, and have exported to 25+ countries since 1980.",
+    "ctaHero": "Request a quote for cement plant anchors",
+    "whyTitle": "Why cement plants need refractory anchors",
+    "why": [
+      "A cement rotary kiln is a rotating steel tube, typically 50–100 m long and 4–6 m in diameter, in which raw meal is burned to clinker at material temperatures of up to about 1,450 °C. Ahead of it, a preheater tower of cyclones and a calciner heat and decarbonate the raw meal; after it, a grate cooler recovers heat from the clinker. Every one of these vessels is lined with refractory that protects the steel shell and keeps the heat in the process.",
+      "Brick linings are held by their own geometry, but monolithic castable linings are not: they are tied to the shell by metallic anchors welded to the casing. Castable is used wherever the shape is complex or installation time matters, in cyclones, calciners, riser and tertiary air ducts, the kiln inlet and outlet, the kiln hood and the cooler walls and roof. Alternative fuels such as tyres, refuse-derived fuel and biomass are increasing the chemical load on these linings, particularly in the calciner and lower cyclones.",
+      "When a lining fails, the shell overheats, showing as hot spots on the kiln or casing, and the plant usually has to stop. Anchor design, alloy, spacing and installation are among the first things refractory engineers check after a lining failure, which is why cement plant specifications define them closely."
+    ],
+    "zonesTitle": "Where anchors are used in a cement plant",
+    "zonesIntro": "Typical conditions by equipment zone. Temperatures are approximate gas or material temperatures in the zone and vary with kiln design, fuel and production rate; the temperature at the anchor tip, inside the lining, is considerably lower. The final anchor design follows the refractory supplier's lining specification.",
+    "labels": {
+      "temp": "Typical temperature",
+      "lining": "Lining",
+      "stress": "Main stresses",
+      "anchor": "Anchor types",
+      "alloy": "Usual alloy",
+      "notes": "Notes"
+    },
+    "zones": [
+      {
+        "name": "Preheater tower (cyclone stages 1–5)",
+        "temp": "About 300–900 °C, rising from the top stage to the bottom stage",
+        "lining": "Castables: fireclay in the upper cyclones, alumina-rich and alkali-resistant grades lower down",
+        "stress": "Abrasion from raw meal, alkali and sulphur attack, thermal cycling",
+        "anchor": "V-anchors on cyclone walls; Y-anchors on cyclone roofs and other overhead areas",
+        "alloy": "AISI 304 in the cooler upper stages; AISI 310 in the lower stages and high-alkali areas",
+        "notes": "Cyclone roofs are overhead installations where the anchors carry the weight of the castable, so anchor shape and spacing are critical. Spacing is set by the lining design and is commonly in the range of 200–300 mm."
+      },
+      {
+        "name": "Calciner and riser duct",
+        "temp": "About 850–1,100 °C",
+        "lining": "High-alumina castables, often alkali-resistant or with silicon carbide additions",
+        "stress": "Alkali, sulphur and chlorine attack, increased by alternative fuels; high temperature",
+        "anchor": "Corrugated V-anchors, corrugated H-anchors or Y-anchors for dense castables",
+        "alloy": "AISI 310; 253MA or higher alloys near burners where the specification calls for it",
+        "notes": "The calciner burns a large share of the plant's fuel, typically around 60%. Castable linings are preferred in calciners and riser ducts because they can be installed quickly during a shutdown."
+      },
+      {
+        "name": "Tertiary air duct",
+        "temp": "About 800–1,000 °C",
+        "lining": "Abrasion-resistant castables",
+        "stress": "Severe abrasion from clinker dust, especially at bends and dampers",
+        "anchor": "V-anchors in straight sections; corrugated anchors at bends, dampers and other high-wear areas",
+        "alloy": "AISI 310",
+        "notes": "The duct carries hot air from the kiln hood or cooler to the calciner. The clinker dust load makes abrasion resistance the main selection criterion."
+      },
+      {
+        "name": "Kiln inlet and outlet",
+        "temp": "Inlet about 900–1,100 °C; outlet about 1,000–1,200 °C",
+        "lining": "Castable at the inlet cone, outlet and nose ring; brick along the kiln",
+        "stress": "Thermal cycling, mechanical stress from rotation and shell ovality, alkali attack at the inlet",
+        "anchor": "V- or Y-anchors in the castable sections; heavy anchors in dense castable nose ring segments",
+        "alloy": "AISI 310",
+        "notes": "Only the castable-lined sections of the kiln use metallic anchors. The brick-lined transition and burning zones are not anchored (see the next section)."
+      },
+      {
+        "name": "Kiln hood and nose ring",
+        "temp": "About 1,000–1,400 °C at the hot face",
+        "lining": "High-alumina or silicon carbide castables; brick in some designs",
+        "stress": "Thermal shock, abrasion from falling clinker and dust, chemical attack",
+        "anchor": "Y-anchors, corrugated V- and H-anchors; brick supports where walls are brick-lined",
+        "alloy": "AISI 310; higher alloys such as 253MA or Inconel 601 only where the specification requires them",
+        "notes": "The hood and the nose ring at the kiln discharge are among the most demanding areas in the plant and are often lined with precast shapes or custom anchor-and-castable systems."
+      },
+      {
+        "name": "Clinker cooler",
+        "temp": "Up to about 1,200 °C in the hot section; below about 400 °C in the cold section",
+        "lining": "Castables on walls and roof; brick or precast shapes in some designs",
+        "stress": "Rapid temperature changes, thermal shock, clinker abrasion",
+        "anchor": "V-anchors on walls; Y-anchors on the roof and other overhead positions",
+        "alloy": "AISI 310 in the hot section; AISI 304 can be used in the cold section",
+        "notes": "Cooler roofs are a common site of anchor failure: dust build-up on the roof and differential expansion between anchor, shell and castable raise anchor temperatures and stresses. Correct alloy and spacing matter most here."
+      }
+    ],
+    "kilnTitle": "Inside the rotary kiln: where anchors are and are not used",
+    "kilnIntro": "Most of the kiln length is brick-lined. Metallic anchors are used only in the castable sections at each end.",
+    "kilnCols": {
+      "zone": "Kiln zone",
+      "temp": "Typical temperature",
+      "lining": "Lining",
+      "anchors": "Metallic anchors"
+    },
+    "kiln": [
+      {
+        "zone": "Inlet cone and inlet zone",
+        "temp": "About 900–1,100 °C",
+        "lining": "Castable",
+        "anchors": "Yes: V- or Y-anchors"
+      },
+      {
+        "zone": "Upper transition zone",
+        "temp": "About 1,100–1,300 °C",
+        "lining": "Brick",
+        "anchors": "No"
+      },
+      {
+        "zone": "Burning (sintering) zone",
+        "temp": "Material up to about 1,450 °C",
+        "lining": "Magnesia or magnesia-spinel brick",
+        "anchors": "No: beyond the limit of any anchor alloy"
+      },
+      {
+        "zone": "Lower transition zone",
+        "temp": "About 1,100–1,350 °C",
+        "lining": "Brick",
+        "anchors": "No"
+      },
+      {
+        "zone": "Outlet and nose ring",
+        "temp": "About 1,000–1,200 °C",
+        "lining": "Castable or precast segments",
+        "anchors": "Yes: heavy anchors"
+      }
+    ],
+    "kilnNote": "The burning zone uses no metallic anchors. Its brick lining is held by the ring geometry of the kiln shell; metallic anchors appear only where castable is installed.",
+    "selectionTitle": "Choosing the anchor type",
+    "selectionCols": {
+      "type": "Anchor type",
+      "product": "Product",
+      "bestFor": "Best for",
+      "alloys": "Usual alloys",
+      "advantage": "Why it is used"
+    },
+    "selection": {
+      "v": {
+        "type": "V-anchor",
+        "bestFor": "Cyclone walls, straight tertiary air duct sections, cooler walls",
+        "advantage": "Simple, economical and quick to weld; suits light to very dense castables"
+      },
+      "corrugatedV": {
+        "type": "Corrugated round V-anchor",
+        "bestFor": "Calciner walls, duct bends, kiln inlet",
+        "advantage": "Corrugated legs grip dense castable and resist pull-out under thermal cycling; suitable for gun welding"
+      },
+      "flatY": {
+        "type": "Flat Y-anchor",
+        "bestFor": "Cyclone roofs, cooler roofs and other overhead positions",
+        "advantage": "Flat tines bent outwards after welding hold castable well in overhead positions"
+      },
+      "splitY": {
+        "type": "Split Y-anchor",
+        "bestFor": "General castable areas, ducts, preheater and cooler walls",
+        "advantage": "The most widely used castable anchor, for light to dense refractories; suitable for stud and gun welding"
+      },
+      "h": {
+        "type": "Corrugated H-anchor",
+        "bestFor": "Dense castable in high-stress areas such as the kiln hood",
+        "advantage": "Designed for hand welding; corrugation improves retention in dense castables"
+      },
+      "bullhorn": {
+        "type": "Corrugated bullhorn anchor",
+        "bestFor": "Light and medium density castables in ducts and housings",
+        "advantage": "A corrugated anchor widely used in cement plants; some versions suit gun welding"
+      },
+      "brick": {
+        "type": "Brick supports, claws and staples",
+        "bestFor": "Brick-lined walls in the preheater, kiln hood and cooler",
+        "advantage": "Carry and retain brick linings; made to the brick geometry"
+      }
+    },
+    "alloyTitle": "Alloy temperature guide",
+    "alloyCols": {
+      "grade": "Alloy",
+      "temp": "Approx. maximum at anchor tip",
+      "use": "Typical cement plant use"
+    },
+    "alloyUse": {
+      "304": "Upper preheater cyclones, cooler cold section",
+      "309": "Intermediate temperatures, where specified",
+      "310": "The standard cement plant anchor alloy: lower cyclones, calciner, ducts, kiln inlet and outlet, hood, cooler hot section",
+      "601": "Exceptional positions only, where the specification calls for a nickel alloy",
+      "253MA": "Hot, oxidising zones where better oxidation and creep resistance than 310 is wanted"
+    },
+    "alloyNote": "Approximate maximum temperatures at the anchor tip in continuous service, from published refractory anchoring guidance. The tip runs much cooler than the hot face because of the temperature gradient through the lining, which is why AISI 310 anchors serve in zones whose hot face is above 927 °C. Cement plants are cost-conscious and use 310 wherever it is sufficient; the lining designer's thermal calculation sets the final grade.",
+    "limeTitle": "Lime kilns",
+    "lime": [
+      "Rotary lime kilns use the same kind of equipment as cement kilns on a smaller scale: a preheater or inlet section, the rotary kiln, the kiln hood and a cooler. Burning temperatures are lower than for clinker. Castable is used in the inlet, outlet and hood areas and is held by the same V- and Y-anchors, typically AISI 310 in hot areas and AISI 304 in cooler ones.",
+      "Vertical shaft kilns have a static shell, so their anchors carry no load from rotation. Their multi-layer linings use anchored castable where the lining design calls for it, for example at transitions and openings, and we supply anchors to the kiln builder's drawing."
+    ],
+    "whyUsTitle": "Why cement plants work with Santura",
+    "whyUs": [
+      {
+        "title": "Making anchors since 1980",
+        "text": "Refractory anchors have been our core product for more than four decades, and cement plants are one of our main markets."
+      },
+      {
+        "title": "European cement references",
+        "text": "We have supplied CEMEX in Croatia (kiln overhaul supply, 2024–2026), Spain (Alcanar plant) and the Czech Republic (plant maintenance and relining)."
+      },
+      {
+        "title": "Every zone from one supplier",
+        "text": "V, Y, corrugated, H and bullhorn anchors, brick supports and stainless steel fibres, in carbon steel, 304, 309, 310, 253MA and nickel alloys such as Inconel 601."
+      },
+      {
+        "title": "Made to your drawing",
+        "text": "Non-standard heights, leg lengths, tine angles and bases for particular cyclone, calciner or cooler designs."
+      },
+      {
+        "title": "Certified material",
+        "text": "Original EN 10204 3.1 mill certificates and PMI verification of the alloy on every order."
+      }
+    ],
+    "moreTitle": "Related products",
+    "allAnchors": "All refractory anchors",
+    "steelFibres": "Steel fibres for castables",
+    "countriesTitle": "Cement markets we serve",
+    "countriesText": "Country pages with local cement producers, shipping routes and documentation:",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Which anchor types are used in cement kiln preheater cyclones?",
+        "a": "V-anchors are used on cyclone walls and Y-anchors on cyclone roofs and other overhead areas, where the anchor carries the weight of the castable. AISI 304 is common in the cooler upper stages and AISI 310 in the lower stages and in areas with heavy alkali attack. Spacing follows the lining design and is commonly 200–300 mm, depending on castable density and lining thickness."
+      },
+      {
+        "q": "Why are there no metallic anchors in the cement kiln burning zone?",
+        "a": "Material temperatures in the burning zone reach about 1,450 °C, with flame temperatures far higher, beyond the service limit of any practical anchor alloy; even Inconel 601 is limited to about 1,093 °C. The zone is lined with magnesia or magnesia-spinel brick, held in place by the ring geometry of the kiln shell. Metallic anchors are used only where castable is installed, mainly at the kiln inlet, the outlet and the nose ring."
+      },
+      {
+        "q": "What causes refractory anchor failure in clinker coolers?",
+        "a": "Common causes are overheating of the anchors, for example when dust builds up on the cooler roof and raises the temperature of the lining and shell; differential thermal expansion between anchor, shell and castable; spacing that does not suit the castable; and chemical attack. Using AISI 310 rather than 304 in the hot section and following the lining designer's spacing extends anchor life."
+      },
+      {
+        "q": "What alloy should be used for cement calciner anchors?",
+        "a": "AISI 310 (about 25% chromium and 20% nickel) is the standard choice, with a maximum anchor-tip temperature of about 927 °C in continuous service. Calciners run at about 850–1,100 °C, and alternative fuels add alkali, sulphur and chlorine attack. Where the specification calls for more margin near burners, higher alloys such as 253MA are used. Corrugated profiles are preferred because they lock better into the dense high-alumina castables used in calciners."
+      },
+      {
+        "q": "Does Santura supply anchors for lime kilns?",
+        "a": "Yes. Rotary lime kilns use the same V- and Y-anchor systems as cement kilns in their castable-lined inlet, outlet and hood areas, typically in AISI 310 and AISI 304, and we supply anchors for vertical shaft kilns to the kiln builder's drawing. Every order carries EN 10204 3.1 certificates."
+      }
+    ],
+    "ctaTitle": "Planning a kiln shutdown or relining?",
+    "ctaText": "Send your drawing, lining specification or anchor list and we will quote the anchors with material, quantities and delivery.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "oilGasPage": {
+    "metaTitle": "Refractory Anchors for Oil & Gas | Santura",
+    "metaDescription": "Refractory anchors since 1980 for refineries, FCC units, fired heaters, sulphur plants and crackers: V, Y, corrugated and fibre anchors. 25+ countries.",
+    "navLabel": "Oil & gas industry",
+    "breadcrumb": "Oil & Gas",
+    "eyebrow": "Industries · Oil & Gas",
+    "h1": "Refractory Anchors for Oil Refineries, Petrochemical Plants & Gas Processing",
+    "subheading": "FCC units, fired heaters, sulphur recovery units, reformers and crackers all depend on anchored refractory linings. We manufacture V, Y, corrugated and fibre stud anchors and fired heater parts to your project specification, with EN 10204 3.1 certificates and PMI reports, and have exported to 25+ countries since 1980.",
+    "ctaHero": "Request a quote for oil & gas anchors",
+    "whyTitle": "Why oil and gas plants need refractory anchors",
+    "why": [
+      "A refinery, petrochemical plant or gas processing plant runs dozens of refractory-lined vessels, furnaces, ducts and transfer lines. Their linings face high temperatures, erosion by catalyst and coke particles, and corrosive atmospheres containing hydrogen and sulphur compounds. The lining protects the steel shell and keeps the casing cool; when it fails, the result can range from hot spots and energy loss to an unplanned shutdown.",
+      "Monolithic castable and gunned linings are held to the shell by metallic anchors welded to the casing. Ceramic fibre blanket and module linings in fired heaters are held by stud-welded pins and studs. Brick linings, such as the hot face of a sulphur recovery reaction furnace, sit on an anchored castable backup layer. Some erosion-resistant linings in FCC units and waste heat boiler channels use hexmesh instead of individual anchors.",
+      "Anchor material, shape, spacing and welding are defined in the project specification, usually based on API 936 and the owner's or licensor's standards. Most anchors are bought for planned turnarounds, when delivery dates are fixed and every anchor must arrive with its material documentation."
+    ],
+    "unitsTitle": "Where anchors are used in refineries and petrochemical plants",
+    "unitsIntro": "Typical conditions by unit. Temperatures are approximate process or flue gas temperatures and vary with design and operation; the temperature at the anchor tip, inside the lining, is considerably lower. The final anchor design follows the lining specification.",
+    "cols": {
+      "component": "Component",
+      "temp": "Typical temperature",
+      "lining": "Lining",
+      "anchors": "Anchors"
+    },
+    "units": [
+      {
+        "name": "Fluid catalytic cracking unit (FCCU)",
+        "intro": "The FCCU uses more combinations of refractories than any other refinery unit. Erosion by circulating catalyst is the main cause of lining wear, so anchor choice puts retention in dense castable first.",
+        "rows": [
+          {
+            "component": "Riser and reactor",
+            "temp": "About 500–550 °C process; catalyst enters from the regenerator at about 650–760 °C",
+            "lining": "Erosion-resistant dense castable; insulating backup in dual-layer designs",
+            "anchors": "Corrugated V-anchors or hexmesh for the erosion-resistant layer; V-anchors for insulating backup; AISI 304 or 310"
+          },
+          {
+            "component": "Regenerator",
+            "temp": "About 650–760 °C; higher during afterburn",
+            "lining": "Erosion-resistant and insulating castables",
+            "anchors": "V- and corrugated V-anchors on walls; Y-anchors on the dome and overhead areas; AISI 310"
+          },
+          {
+            "component": "Cyclones",
+            "temp": "About 650–760 °C in the regenerator",
+            "lining": "Thin erosion-resistant lining on curved surfaces",
+            "anchors": "Usually hexmesh; individual anchors sized for small radii where the design allows"
+          },
+          {
+            "component": "Standpipes and transfer lines",
+            "temp": "About 500–760 °C",
+            "lining": "Erosion-resistant castable",
+            "anchors": "Corrugated V-anchors or hexmesh; AISI 310"
+          },
+          {
+            "component": "Flue gas ducts and slide valves",
+            "temp": "About 300–700 °C",
+            "lining": "Insulating castable; erosion-resistant at high velocity",
+            "anchors": "V-anchors; AISI 304 in cooler ducts, AISI 310 near the regenerator"
+          }
+        ],
+        "notes": [
+          "Afterburn in the regenerator can raise temperatures above design, so the anchor alloy needs margin.",
+          "FCC turnarounds are short, so anchors must arrive complete, sorted by area and fully documented."
+        ]
+      },
+      {
+        "name": "Fired heaters and process furnaces",
+        "intro": "Crude, vacuum, coker, visbreaker, hydrotreater and hydrocracker heaters are built to API 560. Their linings are ceramic fibre, castable, insulating firebrick, or a combination.",
+        "rows": [
+          {
+            "component": "Radiant walls",
+            "temp": "About 800–1,100 °C at the hot face",
+            "lining": "Ceramic fibre blanket or modules; castable; insulating firebrick with backup",
+            "anchors": "Stud-welded fibre pins with speed washers, threaded studs for modules, or V-anchors for castable; AISI 304 or 310"
+          },
+          {
+            "component": "Floor",
+            "temp": "About 800–1,000 °C",
+            "lining": "Castable, often with a dense hot face, or brick",
+            "anchors": "V-anchors in the castable layers"
+          },
+          {
+            "component": "Roof and arch",
+            "temp": "About 800–1,100 °C",
+            "lining": "Ceramic fibre modules or castable",
+            "anchors": "Module studs, or Y-anchors where castable is overhead; AISI 310 in hot service"
+          },
+          {
+            "component": "Convection section, breeching and stack",
+            "temp": "About 200–600 °C",
+            "lining": "Insulating castable or ceramic fibre",
+            "anchors": "V-anchors or fibre pins; AISI 304 is usually sufficient"
+          }
+        ],
+        "notes": [
+          "Burner tiles are precast shapes fixed by the burner design, not by wire anchors.",
+          "Heaters firing heavy fuel oil produce vanadium and sodium ash that attacks both refractory and metal parts at high temperature.",
+          "Anchor layout must not create thermal bridges that overheat the casing."
+        ]
+      },
+      {
+        "name": "Sulphur recovery unit (Claus process)",
+        "intro": "The SRU reaction furnace is one of the most demanding refractory services in a refinery or gas plant, and a lining failure can release hydrogen sulphide and sulphur dioxide.",
+        "rows": [
+          {
+            "component": "Reaction furnace (thermal reactor)",
+            "temp": "Above about 1,100 °C; higher with oxygen enrichment, which can exceed 1,500 °C",
+            "lining": "High-alumina brick hot face on an insulating castable backup",
+            "anchors": "Metallic anchors hold the backup castable only; the brick hot face is not anchored. AISI 310 is usual"
+          },
+          {
+            "component": "Waste heat boiler channel and tubesheet",
+            "temp": "Furnace gas at the inlet tubesheet",
+            "lining": "Castable on the channel and tubesheet, with ceramic ferrules in the tubes",
+            "anchors": "V-anchors or hexmesh on the channel; ceramic ferrules protect the tube inlets"
+          },
+          {
+            "component": "Incinerator (thermal oxidiser) and stack",
+            "temp": "About 650–1,000 °C",
+            "lining": "Castable, brick or ceramic fibre",
+            "anchors": "V- and Y-anchors for castable, fibre pins for blanket; AISI 310 in the hot zones"
+          },
+          {
+            "component": "Converters, condensers and lined piping",
+            "temp": "About 200–350 °C",
+            "lining": "Insulating castable where internally lined",
+            "anchors": "V-anchors; AISI 304"
+          }
+        ],
+        "notes": [
+          "Sulphur compounds attack metals at high temperature, and high-nickel alloys are vulnerable to sulphidation. The anchor alloy follows the licensor's or owner's specification for the zone.",
+          "Oxygen enrichment, used to raise SRU capacity, increases furnace temperature and the demands on the whole lining system."
+        ]
+      },
+      {
+        "name": "Reformers and hydrogen plants",
+        "intro": "Steam methane reformers and naphtha reformer heaters combine a large firebox with internally insulated hot gas lines.",
+        "rows": [
+          {
+            "component": "Reformer firebox",
+            "temp": "About 900–1,000 °C flue gas",
+            "lining": "Ceramic fibre modules or blanket; insulating castable or firebrick",
+            "anchors": "Fibre pins and module studs; V-anchors for castable; AISI 310"
+          },
+          {
+            "component": "Outlet headers and transfer lines to the waste heat boiler",
+            "temp": "About 800–950 °C process gas rich in hydrogen",
+            "lining": "Dense, low-silica castable resistant to hydrogen",
+            "anchors": "V- or corrugated V-anchors; AISI 310 or as specified"
+          },
+          {
+            "component": "Flue gas ducts",
+            "temp": "About 300–1,000 °C",
+            "lining": "Insulating castable or ceramic fibre",
+            "anchors": "V-anchors and fibre pins"
+          }
+        ],
+        "notes": [
+          "Junctions between headers, transfer lines and the boiler see differential expansion; anchor layout and expansion joints follow the lining designer's details."
+        ]
+      },
+      {
+        "name": "Ethylene crackers and petrochemical furnaces",
+        "intro": "Steam cracking furnaces run some of the highest firebox temperatures in the process industry.",
+        "rows": [
+          {
+            "component": "Cracking furnace firebox",
+            "temp": "About 1,000–1,200 °C",
+            "lining": "Ceramic fibre modules, insulating firebrick or castable",
+            "anchors": "Module studs and fibre pins; V-anchors for castable; AISI 310"
+          },
+          {
+            "component": "Transfer line exchanger inlet",
+            "temp": "About 800–850 °C cracked gas",
+            "lining": "Dense erosion-resistant castable",
+            "anchors": "V- or corrugated V-anchors; AISI 310 or 253MA as specified"
+          },
+          {
+            "component": "Ducts and stack",
+            "temp": "About 200–500 °C",
+            "lining": "Insulating castable or ceramic fibre",
+            "anchors": "V-anchors or fibre pins; AISI 304"
+          }
+        ],
+        "notes": [
+          "TLE inlet linings are a routine maintenance item, so a durable anchor system lengthens the interval between relinings."
+        ]
+      }
+    ],
+    "hexmeshNote": "Hexmesh (hex steel) is widely specified for thin erosion-resistant linings in FCC cyclones and some transfer lines and boiler channels. We do not manufacture hexmesh. Where the lining design uses individual anchors, we supply corrugated V-anchors and other castable anchors to the drawing.",
+    "selectionTitle": "Choosing the anchor type",
+    "selectionCols": {
+      "type": "Anchor type",
+      "product": "Product",
+      "bestFor": "Best for",
+      "alloys": "Usual alloys",
+      "advantage": "Why it is used"
+    },
+    "selection": {
+      "v": {
+        "type": "V-anchor",
+        "bestFor": "Castable walls of heaters, ducts and stacks; insulating backup layers; SRU converters and piping",
+        "advantage": "The most common castable anchor in refineries; simple, economical and quick to weld"
+      },
+      "corrugatedV": {
+        "type": "Corrugated round V-anchor",
+        "bestFor": "FCC erosion-resistant linings, transfer lines, TLE inlets, SRU backup castable",
+        "advantage": "Corrugated legs grip dense castable and resist pull-out under thermal cycling; suitable for gun welding"
+      },
+      "flatY": {
+        "type": "Flat Y-anchor",
+        "bestFor": "Roofs, regenerator domes and other overhead or thick castable linings",
+        "advantage": "Flat tines bent outwards after welding give strong retention overhead"
+      },
+      "splitY": {
+        "type": "Split Y-anchor",
+        "bestFor": "Heater floors and walls, ducts and reformer castable",
+        "advantage": "Widely used for light to dense castables; suitable for stud and gun welding"
+      },
+      "h": {
+        "type": "Corrugated H-anchor",
+        "bestFor": "Dense castable in high-stress areas",
+        "advantage": "Designed for hand welding; corrugation improves retention in dense castables"
+      },
+      "bullhorn": {
+        "type": "Corrugated bullhorn anchor",
+        "bestFor": "Heater boxes and FCC housings with light and medium density castables",
+        "advantage": "Corrugated legs with a wide base; some versions suit gun welding"
+      },
+      "fibre": {
+        "type": "Fibre pins, threaded studs and washers",
+        "bestFor": "Ceramic fibre blanket and module linings in fired heaters, reformers and crackers",
+        "advantage": "Stud-welded pins with speed washers, threaded studs and ceramic ferrules and washers for the hottest positions"
+      },
+      "brick": {
+        "type": "Tie-back anchors and brick supports",
+        "bestFor": "Brick and firebrick walls in heaters, SRU furnaces and incinerators",
+        "advantage": "Tie brick walls back to the casing and carry their weight"
+      }
+    },
+    "alloyTitle": "Alloy temperature guide",
+    "alloyCols": {
+      "grade": "Alloy",
+      "temp": "Approx. maximum at anchor tip",
+      "use": "Typical oil and gas use"
+    },
+    "alloyUse": {
+      "304": "Stacks, convection sections, SRU converters and condensers, insulating backup layers",
+      "309": "Intermediate temperatures, where specified",
+      "310": "The usual choice above about 800 °C: FCC units, heater radiant sections, reformer and cracker service, SRU backup castable",
+      "601": "Exceptional oxidising positions where the specification calls for a nickel alloy; not a default choice in sulphur-bearing service",
+      "253MA": "Hot, oxidising positions where better oxidation and creep resistance than 310 is wanted"
+    },
+    "alloyNote": "Approximate maximum temperatures at the anchor tip in continuous service, from published refractory anchoring guidance. The tip runs much cooler than the hot face because of the temperature gradient through the lining. Atmosphere matters as much as temperature: sulphur compounds, vanadium ash and reducing conditions can rule out an alloy that would be adequate in clean, oxidising service. We also supply 316, 321, 330 and Alloy 800 where the specification calls for them.",
+    "standardsTitle": "Standards for refractory anchoring in oil and gas",
+    "standardsIntro": "Oil and gas projects define anchors through a small number of industry and company standards. We manufacture to the anchor drawings, materials and inspection requirements of the specification you send us.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Refractory installation quality control: inspection and testing of monolithic refractory linings and materials, including anchors. API also certifies individual refractory inspectors under API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Fired heaters for general refinery service, including refractory and anchoring requirements for heater casings."
+      },
+      {
+        "code": "Saudi Aramco SAES-N series",
+        "text": "Saudi Aramco's refractory standards: SAES-N-100 for refractory systems, with further standards for installation of castables and extreme erosion-resistant linings, and standard drawings for anchoring details."
+      },
+      {
+        "code": "ADNOC standards",
+        "text": "ADNOC Group engineering standards and project specifications, which define refractory systems and anchor materials for ADNOC facilities."
+      },
+      {
+        "code": "Shell DEP and licensor specifications",
+        "text": "Shell's Design and Engineering Practices and process licensors' specifications for FCC, reformer and SRU units set anchor types, patterns and materials for licensed units."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: refractory anchor and accessory installation details, with patterns for V, Y and longhorn anchors by lining thickness."
+      }
+    ],
+    "standardsNote": "Naming a standard here does not mean approval by the company that issues it. Owner and contractor approval is given per project.",
+    "accessoriesTitle": "Fired heater parts we also make",
+    "accessories": {
+      "tubeSupports": "Tube supports, guides and sleeves",
+      "counterWeights": "Counter-weight systems for heater tubes",
+      "doors": "Observation and peep doors",
+      "gaskets": "Ceramic fibre gaskets and seals",
+      "pmi": "PMI testing of alloy parts"
+    },
+    "whyUsTitle": "Why refineries and contractors work with Santura",
+    "whyUs": [
+      {
+        "title": "Making anchors since 1980",
+        "text": "Refractory anchors have been our core product for more than four decades, for oil and gas, petrochemical and other high-temperature plants."
+      },
+      {
+        "title": "Refinery reference",
+        "text": "We supplied refractory anchors for the insulation of five heaters on KNPC's Grassroot Refinery project in Kuwait in 2016."
+      },
+      {
+        "title": "Every unit from one supplier",
+        "text": "Castable anchors, fibre pins and studs, tie-backs, brick supports and fired heater parts, in carbon steel, 304, 309, 310, 316, 321, 253MA and nickel alloys."
+      },
+      {
+        "title": "Made to your specification",
+        "text": "Anchor heights, leg lengths, tine angles and bases to the project drawing, including small-radius designs for cyclones and nozzles."
+      },
+      {
+        "title": "Documentation for every lot",
+        "text": "Original EN 10204 3.1 mill certificates, PMI verification of the alloy, and dimensional inspection reports, ready for third-party inspection."
+      }
+    ],
+    "allAnchors": "All refractory anchors",
+    "relatedIndustry": "Refractory anchors for cement and lime plants",
+    "countriesTitle": "Oil and gas markets we serve",
+    "countriesText": "Country pages with local refineries, gas plants, shipping routes and documentation:",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Which anchor types are used in FCC unit refractory linings?",
+        "a": "It depends on the component. Erosion-resistant linings in the riser, reactor, standpipes and transfer lines use corrugated V-anchors or hexmesh, insulating backup layers use V-anchors, and the regenerator dome and other overhead areas use Y-anchors. Cyclones usually use hexmesh because their linings are thin and their surfaces tightly curved. AISI 310 is the usual alloy for the hot parts of the unit, with regenerator temperatures of about 650–760 °C and higher during afterburn."
+      },
+      {
+        "q": "Which standards apply to refractory anchors on Saudi Aramco and ADNOC projects?",
+        "a": "Saudi Aramco projects follow the SAES-N series, starting with SAES-N-100 for refractory systems, together with Saudi Aramco standard drawings for anchoring details. ADNOC facilities follow ADNOC Group engineering standards and project specifications. Both are usually applied alongside API 936 for installation quality control. We manufacture anchors to the drawing and material requirements of the project specification, with EN 10204 3.1 certificates and PMI reports; approval as a supplier is given by the owner or contractor for each project."
+      },
+      {
+        "q": "Why is AISI 310 the usual anchor alloy in refineries?",
+        "a": "AISI 310 (about 25% chromium and 20% nickel) resists oxidation up to an anchor-tip temperature of about 927 °C, keeps its strength through thermal cycling, welds readily with stud and gun welding equipment and is reasonably priced. It is therefore the usual choice above about 800 °C, with AISI 304 used in cooler service. In sulphur-bearing or heavy-fuel-oil service the atmosphere can matter more than the temperature, and the specification may call for a different alloy."
+      },
+      {
+        "q": "How are refinery fired heaters anchored?",
+        "a": "Ceramic fibre blanket is held by stud-welded pins with speed washers, and fibre modules by studs and the module's own hardware. Castable linings use V-anchors on walls and floors and Y-anchors on roofs and other overhead positions. Brick walls are tied back to the casing. AISI 304 is common in convection sections and stacks, and AISI 310 in radiant sections. Heaters are built to API 560, and the anchor layout must not overheat the casing."
+      },
+      {
+        "q": "Do you supply anchors for sulphur recovery units?",
+        "a": "Yes. The SRU reaction furnace usually has a brick hot face on an insulating castable backup, and metallic anchors hold the backup layer, not the brick. Temperatures are above about 1,100 °C and higher with oxygen enrichment, and the atmosphere contains hydrogen sulphide and sulphur dioxide, so the anchor alloy follows the licensor's or owner's specification. Incinerators, waste heat boiler channels, converters and lined piping use V- and Y-anchors and fibre pins in AISI 304 or 310 according to temperature."
+      }
+    ],
+    "ctaTitle": "Planning a turnaround or a new unit?",
+    "ctaText": "Send your anchor drawings, lining specification or bill of materials and we will quote with material, quantities, documentation and delivery.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "steelPage": {
+    "metaTitle": "Refractory Anchors for Iron & Steel | Santura",
+    "metaDescription": "Refractory anchors since 1980 for EAF roofs, ladles, tundishes, blast furnace troughs, reheat furnaces and coke ovens: V, Y, corrugated. 25+ countries.",
+    "navLabel": "Iron & steel industry",
+    "breadcrumb": "Iron & Steel",
+    "eyebrow": "Industries · Iron & Steel",
+    "h1": "Refractory Anchors for Steelmaking — EAF, Ladles, Tundishes, Blast Furnaces and Coke Ovens",
+    "subheading": "Electric arc furnace roofs, ladles, tundishes, blast furnace troughs, reheating furnaces and coke oven doors all depend on anchored castable, gunned and ceramic fibre linings. We manufacture V, Y, corrugated and fibre stud anchors to your drawings, with EN 10204 3.1 certificates and PMI reports, and have exported to 25+ countries since 1980.",
+    "ctaHero": "Request a quote for steel plant anchors",
+    "whyTitle": "Why steel plants need refractory anchors",
+    "why": [
+      "Steelmaking puts refractories through some of the hardest service in industry. Electric arc furnaces reach about 1,800 °C, molten steel is carried in ladles at around 1,550–1,700 °C, and every heat heats and cools the linings again. The steel industry is the largest consumer of refractories, and an integrated plant or mini-mill runs dozens of lined furnaces, vessels, troughs and ducts.",
+      "Not every lining is anchored. Many of the hottest working linings are brick, held by the shape of the vessel, by staves or by the brick bond itself. Metallic anchors hold the monolithic linings: castable and gunned linings in EAF and ladle furnace roofs, off-gas systems, ladle safety linings, tundish permanent linings, blast furnace troughs and hot blast lines, reheating furnaces and coke oven doors, as well as ceramic fibre linings in reheating and heat treatment furnaces.",
+      "Most of these linings are replaced on a fixed cycle, from a few weeks for some trough linings to several years for furnace roofs. Anchors are therefore bought both for new plant and for every planned reline, and they must arrive complete, to drawing and with their material documentation before the outage begins."
+    ],
+    "unitsTitle": "Where anchors are used in a steel plant",
+    "unitsIntro": "Typical conditions by area. Temperatures are approximate process or hot-face temperatures and vary with design and operation; the anchor tip sits behind the hot face and runs considerably cooler. The final anchor design follows the lining specification.",
+    "cols": {
+      "component": "Component",
+      "temp": "Typical temperature",
+      "lining": "Lining",
+      "anchors": "Anchors"
+    },
+    "units": [
+      {
+        "name": "Electric arc furnace and ladle furnace",
+        "intro": "Water-cooled panels cover most of a modern EAF's sidewall and roof, so anchored refractory is concentrated in the zones that cannot be water-cooled: the roof delta around the electrodes, parts of the off-gas system and the door area. Ladle furnaces use a similar roof with a refractory centre section.",
+        "rows": [
+          {
+            "component": "EAF roof delta (centre section)",
+            "temp": "Furnace temperatures up to about 1,800 °C; direct arc radiation and splash",
+            "lining": "Precast high-alumina castable delta around the electrode ports",
+            "anchors": "V- or Y-anchors cast into the precast section or welded to the roof frame; AISI 310, or 253MA where specified"
+          },
+          {
+            "component": "Off-gas system: drop-out box, combustion chamber and refractory-lined duct sections",
+            "temp": "About 800–1,200 °C; dust-laden gas",
+            "lining": "Erosion-resistant castable",
+            "anchors": "V- or corrugated V-anchors; AISI 310"
+          },
+          {
+            "component": "Slag door surround and other castable areas of the shell",
+            "temp": "About 1,000–1,400 °C at the hot face",
+            "lining": "Castable or gunned refractory where the design uses it",
+            "anchors": "V-anchors; AISI 310"
+          },
+          {
+            "component": "Ladle furnace roof delta",
+            "temp": "Arc radiation and ladle slag splash",
+            "lining": "Precast castable centre section",
+            "anchors": "V- or Y-anchors in the precast section; AISI 310"
+          }
+        ],
+        "notes": [
+          "The hearth and lower shell are lined with magnesia brick and rammed material, which are not held by wire anchors.",
+          "A new EAF needs a complete first set of anchors for its roof delta, off-gas system and ancillary linings, then repeat sets at every reline."
+        ]
+      },
+      {
+        "name": "Steel ladles",
+        "intro": "A ladle carries molten steel from the furnace through secondary metallurgy to the caster. Its lining has two layers: a working lining that is replaced regularly, and a safety (permanent) lining that protects the shell for much longer.",
+        "rows": [
+          {
+            "component": "Safety lining",
+            "temp": "Behind the working lining; much cooler at the shell",
+            "lining": "Castable or brick",
+            "anchors": "Where the safety lining is castable, V-anchors welded to the shell hold it; AISI 304, or 310 where specified"
+          },
+          {
+            "component": "Working lining (barrel and slag line)",
+            "temp": "About 1,550–1,700 °C in contact with steel and slag",
+            "lining": "Magnesia-carbon or alumina-magnesia-carbon brick",
+            "anchors": "No wire anchors; the brick lining is self-supporting and retained at the rim"
+          },
+          {
+            "component": "Ladle lip and top ring",
+            "temp": "Splash and slag contact",
+            "lining": "Castable or precast shapes",
+            "anchors": "V-anchors; AISI 304 or 310"
+          },
+          {
+            "component": "Ladle covers and preheater hoods",
+            "temp": "About 1,000–1,200 °C when preheating",
+            "lining": "Castable or ceramic fibre",
+            "anchors": "Y-anchors for overhead castable, fibre studs for fibre linings; AISI 310"
+          }
+        ],
+        "notes": [
+          "Well blocks and impact pads in the ladle bottom are precast shapes set in place, not held by wire anchors.",
+          "The working lining is relined many times while the safety lining and its anchors stay in place, so anchor quality decides how long the safety lining lasts."
+        ]
+      },
+      {
+        "name": "Tundish and continuous casting",
+        "intro": "The tundish distributes steel from the ladle into the caster moulds. Its permanent lining protects the shell for many casting sequences; a thin working lining is renewed for every campaign.",
+        "rows": [
+          {
+            "component": "Permanent lining",
+            "temp": "Behind the working lining; much cooler at the shell",
+            "lining": "Castable, sometimes brick",
+            "anchors": "V-anchors welded to the shell; AISI 304, or 310 where specified"
+          },
+          {
+            "component": "Working lining",
+            "temp": "About 1,500–1,550 °C in contact with steel",
+            "lining": "Sprayed or dry-vibrated magnesia-based mix",
+            "anchors": "No anchors; the layer is stripped and renewed after each campaign"
+          },
+          {
+            "component": "Tundish cover",
+            "temp": "About 800–1,200 °C on the underside",
+            "lining": "Castable or ceramic fibre",
+            "anchors": "Y-anchors for overhead castable, V-anchors elsewhere; AISI 304 or 310"
+          }
+        ],
+        "notes": [
+          "Impact pads where the ladle stream enters are positioned by fit, not by wire anchors."
+        ]
+      },
+      {
+        "name": "Blast furnace casthouse and hot blast system",
+        "intro": "The blast furnace shaft, bosh and hearth are brick and carbon linings cooled by staves; they do not use wire anchors. Anchors are used in the casthouse and in the hot blast and gas systems around the furnace.",
+        "rows": [
+          {
+            "component": "Main trough and iron runners",
+            "temp": "About 1,400–1,500 °C molten iron",
+            "lining": "Dense castable in a steel trough, over a permanent lining",
+            "anchors": "V- or corrugated V-anchors welded to the trough; AISI 310"
+          },
+          {
+            "component": "Slag runners and trough covers",
+            "temp": "About 1,300–1,500 °C slag; covers above the stream",
+            "lining": "Dense castable",
+            "anchors": "V-anchors; Y-anchors in cover undersides; AISI 304 or 310"
+          },
+          {
+            "component": "Hot blast stoves, hot blast main and bustle pipe",
+            "temp": "Hot blast about 1,100–1,300 °C",
+            "lining": "Brick hot face with castable or gunned insulating layers at the shell",
+            "anchors": "V-anchors in the castable layers; AISI 304 or 310 according to position"
+          },
+          {
+            "component": "Top gas system: uptakes, downcomer and dust catcher",
+            "temp": "About 200–500 °C",
+            "lining": "Castable, often erosion-resistant",
+            "anchors": "V-anchors; AISI 304"
+          }
+        ],
+        "notes": [
+          "Trough working linings are repaired or recast on a short cycle, so anchors for troughs and runners are a regular maintenance purchase.",
+          "Stove checkerwork is brick and carries no anchors."
+        ]
+      },
+      {
+        "name": "Reheating and heat treatment furnaces",
+        "intro": "Walking beam, pusher and rotary hearth furnaces heat slabs, blooms and billets to about 1,100–1,300 °C for rolling. Their large walls and roofs are lined with ceramic fibre modules or castable.",
+        "rows": [
+          {
+            "component": "Roof",
+            "temp": "About 1,200–1,350 °C",
+            "lining": "Ceramic fibre modules, or suspended castable",
+            "anchors": "Module studs for fibre; Y-anchors for overhead castable; AISI 310"
+          },
+          {
+            "component": "Sidewalls",
+            "temp": "About 1,100–1,300 °C",
+            "lining": "Ceramic fibre modules or castable",
+            "anchors": "Fibre studs, or V-anchors for castable; AISI 304 or 310 by zone"
+          },
+          {
+            "component": "Hearth (walking hearth furnaces)",
+            "temp": "About 1,100–1,300 °C",
+            "lining": "Dense castable or precast blocks",
+            "anchors": "V-anchors; AISI 310"
+          },
+          {
+            "component": "Skid and support pipe insulation",
+            "temp": "Furnace atmosphere about 1,100–1,300 °C; pipes water-cooled",
+            "lining": "Castable, ceramic fibre or prefabricated insulation around the pipe",
+            "anchors": "Anchors welded to the pipe surface; AISI 304 or 310 as specified"
+          },
+          {
+            "component": "Charge and discharge doors",
+            "temp": "Variable",
+            "lining": "Castable or ceramic fibre",
+            "anchors": "V-anchors or fibre studs; AISI 304 or 310"
+          }
+        ],
+        "notes": [
+          "Burner blocks are precast shapes fixed by the burner design.",
+          "Annealing, normalising and other heat treatment furnaces, soaking pits and ladle preheaters use the same fibre and castable anchoring systems."
+        ]
+      },
+      {
+        "name": "Coke ovens",
+        "intro": "Coke oven chamber walls are silica brick and are not anchored. Anchors are used in the equipment around the battery, above all the oven doors.",
+        "rows": [
+          {
+            "component": "Oven door linings",
+            "temp": "About 1,000–1,100 °C on the chamber side; cooled each time the door opens",
+            "lining": "Castable plug or lining on the steel door",
+            "anchors": "V-anchors securing the castable to the door; AISI 310"
+          },
+          {
+            "component": "Ascension pipes and standpipes",
+            "temp": "About 400–800 °C",
+            "lining": "Castable or brick",
+            "anchors": "V-anchors for castable linings; AISI 304"
+          },
+          {
+            "component": "Heat-recovery oven tunnels and ducts",
+            "temp": "About 600–1,000 °C",
+            "lining": "Castable",
+            "anchors": "V-anchors on walls, Y-anchors on roofs; AISI 304 or 310 by zone"
+          }
+        ],
+        "notes": [
+          "Door linings see severe thermal cycling because doors are opened at every charge and push, so a well-anchored door lining lasts longer between repairs."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Where wire anchors are not used",
+    "notAnchored": [
+      {
+        "title": "Blast furnace shaft, bosh and hearth",
+        "text": "Brick and carbon linings retained and cooled by copper or cast iron staves and cooling plates."
+      },
+      {
+        "title": "BOF converter",
+        "text": "The magnesia-carbon brick lining is held by the shape of the vessel. Anchored castable appears only in some ancillary areas."
+      },
+      {
+        "title": "Ladle and tundish working linings",
+        "text": "Brick or sprayed linings that are self-supporting or renewed each campaign."
+      },
+      {
+        "title": "Coke oven chamber walls and stove checkerwork",
+        "text": "Silica and other refractory brick construction."
+      }
+    ],
+    "selectionTitle": "Choosing the anchor type",
+    "selectionCols": {
+      "type": "Anchor type",
+      "product": "Product",
+      "bestFor": "Best for",
+      "alloys": "Usual alloys",
+      "advantage": "Why it is used"
+    },
+    "selection": {
+      "v": {
+        "type": "V-anchor",
+        "bestFor": "Ladle and tundish safety linings, troughs and runners, coke oven doors, reheating furnace walls, off-gas ducts",
+        "advantage": "The most widely used castable anchor in steel plants; simple, economical and quick to weld"
+      },
+      "corrugatedV": {
+        "type": "Corrugated round V-anchor",
+        "bestFor": "EAF off-gas systems, iron troughs and other dense, erosion-resistant castables",
+        "advantage": "Corrugated legs grip dense castable and resist pull-out under thermal cycling; suitable for gun welding"
+      },
+      "flatY": {
+        "type": "Flat Y-anchor",
+        "bestFor": "Reheating furnace roofs, ladle and tundish covers, trough covers and other overhead castable",
+        "advantage": "Flat tines bent outwards after welding give strong retention overhead and in thick linings"
+      },
+      "splitY": {
+        "type": "Split Y-anchor",
+        "bestFor": "Furnace walls and hearths, roof deltas and general castable linings",
+        "advantage": "Widely used for light to dense castables; suitable for stud and gun welding"
+      },
+      "h": {
+        "type": "Corrugated H-anchor",
+        "bestFor": "Dense castable in high-stress areas where anchors are hand-welded",
+        "advantage": "Designed for hand welding; corrugation improves retention in dense castables"
+      },
+      "fibre": {
+        "type": "Fibre studs, threaded studs and washers",
+        "bestFor": "Ceramic fibre linings in reheating and heat treatment furnaces, ladle preheaters and covers",
+        "advantage": "Stud-welded pins with washers, threaded studs for modules, and ceramic ferrules and washers for the hottest positions"
+      },
+      "brick": {
+        "type": "Brick staples and tie-back anchors",
+        "bestFor": "Brick safety and insulation layers, brick walls in furnaces and ducts",
+        "advantage": "Hold brick courses in place and tie brick walls back to the casing"
+      }
+    },
+    "alloyTitle": "Alloy temperature guide",
+    "alloyCols": {
+      "grade": "Alloy",
+      "temp": "Approx. maximum at anchor tip",
+      "use": "Typical steel plant use"
+    },
+    "alloyUse": {
+      "304": "Ladle and tundish safety linings, top gas and lower-temperature ducts, ascension pipes, cooler furnace zones",
+      "309": "Intermediate temperatures, where specified",
+      "310": "The usual choice above about 800 °C: EAF and ladle furnace roofs, off-gas systems, troughs, reheating furnace hot zones, coke oven doors",
+      "601": "Exceptional positions only, where the specification calls for a nickel alloy; rarely needed in steel plants",
+      "253MA": "Hot positions where better oxidation and creep resistance than 310 is wanted, such as some roof deltas"
+    },
+    "alloyNote": "Approximate maximum temperatures at the anchor tip in continuous service, from published refractory anchoring guidance. The tip runs much cooler than the hot face because of the temperature gradient through the lining. Thermal cycling matters as much as peak temperature in steel plants, so the alloy should keep a margin below its limit. We also supply 316, 321, 330 and Alloy 800 where the specification calls for them.",
+    "transitionTitle": "New electric arc furnaces in Europe",
+    "transitionIntro": "World crude steel production was about 1,849 million tonnes in 2025, and the electric arc furnace share rose to 30.3% (worldsteel, World Steel in Figures 2026). In Europe, several steelmakers are replacing blast furnaces with electric arc furnaces. Each project ends one kind of refractory demand, blast furnace and coke plant relines, and starts another: EAF, ladle and secondary metallurgy linings.",
+    "transitionCols": {
+      "date": "Planned start",
+      "plant": "Plant",
+      "change": "Change",
+      "demand": "Anchor demand"
+    },
+    "transition": [
+      {
+        "date": "First half of 2027",
+        "plant": "voestalpine Linz (Austria)",
+        "change": "Electric arc furnace, about 1.6 million tonnes a year",
+        "demand": "New EAF, ladle and secondary metallurgy linings"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Austria)",
+        "change": "Electric arc furnace, about 850,000 tonnes a year",
+        "demand": "New EAF and ladle linings"
+      },
+      {
+        "date": "Q2 2027",
+        "plant": "SSAB Oxelösund (Sweden)",
+        "change": "Electric arc furnace, 1.2 million tonnes a year, replacing the blast furnace and coke plant",
+        "demand": "New EAF and ladle linings; blast furnace and coke oven relines end"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Germany), SALCOS stage 1",
+        "change": "Direct reduction plant and electric arc furnace of about 1.9 million tonnes a year; later stages postponed by about three years",
+        "demand": "New EAF, ladle and off-gas linings"
+      },
+      {
+        "date": "End of 2029",
+        "plant": "SSAB Luleå (Sweden)",
+        "change": "Mini-mill with two electric arc furnaces, 2.5 million tonnes a year",
+        "demand": "New EAF and ladle linings; blast furnace relines end"
+      }
+    ],
+    "transitionNote": "Dates are as announced by the companies and checked in December 2026; they can change. Refractory anchors are classified under CN 7318 and 7326, which are within the scope of the EU Carbon Border Adjustment Mechanism (CBAM) for iron and steel products.",
+    "accessoriesTitle": "Other products for steel plants",
+    "accessories": {
+      "fibres": "Steel fibres for castables",
+      "doors": "Observation and peep doors",
+      "gaskets": "Ceramic fibre gaskets and seals",
+      "pmi": "PMI testing of alloy parts"
+    },
+    "whyUsTitle": "Why steel plants and refractory contractors work with Santura",
+    "whyUs": [
+      {
+        "title": "Making anchors since 1980",
+        "text": "Refractory anchors have been our core product for more than four decades, for steel, cement, oil and gas and other high-temperature industries."
+      },
+      {
+        "title": "Every lining from one supplier",
+        "text": "Castable anchors, fibre studs, brick staples, tie-backs and steel fibres, in carbon steel, 304, 309, 310, 316, 321, 253MA and nickel alloys."
+      },
+      {
+        "title": "Made to your drawing",
+        "text": "Anchor heights, leg lengths, tine angles and bases to the lining drawing, for ladle shells, troughs, roof deltas and other non-standard geometries."
+      },
+      {
+        "title": "Documentation for every lot",
+        "text": "Original EN 10204 3.1 mill certificates, PMI verification of the alloy and dimensional inspection reports, ready for incoming inspection."
+      },
+      {
+        "title": "Delivered for the outage",
+        "text": "Quantities confirmed from the relining plan and packed by area, so anchors are on site before the furnace, ladle or trough comes off line."
+      }
+    ],
+    "allAnchors": "All refractory anchors",
+    "relatedCement": "Refractory anchors for cement and lime plants",
+    "relatedOilGas": "Refractory anchors for oil and gas",
+    "countriesTitle": "Steel markets we serve",
+    "countriesText": "Country pages with local steel plants, shipping routes and documentation:",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Which anchor types are used in electric arc furnace refractory linings?",
+        "a": "Most of a modern EAF's sidewall and roof is water-cooled, so anchored refractory is concentrated in the zones that are not. The roof delta around the electrodes is usually a precast high-alumina castable section with V- or Y-anchors in AISI 310, or 253MA where specified. Refractory-lined parts of the off-gas system, such as the drop-out box and combustion chamber, use V- or corrugated V-anchors in AISI 310 for erosion-resistant castable. The hearth and lower shell are magnesia brick and rammed material and are not held by wire anchors."
+      },
+      {
+        "q": "What anchors are needed for steel ladle refractory linings?",
+        "a": "Anchors hold the ladle's safety (permanent) lining, not the working lining. Where the safety lining is castable, V-anchors welded to the shell, usually in AISI 304, hold it in place for many working-lining campaigns. The working lining of magnesia-carbon or alumina-magnesia-carbon brick is self-supporting and retained at the rim, so it uses no wire anchors. Ladle lips and top rings use V-anchors for their castable, and ladle covers and preheater hoods use Y-anchors or fibre studs."
+      },
+      {
+        "q": "Do blast furnaces use refractory anchors?",
+        "a": "The blast furnace shaft, bosh and hearth do not: their brick and carbon linings are retained and cooled by staves. Anchors are used around the furnace. Main troughs and iron runners use V- or corrugated V-anchors in AISI 310 welded to the steel trough, and their working linings are repaired on a short cycle. Slag runners, trough covers, the castable layers of hot blast stoves, the hot blast main and bustle pipe, and the top gas system also use V- and Y-anchors in AISI 304 or 310 according to temperature."
+      },
+      {
+        "q": "What alloy grades should be used for steelmaking refractory anchors?",
+        "a": "AISI 304 suits anchors shielded behind a working lining, such as ladle and tundish safety linings, and ducts below about 750 °C at the anchor tip. AISI 310 (about 25% chromium and 20% nickel) is the usual choice above about 800 °C, for EAF and ladle furnace roofs, off-gas systems, troughs, reheating furnace hot zones and coke oven doors; it resists oxidation up to an anchor-tip temperature of about 927 °C. 253MA is used where better oxidation and creep resistance is wanted. Thermal cycling is severe in steel plants, so the chosen alloy should keep a margin below its limit."
+      },
+      {
+        "q": "How does the move to electric arc furnaces in Europe affect anchor demand?",
+        "a": "It shifts demand rather than ending it. voestalpine at Linz and Donawitz, SSAB at Oxelösund and Salzgitter all plan to start electric arc furnaces in 2027, and SSAB plans a two-furnace mini-mill at Luleå by the end of 2029. Each new EAF needs a first set of anchors for its roof delta, off-gas system, ladles and ancillary linings, followed by repeat sets at every reline, while blast furnace and coke oven relines come to an end. World EAF output rose to 30.3% of crude steel production in 2025."
+      }
+    ],
+    "ctaTitle": "Planning a reline or a new furnace?",
+    "ctaText": "Send your anchor drawings, lining specification or bill of materials and we will quote with material, quantities, documentation and delivery.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "powerPage": {
+    "metaTitle": "Refractory Anchors for Power Generation | Santura",
+    "metaDescription": "Refractory anchors since 1980 for CFB boilers, cyclones, pulverised coal and biomass boilers and HRSG ducts: tube-wall, V, Y and fibre. 25+ countries.",
+    "navLabel": "Power generation industry",
+    "breadcrumb": "Power Generation",
+    "eyebrow": "Industries · Power Generation",
+    "h1": "Refractory Anchors for Power Generation — CFB Boilers, Pulverised Coal, Biomass and HRSG Ducts",
+    "subheading": "Boiler tube walls, CFB cyclones and loop seals, burner throats, grate furnaces and HRSG ducts all depend on refractory or insulation held in place by anchors. We manufacture tube-wall anchors, V and Y anchors, corrugated anchors and fibre studs to your drawings, with EN 10204 3.1 certificates and PMI reports, and have exported to 25+ countries since 1980.",
+    "ctaHero": "Request a quote for power plant anchors",
+    "whyTitle": "Why power plants need refractory anchors",
+    "why": [
+      "A boiler is mostly water-cooled steel, so refractory is used where tubes need protection or where there are no tubes at all. In circulating fluidised bed (CFB) boilers that means large areas: the lower furnace, the cyclones, the loop seals and the return legs, all exposed to a fast-moving stream of bed material. In pulverised coal boilers it means burner throats, openings, seals and ducts. Biomass and waste-fired boilers add chemical attack from alkali and chlorine in the fuel.",
+      "Two very different anchoring systems are used. On water-cooled tube walls, a thin refractory layer is held by a close pattern of studs or strip anchors welded to the tubes and membrane, and this welding is pressure-part work under the boiler code. On uncooled steel casings, such as cyclones, loop seals and ducts, a thick two-layer lining is held by V or Y anchors welded to the casing. Combined-cycle plants use a third system: ceramic fibre insulation behind liner plates in the HRSG ducts, held by studs and washers.",
+      "Erosion, thermal cycling and fuel changes wear these linings out on a regular cycle. Cyclone, loop-seal and burner repairs are planned into boiler outages, so anchors are bought both for new boilers and for every planned outage, and must arrive complete, to drawing and with material documents before the boiler comes off line."
+    ],
+    "compareTitle": "CFB, pulverised coal, biomass and HRSG compared",
+    "compareIntro": "Where refractory is used and what wears it out depends on the boiler type. Temperatures are approximate gas or bed temperatures.",
+    "compareCols": {
+      "type": "Boiler type",
+      "temp": "Typical temperature",
+      "threat": "Main threat to the lining",
+      "linings": "Where anchored linings are",
+      "anchors": "Typical anchoring"
+    },
+    "compare": [
+      {
+        "type": "Circulating fluidised bed (CFB)",
+        "temp": "Bed about 850–900 °C",
+        "threat": "Erosion by circulating bed material; thermal cycling",
+        "linings": "Lower furnace tube walls, cyclones, loop seals, return legs, ducts",
+        "anchors": "Studs or strip anchors on tube walls; corrugated V, V and Y anchors on casings"
+      },
+      {
+        "type": "Pulverised coal (PC)",
+        "temp": "Furnace gas well above 1,000 °C",
+        "threat": "Flame, slag and ash erosion at openings",
+        "linings": "Burner throats and quarls, wall openings, seals, ash hoppers, ducts",
+        "anchors": "Tube-wall anchors at openings; V anchors and fibre studs elsewhere"
+      },
+      {
+        "type": "Grate-fired biomass and energy-from-waste",
+        "temp": "At least 850 °C in waste incineration",
+        "threat": "Alkali and chlorine attack, slagging, abrasion",
+        "linings": "Grate side walls, first-pass tube walls, arches, ash hoppers",
+        "anchors": "Shear connectors for tiles; V and Y anchors in 310 or higher alloys"
+      },
+      {
+        "type": "HRSG (combined cycle)",
+        "temp": "Gas turbine exhaust about 540–650 °C; hotter with duct burners",
+        "threat": "Load cycling, high gas velocity",
+        "linings": "Inlet and transition ducts, duct burner zone, casing",
+        "anchors": "Studs, threaded studs and washers holding fibre and liner plates"
+      }
+    ],
+    "unitsTitle": "Where anchors are used in power plant boilers",
+    "unitsIntro": "Typical conditions by zone. Temperatures are approximate and vary with design, fuel and operation; the anchor tip sits behind the hot face and runs much cooler. Final anchor design follows the boiler and lining specification.",
+    "cols": {
+      "component": "Component",
+      "temp": "Typical temperature",
+      "lining": "Lining",
+      "anchors": "Anchors"
+    },
+    "units": [
+      {
+        "name": "Circulating fluidised bed (CFB) boilers",
+        "intro": "CFB boilers burn coal, lignite, petcoke or biomass in a bed of circulating solids at about 850–900 °C, which keeps emissions low but sends a large mass of abrasive particles through the furnace, cyclones and return system. They carry more refractory than any other boiler type, and erosion, not temperature, is the main reason linings fail.",
+        "rows": [
+          {
+            "component": "Lower furnace (below the secondary air ports)",
+            "temp": "Bed about 850–900 °C; reducing atmosphere",
+            "lining": "Thin dense, erosion-resistant castable or plastic over the tube walls",
+            "anchors": "Close pattern of studs or strip anchors welded to tubes and membrane, to the boiler maker's welding procedure; alloy per boiler specification"
+          },
+          {
+            "component": "Cyclone inlet duct and target wall",
+            "temp": "About 850–950 °C with heavy solids loading",
+            "lining": "Dense erosion-resistant castable over insulating castable",
+            "anchors": "Corrugated V or corrugated H anchors on the casing; AISI 310, 253MA where specified; steel fibres in the castable"
+          },
+          {
+            "component": "Cyclone barrel, cone and roof",
+            "temp": "About 850–950 °C",
+            "lining": "Dense erosion-resistant castable over insulating castable",
+            "anchors": "V anchors on walls and cone, Y anchors in the roof; AISI 310"
+          },
+          {
+            "component": "Loop seal and return leg",
+            "temp": "Returning solids at about 800–900 °C",
+            "lining": "Dense castable over insulating castable",
+            "anchors": "V or Y anchors on the casing; AISI 304 or 310"
+          },
+          {
+            "component": "Furnace openings: fuel feed, secondary air ports, start-up burners",
+            "temp": "Bed and flame conditions",
+            "lining": "Dense castable or plastic around the openings",
+            "anchors": "Tube-wall anchors at tube openings, V anchors on uncooled parts; AISI 310"
+          }
+        ],
+        "notes": [
+          "Some CFB designs use water- or steam-cooled cyclones. These carry a thin lining on studded tubes, anchored like the lower furnace, instead of a thick lining on a steel casing.",
+          "Cyclone and loop-seal relines are a regular outage job, so CFB plants buy anchors for planned outages as well as for new boilers."
+        ]
+      },
+      {
+        "name": "Pulverised coal boilers",
+        "intro": "Pulverised coal boilers are the most common coal-fired design. Modern membrane walls need little refractory, so it is concentrated at burners, wall openings, seals and ducts.",
+        "rows": [
+          {
+            "component": "Burner throats and quarls",
+            "temp": "Flame contact",
+            "lining": "Dense castable or plastic refractory",
+            "anchors": "Tube-wall anchors where the throat is formed by bent tubes; V anchors in uncooled burner parts; AISI 310"
+          },
+          {
+            "component": "Lower furnace of wet-bottom (slag-tap) and cyclone-fired boilers",
+            "temp": "Molten slag",
+            "lining": "Rammed refractory on studded tubes",
+            "anchors": "Studs welded to the tubes, to the boiler maker's specification"
+          },
+          {
+            "component": "Wall penetrations, penthouse and roof seals",
+            "temp": "Varies with location",
+            "lining": "Castable, plastic or ceramic fibre seals",
+            "anchors": "V anchors or fibre studs; AISI 304 or 310"
+          },
+          {
+            "component": "Windbox, air heater and flue gas ducts",
+            "temp": "Mostly below about 400 °C",
+            "lining": "Insulating castable where internally lined",
+            "anchors": "V anchors or slit studs; carbon steel or AISI 304"
+          },
+          {
+            "component": "Ash hoppers",
+            "temp": "Hot ash",
+            "lining": "Abrasion-resistant castable",
+            "anchors": "V anchors; AISI 304"
+          }
+        ],
+        "notes": [
+          "Older boilers without membrane walls, and boilers being converted to other fuels, usually need more refractory than modern membrane-wall units."
+        ]
+      },
+      {
+        "name": "Grate-fired biomass and energy-from-waste boilers",
+        "intro": "Grate boilers burn wood chips, pellets, agricultural residues or waste. Their ash is high in potassium, sodium and chlorine, which attack both refractory and metal, so lining materials and anchor alloys are chosen for chemical resistance as well as temperature.",
+        "rows": [
+          {
+            "component": "Grate side walls and combustion chamber",
+            "temp": "At least 850 °C for two seconds in EU waste incineration; often higher",
+            "lining": "Silicon carbide castable or bricks",
+            "anchors": "V anchors; AISI 310, 253MA or nickel alloys as specified"
+          },
+          {
+            "component": "First-pass tube walls",
+            "temp": "Flue gas with corrosive deposits",
+            "lining": "Silicon carbide tiles or castable over the tubes; some operators use alloy weld overlay instead",
+            "anchors": "Shear connectors for tiles, or tube-wall anchors for castable"
+          },
+          {
+            "component": "Ignition and burnout arches, furnace roof",
+            "temp": "Close to furnace temperature",
+            "lining": "Dense castable",
+            "anchors": "Y anchors; AISI 310 or higher"
+          },
+          {
+            "component": "Ash hoppers, chutes and ducts",
+            "temp": "Lower temperature, abrasive ash",
+            "lining": "Abrasion-resistant or insulating castable",
+            "anchors": "V anchors; AISI 304"
+          }
+        ],
+        "notes": [
+          "Alkali from biomass penetrates refractory pores, weakens the bond and causes expansion and spalling; tighter anchor patterns and suitable alloys help the lining stay in place.",
+          "Converting a coal boiler to biomass means reviewing the refractory and, often, relining with alkali-resistant materials and new anchors."
+        ]
+      },
+      {
+        "name": "HRSG ducts in combined-cycle plants",
+        "intro": "The heat recovery steam generator (HRSG) recovers heat from the gas turbine exhaust. Its inlet ducts and casing are usually insulated internally: ceramic fibre blanket behind floating liner plates, held by studs welded to the casing with washers and nuts, so the liner can expand freely.",
+        "rows": [
+          {
+            "component": "Inlet and transition ducts",
+            "temp": "Gas turbine exhaust about 540–650 °C at high velocity",
+            "lining": "Ceramic fibre behind floating liner plates",
+            "anchors": "Studs, threaded studs, washers and nuts; AISI 304 or as specified"
+          },
+          {
+            "component": "Duct burner zone",
+            "temp": "Higher, with supplementary firing",
+            "lining": "Upgraded fibre and liner materials",
+            "anchors": "Studs and washers in higher alloys, often AISI 310; ceramic ferrules where specified"
+          },
+          {
+            "component": "Casing walls and roof around the heat exchanger modules",
+            "temp": "Falls through the boiler",
+            "lining": "Ceramic fibre or mineral insulation behind liner plates",
+            "anchors": "Studs and washers; AISI 304 or carbon steel in cooler zones"
+          },
+          {
+            "component": "Catalyst sections, outlet duct and stack",
+            "temp": "Lower temperatures",
+            "lining": "Insulation behind liner plates",
+            "anchors": "Studs and washers; carbon steel or AISI 304"
+          }
+        ],
+        "notes": [
+          "Combined-cycle plants that start and stop daily put repeated expansion cycles on liner plates, studs and washers, so stud material and weld quality matter.",
+          "We supply studs, threaded studs and washers to your liner drawing."
+        ]
+      }
+    ],
+    "tubeTitle": "Tube walls and casings are anchored differently",
+    "tube": [
+      {
+        "title": "Water-cooled tube walls",
+        "text": "Lower CFB furnaces, burner openings, slag-tap furnaces and first-pass walls carry a thin lining held by a close pattern of studs, strip anchors or shear connectors welded to the tubes and membrane. This is pressure-part welding, so the anchor, alloy and procedure follow the boiler maker's specification."
+      },
+      {
+        "title": "Uncooled casings and ducts",
+        "text": "Cyclones, loop seals, return legs, burners and flue ducts carry a thick, usually two-layer lining held by V, Y or corrugated anchors welded to the steel casing. Here the anchor alloy is chosen from the temperature at the anchor tip."
+      }
+    ],
+    "selectionTitle": "Choosing the anchor type",
+    "selectionCols": {
+      "type": "Anchor type",
+      "product": "Product",
+      "bestFor": "Best for",
+      "alloys": "Common alloys",
+      "advantage": "Why it is used"
+    },
+    "selection": {
+      "strip": {
+        "type": "Strip corrugated anchor",
+        "bestFor": "Tube walls: CFB lower furnace, burner openings and other studded areas",
+        "advantage": "Designed for gun welding onto boiler tube walls; the flat section supports heavy, dense linings"
+      },
+      "slit": {
+        "type": "Slit stud anchor",
+        "bestFor": "Insulating and lightweight castables in ducts, windboxes and casings",
+        "advantage": "Low-cost stud for Rapid Arc welding"
+      },
+      "shear": {
+        "type": "Shear connector",
+        "bestFor": "Silicon carbide tiles on tube walls in waste and biomass boilers",
+        "advantage": "Stud-welded support for tiled tube-wall protection"
+      },
+      "corrugatedV": {
+        "type": "Corrugated round V anchor",
+        "bestFor": "CFB cyclone inlets and target walls, crossover ducts and other high-erosion zones",
+        "advantage": "Corrugated legs grip dense, erosion-resistant castable and resist pull-out during cycling"
+      },
+      "v": {
+        "type": "V anchor",
+        "bestFor": "Cyclone barrels and cones, loop seals, return legs, burners, ash hoppers and ducts",
+        "advantage": "The most common casing anchor; simple, economical and quick to weld"
+      },
+      "y": {
+        "type": "Y anchor",
+        "bestFor": "Cyclone roofs, arches, duct roofs and other overhead or thick linings",
+        "advantage": "Holds overhead castable and thick linings securely"
+      },
+      "h": {
+        "type": "Corrugated H anchor",
+        "bestFor": "Dense castable in high-stress cyclone zones where welding is manual",
+        "advantage": "Designed for hand welding; corrugations improve grip in dense castables"
+      },
+      "fibre": {
+        "type": "Fibre studs, threaded studs and washers",
+        "bestFor": "HRSG duct insulation and liner plates, ceramic fibre seals and boiler casings",
+        "advantage": "Stud-welded or bolt-on studs with washers and ceramic ferrules to hold fibre and liners"
+      }
+    },
+    "alloyTitle": "Alloy temperature guide",
+    "alloyCols": {
+      "grade": "Alloy",
+      "temp": "Approx. max anchor-tip temperature",
+      "use": "Typical use in power plants"
+    },
+    "alloyUse": {
+      "304": "HRSG studs, ducts, windboxes, ash hoppers, loop-seal backup layers",
+      "309": "Intermediate temperatures, and straight coal firing where specified",
+      "310": "The usual choice in CFB cyclones and loop seals, burner throats and biomass furnaces",
+      "601": "Only where the specification calls for a nickel alloy, such as some waste-fired grate zones",
+      "253MA": "Cyclone inlets, target walls and biomass or waste-fired zones where better oxidation and creep resistance is wanted"
+    },
+    "alloyNote": "Approximate maximum temperatures at the anchor tip in continuous service, from published refractory anchoring guidance. The tip runs much cooler than the hot face because of the temperature gradient through the lining. Fuel changes the choice: biomass and waste-derived fuels usually justify 310, 253MA or higher. We also supply 316, 321, 330 and Alloy 800 where the specification calls for them.",
+    "marketTitle": "CFB boilers in Poland and biomass conversions in the UK",
+    "marketIntro": "Coal-fired capacity added worldwide in 2025 was 97.4 GW, the highest in ten years, with 78.1 GW in China and 10 GW in India (Global Energy Monitor, Boom and Bust Coal 2026). In Europe the demand is in existing boilers: CFB units that need regular cyclone and loop-seal relines, and coal units converted to biomass. The plants below are industry examples of each.",
+    "marketCols": {
+      "plant": "Plant",
+      "boiler": "Boilers",
+      "detail": "Detail",
+      "demand": "Anchor demand"
+    },
+    "market": [
+      {
+        "plant": "Turów (Poland)",
+        "boiler": "Six lignite-fired CFB units",
+        "detail": "Three 235 MW units rebuilt with CFB boilers and three 261.6 MW Compact CFB units, Foster Wheeler design",
+        "demand": "Cyclone, loop-seal and lower-furnace relines"
+      },
+      {
+        "plant": "Łagisza (Poland)",
+        "boiler": "460 MWe CFB unit",
+        "detail": "The world's first supercritical CFB boiler, in operation since 2009",
+        "demand": "Cyclone, loop-seal and lower-furnace relines"
+      },
+      {
+        "plant": "Drax (United Kingdom)",
+        "boiler": "Four pulverised fuel units converted to biomass",
+        "detail": "Converted from coal between 2013 and 2018, about 2.6 GW on wood pellets",
+        "demand": "Burner and furnace refractory for biomass firing"
+      },
+      {
+        "plant": "Lynemouth (United Kingdom)",
+        "boiler": "420 MW former coal station",
+        "detail": "Fully converted to biomass in 2018",
+        "demand": "Burner and furnace refractory for biomass firing"
+      }
+    ],
+    "marketNote": "Plants are named as industry examples from public information, checked in December 2026; they are not presented as Santura customers. Refractory anchors are classified under CN 7318 and 7326, within the iron and steel products covered by the EU Carbon Border Adjustment Mechanism (CBAM).",
+    "accessoriesTitle": "Other products for power plants",
+    "accessories": {
+      "fibres": "Steel fibres for erosion-resistant castables",
+      "doors": "Observation and inspection doors",
+      "gaskets": "Ceramic fibre gaskets and seals",
+      "pmi": "PMI testing of alloy parts"
+    },
+    "whyUsTitle": "Why boiler makers and power plants work with Santura",
+    "whyUs": [
+      {
+        "title": "Anchors since 1980",
+        "text": "Refractory anchors have been our core product for more than forty years, for power, cement, steel, oil and gas and other high-temperature industries."
+      },
+      {
+        "title": "Tube-wall and casing anchors",
+        "text": "Strip anchors and slit studs for tube walls, shear connectors for tiles, V, Y and corrugated anchors for casings, and fibre studs for HRSG ducts, from one supplier."
+      },
+      {
+        "title": "Made to your drawing",
+        "text": "Anchor heights, leg lengths, tip angles and bases to the boiler or lining drawing, including non-standard designs for specific boilers."
+      },
+      {
+        "title": "Documents for every batch",
+        "text": "Original EN 10204 3.1 certificates, PMI verification of the alloy and dimensional reports, ready for incoming inspection."
+      },
+      {
+        "title": "Delivery to the outage",
+        "text": "Quantities are confirmed from the outage scope and packed by zone, so the anchors are on site before the boiler comes off line."
+      }
+    ],
+    "allAnchors": "All refractory anchors",
+    "relatedCement": "Refractory anchors for cement and lime plants",
+    "relatedOilGas": "Refractory anchors for oil and gas",
+    "relatedSteel": "Refractory anchors for iron and steel",
+    "countriesTitle": "Power markets we serve",
+    "countriesText": "Country pages with local power plants, shipping routes and documents:",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Which refractory anchors are used in CFB boiler cyclones?",
+        "a": "In a cyclone with a steel casing, the lining is a dense, erosion-resistant castable over an insulating layer, held by anchors welded to the casing. The inlet duct and target wall see the heaviest particle impact and usually take corrugated V or corrugated H anchors in AISI 310, or 253MA where specified, often with steel fibres in the castable. The barrel and cone use V anchors in AISI 310 and the roof uses Y anchors for the overhead lining. Water- or steam-cooled cyclones are different: they carry a thin lining on studs welded to the tubes."
+      },
+      {
+        "q": "What anchors are used in HRSG duct insulation?",
+        "a": "HRSG inlet ducts and casings are usually insulated internally with ceramic fibre blanket behind floating liner plates. Studs welded to the casing pass through the insulation and the liner, and washers and nuts hold the liner while letting it expand. Studs are usually AISI 304 in the main duct, with higher alloys such as AISI 310 in the duct burner zone where supplementary firing raises the gas temperature. Ceramic ferrules are used where the specification calls for them."
+      },
+      {
+        "q": "What is the difference between tube-wall anchors and casing anchors?",
+        "a": "On water-cooled tube walls, such as the lower furnace of a CFB boiler, burner openings or slag-tap furnaces, a thin refractory layer is held by a close pattern of studs, strip anchors or shear connectors welded to the tubes and membrane. This is pressure-part welding and follows the boiler maker's specification. On uncooled casings, such as cyclones, loop seals and ducts, a thick two-layer lining is held by V, Y or corrugated anchors welded to the steel casing, with the alloy chosen from the anchor-tip temperature."
+      },
+      {
+        "q": "Which alloys should be used for refractory anchors in power plants?",
+        "a": "AISI 304 suits HRSG studs, ducts, windboxes and ash hoppers, where the anchor tip stays below about 750 °C. AISI 310 (about 25% chromium and 20% nickel) is the usual choice for CFB cyclones and loop seals, burner throats and biomass furnaces, and resists oxidation to about 927 °C at the anchor tip. 253MA is used at cyclone inlets, target walls and biomass or waste-fired zones that need better oxidation and creep resistance. Fuel matters as much as temperature: alkali and chlorine from biomass and waste usually justify 310, 253MA or a nickel alloy."
+      },
+      {
+        "q": "Do you supply anchors for coal-to-biomass boiler conversions?",
+        "a": "Yes. Converting a coal boiler to biomass changes the conditions the refractory sees: biomass ash is high in potassium and sodium, which penetrate refractory pores, weaken the bond and cause spalling. Conversions therefore usually involve reviewing the lining and relining burners and furnace zones with alkali-resistant materials and new anchors. We manufacture V, Y, tube-wall anchors and fibre studs for these projects, in the alloys the boiler specification sets for the new fuel, usually AISI 310 or 253MA in the furnace and AISI 304 in cooler ducts."
+      }
+    ],
+    "ctaTitle": "Planning a boiler outage or a new unit?",
+    "ctaText": "Send your anchor drawings, lining specification or bill of materials and we will quote material, quantities, documents and lead time.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "wtePage": {
+    "metaTitle": "Refractory Anchors for Waste-to-Energy Plants | Santura",
+    "metaDescription": "Refractory anchors since 1980 for waste-to-energy grate boilers, tube walls, rotary kilns and flue gas ducts: V, Y, studs, tile supports. 25+ countries.",
+    "navLabel": "Waste-to-energy industry",
+    "breadcrumb": "Waste-to-Energy",
+    "eyebrow": "Industries · Waste-to-Energy",
+    "h1": "Refractory Anchors for Waste-to-Energy — Grate Boilers, Tube-Wall Protection and Flue Gas Systems",
+    "subheading": "Waste-to-energy boilers burn the most corrosive fuel in the power sector. Grate side walls, furnace roofs, tube walls in the first pass, rotary kilns and flue gas ducts all depend on refractory held by anchors that must survive chlorine, sulphur and alkali attack. We manufacture V, Y and corrugated anchors, tube-wall anchors, tile supports and fibre studs to your drawings, with EN 10204 3.1 certificates and PMI reports, and have exported to 25+ countries since 1980.",
+    "ctaHero": "Request a quote for waste-to-energy anchors",
+    "whyTitle": "Why waste-to-energy plants need refractory anchors",
+    "why": [
+      "A waste-to-energy (WtE) plant burns mixed municipal or commercial waste on a moving grate and recovers the heat in a water-tube boiler. EU rules require the flue gas to stay above 850 °C for at least two seconds after the last air injection, and above 1,100 °C when hazardous waste with more than 1% halogenated organic substances is burned. The furnace, the first boiler pass and the ash systems are therefore exposed to high temperature, abrasive ash and slag at the same time.",
+      "The bigger problem is the fuel. Waste contains plastics such as PVC, salt, sulphur, alkali metals and heavy metals, which form hydrogen chloride, chloride and sulphate deposits and low-melting salts. These attack boiler tubes and refractory alike. WtE boilers usually make steam at lower conditions than coal plants, commonly around 400 °C and 40 bar, to keep tube corrosion under control, and the lower furnace and first pass are protected by refractory or weld overlay.",
+      "Anchors hold that refractory in place, and in a WtE boiler they sit in a corrosive environment behind the lining. Alloy choice, anchor pattern and weld quality decide how long the lining lasts. Most plants reline parts of the furnace at every planned outage, so anchors are bought for each outage as well as for new lines, and must arrive complete, to drawing and with material documents before the line comes off."
+    ],
+    "corrosionTitle": "Why chlorine and sulphur attack WtE boilers",
+    "corrosion": [
+      {
+        "title": "Chlorine",
+        "text": "PVC is more than half chlorine by weight, and waste also contains salt from food and other sources. Combustion releases hydrogen chloride and alkali and heavy-metal chlorides, which deposit on tube walls and penetrate refractory joints and cracks, reaching the anchors behind the lining."
+      },
+      {
+        "title": "Sulphur",
+        "text": "Sulphur dioxide reacts with chloride deposits to form sulphates, releasing chlorine right at the tube surface. Further down the gas path, sulphuric and hydrochloric acid condense wherever ducts and linings fall below the acid dew point."
+      },
+      {
+        "title": "Alkali and heavy metals",
+        "text": "Potassium, sodium, zinc and lead form low-melting salts and sticky deposits. They infiltrate refractory, weaken its bond and cause expansion and spalling, so WtE linings need suitable materials and well-designed anchoring."
+      }
+    ],
+    "protectTitle": "Three ways to protect WtE tube walls",
+    "protectIntro": "The lower furnace and first pass of a WtE boiler are protected by one of three systems, often combined in the same boiler. Only two of them use anchors.",
+    "protectCols": {
+      "system": "System",
+      "where": "Where it is used",
+      "how": "How it works",
+      "anchoring": "Anchoring",
+      "supply": "What we supply"
+    },
+    "protect": [
+      {
+        "system": "Silicon carbide tiles",
+        "where": "Lower furnace and first-pass walls, widely used in European plants",
+        "how": "Nitride-bonded silicon carbide tiles hung in front of the tube wall, with mortar backfill or a ventilated gap behind",
+        "anchoring": "Studs or anchors welded to the membrane, to the tile supplier's design",
+        "supply": "Stud-welded shear connectors to support tiles, made to the tile supplier's drawing. We do not supply the tiles."
+      },
+      {
+        "system": "Nickel alloy weld overlay (Inconel 625)",
+        "where": "Lower furnace and first-pass walls, sometimes superheater tubes",
+        "how": "A corrosion-resistant nickel alloy layer welded directly onto the tubes and membrane",
+        "anchoring": "None: the overlay replaces refractory where it is applied",
+        "supply": "Not our product. Overlay reduces the refractory-lined area but leaves roofs, openings, grate walls and ducts lined."
+      },
+      {
+        "system": "Castable on tube-wall anchors",
+        "where": "Furnace walls and roofs, openings, first pass in castable designs",
+        "how": "Silicon carbide or alumina castable over a close pattern of anchors welded to tubes and membrane",
+        "anchoring": "Strip anchors, studs, V and Y anchors",
+        "supply": "Our core product, to your drawing and alloy specification"
+      }
+    ],
+    "unitsTitle": "Where anchors are used in WtE plants",
+    "unitsIntro": "Typical conditions by zone. Temperatures are approximate and vary with design, waste and operation; the anchor tip sits behind the hot face and runs much cooler. Final anchor design follows the boiler, tile and lining specification.",
+    "cols": {
+      "component": "Component",
+      "temp": "Typical conditions",
+      "lining": "Lining",
+      "anchors": "Anchors"
+    },
+    "units": [
+      {
+        "name": "Moving-grate furnace and first pass",
+        "intro": "Moving-grate incineration is the dominant WtE technology. Waste passes through drying, ignition, combustion and burnout zones on the grate while air is blown in from below and above. The surrounding furnace walls, roof and first boiler pass carry most of the refractory in the plant.",
+        "rows": [
+          {
+            "component": "Feed hopper throat and chute",
+            "temp": "Impact and abrasion from waste; heat from the furnace",
+            "lining": "Abrasion-resistant dense castable or wear plates",
+            "anchors": "V anchors or corrugated V anchors; AISI 310"
+          },
+          {
+            "component": "Grate side walls",
+            "temp": "Burning waste, slag and abrasion at the grate edge",
+            "lining": "Silicon carbide blocks, bricks or castable; some designs are air- or water-cooled",
+            "anchors": "V anchors in castable zones; AISI 310, 253MA or nickel alloys as specified"
+          },
+          {
+            "component": "Furnace roof, front wall, ignition and burnout arches",
+            "temp": "Radiant heat from the burning bed; often the hottest refractory in the plant",
+            "lining": "Dense castable or silicon carbide castable",
+            "anchors": "Y anchors in the roof and arches, V anchors on walls; AISI 310 or 253MA"
+          },
+          {
+            "component": "Lower furnace and first-pass tube walls",
+            "temp": "Flue gas at 850 °C or more, with chloride deposits",
+            "lining": "Silicon carbide tiles, silicon carbide castable or nickel alloy overlay",
+            "anchors": "Shear connectors for tiles; strip anchors or studs for castable; to the boiler maker's or tile supplier's specification"
+          },
+          {
+            "component": "Secondary air nozzles, auxiliary burners and doors",
+            "temp": "Flame and furnace conditions",
+            "lining": "Dense castable around the openings",
+            "anchors": "Tube-wall anchors at tube openings, V anchors on uncooled parts; AISI 310"
+          },
+          {
+            "component": "Bottom ash discharger and chutes",
+            "temp": "Hot, wet and abrasive ash",
+            "lining": "Abrasion-resistant castable or wear plates",
+            "anchors": "V anchors; AISI 304 or 310"
+          }
+        ],
+        "notes": [
+          "How far up the first pass the protection extends is set by the boiler maker, from the gas temperature and the corrosion seen in operation.",
+          "Furnace roofs are a critical position: if overhead castable fails, it falls onto the grate and the line has to stop."
+        ]
+      },
+      {
+        "name": "Superheaters and convective passes",
+        "intro": "Superheaters suffer the worst chloride corrosion in a WtE boiler because they carry the hottest tube metal. Plants control it with moderate steam conditions, by passing the gas through empty radiation passes so that it reaches the superheaters cooler, and by protecting the tubes themselves.",
+        "rows": [
+          {
+            "component": "Empty radiation passes (second and third pass)",
+            "temp": "Gas cooling on its way to the superheaters",
+            "lining": "Bare tube walls, with tiles, castable or overlay in the lower parts where specified",
+            "anchors": "Tube-wall anchors or shear connectors where lined"
+          },
+          {
+            "component": "Superheater tube bundles",
+            "temp": "Hottest tube metal in the boiler",
+            "lining": "Not refractory-lined: protected by tube shields, nickel alloy overlay or higher-alloy tubes",
+            "anchors": "None"
+          },
+          {
+            "component": "Walls, baffles and supports around the superheaters",
+            "temp": "Gas with corrosive ash",
+            "lining": "Castable where specified",
+            "anchors": "V anchors; AISI 310"
+          },
+          {
+            "component": "Boiler roof, penthouse seals and inspection doors",
+            "temp": "Varies with location",
+            "lining": "Castable or ceramic fibre seals",
+            "anchors": "V anchors or fibre studs; AISI 304 or 310"
+          },
+          {
+            "component": "Economiser and boiler ash hoppers",
+            "temp": "Lower temperature, abrasive fly ash",
+            "lining": "Castable where internally lined",
+            "anchors": "V anchors; AISI 304"
+          }
+        ],
+        "notes": [
+          "Refractory does not protect the superheater tubes directly; its role is in the furnace and first pass, upstream of the superheaters."
+        ]
+      },
+      {
+        "name": "Rotary kilns and post-combustion chambers for hazardous waste",
+        "intro": "Hazardous and industrial waste is often burned in a rotary kiln followed by a static post-combustion chamber. Slag from this waste is highly aggressive, and linings wear faster than in grate plants.",
+        "rows": [
+          {
+            "component": "Kiln front wall and feed area",
+            "temp": "Burner flame, thermal shock from cold feed",
+            "lining": "Dense castable",
+            "anchors": "V anchors on walls, Y anchors overhead; AISI 310"
+          },
+          {
+            "component": "Kiln barrel",
+            "temp": "Hot zone above 1,000 °C with molten slag",
+            "lining": "Usually high-alumina or chrome-alumina brick; castable in some designs",
+            "anchors": "V anchors on the shell only where castable is used; AISI 310 or 253MA"
+          },
+          {
+            "component": "Kiln outlet and nose ring",
+            "temp": "Hot gas and slag at the transition to the static chamber",
+            "lining": "Dense castable",
+            "anchors": "V or corrugated V anchors; AISI 310 or 253MA"
+          },
+          {
+            "component": "Post-combustion chamber",
+            "temp": "At least 1,100 °C where the EU rule for halogenated waste applies",
+            "lining": "Dense castable or brick",
+            "anchors": "V anchors on walls, Y anchors in the roof; AISI 310 or 253MA"
+          },
+          {
+            "component": "Slag discharge and quench",
+            "temp": "Slag and water",
+            "lining": "Abrasion-resistant castable",
+            "anchors": "V anchors; AISI 304 or 310"
+          }
+        ],
+        "notes": [
+          "The kiln's rotation loads the anchor welds continuously, so weld quality matters as much as alloy."
+        ]
+      },
+      {
+        "name": "Flue gas cleaning and ducts",
+        "intro": "After the boiler, the flue gas passes through dust removal, acid gas cleaning and, in many plants, catalytic NOx reduction. The gas is cooler but still corrosive, and the main risk becomes acid condensation.",
+        "rows": [
+          {
+            "component": "Boiler outlet and economiser ducts",
+            "temp": "Moderate temperature, dust-laden gas",
+            "lining": "Insulating castable or ceramic fibre where internally lined",
+            "anchors": "V anchors or fibre studs; AISI 304"
+          },
+          {
+            "component": "SCR catalyst ducts",
+            "temp": "Gas held in the catalyst's working range",
+            "lining": "Ceramic fibre or external insulation",
+            "anchors": "Fibre studs, threaded studs and washers; AISI 304"
+          },
+          {
+            "component": "Quench and scrubber inlet ducts",
+            "temp": "Wet gas, at or below the acid dew point",
+            "lining": "Acid-resistant lining",
+            "anchors": "V anchors or studs; AISI 316 or higher, as specified"
+          },
+          {
+            "component": "Fabric filter housings and outlet ducts",
+            "temp": "Kept above the acid dew point",
+            "lining": "Mostly external insulation",
+            "anchors": "Insulation studs and washers; carbon steel or AISI 304"
+          },
+          {
+            "component": "Stack",
+            "temp": "Low temperature, acid condensate",
+            "lining": "Acid-resistant lining where used",
+            "anchors": "AISI 316 or higher, as specified"
+          }
+        ],
+        "notes": [
+          "Below the acid dew point, hydrochloric and sulphuric acid condense on duct walls; good insulation and acid-resistant anchor alloys protect the casing."
+        ]
+      }
+    ],
+    "selectionTitle": "Choosing the anchor type",
+    "selectionCols": {
+      "type": "Anchor type",
+      "product": "Product",
+      "bestFor": "Best for",
+      "alloys": "Common alloys",
+      "advantage": "Why it is used"
+    },
+    "selection": {
+      "shear": {
+        "type": "Shear connector",
+        "bestFor": "Supporting silicon carbide tiles on lower furnace and first-pass tube walls",
+        "advantage": "Stud-welded tile support, made to the tile supplier's drawing"
+      },
+      "strip": {
+        "type": "Strip corrugated anchor",
+        "bestFor": "Castable on tube walls: lower furnace, first pass and openings",
+        "advantage": "Designed for gun welding onto boiler tube walls; the flat section supports heavy, dense linings"
+      },
+      "v": {
+        "type": "V anchor",
+        "bestFor": "Grate side walls, furnace walls, kiln ends, post-combustion chambers, ash hoppers and ducts",
+        "advantage": "The most common castable anchor; simple, economical and quick to weld"
+      },
+      "corrugatedV": {
+        "type": "Corrugated round V anchor",
+        "bestFor": "Feed chutes, kiln nose rings and other impact or high-erosion zones",
+        "advantage": "Corrugated legs grip dense castable and resist pull-out under impact and thermal cycling"
+      },
+      "y": {
+        "type": "Y anchor",
+        "bestFor": "Furnace roofs, ignition and burnout arches, post-combustion chamber roofs and duct roofs",
+        "advantage": "Holds overhead and thick castable securely, where a lining failure would stop the line"
+      },
+      "h": {
+        "type": "Corrugated H anchor",
+        "bestFor": "Dense castable in high-stress furnace and kiln zones where welding is manual",
+        "advantage": "Designed for hand welding; corrugations improve grip in dense castables"
+      },
+      "fibre": {
+        "type": "Fibre studs, threaded studs and washers",
+        "bestFor": "Ceramic fibre seals, SCR ducts, filter housings and duct insulation",
+        "advantage": "Stud-welded or bolt-on studs with washers and ceramic ferrules to hold fibre and insulation"
+      }
+    },
+    "alloyTitle": "Alloy temperature guide",
+    "alloyCols": {
+      "grade": "Alloy",
+      "temp": "Approx. max anchor-tip temperature",
+      "use": "Typical use in WtE plants"
+    },
+    "alloyUse": {
+      "304": "Economiser and filter ducts, ash hoppers and other zones without heavy chloride exposure",
+      "309": "Intermediate temperatures where specified",
+      "310": "The usual minimum for anchors in the furnace, first pass, kiln and post-combustion chamber",
+      "601": "Grate side walls and other severe chloride zones where the specification calls for a nickel alloy",
+      "253MA": "Furnace roofs, arches and kiln zones that need better oxidation and creep resistance than 310"
+    },
+    "alloyNote": "Approximate maximum temperatures at the anchor tip in continuous service, from published refractory anchoring guidance. In WtE plants, chloride attack often limits anchor life before temperature does, so many specifications call for a higher alloy than temperature alone would require. We also supply 316 for acid condensation zones, and 321, 330 and Alloy 800 where the specification calls for them.",
+    "marketTitle": "Waste-to-energy in Europe",
+    "marketIntro": "Europe had 499 waste-to-energy plants in 2023, treating 101 million tonnes of residual waste, not counting hazardous waste incinerators (CEWEP). The largest markets by tonnage are Germany, the United Kingdom and France; Sweden, Denmark and the Netherlands treat a high share of their waste this way. Every plant relines parts of its furnace and boiler at regular outages.",
+    "marketCols": {
+      "country": "Country",
+      "plants": "Plants",
+      "tonnes": "Million tonnes treated"
+    },
+    "marketNote": "Source: CEWEP, Waste-to-Energy in Europe in 2023, data from CEWEP members and national sources; hazardous waste incinerators not included. Refractory anchors are classified under CN 7318 and 7326, within the iron and steel products covered by the EU Carbon Border Adjustment Mechanism (CBAM).",
+    "accessoriesTitle": "Other products for WtE plants",
+    "accessories": {
+      "fibres": "Steel fibres for castables",
+      "doors": "Observation and inspection doors",
+      "gaskets": "Ceramic fibre gaskets and seals",
+      "pmi": "PMI testing of alloy parts"
+    },
+    "whyUsTitle": "Why WtE operators and refractory contractors work with Santura",
+    "whyUs": [
+      {
+        "title": "Anchors since 1980",
+        "text": "Refractory anchors have been our core product for more than forty years, for waste-to-energy, power, cement, steel, oil and gas and other high-temperature industries."
+      },
+      {
+        "title": "Alloys for chloride service",
+        "text": "Anchors in 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 and Inconel 601, so the alloy can follow the corrosion conditions, not only the temperature."
+      },
+      {
+        "title": "Made to your drawing",
+        "text": "Anchor heights, leg lengths, tip angles, tile supports and bases to the boiler, tile or lining drawing."
+      },
+      {
+        "title": "Documents for every batch",
+        "text": "Original EN 10204 3.1 certificates, PMI verification of the alloy and dimensional reports, ready for incoming inspection."
+      },
+      {
+        "title": "Delivery to the outage",
+        "text": "Quantities are confirmed from the outage scope and packed by zone, so the anchors are on site before the line comes off."
+      }
+    ],
+    "allAnchors": "All refractory anchors",
+    "relatedCement": "Refractory anchors for cement and lime plants",
+    "relatedOilGas": "Refractory anchors for oil and gas",
+    "relatedSteel": "Refractory anchors for iron and steel",
+    "relatedPower": "Refractory anchors for power generation",
+    "countriesTitle": "WtE markets we serve",
+    "countriesText": "Country pages with local plants, shipping routes and documents:",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Which refractory anchors are used in waste-to-energy grate boilers?",
+        "a": "Grate side walls and furnace walls use V anchors in dense or silicon carbide castable, usually in AISI 310, 253MA or a nickel alloy where chloride attack is severe. The furnace roof and the ignition and burnout arches use Y anchors to hold the overhead castable, because a roof failure drops refractory onto the grate. Castable on the lower furnace and first-pass tube walls is held by strip anchors or studs welded to the tubes and membrane, and silicon carbide tiles are hung on stud-welded supports such as shear connectors. Ash hoppers and ducts use V anchors in AISI 304."
+      },
+      {
+        "q": "Why is corrosion so severe in WtE boilers?",
+        "a": "Waste contains PVC, which is more than half chlorine by weight, as well as salt, sulphur, alkali metals and heavy metals. Combustion turns these into hydrogen chloride, chloride and sulphate deposits and low-melting salts that attack boiler tubes and refractory, and chlorides penetrate refractory joints to reach the anchors. Sulphur dioxide reacting with chloride deposits releases chlorine right at the tube surface. This is why WtE boilers usually run at lower steam conditions than coal plants, commonly around 400 °C and 40 bar, and why anchor alloys are chosen for corrosion as well as temperature."
+      },
+      {
+        "q": "Do you supply anchors for silicon carbide tile systems and Inconel 625 overlay?",
+        "a": "For silicon carbide tile systems we supply stud-welded shear connectors that support the tiles, made to the tile supplier's drawing; the tiles and the system design come from the tile supplier. Inconel 625 weld overlay is a different technology: a nickel alloy layer welded directly onto the tubes, which replaces refractory where it is applied, so it needs no anchors and is not our product. Overlay reduces the lined area, but furnace roofs, grate side walls, openings, kiln linings and ducts still need anchored refractory."
+      },
+      {
+        "q": "Which alloys are recommended for anchors in WtE plants?",
+        "a": "AISI 310 is the usual minimum for anchors in the furnace, first pass, rotary kiln and post-combustion chamber. 253MA is used in furnace roofs, arches and kiln zones that need better oxidation and creep resistance, and nickel alloys such as Inconel 601 where the specification calls for them in severe chloride zones such as grate side walls. AISI 304 suits economiser ducts, filter housings and ash hoppers without heavy chloride exposure, and AISI 316 is used where acid can condense, such as quench and scrubber ducts and stacks."
+      },
+      {
+        "q": "Do you supply anchors for rotary kiln hazardous waste incinerators?",
+        "a": "Yes. In rotary kiln incinerators the barrel is usually lined with high-alumina or chrome-alumina brick, while the kiln front wall, feed area, outlet, nose ring and the static post-combustion chamber are lined with dense castable on anchors. We supply V, corrugated V, Y and corrugated H anchors for these zones, typically in AISI 310 or 253MA, for kiln designs that use castable in the barrel as well. The kiln's rotation and the aggressive slag make weld quality and alloy selection especially important."
+      }
+    ],
+    "ctaTitle": "Planning an outage or a new WtE line?",
+    "ctaText": "Send your anchor drawings, lining or tile specification or bill of materials and we will quote material, quantities, documents and lead time.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Refractory Anchor Weight Calculator | Santura",
+    "metaDescription": "Free refractory anchor weight calculator for V, Y, bullhorn, H and stud anchors in 16 alloys. Santura, anchor maker since 1980, exports to 25+ countries.",
+    "navLabel": "Anchor weight calculator",
+    "breadcrumb": "Weight Calculator",
+    "eyebrow": "Tools · Refractory anchors",
+    "h1": "Refractory Anchor Weight Calculator",
+    "subheading": "Calculate the weight of metallic refractory anchors from the anchor type, alloy grade and dimensions. Results update as you type, per piece and for your order quantity, in metric or imperial units, for V, Y, split Y, bullhorn, corrugated V, H and stud anchors.",
+    "calc": {
+      "title": "Weight calculator",
+      "unitSystem": "Unit system",
+      "metric": "Metric (mm, kg)",
+      "imperial": "Imperial (in, lb)",
+      "anchorType": "Anchor type",
+      "alloy": "Alloy grade",
+      "group": {
+        "carbon": "Carbon steel",
+        "stainless": "Stainless steels",
+        "nickel": "Nickel alloys"
+      },
+      "carbonSteel": "Carbon steel (CS)",
+      "onRequest": "on request",
+      "quantity": "Quantity",
+      "pcs": "pcs",
+      "wireDia": "Wire diameter",
+      "wireDiaHint": "Common sizes: 5, 6, 8, 10 and 12 mm",
+      "width": "Strip width",
+      "widthHint": "Common widths: 20, 25, 30 and 40 mm",
+      "thickness": "Strip thickness",
+      "thicknessHint": "Common thicknesses: 2, 3, 4, 5 and 6 mm",
+      "armLength": "Arm length",
+      "armLengthHint": "Length of each arm embedded in the refractory",
+      "weldLeg": "Weld leg length",
+      "weldLegHint": "Length below the bend that is welded to the shell",
+      "legs": "Number of arms",
+      "legsOption": {
+        "1": "1 (stud)",
+        "2": "2 (V type)",
+        "3": "3 (Y type)",
+        "4": "4 (H type or bullhorn)"
+      },
+      "results": "Results",
+      "unitWeight": "Weight per anchor",
+      "totalWeight": "Total for {qty} pcs",
+      "wireLength": "Material per anchor",
+      "volume": "Volume",
+      "density": "Alloy density",
+      "formulaLength": "arm × arms + weld leg",
+      "viewProduct": "View {code} product page",
+      "disclaimer": "Calculated weights are theoretical, based on nominal dimensions and published alloy densities. Actual weights vary by about ±5% with bend radius, corrugation, weld deposit and manufacturing tolerances. For exact weights and pricing, <link>contact Santura Engineering</link> with your drawing."
+    },
+    "types": {
+      "vRound": "V anchor (round wire)",
+      "yRound": "Y anchor (round wire)",
+      "yFlat": "Y anchor (flat section)",
+      "splitY": "Split Y anchor (flat section)",
+      "bullhorn": "Bullhorn anchor (round wire)",
+      "corrugatedV": "Corrugated V anchor (round wire)",
+      "hAnchor": "Corrugated H anchor (flat section)",
+      "stud": "Stud anchor (round bar)",
+      "customRound": "Custom, round wire",
+      "customFlat": "Custom, flat section"
+    },
+    "noscript": "This calculator needs JavaScript. Please enable it, or contact us and we will send anchor weights for your drawing.",
+    "densityTitle": "Alloy density and temperature reference",
+    "densityIntro": "Densities from ASTM and producer datasheets. The temperature column gives the approximate maximum anchor-tip temperature in continuous service, from published refractory anchoring guidance; the tip runs cooler than the hot face of the lining.",
+    "densityCols": {
+      "grade": "Alloy grade",
+      "uns": "UNS",
+      "gcm3": "Density (g/cm³)",
+      "kgm3": "Density (kg/m³)",
+      "lbin3": "Density (lb/in³)",
+      "maxTemp": "Max anchor-tip temperature"
+    },
+    "densityNote": "A dash means no figure is given in the guidance used here; ask us for the grade's limit in your conditions. 253MA is shown at its producer's maximum service temperature in air. Grades marked on request are not standard catalogue grades and are supplied to order.",
+    "methodTitle": "How refractory anchor weight is calculated",
+    "methodIntro": "The weight of a metallic refractory anchor depends on three things: the cross-section of the wire or strip, the total length of material in the anchor, and the density of the alloy. The calculator multiplies the three together.",
+    "methodWireTitle": "Round wire anchors (V, Y, bullhorn, corrugated V)",
+    "methodWireText": "The cross-section of round wire is π × (d/2)², where d is the wire diameter. The material length is the arm length multiplied by the number of arms, plus the weld leg below the bend. Weight = π × (d/2)² × (arm × arms + weld leg) × density.",
+    "methodFlatTitle": "Flat section anchors (flat Y, split Y, H)",
+    "methodFlatText": "For anchors cut or formed from strip, the cross-section is the strip width multiplied by its thickness. Weight = width × thickness × (arm × arms + weld leg) × density. Corrugations add a little material that this straight-length method does not count.",
+    "methodStudTitle": "Stud anchors",
+    "methodStudText": "A stud is a single round bar, so the calculator uses one arm: weight = π × (d/2)² × length × density. Washers, ferrules and welding collars are not included.",
+    "methodExample": "Example: a V anchor in 6 mm SS 304 wire with two 75 mm arms and a 30 mm weld leg uses 180 mm of wire, a volume of about 5.09 cm³, and weighs about 40 g. In Inconel 601 the same anchor weighs about 41 g.",
+    "typesTitle": "Anchor types in the calculator",
+    "typesIntro": "Each type links to the Santura product page with drawings, sizes and the alloys available.",
+    "typeUse": {
+      "vRound": "The most widely used anchor for single-component castable linings on walls and general furnace work.",
+      "yRound": "Three arms for better pull-out resistance in thicker castable and overhead linings.",
+      "yFlat": "Flat-section Y anchor for heavier castable linings and roofs.",
+      "splitY": "Flat Y anchor split at the base for a wider weld footprint.",
+      "bullhorn": "Heavy anchor with corrugated arms for thick, heavy linings.",
+      "corrugatedV": "Round-wire V anchor with corrugated arms for extra grip in dense castable.",
+      "hAnchor": "Flat corrugated H anchor for dense castable, designed for hand welding.",
+      "stud": "Round studs for ceramic fibre blanket, insulation and light castable."
+    },
+    "relatedTitle": "Related guides and products",
+    "related": {
+      "alloy": "Alloy comparison guide",
+      "selection": "Anchor selection guide",
+      "anchors": "All refractory anchors",
+      "fibres": "Steel fibres for castables",
+      "rfq": "Request a quote"
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How do I calculate the weight of a refractory anchor?",
+        "a": "Multiply the cross-section of the wire or strip by the total length of material in the anchor and by the density of the alloy. For round wire anchors such as V and Y types the formula is weight = π × (d/2)² × total length × density, where the total length is the arm length times the number of arms plus the weld leg. The calculator on this page does this for every common anchor type and alloy."
+      },
+      {
+        "q": "What is the density of SS 304 used in refractory anchors?",
+        "a": "SS 304 has a density of 7.93 g/cm³, which is 7,930 kg/m³ or 0.286 lb/in³. It is the most widely used alloy for refractory anchors, with an approximate maximum anchor-tip temperature of 816 °C (1,500 °F) in continuous service."
+      },
+      {
+        "q": "Which alloy is heaviest for refractory anchors?",
+        "a": "Of the grades in this calculator, Inconel 600 (8.47 g/cm³) and Inconel 625 (8.44 g/cm³) are the densest, so the same anchor weighs about 7% and 6% more than in SS 304 (7.93 g/cm³). 253MA (7.80 g/cm³) and SS 314 (7.72 g/cm³) are the lightest stainless grades listed."
+      },
+      {
+        "q": "How much does a V anchor weigh?",
+        "a": "A V anchor in 6 mm SS 304 wire with two 75 mm arms and a 30 mm weld leg uses 180 mm of wire and weighs about 40 g. An 8 mm wire anchor of the same shape weighs about 72 g. The weight depends on wire diameter, arm length, weld leg and alloy, so use the calculator for your exact dimensions."
+      },
+      {
+        "q": "What is the difference between theoretical and actual anchor weight?",
+        "a": "Theoretical weight is calculated from nominal dimensions and the published density of the alloy. Actual weight can differ by about ±5% because of manufacturing tolerances, the bend radius, corrugations and any weld material at the base. For procurement and freight, confirm weights with the manufacturer."
+      }
+    ],
+    "ctaTitle": "Need anchor weights for a full bill of materials?",
+    "ctaText": "Send your anchor drawings or bill of materials and we will confirm weights, alloys, quantities, documents and lead time.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Refractory Anchor Alloy Comparison Guide | Santura",
+    "metaDescription": "Compare SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 and 625 for refractory anchors. Santura, anchor maker since 1980, exports to 25+ countries.",
+    "navLabel": "Anchor alloy comparison",
+    "breadcrumb": "Alloy Comparison",
+    "eyebrow": "Guides · Refractory anchors",
+    "h1": "Refractory Anchor Alloy Comparison Guide",
+    "subheading": "A side-by-side comparison of nine alloy grades used for metallic refractory anchors. Compare chemical composition, density, maximum anchor-tip temperature, corrosion resistance, relative cost and typical applications to choose the right alloy for your lining.",
+    "tableTitle": "Compare anchor alloys side by side",
+    "tableIntro": "Select the grades you want to compare, and click a property to highlight it across the table. On small screens the table scrolls sideways with the property names fixed.",
+    "table": {
+      "filter": "Alloys to compare",
+      "filterHint": "Keep at least two grades selected.",
+      "property": "Property",
+      "onRequest": "On request",
+      "bal": "Balance",
+      "costAria": "Relative cost {n} of 5",
+      "rows": {
+        "uns": "UNS number",
+        "cr": "Chromium, %",
+        "ni": "Nickel, %",
+        "fe": "Iron, %",
+        "mo": "Molybdenum, %",
+        "c": "Carbon, % max",
+        "other": "Other additions, %",
+        "density": "Density, g/cm³",
+        "maxTemp": "Max anchor-tip temperature",
+        "corrosion": "Corrosion resistance",
+        "cost": "Relative cost",
+        "applications": "Typical anchor applications"
+      },
+      "corrosion": {
+        "ss304": "Good general corrosion and oxidation resistance",
+        "ss304l": "As 304, with better resistance to corrosion after welding",
+        "ss310s": "Excellent oxidation and scaling resistance",
+        "ss316": "Good, with better resistance to chlorides and pitting",
+        "ss321": "Good; stabilised against sensitisation",
+        "ss347": "Good; stabilised against sensitisation",
+        "incoloy800": "Good oxidation and carburisation resistance",
+        "inconel601": "Excellent oxidation and sulphidation resistance",
+        "inconel625": "Excellent all-round corrosion resistance"
+      },
+      "applications": {
+        "ss304": "General-purpose anchors for preheaters, coolers, boiler casings and cooler furnace zones",
+        "ss304l": "Welded anchor assemblies where corrosion after welding is a concern",
+        "ss310s": "Hot zones of cement kilns, steel reheating furnaces, fired heaters and incinerators",
+        "ss316": "Ducts, stacks and process units with chlorides or acid condensation",
+        "ss321": "Welded assemblies in cyclic heating, such as refinery heaters and power plant ducts",
+        "ss347": "Welded assemblies in power and petrochemical plants that need better creep strength",
+        "incoloy800": "Petrochemical heaters, reformers and other carburising atmospheres",
+        "inconel601": "The hottest anchor zones of cement kilns, steel plant furnaces and incinerators",
+        "inconel625": "Chlorides combined with high temperature, such as waste-to-energy plants"
+      },
+      "note": "Compositions are % by weight: ASTM A240 for the stainless steels and producer datasheets for the nickel alloys. Single values are maximums. Maximum anchor-tip temperatures are approximate limits for continuous service from published refractory anchoring guidance; the tip runs cooler than the hot face. Cost is relative only. Grades marked on request are not standard catalogue grades and are supplied to order."
+    },
+    "chooseTitle": "How to choose the right alloy for refractory anchors",
+    "chooseIntro": "Start from the anchor-tip temperature, which the lining designer calculates from the hot-face temperature and the lining build-up. Then check the atmosphere and any corrosive condensate, and choose the most economical grade that meets both.",
+    "byTempTitle": "By temperature",
+    "byTemp": [
+      "Up to 816 °C (1,500 °F): SS 304 is the most economical choice; SS 304L suits welded assemblies, SS 316 chloride environments, SS 321 or SS 347 cyclic service and Incoloy 800 carburising atmospheres.",
+      "Up to 871 °C (1,600 °F): SS 309S.",
+      "Up to 927 °C (1,700 °F): SS 310S.",
+      "Up to 982 °C (1,800 °F): Inconel 625.",
+      "Up to 1,093 °C (2,000 °F): Inconel 601.",
+      "253MA, not included in the comparison table, is rated by its producer for service in air up to 1,150 °C and is used as a lower-cost alternative to nickel alloys in some oxidising services."
+    ],
+    "byEnvTitle": "By environment",
+    "byEnv": [
+      "General oxidising atmospheres: SS 304 or SS 304L.",
+      "Chlorides or acid condensation: SS 316 or Inconel 625.",
+      "Sulphidising atmospheres: Inconel 601.",
+      "Carburising atmospheres: Incoloy 800.",
+      "High temperature combined with corrosion: Inconel 625."
+    ],
+    "byCostTitle": "By cost",
+    "byCost": [
+      "Most applications: SS 304.",
+      "Higher temperature or better corrosion resistance: SS 310S or SS 316.",
+      "Severe conditions: Inconel 601 or Inconel 625."
+    ],
+    "profilesTitle": "Alloy profiles",
+    "profiles": {
+      "ss304": {
+        "text": "The standard grade for refractory anchors. SS 304 gives good oxidation resistance up to an anchor-tip temperature of about 816 °C at the lowest cost of the austenitic stainless steels, and forms easily into complex anchor shapes.",
+        "points": [
+          "Most economical austenitic grade",
+          "Good formability and weldability",
+          "Suits preheaters, coolers, boiler casings and cooler furnace zones"
+        ]
+      },
+      "ss304l": {
+        "text": "The low-carbon version of 304. Its carbon limit of 0.03% instead of 0.08% reduces sensitisation and the risk of intergranular corrosion in the heat-affected zone after welding.",
+        "points": [
+          "Lower risk of corrosion after welding",
+          "Same temperature limit as SS 304",
+          "Used for welded assemblies exposed to corrosive condensate"
+        ]
+      },
+      "ss310s": {
+        "text": "A high-chromium, high-nickel grade for elevated temperatures. With 24–26% chromium and 19–22% nickel it resists oxidation and scaling up to an anchor-tip temperature of about 927 °C.",
+        "points": [
+          "The usual stainless grade for hot zones",
+          "Excellent scaling resistance",
+          "Used in cement kilns, steel reheating furnaces, fired heaters and incinerators"
+        ]
+      },
+      "ss316": {
+        "text": "A molybdenum-bearing grade (2–3% Mo) with better resistance to chlorides and pitting than 304. Its temperature limit is the same as 304, so it is chosen for corrosion, not for heat.",
+        "points": [
+          "Better chloride and pitting resistance than SS 304",
+          "Same 816 °C limit as SS 304",
+          "Used where acid condenses in ducts, stacks and process units"
+        ]
+      },
+      "ss321": {
+        "text": "A titanium-stabilised grade. The titanium ties up carbon, so chromium carbides do not form at the grain boundaries during welding or in service in the sensitisation range of about 425–860 °C.",
+        "points": [
+          "Suited to cyclic heating",
+          "Resists sensitisation in the 425–860 °C range",
+          "Used for welded assemblies in refinery heaters and power plant ducts"
+        ]
+      },
+      "ss347": {
+        "text": "A niobium-stabilised grade, similar to 321 but stabilised with niobium instead of titanium, with better creep strength at elevated temperature.",
+        "points": [
+          "Better creep strength than SS 321",
+          "Resists sensitisation",
+          "Used for welded assemblies in power and petrochemical plants"
+        ]
+      },
+      "incoloy800": {
+        "text": "A nickel-iron-chromium alloy with 30–35% nickel and 19–23% chromium. It resists carburisation and oxidation and keeps a stable structure in long high-temperature service.",
+        "points": [
+          "Excellent carburisation resistance",
+          "Good creep and stress-rupture properties",
+          "Used in petrochemical heaters, reformers and ethylene cracking furnaces"
+        ]
+      },
+      "inconel601": {
+        "text": "A high-nickel alloy (58% nickel minimum) with an aluminium addition for oxidation resistance at very high temperature. Its anchor-tip limit of about 1,093 °C is the highest of the grades in this comparison.",
+        "points": [
+          "Highest anchor-tip limit in this comparison",
+          "Excellent sulphidation resistance",
+          "Used in the hottest zones of cement kilns, steel plant furnaces and incinerators"
+        ]
+      },
+      "inconel625": {
+        "text": "A nickel-chromium-molybdenum-niobium alloy with the best all-round corrosion resistance of the grades here. It combines high strength with resistance to pitting, crevice corrosion and stress-corrosion cracking.",
+        "points": [
+          "Best overall corrosion resistance in this comparison",
+          "Strong in combined chloride and high-temperature conditions",
+          "Used in waste-to-energy plants and flue gas desulphurisation"
+        ]
+      }
+    },
+    "industriesLabel": "Industries:",
+    "catalogueLink": "Anchors in this alloy",
+    "onRequestLink": "Ask for anchors in this alloy",
+    "onRequestNote": "Supplied on request",
+    "relatedTitle": "Related tools and guides",
+    "related": {
+      "calculator": "Anchor weight calculator",
+      "selection": "Anchor selection guide",
+      "anchors": "All refractory anchors",
+      "rfq": "Request a quote"
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "What is the best alloy for refractory anchors?",
+        "a": "SS 304 is the most widely used alloy for refractory anchors and suits anchor-tip temperatures up to about 816 °C (1,500 °F). For higher temperatures, SS 310S is used up to about 927 °C and Inconel 601 up to about 1,093 °C. Where chlorides or acid condensate are present, SS 316 or Inconel 625 is chosen. The best alloy is the most economical one that meets both the temperature and the atmosphere."
+      },
+      {
+        "q": "What is the maximum temperature for SS 304 refractory anchors?",
+        "a": "The approximate maximum anchor-tip temperature for SS 304 in continuous service is 816 °C (1,500 °F). Above it the alloy scales faster and loses strength. For hotter anchor tips, consider SS 310S (about 927 °C), Inconel 625 (about 982 °C) or Inconel 601 (about 1,093 °C)."
+      },
+      {
+        "q": "What is the difference between SS 304 and SS 310S for refractory anchors?",
+        "a": "SS 310S contains more chromium (24–26% against 18–20%) and more nickel (19–22% against 8–10.5%) than SS 304. This gives it better oxidation resistance and a higher maximum anchor-tip temperature, about 927 °C against 816 °C. It costs more, so it is used where the temperature requires it, such as cement kilns and steel reheating furnaces."
+      },
+      {
+        "q": "When should I use Inconel 601 instead of stainless steel anchors?",
+        "a": "Use Inconel 601 when the anchor-tip temperature is above the limit of SS 310S, about 927 °C, or in sulphidising atmospheres that attack stainless steels. Typical applications are the hottest zones of cement kilns, such as the nose ring and burner area. 253MA, a stainless grade rated by its producer for service in air up to 1,150 °C, is a lower-cost alternative in some oxidising services; the lining designer's thermal calculation should decide."
+      },
+      {
+        "q": "Is SS 316 better than SS 304 for refractory anchors?",
+        "a": "SS 316 is better than SS 304 only where chlorides, acid condensation or pitting are a risk, thanks to its 2–3% molybdenum. For oxidation at high temperature both grades share the same limit of about 816 °C. SS 316 costs more, so SS 304 is preferred unless chloride or acid corrosion is a concern."
+      }
+    ],
+    "ctaTitle": "Not sure which alloy your lining needs?",
+    "ctaText": "Send the hot-face temperature, lining build-up and atmosphere, and we will recommend a grade and quote anchors with EN 10204 3.1 certificates and PMI reports.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Refractory Anchor Selection Guide | Santura",
+    "metaDescription": "Choose the right refractory anchor by application, temperature and lining: V, Y, H, bullhorn, stud and brick anchors. Santura, since 1980, 25+ countries.",
+    "navLabel": "Anchor selection guide",
+    "breadcrumb": "Anchor Selection Guide",
+    "eyebrow": "Guides · Refractory anchors",
+    "h1": "Refractory Anchor Selection Guide",
+    "subheading": "Answer four questions about your application to get a recommended anchor type, alloy grade, anchor height and spacing. The guide covers V, Y, corrugated H, bullhorn, stud, moveable, tube-wall and brick anchors for castable, two-component, ceramic fibre and brick linings.",
+    "wizardTitle": "Find the right anchor",
+    "wizard": {
+      "stepOf": "Question {n} of {total}",
+      "back": "Back",
+      "startOver": "Start over",
+      "q": {
+        "app": "What type of equipment needs anchoring?",
+        "temp": "What is the maximum hot-face temperature?",
+        "lining": "What type of refractory lining?",
+        "thick": "What is the total lining thickness?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Furnace or kiln (walls and roof)",
+          "boiler": "Boiler or heat exchanger",
+          "ladle": "Ladle, tundish or vessel",
+          "duct": "Duct, flue or stack",
+          "rotaryKiln": "Rotary kiln",
+          "fibre": "Ceramic fibre insulation"
+        },
+        "temp": {
+          "t800": "Up to 800 °C (1,472 °F)",
+          "t1000": "800–1,000 °C (1,472–1,832 °F)",
+          "t1200": "1,000–1,200 °C (1,832–2,192 °F)",
+          "t1400": "1,200–1,400 °C (2,192–2,552 °F)",
+          "t1400plus": "Above 1,400 °C (2,552 °F)"
+        },
+        "lining": {
+          "castable": "Castable or gunning mix (single component)",
+          "twoComponent": "Castable with insulating backup (two component)",
+          "plastic": "Plastic or ramming mix",
+          "fibre": "Ceramic fibre blanket or modules",
+          "brick": "Brick lining"
+        },
+        "thick": {
+          "lt50": "Under 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Over 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Recommended anchoring system",
+      "primary": "Primary recommendation",
+      "alternative": "Alternative",
+      "whenToUse": "When to use:",
+      "alloy": "Alloy",
+      "maxTip": "max anchor tip about {c} °C",
+      "height": "Anchor height",
+      "heightValue": "For a {t} mm lining: {range} mm",
+      "heightThin": "Keep the tip at least 25 mm behind the hot face; ask us for thin linings",
+      "spacing": "Spacing (square pattern)",
+      "walls": "Walls",
+      "roof": "Roof",
+      "spacingValue": "{mm} mm, about {n} anchors per m²",
+      "spacingNone": "not covered by the standard table; ask us",
+      "calcWeight": "Calculate the anchor weight",
+      "notes": "Notes",
+      "contact": "Request a technical consultation",
+      "types": {
+        "v": "V anchor",
+        "y": "Y anchor",
+        "h": "Corrugated H anchor",
+        "bullhorn": "Bullhorn anchor",
+        "stud": "Fibre studs and threaded studs",
+        "brick": "Brick staples, supports and claws",
+        "tieBack": "Tie-back anchors",
+        "moveable": "Moveable anchors",
+        "strip": "Strip corrugated anchors"
+      },
+      "reasons": {
+        "tieBack": "to tie a brick wall back to the steel casing.",
+        "moveable": "where shell movement and thermal cycling would crack a rigidly anchored lining.",
+        "yMedium": "for medium-thickness linings and vessel roofs.",
+        "yRoof": "in duct roofs and other overhead sections, where three arms hold the lining against gravity.",
+        "hDense": "in dense castable that needs extra mechanical key; designed for hand welding.",
+        "bullhornThick": "for very thick, heavy linings.",
+        "stripTube": "for castable on boiler tube walls; designed for gun welding onto tubes."
+      },
+      "noteText": {
+        "tip1200": "At this hot-face temperature SS 310S is usually enough because the tip runs cooler; if the calculated tip temperature is above about 927 °C, use Inconel 601.",
+        "tipHigh": "At this hot-face temperature the anchor-tip temperature must be checked by thermal calculation; Inconel 601 is limited to about 1,093 °C at the tip.",
+        "fibre": "Studs hold blanket and modules with washers or clips; the stud pattern follows the fibre supplier's layout and blanket weight.",
+        "brick": "Brick anchor type and pattern follow the brick size and the wall design.",
+        "kiln": "Rotary kilns usually need at least SS 310S. Anchor tips are often coated, for example with bitumen or plastic caps, to allow for expansion.",
+        "ladle": "Ladle and vessel shells run at moderate temperatures, so SS 304 or SS 310S is usually enough at the anchor.",
+        "duct": "Use V anchors on walls and Y anchors in roofs. Where acid can condense, choose SS 316.",
+        "plastic": "Plastic and ramming mixes are anchored like castables here; confirm the anchor type with the lining supplier.",
+        "twoComponent": "Anchors pass through the insulating backup layer and reach 75–85% into the dense layer.",
+        "roofY": "Use Y anchors in the roof and other overhead sections.",
+        "boiler": "Shell and casing linings follow the castable rules; tube walls use anchors welded to the tubes to the boiler maker's specification.",
+        "alloy": "The alloy is based on the hot-face temperature as a conservative guide; the final grade follows the anchor-tip temperature from the lining designer's thermal calculation.",
+        "consult": "For exact specifications, send us your lining design for a technical consultation."
+      }
+    },
+    "typesTitle": "Anchor types at a glance",
+    "typesIntro": "Every Santura anchor family, with what it is best for. Each card links to the product pages with drawings, sizes and alloys.",
+    "typeCards": {
+      "v": {
+        "name": "V anchors",
+        "text": "Round-wire anchor with two arms in a V. The most widely used refractory anchor, for single-component castable on walls and general furnace and kiln work."
+      },
+      "yRound": {
+        "name": "Round Y anchors",
+        "text": "Round-wire anchor with a stem and two arms. Better pull-out resistance for thicker castable and overhead linings."
+      },
+      "yFlat": {
+        "name": "Flat Y anchors",
+        "text": "Flat-section Y anchors for thick castable over 150 mm, roofs and two-component linings."
+      },
+      "splitY": {
+        "name": "Split Y anchors",
+        "text": "Flat Y anchor split at the base for a wider weld footprint in heavy castable."
+      },
+      "corrugatedV": {
+        "name": "Corrugated V anchors",
+        "text": "V anchor with corrugated arms that grip dense castable and resist pull-out under impact and thermal cycling."
+      },
+      "h": {
+        "name": "Corrugated H anchors",
+        "text": "Flat corrugated anchor for dense castable that needs extra mechanical key; designed for hand welding."
+      },
+      "bullhorn": {
+        "name": "Bullhorn anchors",
+        "text": "Heavy anchor with corrugated arms for very thick, heavy linings, such as ladles and vessels."
+      },
+      "strip": {
+        "name": "Strip corrugated anchors",
+        "text": "Flat strip anchors for gun welding onto boiler tube walls under dense castable."
+      },
+      "moveable": {
+        "name": "Moveable anchors",
+        "text": "Anchors that allow movement between shell and lining, for rotary kilns and equipment with heavy thermal cycling."
+      },
+      "studs": {
+        "name": "Studs",
+        "text": "Fibre studs, threaded studs and slit studs for ceramic fibre blanket, modules, insulation and lightweight castable."
+      },
+      "brick": {
+        "name": "Brick anchors",
+        "text": "Brick staples, supports, claws, scissor clips and tie-backs for anchoring brick linings to the casing."
+      },
+      "other": {
+        "name": "Other anchors",
+        "text": "Flat-sectioned, multipurpose, dual-pin, screw-on and miscellaneous anchors, and shear connectors, for special lining designs."
+      }
+    },
+    "allAnchors": "All refractory anchors",
+    "sizingTitle": "Anchor sizing and spacing",
+    "sizingIntro": "Anchor height and spacing decide how well the lining is held. These are the standard rules for castable linings; the lining designer can adjust them for the material, the shape of the equipment and the operating conditions.",
+    "sizingRules": [
+      "Anchor height is 75–85% of the main lining thickness.",
+      "The anchor tip must be at least 25 mm (1 in) behind the hot face, so it does not overheat.",
+      "For linings thicker than 175 mm (7 in), keep the tip no more than 50 mm (2 in) behind the hot face, so the outer part of the lining stays supported."
+    ],
+    "diagram": {
+      "hotFace": "Hot face",
+      "shell": "Steel shell",
+      "lining": "Lining thickness",
+      "height": "Anchor height 75–85%",
+      "tip": "Tip at least 25 mm behind the hot face"
+    },
+    "spacingTitle": "Recommended anchor spacing",
+    "spacingCols": {
+      "location": "Location",
+      "thickness": "Lining thickness",
+      "spacing": "Spacing",
+      "perM2": "Anchors per m²"
+    },
+    "locations": {
+      "walls": "Walls",
+      "roof": "Roof",
+      "floor": "Floor"
+    },
+    "spacingNote": "Square pattern; anchors per m² are rounded. Roofs need closer spacing than walls because the lining hangs from the anchors; floors can use wider spacing.",
+    "alloyTitle": "Choosing the alloy",
+    "alloyIntro": "The alloy is chosen on the anchor-tip temperature and the atmosphere. Approximate maximum anchor-tip temperatures in continuous service:",
+    "alloyList": [
+      "Up to 816 °C (1,500 °F): SS 304, the most economical grade; SS 316 where chlorides or acid condensate are present.",
+      "Up to 927 °C (1,700 °F): SS 310S.",
+      "Up to 1,093 °C (2,000 °F): Inconel 601.",
+      "Chlorides with high temperature: Inconel 625, supplied on request."
+    ],
+    "alloyLink": "Full alloy comparison",
+    "relatedTitle": "Related tools and industries",
+    "related": {
+      "calculator": "Anchor weight calculator",
+      "alloy": "Alloy comparison guide",
+      "fibres": "Steel fibres for castables",
+      "rfq": "Request a quote"
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How do I select the right refractory anchor type?",
+        "a": "Select on four factors: the equipment, the maximum temperature, the lining type and the lining thickness. For single-component castable up to 150 mm, V anchors are the standard choice. For thicker castable, Y anchors give better support. Corrugated H anchors suit dense castable, bullhorn anchors suit heavy linings in ladles and vessels, studs hold ceramic fibre insulation, and brick staples and claws anchor brick linings."
+      },
+      {
+        "q": "What is the difference between V anchors and Y anchors?",
+        "a": "V anchors have two arms bent into a V and are the most common type for standard castable linings. Y anchors have a stem and two arms, which gives better pull-out resistance, so they are preferred for linings over 150 mm, roofs and other overhead sections, and two-component linings."
+      },
+      {
+        "q": "How do I determine refractory anchor height?",
+        "a": "Anchor height should be 75–85% of the main lining thickness. The tip must be at least 25 mm (1 in) behind the hot face so it does not overheat. For linings thicker than 175 mm, keep the tip no more than 50 mm behind the hot face so the outer part of the lining stays supported."
+      },
+      {
+        "q": "What anchor spacing should I use for refractory linings?",
+        "a": "Spacing depends on lining thickness and location. For walls: 150 mm for 50–100 mm linings, 225 mm for 100–200 mm and 300 mm for 200–300 mm. Roofs need closer spacing: 175 mm for 100–200 mm linings and 250 mm above 200 mm. Floors can use wider spacing, from 300 to 500 mm depending on thickness."
+      },
+      {
+        "q": "Which anchor type is best for ceramic fibre insulation?",
+        "a": "Studs are the standard choice for ceramic fibre blanket and modules. They are welded to the shell, and the fibre is impaled on them and held with washers or clips. The alloy depends on the temperature at the stud: SS 304 up to about 816 °C, SS 310S up to about 927 °C and Inconel 601 above that."
+      }
+    ],
+    "ctaTitle": "Want us to check your anchoring design?",
+    "ctaText": "Send the lining design, temperatures and drawings, and we will recommend anchor type, alloy and pattern and quote with EN 10204 3.1 certificates and PMI reports.",
+    "ctaRfq": "Request a quote",
+    "ctaContact": "Contact our team"
   },
   "swPage": {
     "metaTitle": "Stud Welding Solutions for Refractory Anchors | Santura Engineering",

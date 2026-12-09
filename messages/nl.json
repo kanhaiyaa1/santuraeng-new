@@ -145,6 +145,10 @@
     "names": {
       "AE": "Verenigde Arabische Emiraten",
       "SA": "Saoedi-Arabië",
+      "KW": "Koeweit",
+      "QA": "Qatar",
+      "OM": "Oman",
+      "BH": "Bahrein",
       "DE": "Duitsland",
       "TR": "Turkije",
       "BR": "Brazilië",
@@ -156,7 +160,13 @@
       "ES": "Spanje",
       "MX": "Mexico",
       "GB": "Verenigd Koninkrijk",
-      "CA": "Canada"
+      "CA": "Canada",
+      "US": "Verenigde Staten",
+      "AT": "Oostenrijk",
+      "CZ": "Tsjechië",
+      "SE": "Zweden",
+      "NO": "Noorwegen",
+      "FI": "Finland"
     },
     "languages": {
       "en": "Engels",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} voor {lining}. Op tekening gemaakt door Santura Engineering, fabrikant van vuurvaste ankers in Mumbai, India.",
       "fibre": "{title} voor vuurvaste versterking, van Santura Engineering, fabrikant van vuurvaste ankers en staalvezels in Mumbai, India.",
@@ -235,7 +246,6 @@
       "ceramic": "Keramisch"
     },
     "description": "Beschrijving",
-    "technicalEnglish": "Technische beschrijvingen zijn beschikbaar in het Engels.",
     "alloys": "Beschikbare legeringen",
     "grade": "Kwaliteit",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Geverifieerde referenties in Europa",
     "referencesNote": "Leveringen aan cementfabrieken bevestigd door elke klant.",
     "clientNoteConfirmed": "Levering bevestigd door de klant.",
-    "qualityTitle": "Kwaliteitsgoedkeuringen"
+    "qualityTitle": "Kwaliteitsgoedkeuringen",
+    "faqTitle": "Veelgestelde vragen",
+    "alsoSuppliedTitle": "Ook geleverd voor {country}",
+    "nearbyTitle": "Nabije markten"
   },
   "contactPage": {
     "metaTitle": "Contact Santura Engineering | Fabrikant van vuurvaste ankers, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "Een PMI-rapport met de gemeten percentages van de elementen, bevestiging van de legering ten opzichte van de specificatie en traceerbaarheid via chargenummer tot het oorspronkelijke materiaalcertificaat."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Vuurvaste Ankers voor Cement en Kalk | Santura",
+    "metaDescription": "Vuurvaste ankers sinds 1980 voor cementovens, voorverwarmers, calcinators en koelers: V-, Y- en gegolfde types, meest in AISI 310. Export naar 25+ landen.",
+    "navLabel": "Cement- en kalkindustrie",
+    "breadcrumb": "Cement en kalk",
+    "eyebrow": "Industrieën · Cement en kalk",
+    "h1": "Vuurvaste Ankers voor Cementovens, Voorverwarmertorens, Koelers en Calcinators",
+    "subheading": "Cementfabrieken gebruiken verankerde vuurvaste betonbekledingen van de voorverwarmercyclonen tot de ovenkap en de klinkerkoeler. Wij maken V-, Y-, gegolfde ankers en steendragers voor cement- en kalkfabrieken, meestal in AISI 310 met EN 10204 3.1-certificaten, en exporteren sinds 1980 naar meer dan 25 landen.",
+    "ctaHero": "Offerte aanvragen voor ankers voor cementfabrieken",
+    "whyTitle": "Waarom cementfabrieken vuurvaste ankers nodig hebben",
+    "why": [
+      "Een cementdraaioven is een draaiende stalen buis, meestal 50–100 m lang en 4–6 m in diameter, waarin ruwmeel bij materiaaltemperaturen tot ongeveer 1.450 °C tot klinker wordt gebrand. Ervoor verhitten en ontzuren een cycloonvoorverwarmer en een calcinator het ruwmeel; erna wint een roosterkoeler warmte uit de klinker terug. Elk van deze installaties is vuurvast bekleed om de stalen mantel te beschermen en de warmte in het proces te houden.",
+      "Steenbekledingen blijven door hun eigen geometrie op hun plaats, monolithische vuurvaste betons niet: die worden met metalen ankers die op de mantel zijn gelast aan de mantel vastgezet. Vuurvast beton wordt gebruikt waar de vorm complex is of de installatietijd telt: cyclonen, calcinators, stijg- en tertiaire luchtleidingen, de inlaat en uitlaat van de oven, de ovenkap en de wanden en het dak van de koeler. Alternatieve brandstoffen zoals banden, uit afval gewonnen brandstof en biomassa verhogen de chemische belasting van deze bekledingen, vooral in de calcinator en de onderste cyclonen.",
+      "Als een bekleding bezwijkt, raakt de mantel oververhit, zichtbaar als hotspots op de oven of de behuizing, en meestal moet de fabriek stilgelegd worden. Ankerontwerp, legering, hart-op-hartafstand en montage zijn bij een schade onder de eerste punten die vuurvastingenieurs controleren; daarom leggen specificaties van cementfabrieken ze nauwkeurig vast."
+    ],
+    "zonesTitle": "Waar ankers worden gebruikt in een cementfabriek",
+    "zonesIntro": "Typische omstandigheden per installatiezone. De temperaturen zijn bij benadering gas- of materiaaltemperaturen en variëren met ovenontwerp, brandstof en productie; de temperatuur aan de ankerpunt, in de bekleding, ligt aanzienlijk lager. Het definitieve ankerontwerp volgt de bekledingsspecificatie van de vuurvastleverancier.",
+    "labels": {
+      "temp": "Typische temperatuur",
+      "lining": "Bekleding",
+      "stress": "Belangrijkste belastingen",
+      "anchor": "Ankertypes",
+      "alloy": "Gebruikelijke legering",
+      "notes": "Opmerkingen"
+    },
+    "zones": [
+      {
+        "name": "Voorverwarmertoren (cycloontrappen 1–5)",
+        "temp": "Ongeveer 300–900 °C, oplopend van de bovenste naar de onderste trap",
+        "lining": "Vuurvaste betons: chamotte in de bovenste cyclonen, aluminiumoxiderijke en alkalibestendige kwaliteiten lager",
+        "stress": "Slijtage door ruwmeel, aantasting door alkaliën en zwavel, temperatuurwisselingen",
+        "anchor": "V-ankers op cycloonwanden; Y-ankers op cycloondaken en andere bovenhandse zones",
+        "alloy": "AISI 304 in de koelere bovenste trappen; AISI 310 in de onderste trappen en alkalirijke zones",
+        "notes": "Cycloondaken zijn bovenhandse installaties waarbij de ankers het gewicht van het beton dragen, dus ankervorm en -afstand zijn kritisch. De afstand volgt uit het bekledingsontwerp en ligt vaak tussen 200 en 300 mm."
+      },
+      {
+        "name": "Calcinator en stijgleiding",
+        "temp": "Ongeveer 850–1.100 °C",
+        "lining": "Betons met hoog aluminiumoxidegehalte, vaak alkalibestendig of met siliciumcarbide",
+        "stress": "Aantasting door alkaliën, zwavel en chloor, versterkt door alternatieve brandstoffen; hoge temperatuur",
+        "anchor": "Gegolfde V-ankers, gegolfde H-ankers of Y-ankers voor dichte betons",
+        "alloy": "AISI 310; 253MA of hogere legeringen bij branders als de specificatie dat vraagt",
+        "notes": "De calcinator verbrandt een groot deel van de brandstof van de fabriek, doorgaans rond 60%. Betonbekledingen hebben in calcinators en stijgleidingen de voorkeur omdat ze snel tijdens een stilstand aangebracht kunnen worden."
+      },
+      {
+        "name": "Tertiaire luchtleiding",
+        "temp": "Ongeveer 800–1.000 °C",
+        "lining": "Slijtvaste betons",
+        "stress": "Sterke slijtage door klinkerstof, vooral bij bochten en kleppen",
+        "anchor": "V-ankers in rechte delen; gegolfde ankers bij bochten, kleppen en andere slijtzones",
+        "alloy": "AISI 310",
+        "notes": "De leiding voert hete lucht van de ovenkap of koeler naar de calcinator. Door de stofbelasting is slijtvastheid het belangrijkste selectiecriterium."
+      },
+      {
+        "name": "Inlaat en uitlaat van de oven",
+        "temp": "Inlaat ongeveer 900–1.100 °C; uitlaat ongeveer 1.000–1.200 °C",
+        "lining": "Beton in de inlaatkegel, de uitlaat en de neusring; steen langs de oven",
+        "stress": "Temperatuurwisselingen, mechanische belasting door rotatie en ovaliteit van de mantel, alkali-aantasting bij de inlaat",
+        "anchor": "V- of Y-ankers in de betondelen; zware ankers in dichte betonsegmenten van de neusring",
+        "alloy": "AISI 310",
+        "notes": "Alleen de met beton beklede delen van de oven hebben metalen ankers. De met steen beklede overgangs- en sinterzones worden niet verankerd (zie het volgende deel)."
+      },
+      {
+        "name": "Ovenkap en neusring",
+        "temp": "Ongeveer 1.000–1.400 °C aan de hete zijde",
+        "lining": "Betons met hoog aluminiumoxidegehalte of siliciumcarbide; steen in sommige ontwerpen",
+        "stress": "Thermische schok, slijtage door vallende klinker en stof, chemische aantasting",
+        "anchor": "Y-ankers, gegolfde V- en H-ankers; steendragers waar wanden gemetseld zijn",
+        "alloy": "AISI 310; hogere legeringen zoals 253MA of Inconel 601 alleen als de specificatie dat vereist",
+        "notes": "De kap en de neusring bij de ovenuitlaat behoren tot de zwaarst belaste zones van de fabriek en worden vaak bekleed met prefab vormstukken of maatwerk anker-betonsystemen."
+      },
+      {
+        "name": "Klinkerkoeler",
+        "temp": "Tot ongeveer 1.200 °C in het hete deel; onder ongeveer 400 °C in het koude deel",
+        "lining": "Betons op wanden en dak; steen of prefab vormstukken in sommige ontwerpen",
+        "stress": "Snelle temperatuurwisselingen, thermische schok, klinkerslijtage",
+        "anchor": "V-ankers op wanden; Y-ankers op het dak en andere bovenhandse posities",
+        "alloy": "AISI 310 in het hete deel; AISI 304 is mogelijk in het koude deel",
+        "notes": "Koelerdaken zijn een veelvoorkomende plek van ankerschade: stofafzetting op het dak en verschillende uitzetting van anker, mantel en beton verhogen de ankertemperatuur en -spanning. De juiste legering en afstand zijn hier het belangrijkst."
+      }
+    ],
+    "kilnTitle": "In de draaioven: waar ankers wel en niet worden gebruikt",
+    "kilnIntro": "Het grootste deel van de ovenlengte is met steen bekleed. Metalen ankers worden alleen gebruikt in de betondelen aan beide uiteinden.",
+    "kilnCols": {
+      "zone": "Ovenzone",
+      "temp": "Typische temperatuur",
+      "lining": "Bekleding",
+      "anchors": "Metalen ankers"
+    },
+    "kiln": [
+      {
+        "zone": "Inlaatkegel en inlaatzone",
+        "temp": "Ongeveer 900–1.100 °C",
+        "lining": "Beton",
+        "anchors": "Ja: V- of Y-ankers"
+      },
+      {
+        "zone": "Bovenste overgangszone",
+        "temp": "Ongeveer 1.100–1.300 °C",
+        "lining": "Steen",
+        "anchors": "Nee"
+      },
+      {
+        "zone": "Sinterzone",
+        "temp": "Materiaal tot ongeveer 1.450 °C",
+        "lining": "Magnesia- of magnesia-spinelsteen",
+        "anchors": "Nee: boven de grens van elke ankerlegering"
+      },
+      {
+        "zone": "Onderste overgangszone",
+        "temp": "Ongeveer 1.100–1.350 °C",
+        "lining": "Steen",
+        "anchors": "Nee"
+      },
+      {
+        "zone": "Uitlaat en neusring",
+        "temp": "Ongeveer 1.000–1.200 °C",
+        "lining": "Beton of prefab segmenten",
+        "anchors": "Ja: zware ankers"
+      }
+    ],
+    "kilnNote": "De sinterzone heeft geen metalen ankers. De steenbekleding wordt op haar plaats gehouden door de ringvorm van de ovenmantel; metalen ankers komen alleen voor waar beton is aangebracht.",
+    "selectionTitle": "Het ankertype kiezen",
+    "selectionCols": {
+      "type": "Ankertype",
+      "product": "Product",
+      "bestFor": "Geschikt voor",
+      "alloys": "Gebruikelijke legeringen",
+      "advantage": "Waarom het wordt gebruikt"
+    },
+    "selection": {
+      "v": {
+        "type": "V-anker",
+        "bestFor": "Cycloonwanden, rechte delen van de tertiaire luchtleiding, koelerwanden",
+        "advantage": "Eenvoudig, voordelig en snel te lassen; geschikt voor lichte tot zeer dichte betons"
+      },
+      "corrugatedV": {
+        "type": "Gegolfd rond V-anker",
+        "bestFor": "Calcinatorwanden, leidingbochten, oveninlaat",
+        "advantage": "Gegolfde poten grijpen in dicht beton en weerstaan uittrekken bij temperatuurwisselingen; geschikt voor boutlassen"
+      },
+      "flatY": {
+        "type": "Plat Y-anker",
+        "bestFor": "Cycloondaken, koelerdaken en andere bovenhandse posities",
+        "advantage": "Platte tanden, na het lassen uitgebogen, houden beton goed bovenhands vast"
+      },
+      "splitY": {
+        "type": "Gespleten Y-anker",
+        "bestFor": "Algemene betonzones, leidingen, voorverwarmer- en koelerwanden",
+        "advantage": "Het meest gebruikte betonanker, voor lichte tot dichte vuurvaste materialen; geschikt voor bout- en pistoollassen"
+      },
+      "h": {
+        "type": "Gegolfd H-anker",
+        "bestFor": "Dicht beton in zwaar belaste zones zoals de ovenkap",
+        "advantage": "Ontworpen voor handlassen; de golving verbetert de hechting in dichte betons"
+      },
+      "bullhorn": {
+        "type": "Gegolfd bullhorn-anker",
+        "bestFor": "Betons met lichte en middelzware dichtheid in leidingen en behuizingen",
+        "advantage": "Een in cementfabrieken veel gebruikt gegolfd anker; sommige uitvoeringen zijn geschikt voor boutlassen"
+      },
+      "brick": {
+        "type": "Steendragers, klauwen en nieten",
+        "bestFor": "Gemetselde wanden in voorverwarmer, ovenkap en koeler",
+        "advantage": "Dragen en houden steenbekledingen vast; gemaakt naar de steengeometrie"
+      }
+    },
+    "alloyTitle": "Legeringen en temperaturen",
+    "alloyCols": {
+      "grade": "Legering",
+      "temp": "Ca. maximum aan de ankerpunt",
+      "use": "Typisch gebruik in een cementfabriek"
+    },
+    "alloyUse": {
+      "304": "Bovenste voorverwarmercyclonen, koud deel van de koeler",
+      "309": "Tussenliggende temperaturen, indien gespecificeerd",
+      "310": "De standaardlegering voor ankers in cementfabrieken: onderste cyclonen, calcinator, leidingen, oveninlaat en -uitlaat, kap, heet deel van de koeler",
+      "601": "Alleen uitzonderlijke posities, als de specificatie een nikkellegering vraagt",
+      "253MA": "Hete, oxiderende zones waar meer oxidatie- en kruipbestendigheid dan bij 310 gewenst is"
+    },
+    "alloyNote": "Bij benadering maximale temperaturen aan de ankerpunt bij continu bedrijf, volgens gepubliceerde richtlijnen voor vuurvaste verankering. De punt blijft door het temperatuurverloop in de bekleding veel koeler dan de hete zijde; daarom functioneren AISI 310-ankers in zones waarvan de hete zijde boven 927 °C ligt. Cementfabrieken letten op de kosten en gebruiken 310 overal waar het volstaat; de thermische berekening van de bekledingsontwerper bepaalt de definitieve kwaliteit.",
+    "limeTitle": "Kalkovens",
+    "lime": [
+      "Draaiende kalkovens gebruiken hetzelfde soort installaties als cementovens, op kleinere schaal: een voorverwarmer of inlaatdeel, de draaioven, de ovenkap en een koeler. De brandtemperaturen liggen lager dan voor klinker. Beton wordt gebruikt bij de inlaat, uitlaat en kap en wordt vastgehouden door dezelfde V- en Y-ankers, meestal AISI 310 in hete en AISI 304 in koelere zones.",
+      "Schachtovens hebben een vaste mantel, zodat hun ankers geen belasting door rotatie dragen. Hun meerlaagse bekledingen gebruiken verankerd beton waar het ontwerp dat voorschrijft, bijvoorbeeld bij overgangen en openingen, en wij leveren ankers volgens de tekening van de ovenbouwer."
+    ],
+    "whyUsTitle": "Waarom cementfabrieken met Santura werken",
+    "whyUs": [
+      {
+        "title": "Ankers sinds 1980",
+        "text": "Vuurvaste ankers zijn al meer dan veertig jaar ons kernproduct, en cementfabrieken behoren tot onze belangrijkste markten."
+      },
+      {
+        "title": "Europese cementreferenties",
+        "text": "Wij hebben CEMEX geleverd in Kroatië (levering voor ovenrevisie, 2024–2026), Spanje (fabriek Alcanar) en Tsjechië (onderhoud en herbekleding)."
+      },
+      {
+        "title": "Alle zones bij één leverancier",
+        "text": "V-, Y-, gegolfde, H- en bullhorn-ankers, steendragers en roestvaststalen vezels, in koolstofstaal, 304, 309, 310, 253MA en nikkellegeringen zoals Inconel 601."
+      },
+      {
+        "title": "Gemaakt naar uw tekening",
+        "text": "Afwijkende hoogtes, pootlengtes, tandhoeken en voeten voor specifieke cycloon-, calcinator- of koelerontwerpen."
+      },
+      {
+        "title": "Gecertificeerd materiaal",
+        "text": "Originele EN 10204 3.1-certificaten en PMI-controle van de legering bij elke order."
+      }
+    ],
+    "moreTitle": "Gerelateerde producten",
+    "allAnchors": "Alle vuurvaste ankers",
+    "steelFibres": "Staalvezels voor vuurvaste betons",
+    "countriesTitle": "Cementmarkten die wij bedienen",
+    "countriesText": "Landenpagina's met lokale cementproducenten, verzendroutes en documentatie:",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Welke ankertypes worden gebruikt in voorverwarmercyclonen van cementovens?",
+        "a": "Op cycloonwanden worden V-ankers gebruikt en op cycloondaken en andere bovenhandse zones Y-ankers, omdat het anker daar het gewicht van het beton draagt. AISI 304 is gebruikelijk in de koelere bovenste trappen en AISI 310 in de onderste trappen en bij sterke alkali-aantasting. De afstand volgt het bekledingsontwerp en ligt vaak tussen 200 en 300 mm, afhankelijk van betondichtheid en bekledingsdikte."
+      },
+      {
+        "q": "Waarom zijn er geen metalen ankers in de sinterzone van de cementoven?",
+        "a": "De materiaaltemperatuur in de sinterzone bereikt ongeveer 1.450 °C en de vlamtemperatuur ligt veel hoger, boven de gebruiksgrens van elke praktische ankerlegering; zelfs Inconel 601 is beperkt tot ongeveer 1.093 °C. De zone is bekleed met magnesia- of magnesia-spinelsteen, die door de ringvorm van de ovenmantel op zijn plaats blijft. Metalen ankers worden alleen gebruikt waar beton is aangebracht, vooral bij de oveninlaat, de uitlaat en de neusring."
+      },
+      {
+        "q": "Wat veroorzaakt het falen van vuurvaste ankers in klinkerkoelers?",
+        "a": "Veelvoorkomende oorzaken zijn oververhitting van de ankers, bijvoorbeeld wanneer stof zich op het koelerdak ophoopt en de temperatuur van bekleding en mantel verhoogt; verschillende thermische uitzetting van anker, mantel en beton; een afstand die niet bij het beton past; en chemische aantasting. AISI 310 in plaats van 304 in het hete deel en het aanhouden van de afstand van de bekledingsontwerper verlengen de levensduur van de ankers."
+      },
+      {
+        "q": "Welke legering is geschikt voor ankers in cementcalcinators?",
+        "a": "AISI 310 (ongeveer 25% chroom en 20% nikkel) is de standaardkeuze, met een maximale temperatuur aan de ankerpunt van ongeveer 927 °C bij continu bedrijf. Calcinators werken bij ongeveer 850–1.100 °C, en alternatieve brandstoffen voegen aantasting door alkaliën, zwavel en chloor toe. Waar de specificatie bij branders meer marge vraagt, worden hogere legeringen zoals 253MA gebruikt. Gegolfde profielen hebben de voorkeur omdat ze beter verankeren in de dichte betons met hoog aluminiumoxidegehalte in calcinators."
+      },
+      {
+        "q": "Levert Santura ankers voor kalkovens?",
+        "a": "Ja. Draaiende kalkovens gebruiken in hun met beton beklede inlaat-, uitlaat- en kapzones dezelfde V- en Y-ankersystemen als cementovens, meestal in AISI 310 en AISI 304, en voor schachtovens leveren wij ankers volgens de tekening van de ovenbouwer. Elke order wordt geleverd met EN 10204 3.1-certificaten."
+      }
+    ],
+    "ctaTitle": "Plant u een ovenstilstand of herbekleding?",
+    "ctaText": "Stuur uw tekening, bekledingsspecificatie of ankerlijst en wij maken een offerte voor de ankers met materiaal, aantallen en levertijd.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op met ons team"
+  },
+  "oilGasPage": {
+    "metaTitle": "Vuurvaste Ankers voor Olie en Gas | Santura",
+    "metaDescription": "Vuurvaste ankers sinds 1980 voor raffinaderijen, FCC-units, fornuizen, zwavelinstallaties en krakers: V-, Y-, gegolfde en vezelankers. 25+ landen.",
+    "navLabel": "Olie- en gasindustrie",
+    "breadcrumb": "Olie en gas",
+    "eyebrow": "Industrieën · Olie en gas",
+    "h1": "Vuurvaste Ankers voor Olieraffinaderijen, Petrochemische Fabrieken en Gasbehandeling",
+    "subheading": "FCC-units, procesfornuizen, zwavelterugwinningsinstallaties, reformers en krakers zijn allemaal afhankelijk van verankerde vuurvaste bekledingen. Wij maken V-, Y-, gegolfde ankers en vezelpennen, plus fornuisonderdelen, volgens uw projectspecificatie, met EN 10204 3.1-certificaten en PMI-rapporten, en exporteren sinds 1980 naar meer dan 25 landen.",
+    "ctaHero": "Offerte aanvragen voor olie- en gasankers",
+    "whyTitle": "Waarom olie- en gasinstallaties vuurvaste ankers nodig hebben",
+    "why": [
+      "Een raffinaderij, petrochemische fabriek of gasbehandelingsinstallatie heeft tientallen vuurvast beklede vaten, fornuizen, kanalen en transferleidingen. Deze bekledingen staan bloot aan hoge temperaturen, erosie door katalysator- en cokesdeeltjes en corrosieve atmosferen met waterstof en zwavelverbindingen. De bekleding beschermt de stalen mantel en houdt de buitenwand koel; als ze faalt, lopen de gevolgen uiteen van hotspots en energieverlies tot een ongeplande stilstand.",
+      "Monolithische gegoten en gespoten bekledingen worden vastgehouden door metalen ankers die op de mantel zijn gelast. Keramische vezeldekens en -modules in procesfornuizen worden bevestigd met opgelaste pennen en tapeinden. Steenbekledingen, zoals de hete zijde van de reactieoven van een zwavelterugwinningsinstallatie, rusten op een verankerde achterlaag van vuurvast beton. Sommige erosiebestendige bekledingen in FCC-units en waterkasten van afgassenketels gebruiken hexmesh in plaats van losse ankers.",
+      "Materiaal, vorm, onderlinge afstand en lassen van de ankers liggen vast in de projectspecificatie, meestal gebaseerd op API 936 en de normen van de eigenaar of licentiegever. De meeste ankers worden ingekocht voor geplande turnarounds, met vaste leverdata, en elk anker moet met zijn materiaaldocumentatie aankomen."
+    ],
+    "unitsTitle": "Waar ankers worden gebruikt in raffinaderijen en petrochemische fabrieken",
+    "unitsIntro": "Typische omstandigheden per unit. Temperaturen zijn bij benadering proces- of rookgastemperaturen en hangen af van ontwerp en bedrijfsvoering; de temperatuur aan de ankerpunt, in de bekleding, ligt aanzienlijk lager. Het definitieve ankerontwerp volgt de bekledingsspecificatie.",
+    "cols": {
+      "component": "Onderdeel",
+      "temp": "Typische temperatuur",
+      "lining": "Bekleding",
+      "anchors": "Ankers"
+    },
+    "units": [
+      {
+        "name": "Fluid catalytic cracking unit (FCC-unit)",
+        "intro": "De FCC-unit gebruikt meer combinaties van vuurvaste materialen dan enige andere raffinaderij-unit. Erosie door de circulerende katalysator is de belangrijkste oorzaak van slijtage, dus bij de ankerkeuze staat de hechting in dicht vuurvast beton voorop.",
+        "rows": [
+          {
+            "component": "Riser en reactor",
+            "temp": "Proces ongeveer 500–550 °C; katalysator komt uit de regenerator met ongeveer 650–760 °C",
+            "lining": "Erosiebestendig dicht beton; isolerende achterlaag bij dubbellaagse opbouw",
+            "anchors": "Gegolfde V-ankers of hexmesh voor de erosielaag; V-ankers voor de isolatielaag; AISI 304 of 310"
+          },
+          {
+            "component": "Regenerator",
+            "temp": "Ongeveer 650–760 °C; hoger bij afterburn",
+            "lining": "Erosiebestendige en isolerende betonsoorten",
+            "anchors": "V- en gegolfde V-ankers op wanden; Y-ankers in de koepel en bovenliggende delen; AISI 310"
+          },
+          {
+            "component": "Cyclonen",
+            "temp": "Ongeveer 650–760 °C in de regenerator",
+            "lining": "Dunne erosiebestendige bekleding op gebogen oppervlakken",
+            "anchors": "Meestal hexmesh; losse ankers voor kleine radii waar het ontwerp dat toelaat"
+          },
+          {
+            "component": "Standpipes en transferleidingen",
+            "temp": "Ongeveer 500–760 °C",
+            "lining": "Erosiebestendig beton",
+            "anchors": "Gegolfde V-ankers of hexmesh; AISI 310"
+          },
+          {
+            "component": "Rookgaskanalen en schuifafsluiters",
+            "temp": "Ongeveer 300–700 °C",
+            "lining": "Isolerend beton; erosiebestendig bij hoge snelheid",
+            "anchors": "V-ankers; AISI 304 in koelere kanalen, AISI 310 bij de regenerator"
+          }
+        ],
+        "notes": [
+          "Afterburn in de regenerator kan de temperatuur boven de ontwerpwaarde brengen, dus de ankerlegering heeft marge nodig.",
+          "FCC-turnarounds zijn kort; ankers moeten compleet, per zone gesorteerd en volledig gedocumenteerd aankomen."
+        ]
+      },
+      {
+        "name": "Procesfornuizen",
+        "intro": "Ruwe-olie-, vacuüm-, coker-, visbreaker-, hydrotreater- en hydrocrackerfornuizen worden gebouwd volgens API 560. Hun bekleding bestaat uit keramische vezel, vuurvast beton, isolerende steen of een combinatie.",
+        "rows": [
+          {
+            "component": "Stralingswanden",
+            "temp": "Ongeveer 800–1.100 °C aan de hete zijde",
+            "lining": "Keramische vezeldeken of -modules; vuurvast beton; isolerende steen met achterlaag",
+            "anchors": "Opgelaste vezelpennen met snelsluitringen, draadeinden voor modules of V-ankers voor beton; AISI 304 of 310"
+          },
+          {
+            "component": "Vloer",
+            "temp": "Ongeveer 800–1.000 °C",
+            "lining": "Vuurvast beton, vaak met dichte hete laag, of steen",
+            "anchors": "V-ankers in de betonlagen"
+          },
+          {
+            "component": "Dak en gewelf",
+            "temp": "Ongeveer 800–1.100 °C",
+            "lining": "Keramische vezelmodules of vuurvast beton",
+            "anchors": "Moduletapeinden, of Y-ankers bij beton boven het hoofd; AISI 310 in hete zones"
+          },
+          {
+            "component": "Convectiesectie, rookkanaal en schoorsteen",
+            "temp": "Ongeveer 200–600 °C",
+            "lining": "Isolerend beton of keramische vezel",
+            "anchors": "V-ankers of vezelpennen; AISI 304 volstaat meestal"
+          }
+        ],
+        "notes": [
+          "Branderstenen zijn prefab vormstukken die door het branderontwerp worden vastgehouden, niet door draadankers.",
+          "Fornuizen op zware stookolie vormen vanadium- en natriumas die bij hoge temperatuur zowel het vuurvaste materiaal als metalen onderdelen aantast.",
+          "De ankerindeling mag geen thermische bruggen vormen die de mantel oververhitten."
+        ]
+      },
+      {
+        "name": "Zwavelterugwinningsinstallatie (Claus-proces)",
+        "intro": "De reactieoven van de zwavelterugwinningsinstallatie is een van de zwaarste vuurvaste toepassingen in een raffinaderij of gasfabriek, en falen van de bekleding kan waterstofsulfide en zwaveldioxide vrijmaken.",
+        "rows": [
+          {
+            "component": "Reactieoven (thermische reactor)",
+            "temp": "Boven ongeveer 1.100 °C; hoger bij zuurstofverrijking, tot boven 1.500 °C",
+            "lining": "Hete zijde van hoogaluminiumhoudende steen op een isolerende betonachterlaag",
+            "anchors": "Metalen ankers houden alleen het achterbeton vast; de steenlaag wordt niet verankerd. AISI 310 is gebruikelijk"
+          },
+          {
+            "component": "Waterkast en pijpplaat van de afgassenketel",
+            "temp": "Ovengas bij de inlaatpijpplaat",
+            "lining": "Beton op waterkast en pijpplaat, met keramische hulzen in de pijpen",
+            "anchors": "V-ankers of hexmesh op de waterkast; keramische hulzen beschermen de pijpinlaten"
+          },
+          {
+            "component": "Naverbrander (thermische oxidator) en schoorsteen",
+            "temp": "Ongeveer 650–1.000 °C",
+            "lining": "Vuurvast beton, steen of keramische vezel",
+            "anchors": "V- en Y-ankers voor beton, vezelpennen voor dekens; AISI 310 in de hete zones"
+          },
+          {
+            "component": "Converters, condensors en beklede leidingen",
+            "temp": "Ongeveer 200–350 °C",
+            "lining": "Isolerend beton waar inwendig bekleed",
+            "anchors": "V-ankers; AISI 304"
+          }
+        ],
+        "notes": [
+          "Zwavelverbindingen tasten metalen bij hoge temperatuur aan, en hoog-nikkellegeringen zijn gevoelig voor sulfidatie. De ankerlegering volgt per zone de specificatie van de licentiegever of eigenaar.",
+          "Zuurstofverrijking, gebruikt om de capaciteit te verhogen, verhoogt de oventemperatuur en de belasting van het hele bekledingssysteem."
+        ]
+      },
+      {
+        "name": "Reformers en waterstoffabrieken",
+        "intro": "Stoomreformers voor methaan en reformerfornuizen voor nafta combineren een grote vuurhaard met inwendig geïsoleerde heetgasleidingen.",
+        "rows": [
+          {
+            "component": "Vuurhaard van de reformer",
+            "temp": "Rookgas ongeveer 900–1.000 °C",
+            "lining": "Keramische vezelmodules of -dekens; isolerend beton of isolerende steen",
+            "anchors": "Vezelpennen en moduletapeinden; V-ankers voor beton; AISI 310"
+          },
+          {
+            "component": "Uitlaatverzamelleidingen en transferleidingen naar de afgassenketel",
+            "temp": "Waterstofrijk procesgas, ongeveer 800–950 °C",
+            "lining": "Dicht, silicaarm, waterstofbestendig beton",
+            "anchors": "V- of gegolfde V-ankers; AISI 310 of volgens specificatie"
+          },
+          {
+            "component": "Rookgaskanalen",
+            "temp": "Ongeveer 300–1.000 °C",
+            "lining": "Isolerend beton of keramische vezel",
+            "anchors": "V-ankers en vezelpennen"
+          }
+        ],
+        "notes": [
+          "Overgangen tussen verzamelleidingen, transferleidingen en ketel zetten verschillend uit; ankerindeling en dilatatievoegen volgen de details van de bekledingsontwerper."
+        ]
+      },
+      {
+        "name": "Etheenkrakers en petrochemische fornuizen",
+        "intro": "Stoomkraakfornuizen werken met enkele van de hoogste vuurhaardtemperaturen in de procesindustrie.",
+        "rows": [
+          {
+            "component": "Vuurhaard van het kraakfornuis",
+            "temp": "Ongeveer 1.000–1.200 °C",
+            "lining": "Keramische vezelmodules, isolerende steen of vuurvast beton",
+            "anchors": "Moduletapeinden en vezelpennen; V-ankers voor beton; AISI 310"
+          },
+          {
+            "component": "Inlaat van de transfer line exchanger (TLE)",
+            "temp": "Kraakgas ongeveer 800–850 °C",
+            "lining": "Dicht erosiebestendig beton",
+            "anchors": "V- of gegolfde V-ankers; AISI 310 of 253MA volgens specificatie"
+          },
+          {
+            "component": "Kanalen en schoorsteen",
+            "temp": "Ongeveer 200–500 °C",
+            "lining": "Isolerend beton of keramische vezel",
+            "anchors": "V-ankers of vezelpennen; AISI 304"
+          }
+        ],
+        "notes": [
+          "De bekleding van de TLE-inlaat is een vast onderhoudspunt; een duurzaam ankersysteem verlengt de tijd tussen herbekledingen."
+        ]
+      }
+    ],
+    "hexmeshNote": "Hexmesh (hex steel) wordt veel voorgeschreven voor dunne erosiebestendige bekledingen in FCC-cyclonen en in sommige transferleidingen en ketelwaterkasten. Wij maken geen hexmesh. Waar het bekledingsontwerp losse ankers gebruikt, leveren wij gegolfde V-ankers en andere betonankers volgens tekening.",
+    "selectionTitle": "Het juiste ankertype kiezen",
+    "selectionCols": {
+      "type": "Ankertype",
+      "product": "Product",
+      "bestFor": "Geschikt voor",
+      "alloys": "Gangbare legeringen",
+      "advantage": "Waarom het wordt gebruikt"
+    },
+    "selection": {
+      "v": {
+        "type": "V-anker",
+        "bestFor": "Betonwanden van fornuizen, kanalen en schoorstenen; isolerende achterlagen; converters en leidingen van de zwavelinstallatie",
+        "advantage": "Het meest gebruikte betonanker in raffinaderijen; eenvoudig, voordelig en snel te lassen"
+      },
+      "corrugatedV": {
+        "type": "Gegolfd rond V-anker",
+        "bestFor": "Erosiebestendige FCC-bekledingen, transferleidingen, TLE-inlaten, achterbeton van de zwavelinstallatie",
+        "advantage": "Gegolfde poten grijpen in dicht beton en weerstaan uittrekken bij temperatuurwisselingen; geschikt voor pistoollassen"
+      },
+      "flatY": {
+        "type": "Plat Y-anker",
+        "bestFor": "Daken, regeneratorkoepels en andere bovenliggende of dikke betonbekledingen",
+        "advantage": "Platte tanden, na het lassen uitgebogen, geven sterke hechting boven het hoofd"
+      },
+      "splitY": {
+        "type": "Gespleten Y-anker",
+        "bestFor": "Vloeren en wanden van fornuizen, kanalen en reformerbeton",
+        "advantage": "Veel gebruikt voor licht tot dicht beton; geschikt voor bout- en pistoollassen"
+      },
+      "h": {
+        "type": "Gegolfd H-anker",
+        "bestFor": "Dicht beton in zwaarbelaste zones",
+        "advantage": "Ontworpen voor handlassen; de golving verbetert de hechting in dicht beton"
+      },
+      "bullhorn": {
+        "type": "Gegolfd bullhorn-anker",
+        "bestFor": "Fornuiskasten en FCC-behuizingen met licht en middelzwaar beton",
+        "advantage": "Gegolfde poten met brede voet; sommige uitvoeringen zijn geschikt voor pistoollassen"
+      },
+      "fibre": {
+        "type": "Vezelpennen, draadeinden en ringen",
+        "bestFor": "Keramische vezeldekens en -modules in procesfornuizen, reformers en krakers",
+        "advantage": "Opgelaste pennen met snelsluitringen, draadeinden en keramische hulzen en ringen voor de heetste posities"
+      },
+      "brick": {
+        "type": "Tie-back-ankers en steendragers",
+        "bestFor": "Steen- en isolatiesteenwanden in fornuizen, zwavelovens en naverbranders",
+        "advantage": "Verbinden steenwanden met de mantel en dragen hun gewicht"
+      }
+    },
+    "alloyTitle": "Temperatuurgids per legering",
+    "alloyCols": {
+      "grade": "Legering",
+      "temp": "Max. ca. aan de ankerpunt",
+      "use": "Typisch gebruik in olie en gas"
+    },
+    "alloyUse": {
+      "304": "Schoorstenen, convectiesecties, converters en condensors van de zwavelinstallatie, isolerende achterlagen",
+      "309": "Middelhoge temperaturen, indien voorgeschreven",
+      "310": "De gangbare keuze boven ongeveer 800 °C: FCC-units, stralingssecties, reformers en krakers, achterbeton van de zwavelinstallatie",
+      "601": "Uitzonderlijke oxiderende posities waar de specificatie een nikkellegering eist; geen standaardkeuze in zwavelhoudende atmosfeer",
+      "253MA": "Hete, oxiderende posities waar betere oxidatie- en kruipbestendigheid dan 310 gewenst is"
+    },
+    "alloyNote": "Geschatte maximumtemperaturen aan de ankerpunt bij continu bedrijf, volgens gepubliceerde richtlijnen voor vuurvaste verankering. De punt blijft veel koeler dan de hete zijde door het temperatuurverloop in de bekleding. De atmosfeer telt even zwaar als de temperatuur: zwavelverbindingen, vanadiumas en reducerende omstandigheden kunnen een legering uitsluiten die in schone, oxiderende omstandigheden zou voldoen. Wij leveren ook 316, 321, 330 en Alloy 800 waar de specificatie dat vraagt.",
+    "standardsTitle": "Normen voor vuurvaste verankering in olie en gas",
+    "standardsIntro": "Olie- en gasprojecten leggen ankers vast via een klein aantal branche- en bedrijfsnormen. Wij produceren volgens de ankertekeningen, materialen en inspectie-eisen uit de specificatie die u ons stuurt.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Kwaliteitsborging bij vuurvaste installatie: inspectie en beproeving van monolithische bekledingen en materialen, inclusief ankers. API certificeert ook individuele vuurvast-inspecteurs volgens API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Procesfornuizen voor algemeen raffinaderijgebruik, inclusief eisen aan vuurvaste bekleding en verankering van fornuismantels."
+      },
+      {
+        "code": "Saudi Aramco SAES-N-serie",
+        "text": "De vuurvaste normen van Saudi Aramco: SAES-N-100 voor vuurvaste systemen, met verdere normen voor het aanbrengen van beton en extreem erosiebestendige bekledingen, en standaardtekeningen voor verankeringsdetails."
+      },
+      {
+        "code": "ADNOC-normen",
+        "text": "Engineeringnormen en projectspecificaties van de ADNOC Group, die vuurvaste systemen en ankermaterialen voor ADNOC-installaties vastleggen."
+      },
+      {
+        "code": "Shell DEP en specificaties van licentiegevers",
+        "text": "Shells Design and Engineering Practices en de specificaties van proceslicentiegevers voor FCC-, reformer- en zwavelinstallaties bepalen ankertypen, patronen en materialen voor gelicentieerde units."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: installatiedetails voor vuurvaste ankers en toebehoren, met patronen voor V-, Y- en longhorn-ankers per bekledingsdikte."
+      }
+    ],
+    "standardsNote": "Het noemen van een norm betekent geen goedkeuring door het bedrijf dat de norm uitgeeft. Goedkeuring door eigenaar en aannemer wordt per project verleend.",
+    "accessoriesTitle": "Fornuisonderdelen die wij ook maken",
+    "accessories": {
+      "tubeSupports": "Pijpsteunen, geleiders en hulzen",
+      "counterWeights": "Contragewichtsystemen voor fornuispijpen",
+      "doors": "Kijk- en inspectiedeuren",
+      "gaskets": "Pakkingen en afdichtingen van keramische vezel",
+      "pmi": "PMI-testen van gelegeerde onderdelen"
+    },
+    "whyUsTitle": "Waarom raffinaderijen en aannemers met Santura werken",
+    "whyUs": [
+      {
+        "title": "Ankers sinds 1980",
+        "text": "Vuurvaste ankers zijn al meer dan veertig jaar ons kernproduct, voor olie- en gasinstallaties, petrochemie en andere hogetemperatuurinstallaties."
+      },
+      {
+        "title": "Referentie in een raffinaderij",
+        "text": "In 2016 leverden wij vuurvaste ankers voor de isolatie van vijf fornuizen in het Grassroot Refinery-project van KNPC in Koeweit."
+      },
+      {
+        "title": "Alle units bij één leverancier",
+        "text": "Betonankers, vezelpennen en tapeinden, tie-backs, steendragers en fornuisonderdelen, in koolstofstaal, 304, 309, 310, 316, 321, 253MA en nikkellegeringen."
+      },
+      {
+        "title": "Gemaakt volgens uw specificatie",
+        "text": "Ankerhoogtes, pootlengtes, tandhoeken en voeten volgens de projecttekening, inclusief ontwerpen met kleine radius voor cyclonen en nozzles."
+      },
+      {
+        "title": "Documentatie bij elke partij",
+        "text": "Originele EN 10204 3.1-certificaten, PMI-verificatie van de legering en maatcontrolerapporten, klaar voor inspectie door derden."
+      }
+    ],
+    "allAnchors": "Alle vuurvaste ankers",
+    "relatedIndustry": "Vuurvaste ankers voor cement- en kalkfabrieken",
+    "countriesTitle": "Olie- en gasmarkten die wij bedienen",
+    "countriesText": "Landenpagina's met lokale raffinaderijen, gasfabrieken, verzendroutes en documentatie:",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Welke ankertypen worden gebruikt in de vuurvaste bekleding van een FCC-unit?",
+        "a": "Dat hangt af van het onderdeel. Erosiebestendige bekledingen in riser, reactor, standpipes en transferleidingen gebruiken gegolfde V-ankers of hexmesh, isolerende achterlagen V-ankers, en de regeneratorkoepel en andere bovenliggende delen Y-ankers. Cyclonen gebruiken meestal hexmesh omdat hun bekledingen dun en hun oppervlakken sterk gebogen zijn. AISI 310 is de gangbare legering voor de hete delen van de unit, met regeneratortemperaturen van ongeveer 650–760 °C en hoger bij afterburn."
+      },
+      {
+        "q": "Welke normen gelden voor vuurvaste ankers in projecten van Saudi Aramco en ADNOC?",
+        "a": "Projecten van Saudi Aramco volgen de SAES-N-serie, te beginnen met SAES-N-100 voor vuurvaste systemen, samen met standaardtekeningen van Saudi Aramco voor verankeringsdetails. ADNOC-installaties volgen de engineeringnormen en projectspecificaties van de ADNOC Group. Beide worden meestal toegepast samen met API 936 voor de kwaliteitsborging bij installatie. Wij produceren ankers volgens de tekening- en materiaaleisen van de projectspecificatie, met EN 10204 3.1-certificaten en PMI-rapporten; goedkeuring als leverancier wordt per project door de eigenaar of aannemer verleend."
+      },
+      {
+        "q": "Waarom is AISI 310 de gangbare ankerlegering in raffinaderijen?",
+        "a": "AISI 310 (ongeveer 25% chroom en 20% nikkel) is bestand tegen oxidatie tot een ankerpunttemperatuur van ongeveer 927 °C, behoudt zijn sterkte bij temperatuurwisselingen, laat zich goed lassen met bout- en pistoollasapparatuur en is redelijk geprijsd. Daarom is het boven ongeveer 800 °C de gangbare keuze, terwijl AISI 304 in koelere omstandigheden wordt gebruikt. Bij zwavelhoudende atmosfeer of zware stookolie kan de atmosfeer zwaarder wegen dan de temperatuur, en kan de specificatie een andere legering vragen."
+      },
+      {
+        "q": "Hoe worden procesfornuizen in raffinaderijen verankerd?",
+        "a": "Keramische vezeldekens worden vastgezet met opgelaste pennen en snelsluitringen, vezelmodules met tapeinden en hun eigen bevestigingsmiddelen. Betonbekledingen gebruiken V-ankers op wanden en vloeren en Y-ankers op daken en andere posities boven het hoofd. Steenwanden worden aan de mantel verankerd. AISI 304 is gebruikelijk in convectiesecties en schoorstenen, AISI 310 in stralingssecties. Fornuizen worden gebouwd volgens API 560, en de ankerindeling mag de mantel niet oververhitten."
+      },
+      {
+        "q": "Leveren jullie ankers voor zwavelterugwinningsinstallaties?",
+        "a": "Ja. De reactieoven heeft meestal een hete zijde van steen op een isolerende betonachterlaag, en de metalen ankers houden de achterlaag vast, niet de steen. De temperaturen liggen boven ongeveer 1.100 °C, hoger bij zuurstofverrijking, en de atmosfeer bevat waterstofsulfide en zwaveldioxide, dus de ankerlegering volgt de specificatie van de licentiegever of eigenaar. Naverbranders, waterkasten van afgassenketels, converters en beklede leidingen gebruiken V- en Y-ankers en vezelpennen in AISI 304 of 310, afhankelijk van de temperatuur."
+      }
+    ],
+    "ctaTitle": "Plant u een turnaround of een nieuwe unit?",
+    "ctaText": "Stuur ons uw ankertekeningen, bekledingsspecificatie of stuklijst en wij offreren met materiaal, aantallen, documentatie en levertijd.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op met ons team"
+  },
+  "steelPage": {
+    "metaTitle": "Vuurvaste Ankers voor IJzer en Staal | Santura",
+    "metaDescription": "Vuurvaste ankers sinds 1980 voor EAF-deksels, pannen, tundishes, hoogovengoten, herverhittingsovens en cokesovens: V, Y, gegolfd. 25+ landen.",
+    "navLabel": "IJzer- en staalindustrie",
+    "breadcrumb": "IJzer en staal",
+    "eyebrow": "Industrieën · IJzer en staal",
+    "h1": "Vuurvaste Ankers voor de Staalproductie — Vlamboogoven, Pannen, Tundishes, Hoogoven en Cokesovens",
+    "subheading": "Deksels van vlamboogovens, gietpannen, tundishes, hoogovengoten, herverhittingsovens en cokesovendeuren zijn allemaal afhankelijk van verankerde bekledingen van vuurvast beton, spuitmassa en keramische vezel. Wij maken V-, Y-, gegolfde ankers en vezelpennen volgens uw tekeningen, met EN 10204 3.1-certificaten en PMI-rapporten, en exporteren sinds 1980 naar meer dan 25 landen.",
+    "ctaHero": "Offerte aanvragen voor staalfabrieksankers",
+    "whyTitle": "Waarom staalfabrieken vuurvaste ankers nodig hebben",
+    "why": [
+      "Staalproductie vraagt het uiterste van vuurvaste materialen. Vlamboogovens bereiken ongeveer 1.800 °C, vloeibaar staal wordt in pannen vervoerd bij ongeveer 1.550–1.700 °C, en elke charge warmt de bekledingen opnieuw op en laat ze weer afkoelen. De staalindustrie is de grootste verbruiker van vuurvaste materialen, en een geïntegreerde fabriek of ministaalfabriek heeft tientallen beklede ovens, vaten, goten en kanalen.",
+      "Niet elke bekleding wordt verankerd. Veel van de heetste slijtbekledingen zijn van steen en worden vastgehouden door de vorm van het vat, door koelplaten of door het metselverband zelf. Metalen ankers houden de monolithische bekledingen vast: beton- en spuitbekledingen in deksels van vlamboog- en panovens, afgassystemen, veiligheidsbekledingen van pannen, permanente bekledingen van tundishes, hoogovengoten en heetwindleidingen, herverhittingsovens en cokesovendeuren, plus keramische vezelbekledingen in herverhittings- en warmtebehandelingsovens.",
+      "De meeste van deze bekledingen worden in vaste cycli vernieuwd, van enkele weken bij sommige goten tot meerdere jaren bij ovendeksels. Ankers worden daarom zowel voor nieuwe installaties als voor elke geplande herbekleding gekocht, en moeten compleet, volgens tekening en met hun materiaaldocumentatie aankomen voordat de stilstand begint."
+    ],
+    "unitsTitle": "Waar ankers worden gebruikt in een staalfabriek",
+    "unitsIntro": "Typische omstandigheden per zone. Temperaturen zijn bij benadering proces- of hete-zijdetemperaturen en hangen af van ontwerp en bedrijfsvoering; de ankerpunt zit achter de hete zijde en blijft aanzienlijk koeler. Het definitieve ankerontwerp volgt de bekledingsspecificatie.",
+    "cols": {
+      "component": "Onderdeel",
+      "temp": "Typische temperatuur",
+      "lining": "Bekleding",
+      "anchors": "Ankers"
+    },
+    "units": [
+      {
+        "name": "Vlamboogoven en panoven",
+        "intro": "Watergekoelde panelen bedekken het grootste deel van de wand en het deksel van een moderne vlamboogoven, dus verankerd vuurvast materiaal zit vooral in de zones die niet watergekoeld kunnen worden: het middendeel van het deksel rond de elektroden, delen van het afgassysteem en het deurgebied. Panovens hebben een vergelijkbaar deksel met een vuurvast middendeel.",
+        "rows": [
+          {
+            "component": "Dekseldelta van de vlamboogoven (middendeel)",
+            "temp": "Oventemperaturen tot ongeveer 1.800 °C; directe boogstraling en spatten",
+            "lining": "Prefab delta van hoogaluminiumhoudend beton rond de elektrodeopeningen",
+            "anchors": "V- of Y-ankers ingestort in het prefab deel of gelast aan het dekselframe; AISI 310, of 253MA volgens specificatie"
+          },
+          {
+            "component": "Afgassysteem: bezinkkamer, verbrandingskamer en beklede kanaaldelen",
+            "temp": "Ongeveer 800–1.200 °C; stofbeladen gas",
+            "lining": "Erosiebestendig beton",
+            "anchors": "V- of gegolfde V-ankers; AISI 310"
+          },
+          {
+            "component": "Rand van de slakkendeur en andere betonvlakken van het vat",
+            "temp": "Ongeveer 1.000–1.400 °C aan de hete zijde",
+            "lining": "Beton of spuitmassa waar het ontwerp dat voorschrijft",
+            "anchors": "V-ankers; AISI 310"
+          },
+          {
+            "component": "Dekseldelta van de panoven",
+            "temp": "Boogstraling en spatten van panslak",
+            "lining": "Prefab middendeel van beton",
+            "anchors": "V- of Y-ankers in het prefab deel; AISI 310"
+          }
+        ],
+        "notes": [
+          "Bodem en ondervat zijn bekleed met magnesietsteen en stampmassa, die niet door draadankers worden vastgehouden.",
+          "Een nieuwe vlamboogoven heeft een complete eerste set ankers nodig voor dekseldelta, afgassysteem en hulpbekledingen, en daarna vervangingssets bij elke herbekleding."
+        ]
+      },
+      {
+        "name": "Gietpannen",
+        "intro": "De pan brengt het vloeibare staal van de oven via de secundaire metallurgie naar de continugieterij. De bekleding heeft twee lagen: een slijtbekleding die regelmatig wordt vernieuwd en een veiligheidsbekleding (permanente bekleding) die de mantel veel langer beschermt.",
+        "rows": [
+          {
+            "component": "Veiligheidsbekleding",
+            "temp": "Achter de slijtbekleding; aan de mantel veel koeler",
+            "lining": "Beton of steen",
+            "anchors": "Is de veiligheidsbekleding van beton, dan houden op de mantel gelaste V-ankers haar vast; AISI 304, of 310 volgens specificatie"
+          },
+          {
+            "component": "Slijtbekleding (wand en slakkenlijn)",
+            "temp": "Ongeveer 1.550–1.700 °C in contact met staal en slak",
+            "lining": "Magnesia-koolstof- of alumina-magnesia-koolstofsteen",
+            "anchors": "Geen draadankers; de steenbekleding is zelfdragend en wordt aan de rand vastgehouden"
+          },
+          {
+            "component": "Panrand en bovenring",
+            "temp": "Spatten en contact met slak",
+            "lining": "Beton of prefab vormstukken",
+            "anchors": "V-ankers; AISI 304 of 310"
+          },
+          {
+            "component": "Pandeksels en voorverwarmkappen",
+            "temp": "Ongeveer 1.000–1.200 °C bij voorverwarmen",
+            "lining": "Beton of keramische vezel",
+            "anchors": "Y-ankers voor beton boven het hoofd, vezelpennen voor vezelbekledingen; AISI 310"
+          }
+        ],
+        "notes": [
+          "Zitstenen en impactplaten in de panbodem zijn prefab vormstukken die op hun plaats worden gezet, niet vastgehouden door draadankers.",
+          "De slijtbekleding wordt vele malen vernieuwd terwijl de veiligheidsbekleding en haar ankers blijven zitten, dus de ankerkwaliteit bepaalt hoe lang de veiligheidsbekleding meegaat."
+        ]
+      },
+      {
+        "name": "Tundish en continugieten",
+        "intro": "De tundish verdeelt het staal uit de pan over de kokilles van de continugieterij. De permanente bekleding beschermt de mantel gedurende vele gietsequenties; een dunne slijtbekleding wordt elke campagne vernieuwd.",
+        "rows": [
+          {
+            "component": "Permanente bekleding",
+            "temp": "Achter de slijtbekleding; aan de mantel veel koeler",
+            "lining": "Beton, soms steen",
+            "anchors": "Op de mantel gelaste V-ankers; AISI 304, of 310 volgens specificatie"
+          },
+          {
+            "component": "Slijtbekleding",
+            "temp": "Ongeveer 1.500–1.550 °C in contact met staal",
+            "lining": "Gespoten of droog getrilde massa op magnesiabasis",
+            "anchors": "Geen ankers; de laag wordt na elke campagne verwijderd en vernieuwd"
+          },
+          {
+            "component": "Tundishdeksel",
+            "temp": "Ongeveer 800–1.200 °C aan de onderzijde",
+            "lining": "Beton of keramische vezel",
+            "anchors": "Y-ankers voor beton boven het hoofd, elders V-ankers; AISI 304 of 310"
+          }
+        ],
+        "notes": [
+          "Impactplaten waar de panstraal binnenkomt worden gepositioneerd door passing, niet met draadankers."
+        ]
+      },
+      {
+        "name": "Gietvloer van de hoogoven en heetwindsysteem",
+        "intro": "Schacht, buik en haard van de hoogoven hebben steen- en koolstofbekledingen die door koelplaten (staves) worden gekoeld; ze gebruiken geen draadankers. Ankers worden gebruikt op de gietvloer en in de heetwind- en gassystemen rond de oven.",
+        "rows": [
+          {
+            "component": "Hoofdgoot en ijzergoten",
+            "temp": "Vloeibaar ruwijzer, ongeveer 1.400–1.500 °C",
+            "lining": "Dicht beton in een stalen goot, op een permanente bekleding",
+            "anchors": "V- of gegolfde V-ankers gelast aan de goot; AISI 310"
+          },
+          {
+            "component": "Slakkengoten en gootafdekkingen",
+            "temp": "Slak ongeveer 1.300–1.500 °C; afdekkingen boven de straal",
+            "lining": "Dicht beton",
+            "anchors": "V-ankers; Y-ankers aan de onderzijde van afdekkingen; AISI 304 of 310"
+          },
+          {
+            "component": "Windverhitters, heetwindleiding en ringleiding",
+            "temp": "Heetwind ongeveer 1.100–1.300 °C",
+            "lining": "Hete zijde van steen met isolerende beton- of spuitlagen tegen de mantel",
+            "anchors": "V-ankers in de betonlagen; AISI 304 of 310 afhankelijk van de positie"
+          },
+          {
+            "component": "Topgassysteem: opstijgleidingen, valleiding en stofzak",
+            "temp": "Ongeveer 200–500 °C",
+            "lining": "Beton, vaak erosiebestendig",
+            "anchors": "V-ankers; AISI 304"
+          }
+        ],
+        "notes": [
+          "Slijtbekledingen van goten worden met korte tussenpozen gerepareerd of opnieuw gegoten, dus ankers voor goten zijn een vaste onderhoudsaankoop.",
+          "Het roosterwerk van de windverhitters is van steen en heeft geen ankers."
+        ]
+      },
+      {
+        "name": "Herverhittings- en warmtebehandelingsovens",
+        "intro": "Walking-beam-, doorschuif- en draaihaardovens verwarmen plakken, blooms en knuppels tot ongeveer 1.100–1.300 °C voor het walsen. Hun grote wanden en daken zijn bekleed met keramische vezelmodules of vuurvast beton.",
+        "rows": [
+          {
+            "component": "Dak",
+            "temp": "Ongeveer 1.200–1.350 °C",
+            "lining": "Keramische vezelmodules of opgehangen beton",
+            "anchors": "Moduletapeinden voor vezel; Y-ankers voor beton boven het hoofd; AISI 310"
+          },
+          {
+            "component": "Zijwanden",
+            "temp": "Ongeveer 1.100–1.300 °C",
+            "lining": "Keramische vezelmodules of beton",
+            "anchors": "Vezelpennen of V-ankers voor beton; AISI 304 of 310 per zone"
+          },
+          {
+            "component": "Haard (walking-hearthovens)",
+            "temp": "Ongeveer 1.100–1.300 °C",
+            "lining": "Dicht beton of prefab blokken",
+            "anchors": "V-ankers; AISI 310"
+          },
+          {
+            "component": "Isolatie van glij- en steunbuizen",
+            "temp": "Ovenatmosfeer ongeveer 1.100–1.300 °C; buizen watergekoeld",
+            "lining": "Beton, keramische vezel of prefab isolatiedelen rond de buis",
+            "anchors": "Op het buisoppervlak gelaste ankers; AISI 304 of 310 volgens specificatie"
+          },
+          {
+            "component": "In- en uittrekdeuren",
+            "temp": "Wisselend",
+            "lining": "Beton of keramische vezel",
+            "anchors": "V-ankers of vezelpennen; AISI 304 of 310"
+          }
+        ],
+        "notes": [
+          "Branderstenen zijn prefab vormstukken die door het branderontwerp worden vastgehouden.",
+          "Gloei-, normaliseer- en andere warmtebehandelingsovens, putovens en panvoorverwarmers gebruiken dezelfde verankeringssystemen voor vezel en beton."
+        ]
+      },
+      {
+        "name": "Cokesovens",
+        "intro": "De kamerwanden van cokesovens zijn van silicasteen en worden niet verankerd. Ankers worden gebruikt in de installaties rond de batterij, vooral in de ovendeuren.",
+        "rows": [
+          {
+            "component": "Bekleding van ovendeuren",
+            "temp": "Ongeveer 1.000–1.100 °C aan de kamerzijde; koelt af bij elke opening",
+            "lining": "Betonprop of -bekleding op de stalen deur",
+            "anchors": "V-ankers die het beton aan de deur bevestigen; AISI 310"
+          },
+          {
+            "component": "Opstijgpijpen",
+            "temp": "Ongeveer 400–800 °C",
+            "lining": "Beton of steen",
+            "anchors": "V-ankers voor betonbekledingen; AISI 304"
+          },
+          {
+            "component": "Tunnels en kanalen van warmteterugwinningsovens",
+            "temp": "Ongeveer 600–1.000 °C",
+            "lining": "Beton",
+            "anchors": "V-ankers op wanden, Y-ankers op daken; AISI 304 of 310 per zone"
+          }
+        ],
+        "notes": [
+          "Deurbekledingen krijgen zware temperatuurwisselingen te verduren omdat de deuren bij elke vulling en uitdrukking opengaan; een goed verankerde deurbekleding gaat langer mee tussen reparaties."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Waar geen draadankers worden gebruikt",
+    "notAnchored": [
+      {
+        "title": "Schacht, buik en haard van de hoogoven",
+        "text": "Steen- en koolstofbekledingen die worden vastgehouden en gekoeld door staves van koper of gietijzer."
+      },
+      {
+        "title": "Oxystaalconverter (BOF)",
+        "text": "De magnesia-koolstofsteenbekleding wordt vastgehouden door de vorm van het vat. Verankerd beton komt alleen in sommige hulpzones voor."
+      },
+      {
+        "title": "Slijtbekledingen van pan en tundish",
+        "text": "Steen of spuitmassa die zelfdragend is of elke campagne wordt vernieuwd."
+      },
+      {
+        "title": "Kamerwanden van cokesovens en roosterwerk van windverhitters",
+        "text": "Metselwerk van silica- en andere vuurvaste stenen."
+      }
+    ],
+    "selectionTitle": "Het juiste ankertype kiezen",
+    "selectionCols": {
+      "type": "Ankertype",
+      "product": "Product",
+      "bestFor": "Geschikt voor",
+      "alloys": "Gangbare legeringen",
+      "advantage": "Waarom het wordt gebruikt"
+    },
+    "selection": {
+      "v": {
+        "type": "V-anker",
+        "bestFor": "Veiligheidsbekledingen van pannen en tundishes, goten, cokesovendeuren, wanden van herverhittingsovens, afgaskanalen",
+        "advantage": "Het meest gebruikte betonanker in staalfabrieken; eenvoudig, voordelig en snel te lassen"
+      },
+      "corrugatedV": {
+        "type": "Gegolfd rond V-anker",
+        "bestFor": "Afgassystemen van vlamboogovens, ijzergoten en ander dicht, erosiebestendig beton",
+        "advantage": "Gegolfde poten grijpen in dicht beton en weerstaan uittrekken bij temperatuurwisselingen; geschikt voor pistoollassen"
+      },
+      "flatY": {
+        "type": "Plat Y-anker",
+        "bestFor": "Daken van herverhittingsovens, pan- en tundishdeksels, gootafdekkingen en ander beton boven het hoofd",
+        "advantage": "Platte tanden, na het lassen uitgebogen, geven sterke hechting boven het hoofd en in dikke bekledingen"
+      },
+      "splitY": {
+        "type": "Gespleten Y-anker",
+        "bestFor": "Ovenwanden en -haarden, dekseldelta's en betonbekledingen in het algemeen",
+        "advantage": "Veel gebruikt voor licht tot dicht beton; geschikt voor bout- en pistoollassen"
+      },
+      "h": {
+        "type": "Gegolfd H-anker",
+        "bestFor": "Dicht beton in zwaarbelaste zones met handlassen",
+        "advantage": "Ontworpen voor handlassen; de golving verbetert de hechting in dicht beton"
+      },
+      "fibre": {
+        "type": "Vezelpennen, draadeinden en ringen",
+        "bestFor": "Keramische vezelbekledingen in herverhittings- en warmtebehandelingsovens, panvoorverwarmers en deksels",
+        "advantage": "Opgelaste pennen met ringen, draadeinden voor modules en keramische hulzen en ringen voor de heetste posities"
+      },
+      "brick": {
+        "type": "Steenkrammen en tie-back-ankers",
+        "bestFor": "Veiligheids- en isolatielagen van steen, steenwanden in ovens en kanalen",
+        "advantage": "Houden steenlagen op hun plaats en verbinden steenwanden met de mantel"
+      }
+    },
+    "alloyTitle": "Temperatuurgids per legering",
+    "alloyCols": {
+      "grade": "Legering",
+      "temp": "Max. ca. aan de ankerpunt",
+      "use": "Typisch gebruik in staalfabrieken"
+    },
+    "alloyUse": {
+      "304": "Veiligheidsbekledingen van pannen en tundishes, topgas- en koelere kanalen, opstijgpijpen, koelere ovenzones",
+      "309": "Middelhoge temperaturen, indien voorgeschreven",
+      "310": "De gangbare keuze boven ongeveer 800 °C: deksels van vlamboog- en panovens, afgassystemen, goten, hete zones van herverhittingsovens, cokesovendeuren",
+      "601": "Alleen uitzonderlijke posities waar de specificatie een nikkellegering eist; zelden nodig in staalfabrieken",
+      "253MA": "Hete posities waar betere oxidatie- en kruipbestendigheid dan 310 gewenst is, zoals sommige dekseldelta's"
+    },
+    "alloyNote": "Geschatte maximumtemperaturen aan de ankerpunt bij continu bedrijf, volgens gepubliceerde richtlijnen voor vuurvaste verankering. De punt blijft veel koeler dan de hete zijde door het temperatuurverloop in de bekleding. In staalfabrieken tellen temperatuurwisselingen even zwaar als de piektemperatuur, dus de legering moet marge houden tot haar grens. Wij leveren ook 316, 321, 330 en Alloy 800 waar de specificatie dat vraagt.",
+    "transitionTitle": "Nieuwe vlamboogovens in Europa",
+    "transitionIntro": "De wereldwijde ruwstaalproductie bedroeg in 2025 ongeveer 1.849 miljoen ton, en het aandeel van de vlamboogoven steeg naar 30,3% (worldsteel, World Steel in Figures 2026). In Europa vervangen verschillende staalproducenten hoogovens door vlamboogovens. Elk project beëindigt één soort vuurvaste vraag, de herbekleding van hoogovens en cokesfabrieken, en start een andere: bekledingen voor vlamboogovens, pannen en secundaire metallurgie.",
+    "transitionCols": {
+      "date": "Geplande start",
+      "plant": "Fabriek",
+      "change": "Verandering",
+      "demand": "Ankervraag"
+    },
+    "transition": [
+      {
+        "date": "Eerste helft van 2027",
+        "plant": "voestalpine Linz (Oostenrijk)",
+        "change": "Vlamboogoven, ongeveer 1,6 miljoen ton per jaar",
+        "demand": "Nieuwe bekledingen voor vlamboogoven, pannen en secundaire metallurgie"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Oostenrijk)",
+        "change": "Vlamboogoven, ongeveer 850.000 ton per jaar",
+        "demand": "Nieuwe bekledingen voor vlamboogoven en pannen"
+      },
+      {
+        "date": "2e kwartaal 2027",
+        "plant": "SSAB Oxelösund (Zweden)",
+        "change": "Vlamboogoven van 1,2 miljoen ton per jaar ter vervanging van hoogoven en cokesfabriek",
+        "demand": "Nieuwe bekledingen voor vlamboogoven en pannen; herbekledingen van hoogoven en cokesovens vervallen"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Duitsland), SALCOS fase 1",
+        "change": "Directe-reductie-installatie en vlamboogoven van ongeveer 1,9 miljoen ton per jaar; latere fasen ongeveer drie jaar uitgesteld",
+        "demand": "Nieuwe bekledingen voor vlamboogoven, pannen en afgassysteem"
+      },
+      {
+        "date": "Eind 2029",
+        "plant": "SSAB Luleå (Zweden)",
+        "change": "Ministaalfabriek met twee vlamboogovens, 2,5 miljoen ton per jaar",
+        "demand": "Nieuwe bekledingen voor vlamboogovens en pannen; hoogovenherbekledingen vervallen"
+      }
+    ],
+    "transitionNote": "Data zoals aangekondigd door de bedrijven en gecontroleerd in december 2026; ze kunnen wijzigen. Vuurvaste ankers vallen onder GN-codes 7318 en 7326, die binnen de reikwijdte van het EU-mechanisme voor koolstofgrenscorrectie (CBAM) voor ijzer- en staalproducten vallen.",
+    "accessoriesTitle": "Andere producten voor staalfabrieken",
+    "accessories": {
+      "fibres": "Staalvezels voor vuurvast beton",
+      "doors": "Kijk- en inspectiedeuren",
+      "gaskets": "Pakkingen en afdichtingen van keramische vezel",
+      "pmi": "PMI-testen van gelegeerde onderdelen"
+    },
+    "whyUsTitle": "Waarom staalfabrieken en vuurvastbedrijven met Santura werken",
+    "whyUs": [
+      {
+        "title": "Ankers sinds 1980",
+        "text": "Vuurvaste ankers zijn al meer dan veertig jaar ons kernproduct, voor staal, cement, olie en gas en andere hogetemperatuurindustrieën."
+      },
+      {
+        "title": "Alle bekledingen bij één leverancier",
+        "text": "Betonankers, vezelpennen, steenkrammen, tie-backs en staalvezels, in koolstofstaal, 304, 309, 310, 316, 321, 253MA en nikkellegeringen."
+      },
+      {
+        "title": "Gemaakt volgens uw tekening",
+        "text": "Ankerhoogtes, pootlengtes, tandhoeken en voeten volgens de bekledingstekening, voor panmantels, goten, dekseldelta's en andere bijzondere vormen."
+      },
+      {
+        "title": "Documentatie bij elke partij",
+        "text": "Originele EN 10204 3.1-certificaten, PMI-verificatie van de legering en maatcontrolerapporten, klaar voor de ingangscontrole."
+      },
+      {
+        "title": "Geleverd voor de stilstand",
+        "text": "Aantallen bevestigd op basis van het herbekledingsplan en per zone verpakt, zodat de ankers op locatie zijn voordat oven, pan of goot uit bedrijf gaat."
+      }
+    ],
+    "allAnchors": "Alle vuurvaste ankers",
+    "relatedCement": "Vuurvaste ankers voor cement- en kalkfabrieken",
+    "relatedOilGas": "Vuurvaste ankers voor olie en gas",
+    "countriesTitle": "Staalmarkten die wij bedienen",
+    "countriesText": "Landenpagina's met lokale staalfabrieken, verzendroutes en documentatie:",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Welke ankertypen worden gebruikt in de bekleding van een vlamboogoven?",
+        "a": "Het grootste deel van de wand en het deksel van een moderne vlamboogoven is watergekoeld, dus verankerd vuurvast materiaal zit vooral in de overige zones. De dekseldelta rond de elektroden is meestal een prefab deel van hoogaluminiumhoudend beton met V- of Y-ankers in AISI 310, of 253MA volgens specificatie. Beklede delen van het afgassysteem, zoals de bezinkkamer en de verbrandingskamer, gebruiken V- of gegolfde V-ankers in AISI 310 voor erosiebestendig beton. Bodem en ondervat bestaan uit magnesietsteen en stampmassa en worden niet door draadankers vastgehouden."
+      },
+      {
+        "q": "Welke ankers zijn nodig voor de bekleding van een gietpan?",
+        "a": "Ankers houden de veiligheidsbekleding (permanente bekleding) van de pan vast, niet de slijtbekleding. Is de veiligheidsbekleding van beton, dan houden op de mantel gelaste V-ankers, meestal in AISI 304, haar gedurende vele slijtbekledingscampagnes op haar plaats. De slijtbekleding van magnesia-koolstof- of alumina-magnesia-koolstofsteen is zelfdragend en wordt aan de rand vastgehouden, dus zonder draadankers. Panranden en bovenringen gebruiken V-ankers voor hun beton, pandeksels en voorverwarmkappen Y-ankers of vezelpennen."
+      },
+      {
+        "q": "Worden er vuurvaste ankers gebruikt in hoogovens?",
+        "a": "Niet in schacht, buik en haard: hun steen- en koolstofbekledingen worden door staves vastgehouden en gekoeld. Ankers worden rond de oven gebruikt. Hoofdgoten en ijzergoten gebruiken V- of gegolfde V-ankers in AISI 310, gelast aan de stalen goot, en hun slijtbekledingen worden met korte tussenpozen gerepareerd. Ook slakkengoten, gootafdekkingen, de betonlagen van windverhitters, heetwind- en ringleiding en het topgassysteem gebruiken V- en Y-ankers in AISI 304 of 310, afhankelijk van de temperatuur."
+      },
+      {
+        "q": "Welke legeringen zijn geschikt voor vuurvaste ankers in de staalproductie?",
+        "a": "AISI 304 is geschikt voor ankers die achter een slijtbekleding zitten, zoals in veiligheidsbekledingen van pannen en tundishes, en voor kanalen onder ongeveer 750 °C aan de ankerpunt. AISI 310 (ongeveer 25% chroom en 20% nikkel) is boven ongeveer 800 °C de gangbare keuze, voor deksels van vlamboog- en panovens, afgassystemen, goten, hete zones van herverhittingsovens en cokesovendeuren; het is bestand tegen oxidatie tot een ankerpunttemperatuur van ongeveer 927 °C. 253MA wordt gebruikt waar betere oxidatie- en kruipbestendigheid gewenst is. Temperatuurwisselingen in staalfabrieken zijn zwaar, dus de gekozen legering moet marge houden tot haar grens."
+      },
+      {
+        "q": "Wat betekent de overstap op vlamboogovens in Europa voor de vraag naar ankers?",
+        "a": "De vraag verschuift in plaats van te verdwijnen. voestalpine in Linz en Donawitz, SSAB in Oxelösund en Salzgitter willen in 2027 vlamboogovens in bedrijf nemen, en SSAB plant eind 2029 een ministaalfabriek met twee ovens in Luleå. Elke nieuwe vlamboogoven heeft een eerste set ankers nodig voor dekseldelta, afgassysteem, pannen en hulpbekledingen, gevolgd door vervangingssets bij elke herbekleding, terwijl de herbekledingen van hoogovens en cokesovens vervallen. Het wereldwijde aandeel van de vlamboogoven in de ruwstaalproductie steeg in 2025 naar 30,3%."
+      }
+    ],
+    "ctaTitle": "Plant u een herbekleding of een nieuwe oven?",
+    "ctaText": "Stuur ons uw ankertekeningen, bekledingsspecificatie of stuklijst en wij offreren met materiaal, aantallen, documentatie en levertijd.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op met ons team"
+  },
+  "powerPage": {
+    "metaTitle": "Vuurvaste ankers voor energiecentrales | Santura",
+    "metaDescription": "Vuurvaste ankers sinds 1980 voor CFB-ketels, cyclonen, poederkool- en biomassaketels en HRSG-kanalen: pijpwand-, V-, Y- en vezelankers. 25+ landen.",
+    "navLabel": "Energiesector",
+    "breadcrumb": "Energieopwekking",
+    "eyebrow": "Sectoren · Energieopwekking",
+    "h1": "Vuurvaste ankers voor energieopwekking — CFB-ketels, poederkool, biomassa en HRSG-kanalen",
+    "subheading": "Ketelpijpwanden, CFB-cyclonen en loop seals, branderkelen, roosterketels en HRSG-kanalen zijn afhankelijk van vuurvast materiaal of isolatie die door ankers op zijn plaats wordt gehouden. Wij maken pijpwandankers, V- en Y-ankers, gegolfde ankers en vezelpennen volgens uw tekeningen, met EN 10204 3.1-certificaten en PMI-rapporten, en exporteren sinds 1980 naar meer dan 25 landen.",
+    "ctaHero": "Offerte aanvragen voor centrale-ankers",
+    "whyTitle": "Waarom energiecentrales vuurvaste ankers nodig hebben",
+    "why": [
+      "Een ketel bestaat grotendeels uit watergekoeld staal, dus vuurvast materiaal wordt gebruikt waar pijpen bescherming nodig hebben of waar helemaal geen pijpen zijn. In ketels met circulerend wervelbed (CFB) gaat het om grote oppervlakken: de onderste vuurhaard, de cyclonen, de loop seals en de retourleidingen, allemaal blootgesteld aan een snelle stroom bedmateriaal. In poederkoolketels gaat het om branderkelen, openingen, afdichtingen en kanalen. Biomassa- en afvalketels voegen chemische aantasting door alkaliën en chloor uit de brandstof toe.",
+      "Er worden twee heel verschillende verankeringssystemen gebruikt. Op watergekoelde pijpwanden houdt een dicht patroon van pennen of strookankers, gelast op pijpen en membraan, een dunne vuurvaste laag vast; dit laswerk is werk aan drukdelen volgens de ketelcode. Op ongekoelde stalen mantels, zoals cyclonen, loop seals en kanalen, wordt een dikke tweelaagse bekleding vastgehouden door V- of Y-ankers die op de mantel zijn gelast. STEG-centrales gebruiken een derde systeem: keramische vezelisolatie achter linerplaten in de HRSG-kanalen, vastgehouden door pennen en ringen.",
+      "Erosie, thermische cycli en brandstofwissels slijten deze bekledingen volgens een vast patroon. Reparaties aan cyclonen, loop seals en branders worden in ketelstops gepland, dus ankers worden gekocht voor nieuwe ketels en voor elke geplande stop, en moeten compleet, volgens tekening en met materiaaldocumenten binnen zijn voordat de ketel uit bedrijf gaat."
+    ],
+    "compareTitle": "CFB, poederkool, biomassa en HRSG vergeleken",
+    "compareIntro": "Waar vuurvast materiaal zit en wat het doet slijten hangt af van het keteltype. Temperaturen zijn indicatieve gas- of bedtemperaturen.",
+    "compareCols": {
+      "type": "Keteltype",
+      "temp": "Typische temperatuur",
+      "threat": "Grootste bedreiging voor de bekleding",
+      "linings": "Waar verankerde bekledingen zitten",
+      "anchors": "Typische verankering"
+    },
+    "compare": [
+      {
+        "type": "Circulerend wervelbed (CFB)",
+        "temp": "Bed circa 850–900 °C",
+        "threat": "Erosie door circulerend bedmateriaal; thermische cycli",
+        "linings": "Pijpwanden van de onderste vuurhaard, cyclonen, loop seals, retourleidingen, kanalen",
+        "anchors": "Pennen of strookankers op pijpwanden; gegolfde V-, V- en Y-ankers op mantels"
+      },
+      {
+        "type": "Poederkool (PC)",
+        "temp": "Vuurhaardgas ruim boven 1.000 °C",
+        "threat": "Vlam, slak en asserosie bij openingen",
+        "linings": "Branderkelen en -stenen, wandopeningen, afdichtingen, astrechters, kanalen",
+        "anchors": "Pijpwandankers bij openingen; elders V-ankers en vezelpennen"
+      },
+      {
+        "type": "Roosterketels voor biomassa en afvalverbranding",
+        "temp": "Minstens 850 °C bij afvalverbranding",
+        "threat": "Aantasting door alkaliën en chloor, slakvorming, abrasie",
+        "linings": "Roosterzijwanden, pijpwanden in de eerste trek, gewelven, astrechters",
+        "anchors": "Schuifdeuvels voor tegels; V- en Y-ankers in 310 of hoger gelegeerd"
+      },
+      {
+        "type": "HRSG (STEG-centrale)",
+        "temp": "Gasturbine-uitlaat circa 540–650 °C; heter met bijstook",
+        "threat": "Lastwisselingen, hoge gassnelheid",
+        "linings": "Inlaat- en overgangskanalen, bijstookzone, mantel",
+        "anchors": "Pennen, draadpennen en ringen die vezel en linerplaten vasthouden"
+      }
+    ],
+    "unitsTitle": "Waar ankers in centraleketels worden gebruikt",
+    "unitsIntro": "Typische omstandigheden per zone. Temperaturen zijn indicatief en hangen af van ontwerp, brandstof en bedrijfsvoering; de ankerpunt zit achter de hete zijde en blijft veel koeler. Het definitieve ankerontwerp volgt de ketel- en bekledingsspecificatie.",
+    "cols": {
+      "component": "Onderdeel",
+      "temp": "Typische temperatuur",
+      "lining": "Bekleding",
+      "anchors": "Ankers"
+    },
+    "units": [
+      {
+        "name": "Ketels met circulerend wervelbed (CFB)",
+        "intro": "CFB-ketels verbranden steenkool, bruinkool, petcokes of biomassa in een bed van circulerende vaste deeltjes bij circa 850–900 °C. Dat houdt de emissies laag, maar stuurt een grote massa schurende deeltjes door vuurhaard, cyclonen en retoursysteem. Ze bevatten meer vuurvast materiaal dan elk ander keteltype, en de belangrijkste oorzaak van bekledingsschade is erosie, niet temperatuur.",
+        "rows": [
+          {
+            "component": "Onderste vuurhaard (onder de secundaire-luchtpoorten)",
+            "temp": "Bed circa 850–900 °C; reducerende atmosfeer",
+            "lining": "Dunne laag dicht, erosiebestendig gietbeton of plastische massa op de pijpwanden",
+            "anchors": "Dicht patroon van pennen of strookankers, gelast op pijpen en membraan volgens de lasprocedure van de ketelbouwer; legering volgens ketelspecificatie"
+          },
+          {
+            "component": "Cycloninlaatkanaal en botswand",
+            "temp": "Circa 850–950 °C met hoge deeltjesbelasting",
+            "lining": "Dicht erosiebestendig gietbeton op isolerend gietbeton",
+            "anchors": "Gegolfde V- of gegolfde H-ankers op de mantel; AISI 310, 253MA indien voorgeschreven; staalvezels in het gietbeton"
+          },
+          {
+            "component": "Cyclonmantel, kegel en dak",
+            "temp": "Circa 850–950 °C",
+            "lining": "Dicht erosiebestendig gietbeton op isolerend gietbeton",
+            "anchors": "V-ankers op wanden en kegel, Y-ankers in het dak; AISI 310"
+          },
+          {
+            "component": "Loop seal en retourleiding",
+            "temp": "Teruggevoerde deeltjes bij circa 800–900 °C",
+            "lining": "Dicht gietbeton op isolerend gietbeton",
+            "anchors": "V- of Y-ankers op de mantel; AISI 304 of 310"
+          },
+          {
+            "component": "Vuurhaardopeningen: brandstoftoevoer, secundaire-luchtpoorten, opstartbranders",
+            "temp": "Bed- en vlamomstandigheden",
+            "lining": "Dicht gietbeton of plastische massa rond de openingen",
+            "anchors": "Pijpwandankers bij pijpopeningen, V-ankers op ongekoelde delen; AISI 310"
+          }
+        ],
+        "notes": [
+          "Sommige CFB-ontwerpen hebben water- of stoomgekoelde cyclonen. Die dragen een dunne bekleding op bepende pijpen, verankerd zoals de onderste vuurhaard, in plaats van een dikke bekleding op een stalen mantel.",
+          "Het herbekleden van cyclonen en loop seals is vast stopwerk, dus CFB-centrales kopen ankers voor geplande stops en voor nieuwe ketels."
+        ]
+      },
+      {
+        "name": "Poederkoolketels",
+        "intro": "Poederkoolketels zijn het meest gebruikte kolenketelontwerp. Moderne membraanwanden hebben weinig vuurvast materiaal nodig; het zit vooral bij branders, wandopeningen, afdichtingen en kanalen.",
+        "rows": [
+          {
+            "component": "Branderkelen en branderstenen",
+            "temp": "Vlamcontact",
+            "lining": "Dicht gietbeton of plastisch vuurvast",
+            "anchors": "Pijpwandankers waar de keel door gebogen pijpen wordt gevormd; V-ankers in ongekoelde branderdelen; AISI 310"
+          },
+          {
+            "component": "Onderste vuurhaard van natte-bodemketels (vloeibare slak) en cycloonvuurhaarden",
+            "temp": "Gesmolten slak",
+            "lining": "Stampmassa op bepende pijpen",
+            "anchors": "Op de pijpen gelaste pennen, volgens specificatie van de ketelbouwer"
+          },
+          {
+            "component": "Wanddoorvoeren, penthouse- en dakafdichtingen",
+            "temp": "Afhankelijk van de plaats",
+            "lining": "Gietbeton, plastische massa of keramische vezelafdichtingen",
+            "anchors": "V-ankers of vezelpennen; AISI 304 of 310"
+          },
+          {
+            "component": "Windkast, luchtvoorverwarmer en rookgaskanalen",
+            "temp": "Meestal onder circa 400 °C",
+            "lining": "Isolerend gietbeton waar inwendig bekleed",
+            "anchors": "V-ankers of sleufpennen; koolstofstaal of AISI 304"
+          },
+          {
+            "component": "Astrechters",
+            "temp": "Hete as",
+            "lining": "Slijtvast gietbeton",
+            "anchors": "V-ankers; AISI 304"
+          }
+        ],
+        "notes": [
+          "Oudere ketels zonder membraanwanden en ketels die op andere brandstoffen overgaan, hebben meestal meer vuurvast materiaal nodig dan moderne membraanwandketels."
+        ]
+      },
+      {
+        "name": "Roosterketels voor biomassa en afvalverbranding",
+        "intro": "Roosterketels verbranden houtsnippers, pellets, landbouwresten of afval. Hun as bevat veel kalium, natrium en chloor, die zowel vuurvast materiaal als metaal aantasten. Bekledingsmaterialen en ankerlegeringen worden daarom gekozen op chemische bestendigheid én op temperatuur.",
+        "rows": [
+          {
+            "component": "Roosterzijwanden en verbrandingskamer",
+            "temp": "Minstens 850 °C gedurende twee seconden bij afvalverbranding in de EU; vaak hoger",
+            "lining": "Siliciumcarbide-gietbeton of -stenen",
+            "anchors": "V-ankers; AISI 310, 253MA of nikkellegeringen volgens specificatie"
+          },
+          {
+            "component": "Pijpwanden in de eerste trek",
+            "temp": "Rookgas met corrosieve aanslag",
+            "lining": "Siliciumcarbidetegels of gietbeton op de pijpen; sommige exploitanten gebruiken in plaats daarvan oplaswerk",
+            "anchors": "Schuifdeuvels voor tegels, of pijpwandankers voor gietbeton"
+          },
+          {
+            "component": "Ontstekings- en uitbrandgewelven, vuurhaarddak",
+            "temp": "Dicht bij de vuurhaardtemperatuur",
+            "lining": "Dicht gietbeton",
+            "anchors": "Y-ankers; AISI 310 of hoger"
+          },
+          {
+            "component": "Astrechters, glijgoten en kanalen",
+            "temp": "Lagere temperatuur, schurende as",
+            "lining": "Slijtvast of isolerend gietbeton",
+            "anchors": "V-ankers; AISI 304"
+          }
+        ],
+        "notes": [
+          "Alkaliën uit biomassa dringen in de poriën van het vuurvast materiaal, verzwakken de binding en veroorzaken zwelling en afspatten; dichtere ankerpatronen en geschikte legeringen helpen de bekleding op zijn plaats te houden.",
+          "Een kolenketel ombouwen naar biomassa betekent het vuurvast beoordelen en vaak herbekleden met alkalibestendige materialen en nieuwe ankers."
+        ]
+      },
+      {
+        "name": "HRSG-kanalen in STEG-centrales",
+        "intro": "De afgassenketel (HRSG) benut de warmte van de gasturbine-uitlaat. De inlaatkanalen en de mantel zijn meestal inwendig geïsoleerd: keramische vezeldeken achter zwevende linerplaten, vastgehouden door op de mantel gelaste pennen met ringen en moeren, zodat de liner vrij kan uitzetten.",
+        "rows": [
+          {
+            "component": "Inlaat- en overgangskanalen",
+            "temp": "Gasturbine-uitlaat circa 540–650 °C met hoge snelheid",
+            "lining": "Keramische vezel achter zwevende linerplaten",
+            "anchors": "Pennen, draadpennen, ringen en moeren; AISI 304 of volgens specificatie"
+          },
+          {
+            "component": "Bijstookzone",
+            "temp": "Hoger, met bijstook",
+            "lining": "Hoogwaardiger vezel- en linermaterialen",
+            "anchors": "Pennen en ringen in hogere legeringen, vaak AISI 310; keramische ferrules indien voorgeschreven"
+          },
+          {
+            "component": "Mantelwanden en dak rond de warmtewisselaarmodules",
+            "temp": "Daalt door de ketel heen",
+            "lining": "Keramische vezel- of minerale isolatie achter linerplaten",
+            "anchors": "Pennen en ringen; AISI 304 of koolstofstaal in koelere zones"
+          },
+          {
+            "component": "Katalysatorsecties, uitlaatkanaal en schoorsteen",
+            "temp": "Lagere temperaturen",
+            "lining": "Isolatie achter linerplaten",
+            "anchors": "Pennen en ringen; koolstofstaal of AISI 304"
+          }
+        ],
+        "notes": [
+          "STEG-centrales die dagelijks starten en stoppen, belasten linerplaten, pennen en ringen met herhaalde uitzettingscycli; penmateriaal en laskwaliteit zijn daarom belangrijk.",
+          "Wij leveren pennen, draadpennen en ringen volgens uw linertekening."
+        ]
+      }
+    ],
+    "tubeTitle": "Pijpwanden en mantels worden verschillend verankerd",
+    "tube": [
+      {
+        "title": "Watergekoelde pijpwanden",
+        "text": "Onderste CFB-vuurhaarden, branderopeningen, natte-bodemvuurhaarden en wanden in de eerste trek dragen een dunne bekleding die wordt vastgehouden door een dicht patroon van pennen, strookankers of schuifdeuvels, gelast op pijpen en membraan. Dit is lassen aan drukdelen, dus anker, legering en procedure volgen de specificatie van de ketelbouwer."
+      },
+      {
+        "title": "Ongekoelde mantels en kanalen",
+        "text": "Cyclonen, loop seals, retourleidingen, branders en rookgaskanalen dragen een dikke, meestal tweelaagse bekleding die wordt vastgehouden door V-, Y- of gegolfde ankers op de stalen mantel. Hier wordt de ankerlegering gekozen op basis van de temperatuur aan de ankerpunt."
+      }
+    ],
+    "selectionTitle": "Het ankertype kiezen",
+    "selectionCols": {
+      "type": "Ankertype",
+      "product": "Product",
+      "bestFor": "Het best voor",
+      "alloys": "Gangbare legeringen",
+      "advantage": "Waarom het wordt gebruikt"
+    },
+    "selection": {
+      "strip": {
+        "type": "Gegolfd strookanker",
+        "bestFor": "Pijpwanden: onderste CFB-vuurhaard, branderopeningen en andere bepende zones",
+        "advantage": "Ontworpen voor het pistoollassen op ketelpijpwanden; het vlakke profiel draagt zware, dichte bekledingen"
+      },
+      "slit": {
+        "type": "Sleufpen",
+        "bestFor": "Isolerend en licht gietbeton in kanalen, windkasten en mantels",
+        "advantage": "Voordelige pen voor Rapid Arc-lassen"
+      },
+      "shear": {
+        "type": "Schuifdeuvel",
+        "bestFor": "Siliciumcarbidetegels op pijpwanden in afval- en biomassaketels",
+        "advantage": "Gelaste bevestiging voor tegelbescherming van pijpwanden"
+      },
+      "corrugatedV": {
+        "type": "Gegolfd rond V-anker",
+        "bestFor": "CFB-cycloninlaten en botswanden, verbindingskanalen en andere zones met zware erosie",
+        "advantage": "Gegolfde poten grijpen in dicht, erosiebestendig gietbeton en weerstaan uittrekken tijdens cycli"
+      },
+      "v": {
+        "type": "V-anker",
+        "bestFor": "Cyclonmantels en -kegels, loop seals, retourleidingen, branders, astrechters en kanalen",
+        "advantage": "Het meest gebruikte mantelanker; eenvoudig, voordelig en snel gelast"
+      },
+      "y": {
+        "type": "Y-anker",
+        "bestFor": "Cyclondaken, gewelven, kanaaldaken en andere plafond- of dikke bekledingen",
+        "advantage": "Houdt gietbeton boven het hoofd en dikke bekledingen veilig vast"
+      },
+      "h": {
+        "type": "Gegolfd H-anker",
+        "bestFor": "Dicht gietbeton in zwaar belaste cyclonzones met handlassen",
+        "advantage": "Ontworpen voor handlassen; de golving verbetert de hechting in dicht gietbeton"
+      },
+      "fibre": {
+        "type": "Vezelpennen, draadpennen en ringen",
+        "bestFor": "HRSG-kanaalisolatie en linerplaten, keramische vezelafdichtingen en ketelmantels",
+        "advantage": "Gelaste of geschroefde pennen met ringen en keramische ferrules om vezel en liners vast te houden"
+      }
+    },
+    "alloyTitle": "Temperatuurgids voor legeringen",
+    "alloyCols": {
+      "grade": "Legering",
+      "temp": "Indicatieve max. temperatuur aan de ankerpunt",
+      "use": "Typisch gebruik in energiecentrales"
+    },
+    "alloyUse": {
+      "304": "HRSG-pennen, kanalen, windkasten, astrechters, achterlagen van loop seals",
+      "309": "Middelhoge temperaturen en zuivere kolenstook, indien voorgeschreven",
+      "310": "De gebruikelijke keuze in CFB-cyclonen en loop seals, branderkelen en biomassavuurhaarden",
+      "601": "Alleen waar de specificatie een nikkellegering eist, zoals in sommige roosterzones van afvalverbranding",
+      "253MA": "Cycloninlaten, botswanden en biomassa- of afvalzones waar betere oxidatie- en kruipbestendigheid gewenst is"
+    },
+    "alloyNote": "Indicatieve maximumtemperaturen aan de ankerpunt bij continu bedrijf, volgens gepubliceerde richtlijnen voor vuurvaste verankering. De punt blijft veel koeler dan de hete zijde door het temperatuurverloop door de bekleding. De brandstof bepaalt mee: biomassa en afvalbrandstoffen rechtvaardigen meestal 310, 253MA of hoger. Wij leveren ook 316, 321, 330 en Alloy 800 als de specificatie dat vraagt.",
+    "marketTitle": "CFB-ketels in Polen en biomassa-ombouw in het Verenigd Koninkrijk",
+    "marketIntro": "In 2025 kwam er wereldwijd 97,4 GW aan kolencapaciteit bij, het hoogste in tien jaar, waarvan 78,1 GW in China en 10 GW in India (Global Energy Monitor, Boom and Bust Coal 2026). In Europa zit de vraag in bestaande ketels: CFB-eenheden die regelmatig nieuwe cyclon- en loop-seal-bekleding nodig hebben, en kolencentrales die naar biomassa zijn omgebouwd. De centrales hieronder zijn sectorvoorbeelden van beide.",
+    "marketCols": {
+      "plant": "Centrale",
+      "boiler": "Ketels",
+      "detail": "Details",
+      "demand": "Vraag naar ankers"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polen)",
+        "boiler": "Zes bruinkoolgestookte CFB-eenheden",
+        "detail": "Drie eenheden van 235 MW herbouwd met CFB-ketels en drie Compact CFB-eenheden van 261,6 MW, ontwerp Foster Wheeler",
+        "demand": "Herbekleding van cyclonen, loop seals en onderste vuurhaard"
+      },
+      {
+        "plant": "Łagisza (Polen)",
+        "boiler": "CFB-eenheid van 460 MWe",
+        "detail": "De eerste superkritische CFB-ketel ter wereld, in bedrijf sinds 2009",
+        "demand": "Herbekleding van cyclonen, loop seals en onderste vuurhaard"
+      },
+      {
+        "plant": "Drax (Verenigd Koninkrijk)",
+        "boiler": "Vier poederkooleenheden omgebouwd naar biomassa",
+        "detail": "Tussen 2013 en 2018 van kolen omgebouwd, circa 2,6 GW op houtpellets",
+        "demand": "Vuurvast voor branders en vuurhaard bij biomassastook"
+      },
+      {
+        "plant": "Lynemouth (Verenigd Koninkrijk)",
+        "boiler": "Voormalige kolencentrale van 420 MW",
+        "detail": "In 2018 volledig omgebouwd naar biomassa",
+        "demand": "Vuurvast voor branders en vuurhaard bij biomassastook"
+      }
+    ],
+    "marketNote": "De centrales worden genoemd als sectorvoorbeelden op basis van openbare informatie, gecontroleerd in december 2026; ze worden niet gepresenteerd als klanten van Santura. Vuurvaste ankers vallen onder GN 7318 en 7326 en daarmee onder de ijzer- en staalproducten van het EU-mechanisme voor koolstofgrenscorrectie (CBAM).",
+    "accessoriesTitle": "Andere producten voor energiecentrales",
+    "accessories": {
+      "fibres": "Staalvezels voor erosiebestendig gietbeton",
+      "doors": "Kijk- en inspectiedeuren",
+      "gaskets": "Keramische vezelpakkingen en afdichtingen",
+      "pmi": "PMI-onderzoek van gelegeerde onderdelen"
+    },
+    "whyUsTitle": "Waarom ketelbouwers en centrales met Santura werken",
+    "whyUs": [
+      {
+        "title": "Ankers sinds 1980",
+        "text": "Vuurvaste ankers zijn al meer dan veertig jaar ons kernproduct, voor energie, cement, staal, olie en gas en andere hogetemperatuurindustrieën."
+      },
+      {
+        "title": "Pijpwand- en mantelankers",
+        "text": "Strookankers en sleufpennen voor pijpwanden, schuifdeuvels voor tegels, V-, Y- en gegolfde ankers voor mantels en vezelpennen voor HRSG-kanalen, bij één leverancier."
+      },
+      {
+        "title": "Gemaakt volgens uw tekening",
+        "text": "Ankerhoogtes, pootlengtes, puntvormen en voetplaten volgens ketel- of bekledingstekening, inclusief speciale ontwerpen voor specifieke ketels."
+      },
+      {
+        "title": "Documenten bij elke partij",
+        "text": "Originele EN 10204 3.1-certificaten, PMI-verificatie van de legering en maatrapporten, klaar voor de ingangscontrole."
+      },
+      {
+        "title": "Levering op de stop afgestemd",
+        "text": "Hoeveelheden worden bevestigd uit de stopomvang en per zone verpakt, zodat de ankers op locatie zijn voordat de ketel uit bedrijf gaat."
+      }
+    ],
+    "allAnchors": "Alle vuurvaste ankers",
+    "relatedCement": "Vuurvaste ankers voor cement- en kalkfabrieken",
+    "relatedOilGas": "Vuurvaste ankers voor olie en gas",
+    "relatedSteel": "Vuurvaste ankers voor ijzer en staal",
+    "countriesTitle": "Energiemarkten die wij bedienen",
+    "countriesText": "Landenpagina's met lokale centrales, verzendroutes en documenten:",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Welke vuurvaste ankers worden gebruikt in cyclonen van CFB-ketels?",
+        "a": "In een cycloon met stalen mantel bestaat de bekleding uit dicht, erosiebestendig gietbeton op een isolerende laag, vastgehouden door op de mantel gelaste ankers. Het inlaatkanaal en de botswand krijgen de zwaarste deeltjesinslag en hebben meestal gegolfde V- of gegolfde H-ankers in AISI 310, of 253MA indien voorgeschreven, vaak met staalvezels in het gietbeton. Mantel en kegel gebruiken V-ankers in AISI 310 en het dak Y-ankers voor de plafondbekleding. Water- of stoomgekoelde cyclonen zijn anders: ze dragen een dunne bekleding op pennen die op de pijpen zijn gelast."
+      },
+      {
+        "q": "Welke ankers worden gebruikt voor de isolatie van HRSG-kanalen?",
+        "a": "HRSG-inlaatkanalen en -mantels zijn meestal inwendig geïsoleerd met keramische vezeldeken achter zwevende linerplaten. Op de mantel gelaste pennen gaan door isolatie en liner, en ringen en moeren houden de liner vast terwijl die kan uitzetten. De pennen zijn in het hoofdkanaal meestal van AISI 304, met hogere legeringen zoals AISI 310 in de bijstookzone, waar de gastemperatuur stijgt. Keramische ferrules worden gebruikt als de specificatie dat vraagt."
+      },
+      {
+        "q": "Wat is het verschil tussen pijpwandankers en mantelankers?",
+        "a": "Op watergekoelde pijpwanden, zoals de onderste vuurhaard van een CFB-ketel, branderopeningen of natte-bodemvuurhaarden, houdt een dicht patroon van pennen, strookankers of schuifdeuvels, gelast op pijpen en membraan, een dunne vuurvaste laag vast. Dit is lassen aan drukdelen en volgt de specificatie van de ketelbouwer. Op ongekoelde mantels, zoals cyclonen, loop seals en kanalen, wordt een dikke tweelaagse bekleding vastgehouden door V-, Y- of gegolfde ankers op de stalen mantel, met de legering gekozen op de temperatuur aan de ankerpunt."
+      },
+      {
+        "q": "Welke legeringen moeten worden gebruikt voor vuurvaste ankers in energiecentrales?",
+        "a": "AISI 304 is geschikt voor HRSG-pennen, kanalen, windkasten en astrechters, waar de ankerpunt onder circa 750 °C blijft. AISI 310 (circa 25% chroom en 20% nikkel) is de gebruikelijke keuze voor CFB-cyclonen en loop seals, branderkelen en biomassavuurhaarden, en is tot circa 927 °C aan de ankerpunt bestand tegen oxidatie. 253MA wordt gebruikt bij cycloninlaten, botswanden en biomassa- of afvalzones die betere oxidatie- en kruipbestendigheid vragen. De brandstof telt even zwaar als de temperatuur: alkaliën en chloor uit biomassa en afval rechtvaardigen meestal 310, 253MA of een nikkellegering."
+      },
+      {
+        "q": "Leveren jullie ankers voor de ombouw van kolenketels naar biomassa?",
+        "a": "Ja. Een kolenketel ombouwen naar biomassa verandert de omstandigheden voor het vuurvast materiaal: biomassa-as bevat veel kalium en natrium, die in de poriën dringen, de binding verzwakken en afspatten veroorzaken. Ombouwprojecten omvatten daarom meestal een beoordeling van de bekleding en het herbekleden van branders en vuurhaardzones met alkalibestendige materialen en nieuwe ankers. Wij maken V-, Y- en pijpwandankers en vezelpennen voor deze projecten, in de legeringen die de ketelspecificatie voor de nieuwe brandstof voorschrijft, meestal AISI 310 of 253MA in de vuurhaard en AISI 304 in koelere kanalen."
+      }
+    ],
+    "ctaTitle": "Plant u een ketelstop of een nieuwe eenheid?",
+    "ctaText": "Stuur uw ankertekeningen, bekledingsspecificatie of stuklijst en wij offreren materiaal, hoeveelheden, documenten en levertijd.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op met ons team"
+  },
+  "wtePage": {
+    "metaTitle": "Vuurvaste ankers voor afvalenergiecentrales | Santura",
+    "metaDescription": "Vuurvaste ankers sinds 1980 voor roosterketels, pijpwanden, draaitrommelovens en rookgaskanalen van afvalverbranding: V, Y, stiften. 25+ landen.",
+    "navLabel": "Sector afvalverbranding",
+    "breadcrumb": "Afvalenergie",
+    "eyebrow": "Sectoren · Afvalenergie",
+    "h1": "Vuurvaste ankers voor afvalenergiecentrales — roosterketels, pijpwandbescherming en rookgassystemen",
+    "subheading": "Afvalenergiecentrales verbranden de meest corrosieve brandstof van de energiesector. Roosterzijwanden, vuurhaardplafonds, pijpwanden in de eerste trek, draaitrommelovens en rookgaskanalen zijn allemaal afhankelijk van vuurvaste bekleding die wordt vastgehouden door ankers die bestand moeten zijn tegen aantasting door chloor, zwavel en alkaliën. Wij maken V-, Y- en gegolfde ankers, pijpwandankers, tegeldragers en vezelstiften volgens uw tekeningen, met EN 10204 3.1-certificaten en PMI-rapporten, en exporteren sinds 1980 naar meer dan 25 landen.",
+    "ctaHero": "Offerte aanvragen voor ankers voor afvalverbranding",
+    "whyTitle": "Waarom afvalenergiecentrales vuurvaste ankers nodig hebben",
+    "why": [
+      "Een afvalenergiecentrale verbrandt gemengd huishoudelijk of bedrijfsafval op een bewegend rooster en wint de warmte terug in een waterpijpketel. EU-regels schrijven voor dat het rookgas na de laatste luchtinjectie ten minste twee seconden boven 850 °C blijft, en boven 1.100 °C wanneer gevaarlijk afval met meer dan 1 % gehalogeneerde organische stoffen wordt verbrand. De vuurhaard, de eerste keteltrek en de slakkensystemen staan daardoor tegelijk bloot aan hoge temperatuur, schurende as en slak.",
+      "Het grotere probleem is de brandstof. Afval bevat kunststoffen zoals pvc, zout, zwavel, alkalimetalen en zware metalen, die waterstofchloride, chloride- en sulfaatafzettingen en laagsmeltende zouten vormen. Deze tasten ketelpijpen en vuurvast materiaal evengoed aan. Ketels van afvalenergiecentrales maken stoom meestal bij lagere condities dan kolencentrales, gangbaar is ongeveer 400 °C en 40 bar, om pijpcorrosie te beheersen, en de onderste vuurhaard en de eerste trek worden beschermd met vuurvast materiaal of oplaslassen.",
+      "Ankers houden dat vuurvaste materiaal op zijn plaats, en in een afvalketel zitten ze achter de bekleding in een corrosieve omgeving. Legeringskeuze, ankerpatroon en laskwaliteit bepalen hoe lang de bekleding meegaat. De meeste centrales vernieuwen bij elke geplande stop delen van de vuurhaard, dus worden ankers voor elke stop gekocht en niet alleen voor nieuwe lijnen, en moeten ze compleet, volgens tekening en met materiaaldocumenten aankomen voordat de lijn uit bedrijf gaat."
+    ],
+    "corrosionTitle": "Waarom chloor en zwavel afvalketels aantasten",
+    "corrosion": [
+      {
+        "title": "Chloor",
+        "text": "Pvc bestaat voor meer dan de helft van zijn gewicht uit chloor, en afval bevat ook zout uit voedsel en andere bronnen. Bij verbranding komen waterstofchloride en alkali- en zwaremetaalchloriden vrij, die zich op pijpwanden afzetten en via voegen en scheuren in het vuurvaste materiaal tot aan de ankers erachter doordringen."
+      },
+      {
+        "title": "Zwavel",
+        "text": "Zwaveldioxide reageert met chlorideafzettingen tot sulfaten en maakt daarbij chloor vrij precies aan het pijpoppervlak. Verderop in het rookgaspad condenseren zwavelzuur en zoutzuur overal waar kanalen en bekledingen onder het zuurdauwpunt komen."
+      },
+      {
+        "title": "Alkaliën en zware metalen",
+        "text": "Kalium, natrium, zink en lood vormen laagsmeltende zouten en kleverige afzettingen. Ze dringen in het vuurvaste materiaal, verzwakken de binding en veroorzaken zwelling en afschilfering, daarom vragen bekledingen in afvalcentrales om geschikte materialen en een goed ontworpen verankering."
+      }
+    ],
+    "protectTitle": "Drie manieren om pijpwanden in afvalketels te beschermen",
+    "protectIntro": "De onderste vuurhaard en de eerste trek van een afvalketel worden beschermd met een van drie systemen, vaak gecombineerd in dezelfde ketel. Slechts twee daarvan gebruiken ankers.",
+    "protectCols": {
+      "system": "Systeem",
+      "where": "Toepassing",
+      "how": "Werking",
+      "anchoring": "Verankering",
+      "supply": "Wat wij leveren"
+    },
+    "protect": [
+      {
+        "system": "Siliciumcarbidetegels",
+        "where": "Wanden van de onderste vuurhaard en de eerste trek, veel toegepast in Europese centrales",
+        "how": "Nitridegebonden siliciumcarbidetegels voor de pijpwand gehangen, met mortelvulling of een geventileerde spleet erachter",
+        "anchoring": "Op de membraanwand gelaste stiften of ankers, volgens het ontwerp van de tegelleverancier",
+        "supply": "Op stiften gelaste schuifverbinders als tegeldragers, gemaakt volgens tekening van de tegelleverancier. De tegels leveren wij niet."
+      },
+      {
+        "system": "Oplaslassen met nikkellegering (Inconel 625)",
+        "where": "Wanden van de onderste vuurhaard en de eerste trek, soms oververhitterpijpen",
+        "how": "Een corrosiebestendige laag nikkellegering die direct op pijpen en strippen wordt gelast",
+        "anchoring": "Geen: de oplaslaag vervangt het vuurvaste materiaal waar ze is aangebracht",
+        "supply": "Niet ons product. Oplaslassen verkleint het beklede oppervlak, maar plafonds, openingen, roosterwanden en kanalen blijven bekleed."
+      },
+      {
+        "system": "Vuurvast beton op pijpwandankers",
+        "where": "Vuurhaardwanden en -plafonds, openingen, eerste trek bij betonuitvoeringen",
+        "how": "Siliciumcarbide- of aluminabeton over een dicht patroon van ankers die op pijpen en strippen zijn gelast",
+        "anchoring": "Strip-ankers, stiften, V- en Y-ankers",
+        "supply": "Ons kernproduct, volgens uw tekening en legeringsspecificatie"
+      }
+    ],
+    "unitsTitle": "Waar ankers worden gebruikt in afvalenergiecentrales",
+    "unitsIntro": "Typische condities per zone. Temperaturen zijn indicatief en hangen af van ontwerp, afval en bedrijfsvoering; de ankerpunt zit achter de hete zijde en blijft veel koeler. Het definitieve ankerontwerp volgt de specificatie van ketel, tegels en bekleding.",
+    "cols": {
+      "component": "Onderdeel",
+      "temp": "Typische condities",
+      "lining": "Bekleding",
+      "anchors": "Ankers"
+    },
+    "units": [
+      {
+        "name": "Roostervuurhaard en eerste trek",
+        "intro": "Verbranding op een bewegend rooster is de dominante techniek in afvalenergie. Het afval doorloopt op het rooster de zones drogen, ontsteken, verbranden en uitbranden, terwijl lucht van onderen en van boven wordt ingeblazen. De omringende vuurhaardwanden, het plafond en de eerste keteltrek bevatten het grootste deel van het vuurvaste materiaal van de centrale.",
+        "rows": [
+          {
+            "component": "Trechterhals en invoergoot",
+            "temp": "Stoten en slijtage door afval; warmte uit de vuurhaard",
+            "lining": "Slijtvast dicht beton of slijtplaten",
+            "anchors": "V-ankers of gegolfde V-ankers; AISI 310"
+          },
+          {
+            "component": "Roosterzijwanden",
+            "temp": "Brandend afval, slak en slijtage aan de roosterrand",
+            "lining": "Siliciumcarbideblokken, stenen of beton; sommige uitvoeringen lucht- of watergekoeld",
+            "anchors": "V-ankers in betonzones; AISI 310, 253MA of nikkellegeringen volgens specificatie"
+          },
+          {
+            "component": "Vuurhaardplafond, voorwand, ontstekings- en uitbrandgewelf",
+            "temp": "Stralingswarmte van het brandende bed; vaak het heetste vuurvaste materiaal van de centrale",
+            "lining": "Dicht beton of siliciumcarbidebeton",
+            "anchors": "Y-ankers in plafond en gewelven, V-ankers op wanden; AISI 310 of 253MA"
+          },
+          {
+            "component": "Pijpwanden van de onderste vuurhaard en eerste trek",
+            "temp": "Rookgas van 850 °C of meer, met chlorideafzettingen",
+            "lining": "Siliciumcarbidetegels, siliciumcarbidebeton of oplaslassen met nikkellegering",
+            "anchors": "Schuifverbinders voor tegels; strip-ankers of stiften voor beton; volgens specificatie van de ketelbouwer of tegelleverancier"
+          },
+          {
+            "component": "Secundaire-luchtmonden, hulpbranders en deuren",
+            "temp": "Vlam- en vuurhaardcondities",
+            "lining": "Dicht beton rond de openingen",
+            "anchors": "Pijpwandankers bij pijpopeningen, V-ankers op ongekoelde delen; AISI 310"
+          },
+          {
+            "component": "Slakkenafvoer en asgoten",
+            "temp": "Hete, natte en schurende bodemas",
+            "lining": "Slijtvast beton of slijtplaten",
+            "anchors": "V-ankers; AISI 304 of 310"
+          }
+        ],
+        "notes": [
+          "Hoe ver de bescherming in de eerste trek omhoog loopt, bepaalt de ketelbouwer op basis van de gastemperatuur en de corrosie die in bedrijf wordt waargenomen.",
+          "Vuurhaardplafonds zijn een kritieke positie: als het plafondbeton bezwijkt, valt het op het rooster en moet de lijn stoppen."
+        ]
+      },
+      {
+        "name": "Oververhitters en convectietrekken",
+        "intro": "Oververhitters hebben in een afvalketel het zwaarst te lijden van chloridecorrosie omdat ze het heetste pijpmetaal hebben. Centrales beheersen dit met gematigde stoomcondities, door het gas eerst door lege stralingstrekken te leiden zodat het koeler bij de oververhitters aankomt, en door de pijpen zelf te beschermen.",
+        "rows": [
+          {
+            "component": "Lege stralingstrekken (tweede en derde trek)",
+            "temp": "Gas koelt af op weg naar de oververhitters",
+            "lining": "Kale pijpwanden, in de onderste delen volgens specificatie met tegels, beton of oplaslassen",
+            "anchors": "Pijpwandankers of schuifverbinders waar bekleed"
+          },
+          {
+            "component": "Oververhitterbundels",
+            "temp": "Heetste pijpmetaal in de ketel",
+            "lining": "Niet vuurvast bekleed: beschermd met pijpschalen, oplaslassen met nikkellegering of hoger gelegeerde pijpen",
+            "anchors": "Geen"
+          },
+          {
+            "component": "Wanden, schotten en dragers rond de oververhitters",
+            "temp": "Gas met corrosieve as",
+            "lining": "Beton volgens specificatie",
+            "anchors": "V-ankers; AISI 310"
+          },
+          {
+            "component": "Ketelplafond, penthouse-afdichtingen en inspectiedeuren",
+            "temp": "Afhankelijk van de positie",
+            "lining": "Beton of keramische-vezelafdichtingen",
+            "anchors": "V-ankers of vezelstiften; AISI 304 of 310"
+          },
+          {
+            "component": "Astrechters van economiser en ketel",
+            "temp": "Lagere temperatuur, schurende vliegas",
+            "lining": "Beton waar inwendig bekleed",
+            "anchors": "V-ankers; AISI 304"
+          }
+        ],
+        "notes": [
+          "Vuurvast materiaal beschermt de oververhitterpijpen niet direct; de rol ervan ligt in de vuurhaard en de eerste trek, vóór de oververhitters."
+        ]
+      },
+      {
+        "name": "Draaitrommelovens en naverbrandingskamers voor gevaarlijk afval",
+        "intro": "Gevaarlijk en industrieel afval wordt vaak verbrand in een draaitrommeloven met daarachter een vaste naverbrandingskamer. De slak van dit afval is zeer agressief, en bekledingen slijten sneller dan in roostercentrales.",
+        "rows": [
+          {
+            "component": "Ovenkop en invoerzone",
+            "temp": "Brandervlam, thermische schok door koude invoer",
+            "lining": "Dicht beton",
+            "anchors": "V-ankers op wanden, Y-ankers boven het hoofd; AISI 310"
+          },
+          {
+            "component": "Ovenmantel",
+            "temp": "Hete zone boven 1.000 °C met gesmolten slak",
+            "lining": "Meestal hoog-alumina- of chroom-aluminastenen; beton in sommige uitvoeringen",
+            "anchors": "V-ankers op de mantel alleen bij beton; AISI 310 of 253MA"
+          },
+          {
+            "component": "Ovenuitloop en neusring",
+            "temp": "Heet gas en slak bij de overgang naar de vaste kamer",
+            "lining": "Dicht beton",
+            "anchors": "V- of gegolfde V-ankers; AISI 310 of 253MA"
+          },
+          {
+            "component": "Naverbrandingskamer",
+            "temp": "Ten minste 1.100 °C waar de EU-regel voor gehalogeneerd afval geldt",
+            "lining": "Dicht beton of stenen",
+            "anchors": "V-ankers op wanden, Y-ankers in het plafond; AISI 310 of 253MA"
+          },
+          {
+            "component": "Slakafvoer en quench",
+            "temp": "Slak en water",
+            "lining": "Slijtvast beton",
+            "anchors": "V-ankers; AISI 304 of 310"
+          }
+        ],
+        "notes": [
+          "De rotatie van de oven belast de ankerlassen voortdurend, dus laskwaliteit is even belangrijk als de legering."
+        ]
+      },
+      {
+        "name": "Rookgasreiniging en kanalen",
+        "intro": "Na de ketel gaat het rookgas door ontstoffing, zure-gasreiniging en in veel centrales katalytische NOx-reductie. Het gas is koeler maar nog steeds corrosief, en het grootste risico wordt zuurcondensatie.",
+        "rows": [
+          {
+            "component": "Ketel- en economiseruitlaatkanalen",
+            "temp": "Gematigde temperatuur, stofbeladen gas",
+            "lining": "Isolatiebeton of keramische vezel waar inwendig bekleed",
+            "anchors": "V-ankers of vezelstiften; AISI 304"
+          },
+          {
+            "component": "SCR-katalysatorkanalen",
+            "temp": "Gas binnen het werkgebied van de katalysator gehouden",
+            "lining": "Keramische vezel of uitwendige isolatie",
+            "anchors": "Vezelstiften, draadstiften en ringen; AISI 304"
+          },
+          {
+            "component": "Quench- en wasserinlaatkanalen",
+            "temp": "Nat gas, op of onder het zuurdauwpunt",
+            "lining": "Zuurbestendige bekleding",
+            "anchors": "V-ankers of stiften; AISI 316 of hoger, volgens specificatie"
+          },
+          {
+            "component": "Doekfilterhuizen en uitlaatkanalen",
+            "temp": "Boven het zuurdauwpunt gehouden",
+            "lining": "Voornamelijk uitwendige isolatie",
+            "anchors": "Isolatiestiften en ringen; koolstofstaal of AISI 304"
+          },
+          {
+            "component": "Schoorsteen",
+            "temp": "Lage temperatuur, zuur condensaat",
+            "lining": "Zuurbestendige bekleding waar toegepast",
+            "anchors": "AISI 316 of hoger, volgens specificatie"
+          }
+        ],
+        "notes": [
+          "Onder het zuurdauwpunt condenseren zoutzuur en zwavelzuur op de kanaalwanden; goede isolatie en zuurbestendige ankerlegeringen beschermen de mantel."
+        ]
+      }
+    ],
+    "selectionTitle": "Het ankertype kiezen",
+    "selectionCols": {
+      "type": "Ankertype",
+      "product": "Product",
+      "bestFor": "Geschikt voor",
+      "alloys": "Gangbare legeringen",
+      "advantage": "Waarom het wordt gebruikt"
+    },
+    "selection": {
+      "shear": {
+        "type": "Schuifverbinder",
+        "bestFor": "Dragen van siliciumcarbidetegels op pijpwanden van de onderste vuurhaard en eerste trek",
+        "advantage": "Op stiften gelaste tegeldrager, gemaakt volgens tekening van de tegelleverancier"
+      },
+      "strip": {
+        "type": "Gegolfd strip-anker",
+        "bestFor": "Beton op pijpwanden: onderste vuurhaard, eerste trek en openingen",
+        "advantage": "Ontworpen voor pistoollassen op ketelpijpwanden; de vlakke doorsnede draagt zware, dichte bekledingen"
+      },
+      "v": {
+        "type": "V-anker",
+        "bestFor": "Roosterzijwanden, vuurhaardwanden, ovenkoppen, naverbrandingskamers, astrechters en kanalen",
+        "advantage": "Het meest gebruikte betonanker; eenvoudig, voordelig en snel te lassen"
+      },
+      "corrugatedV": {
+        "type": "Gegolfd rond V-anker",
+        "bestFor": "Invoergoten, neusringen van ovens en andere zones met stoten of sterke erosie",
+        "advantage": "Gegolfde poten grijpen in dicht beton en weerstaan uittrekken bij stoten en temperatuurwisselingen"
+      },
+      "y": {
+        "type": "Y-anker",
+        "bestFor": "Vuurhaardplafonds, ontstekings- en uitbrandgewelven, plafonds van naverbrandingskamers en kanalen",
+        "advantage": "Houdt plafondbeton en dikke lagen beton veilig vast, waar falen van de bekleding de lijn zou stilleggen"
+      },
+      "h": {
+        "type": "Gegolfd H-anker",
+        "bestFor": "Dicht beton in zwaar belaste vuurhaard- en ovenzones met handlassen",
+        "advantage": "Ontworpen voor handlassen; golvingen verbeteren de hechting in dichte betonsoorten"
+      },
+      "fibre": {
+        "type": "Vezelstiften, draadstiften en ringen",
+        "bestFor": "Keramische-vezelafdichtingen, SCR-kanalen, filterhuizen en kanaalisolatie",
+        "advantage": "Gelaste of geschroefde stiften met ringen en keramische ferrules om vezel en isolatie vast te zetten"
+      }
+    },
+    "alloyTitle": "Temperatuurgids voor legeringen",
+    "alloyCols": {
+      "grade": "Legering",
+      "temp": "Ca. max. temperatuur aan de ankerpunt",
+      "use": "Typisch gebruik in afvalenergiecentrales"
+    },
+    "alloyUse": {
+      "304": "Economiser- en filterkanalen, astrechters en andere zones zonder zware chloridebelasting",
+      "309": "Middelhoge temperaturen, volgens specificatie",
+      "310": "Gebruikelijk minimum voor ankers in vuurhaard, eerste trek, draaitrommeloven en naverbrandingskamer",
+      "601": "Roosterzijwanden en andere zones met zware chloride-aantasting, waar de specificatie een nikkellegering vraagt",
+      "253MA": "Vuurhaardplafonds, gewelven en ovenzones die betere oxidatie- en kruipbestendigheid vragen dan 310"
+    },
+    "alloyNote": "Indicatieve maximumtemperaturen aan de ankerpunt bij continu bedrijf, volgens gepubliceerde richtlijnen voor vuurvaste verankering. In afvalenergiecentrales beperkt chloride-aantasting de levensduur van ankers vaak eerder dan de temperatuur, daarom vragen veel specificaties een hogere legering dan de temperatuur alleen zou vereisen. Wij leveren ook 316 voor zones met zuurcondensatie, en 321, 330 en Alloy 800 waar de specificatie daarom vraagt.",
+    "marketTitle": "Afvalenergie in Europa",
+    "marketIntro": "Europa telde in 2023 499 afvalenergiecentrales die samen 101 miljoen ton restafval verwerkten, exclusief verbrandingsinstallaties voor gevaarlijk afval (CEWEP). De grootste markten naar tonnage zijn Duitsland, het Verenigd Koninkrijk en Frankrijk; Zweden, Denemarken en Nederland verwerken op deze manier een groot deel van hun afval. Elke centrale vernieuwt delen van vuurhaard en ketel tijdens geplande stops.",
+    "marketCols": {
+      "country": "Land",
+      "plants": "Centrales",
+      "tonnes": "Miljoen ton verwerkt"
+    },
+    "marketNote": "Bron: CEWEP, Waste-to-Energy in Europe in 2023, gegevens van CEWEP-leden en nationale bronnen; verbrandingsinstallaties voor gevaarlijk afval niet inbegrepen. Vuurvaste ankers vallen onder GN-codes 7318 en 7326, binnen de ijzer- en staalproducten die onder het EU-mechanisme voor koolstofcorrectie aan de grens (CBAM) vallen.",
+    "accessoriesTitle": "Andere producten voor afvalenergiecentrales",
+    "accessories": {
+      "fibres": "Staalvezels voor vuurvast beton",
+      "doors": "Kijk- en inspectiedeuren",
+      "gaskets": "Keramische-vezelpakkingen en afdichtingen",
+      "pmi": "PMI-onderzoek van gelegeerde onderdelen"
+    },
+    "whyUsTitle": "Waarom exploitanten en vuurvastaannemers met Santura werken",
+    "whyUs": [
+      {
+        "title": "Ankers sinds 1980",
+        "text": "Vuurvaste ankers zijn al meer dan veertig jaar ons kernproduct, voor afvalenergie, energieopwekking, cement, staal, olie en gas en andere hogetemperatuurindustrieën."
+      },
+      {
+        "title": "Legeringen voor chloridehoudend bedrijf",
+        "text": "Ankers in 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 en Inconel 601, zodat de legering de corrosiecondities kan volgen en niet alleen de temperatuur."
+      },
+      {
+        "title": "Volgens uw tekening",
+        "text": "Ankerhoogtes, pootlengtes, puntvormen, tegeldragers en voetuitvoeringen volgens de tekening van ketel, tegels of bekleding."
+      },
+      {
+        "title": "Documenten bij elke partij",
+        "text": "Originele EN 10204 3.1-certificaten, PMI-verificatie van de legering en maatrapporten, klaar voor ingangscontrole."
+      },
+      {
+        "title": "Levering voor de stop",
+        "text": "Hoeveelheden worden bevestigd op basis van de stopomvang en per zone verpakt, zodat de ankers op locatie zijn voordat de lijn uit bedrijf gaat."
+      }
+    ],
+    "allAnchors": "Alle vuurvaste ankers",
+    "relatedCement": "Vuurvaste ankers voor cement- en kalkfabrieken",
+    "relatedOilGas": "Vuurvaste ankers voor olie en gas",
+    "relatedSteel": "Vuurvaste ankers voor ijzer en staal",
+    "relatedPower": "Vuurvaste ankers voor energieopwekking",
+    "countriesTitle": "Afvalenergiemarkten die wij bedienen",
+    "countriesText": "Landenpagina's met lokale centrales, verzendroutes en documenten:",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Welke vuurvaste ankers worden gebruikt in roosterketels van afvalenergiecentrales?",
+        "a": "Roosterzijwanden en vuurhaardwanden gebruiken V-ankers in dicht beton of siliciumcarbidebeton, meestal in AISI 310, 253MA of een nikkellegering bij zware chloride-aantasting. Het vuurhaardplafond en de ontstekings- en uitbrandgewelven gebruiken Y-ankers om het plafondbeton vast te houden, omdat bij falen van het plafond vuurvast materiaal op het rooster valt. Beton op de pijpwanden van de onderste vuurhaard en de eerste trek wordt vastgehouden door strip-ankers of stiften die op pijpen en strippen zijn gelast, en siliciumcarbidetegels hangen aan op stiften gelaste dragers zoals schuifverbinders. Astrechters en kanalen gebruiken V-ankers in AISI 304."
+      },
+      {
+        "q": "Waarom is corrosie in afvalketels zo zwaar?",
+        "a": "Afval bevat pvc, dat voor meer dan de helft van zijn gewicht uit chloor bestaat, plus zout, zwavel, alkalimetalen en zware metalen. Bij verbranding ontstaan daaruit waterstofchloride, chloride- en sulfaatafzettingen en laagsmeltende zouten die ketelpijpen en vuurvast materiaal aantasten, en chloriden dringen via voegen door tot aan de ankers. Zwaveldioxide maakt bij reactie met chlorideafzettingen chloor vrij precies aan het pijpoppervlak. Daarom werken afvalketels meestal met lagere stoomcondities dan kolencentrales, gangbaar is ongeveer 400 °C en 40 bar, en worden ankerlegeringen gekozen op corrosie én temperatuur."
+      },
+      {
+        "q": "Leveren jullie ankers voor siliciumcarbidetegelsystemen en Inconel 625-oplaslassen?",
+        "a": "Voor siliciumcarbidetegelsystemen leveren wij op stiften gelaste schuifverbinders die de tegels dragen, gemaakt volgens tekening van de tegelleverancier; de tegels en het systeemontwerp komen van de tegelleverancier. Oplaslassen met Inconel 625 is een andere techniek: een laag nikkellegering die direct op de pijpen wordt gelast en daar het vuurvaste materiaal vervangt, dus er zijn geen ankers nodig en het is niet ons product. Oplaslassen verkleint het beklede oppervlak, maar vuurhaardplafonds, roosterzijwanden, openingen, ovenbekledingen en kanalen hebben nog steeds verankerd vuurvast materiaal nodig."
+      },
+      {
+        "q": "Welke legeringen worden aanbevolen voor ankers in afvalenergiecentrales?",
+        "a": "AISI 310 is het gebruikelijke minimum voor ankers in vuurhaard, eerste trek, draaitrommeloven en naverbrandingskamer. 253MA wordt gebruikt in vuurhaardplafonds, gewelven en ovenzones die betere oxidatie- en kruipbestendigheid vragen, en nikkellegeringen zoals Inconel 601 waar de specificatie ze vraagt in zones met zware chloride-aantasting, zoals roosterzijwanden. AISI 304 is geschikt voor economiserkanalen, filterhuizen en astrechters zonder zware chloridebelasting, en AISI 316 wordt gebruikt waar zuur kan condenseren, zoals in quench- en wasserkanalen en schoorstenen."
+      },
+      {
+        "q": "Leveren jullie ankers voor draaitrommelovens voor gevaarlijk afval?",
+        "a": "Ja. In draaitrommelovens is de mantel meestal bekleed met hoog-alumina- of chroom-aluminastenen, terwijl ovenkop, invoerzone, uitloop, neusring en de vaste naverbrandingskamer zijn bekleed met dicht beton op ankers. Wij leveren V-, gegolfde V-, Y- en gegolfde H-ankers voor deze zones, meestal in AISI 310 of 253MA, ook voor ovenuitvoeringen met beton in de mantel. De rotatie van de oven en de agressieve slak maken laskwaliteit en legeringskeuze bijzonder belangrijk."
+      }
+    ],
+    "ctaTitle": "Plant u een stop of een nieuwe verbrandingslijn?",
+    "ctaText": "Stuur uw ankertekeningen, bekledings- of tegelspecificatie of stuklijst, en wij offreren materiaal, hoeveelheden, documenten en levertijd.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op met ons team"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Gewichtscalculator voor vuurvaste ankers | Santura",
+    "metaDescription": "Gratis gewichtscalculator voor V-, Y-, bullhorn-, H- en stiftankers in 16 legeringen. Santura, ankerfabrikant sinds 1980, export naar 25+ landen.",
+    "navLabel": "Gewichtscalculator voor ankers",
+    "breadcrumb": "Gewichtscalculator",
+    "eyebrow": "Tools · Vuurvaste ankers",
+    "h1": "Gewichtscalculator voor vuurvaste ankers",
+    "subheading": "Bereken het gewicht van metalen vuurvaste ankers op basis van ankertype, legering en afmetingen. De resultaten worden bijgewerkt terwijl u typt, per stuk en voor uw bestelhoeveelheid, metrisch of imperiaal, voor V-, Y-, gespleten Y-, bullhorn-, gegolfde V-, H- en stiftankers.",
+    "calc": {
+      "title": "Gewichtscalculator",
+      "unitSystem": "Eenhedenstelsel",
+      "metric": "Metrisch (mm, kg)",
+      "imperial": "Imperiaal (in, lb)",
+      "anchorType": "Ankertype",
+      "alloy": "Legering",
+      "group": {
+        "carbon": "Koolstofstaal",
+        "stainless": "Roestvaste staalsoorten",
+        "nickel": "Nikkellegeringen"
+      },
+      "carbonSteel": "Koolstofstaal (CS)",
+      "onRequest": "op aanvraag",
+      "quantity": "Aantal",
+      "pcs": "st.",
+      "wireDia": "Draaddiameter",
+      "wireDiaHint": "Gangbare maten: 5, 6, 8, 10 en 12 mm",
+      "width": "Strookbreedte",
+      "widthHint": "Gangbare breedtes: 20, 25, 30 en 40 mm",
+      "thickness": "Strookdikte",
+      "thicknessHint": "Gangbare diktes: 2, 3, 4, 5 en 6 mm",
+      "armLength": "Armlengte",
+      "armLengthHint": "Lengte van elke arm die in het vuurvaste materiaal zit",
+      "weldLeg": "Lengte van de laspoot",
+      "weldLegHint": "Lengte onder de buiging die op de mantel wordt gelast",
+      "legs": "Aantal armen",
+      "legsOption": {
+        "1": "1 (stift)",
+        "2": "2 (V-type)",
+        "3": "3 (Y-type)",
+        "4": "4 (H-type of bullhorn)"
+      },
+      "results": "Resultaten",
+      "unitWeight": "Gewicht per anker",
+      "totalWeight": "Totaal voor {qty} st.",
+      "wireLength": "Materiaal per anker",
+      "volume": "Volume",
+      "density": "Dichtheid van de legering",
+      "formulaLength": "arm × armen + laspoot",
+      "viewProduct": "Bekijk productpagina {code}",
+      "disclaimer": "De berekende gewichten zijn theoretisch, gebaseerd op nominale afmetingen en gepubliceerde dichtheden. Werkelijke gewichten wijken ongeveer ±5 % af door buigradius, golving, lasmateriaal en fabricagetoleranties. Voor exacte gewichten en prijzen <link>neemt u contact op met Santura Engineering</link> met uw tekening."
+    },
+    "types": {
+      "vRound": "V-anker (rond draad)",
+      "yRound": "Y-anker (rond draad)",
+      "yFlat": "Y-anker (plat profiel)",
+      "splitY": "Gespleten Y-anker (plat profiel)",
+      "bullhorn": "Bullhorn-anker (rond draad)",
+      "corrugatedV": "Gegolfd V-anker (rond draad)",
+      "hAnchor": "Gegolfd H-anker (plat profiel)",
+      "stud": "Stiftanker (rondstaaf)",
+      "customRound": "Maatwerk, rond draad",
+      "customFlat": "Maatwerk, plat profiel"
+    },
+    "noscript": "Deze calculator heeft JavaScript nodig. Schakel het in, of neem contact op en wij sturen u de ankergewichten voor uw tekening.",
+    "densityTitle": "Referentie voor dichtheid en temperatuur van legeringen",
+    "densityIntro": "Dichtheden volgens ASTM en datasheets van producenten. De temperatuurkolom geeft de geschatte maximale temperatuur aan de ankerpunt bij continu bedrijf, volgens gepubliceerde richtlijnen voor vuurvaste verankering; de punt is koeler dan de hete zijde van de bekleding.",
+    "densityCols": {
+      "grade": "Legering",
+      "uns": "UNS",
+      "gcm3": "Dichtheid (g/cm³)",
+      "kgm3": "Dichtheid (kg/m³)",
+      "lbin3": "Dichtheid (lb/in³)",
+      "maxTemp": "Max. temperatuur aan de ankerpunt"
+    },
+    "densityNote": "Een streepje betekent dat de hier gebruikte richtlijn geen waarde geeft; vraag ons naar de grens van de legering in uw omstandigheden. 253MA staat vermeld met de maximale gebruikstemperatuur in lucht volgens de producent. Legeringen gemarkeerd op aanvraag zijn geen standaard catalogusmaterialen en worden op bestelling geleverd.",
+    "methodTitle": "Zo wordt het gewicht van een vuurvast anker berekend",
+    "methodIntro": "Het gewicht van een metalen vuurvast anker hangt af van drie factoren: de doorsnede van het draad of de strook, de totale materiaallengte in het anker en de dichtheid van de legering. De calculator vermenigvuldigt deze drie.",
+    "methodWireTitle": "Ankers van rond draad (V, Y, bullhorn, gegolfde V)",
+    "methodWireText": "De doorsnede van rond draad is π × (d/2)², waarbij d de draaddiameter is. De materiaallengte is de armlengte maal het aantal armen, plus de laspoot onder de buiging. Gewicht = π × (d/2)² × (arm × armen + laspoot) × dichtheid.",
+    "methodFlatTitle": "Ankers met plat profiel (platte Y, gespleten Y, H)",
+    "methodFlatText": "Voor ankers die uit strookmateriaal worden gesneden of gevormd, is de doorsnede de breedte maal de dikte. Gewicht = breedte × dikte × (arm × armen + laspoot) × dichtheid. Golvingen voegen wat materiaal toe dat deze berekening over de rechte lengte niet meetelt.",
+    "methodStudTitle": "Stiftankers",
+    "methodStudText": "Een stift is één ronde staaf, dus de calculator gebruikt één arm: gewicht = π × (d/2)² × lengte × dichtheid. Ringen, keramische ferrules en laskragen zijn niet inbegrepen.",
+    "methodExample": "Voorbeeld: een V-anker van 6 mm SS 304-draad met twee armen van 75 mm en een laspoot van 30 mm gebruikt 180 mm draad, heeft een volume van ongeveer 5,09 cm³ en weegt ongeveer 40 g. In Inconel 601 weegt hetzelfde anker ongeveer 41 g.",
+    "typesTitle": "Ankertypes in de calculator",
+    "typesIntro": "Elk type linkt naar de Santura-productpagina met tekeningen, maten en beschikbare legeringen.",
+    "typeUse": {
+      "vRound": "Het meest gebruikte anker voor enkellaagse vuurvaste betonbekleding op wanden en algemeen ovenwerk.",
+      "yRound": "Drie armen voor een hogere uittrekweerstand in dikker beton en plafondbekleding.",
+      "yFlat": "Y-anker met plat profiel voor zwaardere betonbekleding en daken.",
+      "splitY": "Plat Y-anker, aan de voet gespleten, voor een breder lasvlak.",
+      "bullhorn": "Zwaar anker met gegolfde armen voor dikke, zware bekledingen.",
+      "corrugatedV": "V-anker van rond draad met gegolfde armen voor extra grip in dicht beton.",
+      "hAnchor": "Plat gegolfd H-anker voor dicht beton, ontworpen voor handlassen.",
+      "stud": "Ronde stiften voor keramische vezeldekens, isolatie en licht beton."
+    },
+    "relatedTitle": "Gerelateerde gidsen en producten",
+    "related": {
+      "alloy": "Gids voor het vergelijken van legeringen",
+      "selection": "Gids voor ankerkeuze",
+      "anchors": "Alle vuurvaste ankers",
+      "fibres": "Staalvezels voor vuurvast beton",
+      "rfq": "Offerte aanvragen"
+    },
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Hoe bereken ik het gewicht van een vuurvast anker?",
+        "a": "Vermenigvuldig de doorsnede van het draad of de strook met de totale materiaallengte in het anker en met de dichtheid van de legering. Voor ankers van rond draad zoals V- en Y-types is de formule gewicht = π × (d/2)² × totale lengte × dichtheid, waarbij de totale lengte de armlengte maal het aantal armen plus de laspoot is. De calculator op deze pagina doet dit voor alle gangbare ankertypes en legeringen."
+      },
+      {
+        "q": "Wat is de dichtheid van SS 304 voor vuurvaste ankers?",
+        "a": "SS 304 heeft een dichtheid van 7,93 g/cm³, dat is 7.930 kg/m³ of 0,286 lb/in³. Het is de meest gebruikte legering voor vuurvaste ankers, met een geschatte maximale temperatuur aan de ankerpunt van 816 °C (1.500 °F) bij continu bedrijf."
+      },
+      {
+        "q": "Welke legering is het zwaarst voor vuurvaste ankers?",
+        "a": "Van de legeringen in deze calculator zijn Inconel 600 (8,47 g/cm³) en Inconel 625 (8,44 g/cm³) het dichtst; hetzelfde anker weegt daarin ongeveer 7 % en 6 % meer dan in SS 304 (7,93 g/cm³). 253MA (7,80 g/cm³) en SS 314 (7,72 g/cm³) zijn de lichtste roestvaste soorten in de lijst."
+      },
+      {
+        "q": "Hoeveel weegt een V-anker?",
+        "a": "Een V-anker van 6 mm SS 304-draad met twee armen van 75 mm en een laspoot van 30 mm gebruikt 180 mm draad en weegt ongeveer 40 g. Een anker van dezelfde vorm in 8 mm draad weegt ongeveer 72 g. Het gewicht hangt af van draaddiameter, armlengte, laspoot en legering; gebruik de calculator voor uw exacte afmetingen."
+      },
+      {
+        "q": "Wat is het verschil tussen theoretisch en werkelijk ankergewicht?",
+        "a": "Het theoretische gewicht wordt berekend uit de nominale afmetingen en de gepubliceerde dichtheid van de legering. Het werkelijke gewicht kan ongeveer ±5 % afwijken door fabricagetoleranties, buigradius, golvingen en lasmateriaal aan de voet. Bevestig de gewichten voor inkoop en vracht bij de fabrikant."
+      }
+    ],
+    "ctaTitle": "Ankergewichten nodig voor een volledige stuklijst?",
+    "ctaText": "Stuur uw ankertekeningen of stuklijst, en wij bevestigen gewichten, legeringen, aantallen, documenten en levertijd.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Legeringen voor vuurvaste ankers vergeleken | Santura",
+    "metaDescription": "Vergelijk SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 en 625 voor vuurvaste ankers. Santura, ankerfabrikant sinds 1980, export naar 25+ landen.",
+    "navLabel": "Legeringen voor ankers vergeleken",
+    "breadcrumb": "Legeringsvergelijking",
+    "eyebrow": "Gidsen · Vuurvaste ankers",
+    "h1": "Gids voor het vergelijken van legeringen voor vuurvaste ankers",
+    "subheading": "Een vergelijking naast elkaar van negen legeringen voor metalen vuurvaste ankers. Vergelijk chemische samenstelling, dichtheid, maximale temperatuur aan de ankerpunt, corrosiebestendigheid, relatieve kosten en typische toepassingen om de juiste legering voor uw bekleding te kiezen.",
+    "tableTitle": "Ankerlegeringen naast elkaar vergeleken",
+    "tableIntro": "Selecteer de legeringen die u wilt vergelijken en klik op een eigenschap om die in de tabel te markeren. Op kleine schermen scrolt de tabel zijwaarts terwijl de namen van de eigenschappen vast blijven staan.",
+    "table": {
+      "filter": "Te vergelijken legeringen",
+      "filterHint": "Houd minstens twee legeringen geselecteerd.",
+      "property": "Eigenschap",
+      "onRequest": "Op aanvraag",
+      "bal": "Rest",
+      "costAria": "Relatieve kosten {n} van 5",
+      "rows": {
+        "uns": "UNS-nummer",
+        "cr": "Chroom, %",
+        "ni": "Nikkel, %",
+        "fe": "IJzer, %",
+        "mo": "Molybdeen, %",
+        "c": "Koolstof, % max.",
+        "other": "Overige toevoegingen, %",
+        "density": "Dichtheid, g/cm³",
+        "maxTemp": "Max. temperatuur aan de ankerpunt",
+        "corrosion": "Corrosiebestendigheid",
+        "cost": "Relatieve kosten",
+        "applications": "Typische ankertoepassingen"
+      },
+      "corrosion": {
+        "ss304": "Goede algemene corrosie- en oxidatiebestendigheid",
+        "ss304l": "Als 304, met betere corrosiebestendigheid na het lassen",
+        "ss310s": "Uitstekende oxidatie- en verzinderingsbestendigheid",
+        "ss316": "Goed, met betere bestendigheid tegen chloriden en putcorrosie",
+        "ss321": "Goed; gestabiliseerd tegen sensibilisatie",
+        "ss347": "Goed; gestabiliseerd tegen sensibilisatie",
+        "incoloy800": "Goede oxidatie- en carbonisatiebestendigheid",
+        "inconel601": "Uitstekende oxidatie- en sulfidatiebestendigheid",
+        "inconel625": "Uitstekende corrosiebestendigheid in alle omstandigheden"
+      },
+      "applications": {
+        "ss304": "Algemene ankers voor voorverwarmers, koelers, ketelommantelingen en koelere ovenzones",
+        "ss304l": "Gelaste ankersamenstellingen waar corrosie na het lassen een punt is",
+        "ss310s": "Hete zones van cementovens, staalherverhittingsovens, gestookte verhitters en verbrandingsinstallaties",
+        "ss316": "Kanalen, schoorstenen en procesinstallaties met chloriden of zuurcondensatie",
+        "ss321": "Gelaste samenstellingen bij cyclische verhitting, zoals raffinageovens en centralekanalen",
+        "ss347": "Gelaste samenstellingen in centrales en petrochemie die meer kruipsterkte vragen",
+        "incoloy800": "Petrochemische verhitters, reformers en andere carboniserende atmosferen",
+        "inconel601": "De heetste ankerzones van cementovens, staalovens en verbrandingsinstallaties",
+        "inconel625": "Chloriden in combinatie met hoge temperatuur, zoals in afvalenergiecentrales"
+      },
+      "note": "Samenstellingen in gewichts-%: ASTM A240 voor de roestvaste staalsoorten en datasheets van producenten voor de nikkellegeringen. Enkele waarden zijn maxima. De maximale temperaturen aan de ankerpunt zijn geschatte grenzen bij continu bedrijf volgens gepubliceerde richtlijnen voor vuurvaste verankering; de punt is koeler dan de hete zijde. De kosten zijn alleen relatief. Legeringen gemarkeerd op aanvraag zijn geen standaard catalogusmaterialen en worden op bestelling geleverd."
+    },
+    "chooseTitle": "Zo kiest u de juiste legering voor vuurvaste ankers",
+    "chooseIntro": "Ga uit van de temperatuur aan de ankerpunt, die de ontwerper van de bekleding berekent uit de temperatuur aan de hete zijde en de opbouw van de bekleding. Controleer daarna de atmosfeer en eventueel corrosief condensaat, en kies de voordeligste legering die aan beide voldoet.",
+    "byTempTitle": "Op temperatuur",
+    "byTemp": [
+      "Tot 816 °C (1.500 °F): SS 304 is de voordeligste keuze; SS 304L past bij gelaste samenstellingen, SS 316 bij chloridehoudende omgevingen, SS 321 of SS 347 bij cyclisch bedrijf en Incoloy 800 bij carboniserende atmosferen.",
+      "Tot 871 °C (1.600 °F): SS 309S.",
+      "Tot 927 °C (1.700 °F): SS 310S.",
+      "Tot 982 °C (1.800 °F): Inconel 625.",
+      "Tot 1.093 °C (2.000 °F): Inconel 601.",
+      "253MA, niet opgenomen in de vergelijkingstabel, is door de producent geschikt verklaard voor gebruik in lucht tot 1.150 °C en wordt in sommige oxiderende toepassingen gebruikt als goedkoper alternatief voor nikkellegeringen."
+    ],
+    "byEnvTitle": "Op omgeving",
+    "byEnv": [
+      "Algemeen oxiderende atmosferen: SS 304 of SS 304L.",
+      "Chloriden of zuurcondensatie: SS 316 of Inconel 625.",
+      "Sulfiderende atmosferen: Inconel 601.",
+      "Carboniserende atmosferen: Incoloy 800.",
+      "Hoge temperatuur in combinatie met corrosie: Inconel 625."
+    ],
+    "byCostTitle": "Op kosten",
+    "byCost": [
+      "De meeste toepassingen: SS 304.",
+      "Hogere temperatuur of betere corrosiebestendigheid: SS 310S of SS 316.",
+      "Zware omstandigheden: Inconel 601 of Inconel 625."
+    ],
+    "profilesTitle": "Legeringsprofielen",
+    "profiles": {
+      "ss304": {
+        "text": "De standaardlegering voor vuurvaste ankers. SS 304 biedt goede oxidatiebestendigheid tot een temperatuur aan de ankerpunt van ongeveer 816 °C tegen de laagste kosten van de austenitische roestvaste staalsoorten, en laat zich gemakkelijk tot complexe ankervormen vormen.",
+        "points": [
+          "Voordeligste austenitische legering",
+          "Goed vervormbaar en lasbaar",
+          "Voor voorverwarmers, koelers, ketelommantelingen en koelere ovenzones"
+        ]
+      },
+      "ss304l": {
+        "text": "De koolstofarme versie van 304. De koolstofgrens van 0,03 % in plaats van 0,08 % vermindert sensibilisatie en het risico op interkristallijne corrosie in de warmte-beïnvloede zone na het lassen.",
+        "points": [
+          "Lager corrosierisico na het lassen",
+          "Zelfde temperatuurgrens als SS 304",
+          "Voor gelaste samenstellingen die aan corrosief condensaat worden blootgesteld"
+        ]
+      },
+      "ss310s": {
+        "text": "Een legering met veel chroom en nikkel voor verhoogde temperaturen. Met 24–26 % chroom en 19–22 % nikkel weerstaat ze oxidatie en verzindering tot een temperatuur aan de ankerpunt van ongeveer 927 °C.",
+        "points": [
+          "De gebruikelijke roestvaste legering voor hete zones",
+          "Uitstekende verzinderingsbestendigheid",
+          "Voor cementovens, staalherverhittingsovens, gestookte verhitters en verbrandingsinstallaties"
+        ]
+      },
+      "ss316": {
+        "text": "Een molybdeenhoudende legering (2–3 % Mo) met betere bestendigheid tegen chloriden en putcorrosie dan 304. De temperatuurgrens is gelijk aan die van 304, dus ze wordt gekozen om corrosie, niet om hitte.",
+        "points": [
+          "Betere chloride- en putcorrosiebestendigheid dan SS 304",
+          "Zelfde grens van 816 °C als SS 304",
+          "Waar zuur condenseert in kanalen, schoorstenen en procesinstallaties"
+        ]
+      },
+      "ss321": {
+        "text": "Een titaangestabiliseerde legering. Het titaan bindt de koolstof, zodat zich tijdens het lassen of in bedrijf in het sensibilisatiegebied van ongeveer 425–860 °C geen chroomcarbiden op de korrelgrenzen vormen.",
+        "points": [
+          "Geschikt voor cyclische verhitting",
+          "Bestand tegen sensibilisatie in het gebied 425–860 °C",
+          "Voor gelaste samenstellingen in raffinageovens en centralekanalen"
+        ]
+      },
+      "ss347": {
+        "text": "Een niobiumgestabiliseerde legering, vergelijkbaar met 321 maar gestabiliseerd met niobium in plaats van titaan, met betere kruipsterkte bij verhoogde temperatuur.",
+        "points": [
+          "Betere kruipsterkte dan SS 321",
+          "Bestand tegen sensibilisatie",
+          "Voor gelaste samenstellingen in centrales en petrochemie"
+        ]
+      },
+      "incoloy800": {
+        "text": "Een nikkel-ijzer-chroomlegering met 30–35 % nikkel en 19–23 % chroom. Ze weerstaat carbonisatie en oxidatie en behoudt een stabiele structuur bij langdurig gebruik op hoge temperatuur.",
+        "points": [
+          "Uitstekende carbonisatiebestendigheid",
+          "Goede kruip- en breukeigenschappen",
+          "Voor petrochemische verhitters, reformers en ethyleenkraakovens"
+        ]
+      },
+      "inconel601": {
+        "text": "Een legering met veel nikkel (minimaal 58 %) en een aluminiumtoevoeging voor oxidatiebestendigheid bij zeer hoge temperatuur. De grens aan de ankerpunt van ongeveer 1.093 °C is de hoogste van de legeringen in deze vergelijking.",
+        "points": [
+          "Hoogste grens aan de ankerpunt in deze vergelijking",
+          "Uitstekende sulfidatiebestendigheid",
+          "Voor de heetste zones van cementovens, staalovens en verbrandingsinstallaties"
+        ]
+      },
+      "inconel625": {
+        "text": "Een nikkel-chroom-molybdeen-niobiumlegering met de beste algemene corrosiebestendigheid van de legeringen hier. Ze combineert hoge sterkte met bestendigheid tegen putcorrosie, spleetcorrosie en spanningscorrosie.",
+        "points": [
+          "Beste algemene corrosiebestendigheid in deze vergelijking",
+          "Sterk bij gecombineerde chloride- en hogetemperatuurbelasting",
+          "Voor afvalenergiecentrales en rookgasontzwaveling"
+        ]
+      }
+    },
+    "industriesLabel": "Sectoren:",
+    "catalogueLink": "Ankers in deze legering",
+    "onRequestLink": "Ankers in deze legering aanvragen",
+    "onRequestNote": "Levering op aanvraag",
+    "relatedTitle": "Gerelateerde tools en gidsen",
+    "related": {
+      "calculator": "Gewichtscalculator voor ankers",
+      "selection": "Gids voor ankerkeuze",
+      "anchors": "Alle vuurvaste ankers",
+      "rfq": "Offerte aanvragen"
+    },
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Wat is de beste legering voor vuurvaste ankers?",
+        "a": "SS 304 is de meest gebruikte legering voor vuurvaste ankers en is geschikt voor temperaturen aan de ankerpunt tot ongeveer 816 °C (1.500 °F). Voor hogere temperaturen wordt SS 310S gebruikt tot ongeveer 927 °C en Inconel 601 tot ongeveer 1.093 °C. Bij chloriden of zuurcondensaat kiest men SS 316 of Inconel 625. De beste legering is de voordeligste die zowel aan de temperatuur als aan de atmosfeer voldoet."
+      },
+      {
+        "q": "Wat is de maximale temperatuur voor vuurvaste ankers van SS 304?",
+        "a": "De geschatte maximale temperatuur aan de ankerpunt voor SS 304 bij continu bedrijf is 816 °C (1.500 °F). Daarboven verzindert de legering sneller en verliest ze sterkte. Voor hetere ankerpunten komen SS 310S (ongeveer 927 °C), Inconel 625 (ongeveer 982 °C) of Inconel 601 (ongeveer 1.093 °C) in aanmerking."
+      },
+      {
+        "q": "Wat is het verschil tussen SS 304 en SS 310S voor vuurvaste ankers?",
+        "a": "SS 310S bevat meer chroom (24–26 % tegenover 18–20 %) en meer nikkel (19–22 % tegenover 8–10,5 %) dan SS 304. Dat geeft betere oxidatiebestendigheid en een hogere maximale temperatuur aan de ankerpunt, ongeveer 927 °C tegenover 816 °C. Het is duurder en wordt dus gebruikt waar de temperatuur het vraagt, zoals in cementovens en staalherverhittingsovens."
+      },
+      {
+        "q": "Wanneer gebruik ik Inconel 601 in plaats van roestvaststalen ankers?",
+        "a": "Gebruik Inconel 601 wanneer de temperatuur aan de ankerpunt boven de grens van SS 310S ligt, ongeveer 927 °C, of in sulfiderende atmosferen die roestvast staal aantasten. Typische toepassingen zijn de heetste zones van cementovens, zoals de uitloopring en het branderdeel. 253MA, een roestvaste staalsoort die de producent geschikt verklaart voor gebruik in lucht tot 1.150 °C, is in sommige oxiderende toepassingen een goedkoper alternatief; de thermische berekening van de ontwerper van de bekleding moet beslissen."
+      },
+      {
+        "q": "Is SS 316 beter dan SS 304 voor vuurvaste ankers?",
+        "a": "SS 316 is alleen beter dan SS 304 waar chloriden, zuurcondensatie of putcorrosie een risico vormen, dankzij het molybdeengehalte van 2–3 %. Voor oxidatie bij hoge temperatuur hebben beide dezelfde grens van ongeveer 816 °C. SS 316 is duurder, dus SS 304 heeft de voorkeur tenzij chloride- of zuurcorrosie een punt is."
+      }
+    ],
+    "ctaTitle": "Twijfelt u welke legering uw bekleding nodig heeft?",
+    "ctaText": "Stuur de temperatuur aan de hete zijde, de opbouw van de bekleding en de atmosfeer; wij adviseren een legering en offreren ankers met EN 10204 3.1-certificaten en PMI-rapporten.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Gids voor de keuze van vuurvaste ankers | Santura",
+    "metaDescription": "Kies het juiste vuurvaste anker op toepassing, temperatuur en bekleding: V-, Y-, H-, bullhorn-, stift- en steenankers. Santura, sinds 1980, 25+ landen.",
+    "navLabel": "Gids voor ankerkeuze",
+    "breadcrumb": "Ankerkeuze",
+    "eyebrow": "Gidsen · Vuurvaste ankers",
+    "h1": "Gids voor de keuze van vuurvaste ankers",
+    "subheading": "Beantwoord vier vragen over uw toepassing en krijg een advies voor ankertype, legering, ankerhoogte en hartafstand. De gids behandelt V-, Y-, gegolfde H-, bullhorn-, stift-, beweegbare, pijpwand- en steenankers voor betonbekleding, tweelaagse bekleding, keramische vezel en steen.",
+    "wizardTitle": "Vind het juiste anker",
+    "wizard": {
+      "stepOf": "Vraag {n} van {total}",
+      "back": "Terug",
+      "startOver": "Opnieuw beginnen",
+      "q": {
+        "app": "Welk type installatie moet verankerd worden?",
+        "temp": "Wat is de maximale temperatuur aan de hete zijde?",
+        "lining": "Welk type vuurvaste bekleding?",
+        "thick": "Wat is de totale dikte van de bekleding?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Oven (wanden en dak)",
+          "boiler": "Ketel of warmtewisselaar",
+          "ladle": "Gietpan, tundish of vat",
+          "duct": "Kanaal, rookgasleiding of schoorsteen",
+          "rotaryKiln": "Draaitrommeloven",
+          "fibre": "Keramische vezelisolatie"
+        },
+        "temp": {
+          "t800": "Tot 800 °C (1.472 °F)",
+          "t1000": "800–1.000 °C (1.472–1.832 °F)",
+          "t1200": "1.000–1.200 °C (1.832–2.192 °F)",
+          "t1400": "1.200–1.400 °C (2.192–2.552 °F)",
+          "t1400plus": "Boven 1.400 °C (2.552 °F)"
+        },
+        "lining": {
+          "castable": "Vuurvast beton of spuitmassa (enkellaags)",
+          "twoComponent": "Beton met isolerende achterlaag (tweelaags)",
+          "plastic": "Plastische of stampmassa",
+          "fibre": "Keramische vezeldekens of -modules",
+          "brick": "Steenbekleding"
+        },
+        "thick": {
+          "lt50": "Minder dan 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Meer dan 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Aanbevolen verankeringssysteem",
+      "primary": "Hoofdadvies",
+      "alternative": "Alternatief",
+      "whenToUse": "Wanneer te gebruiken:",
+      "alloy": "Legering",
+      "maxTip": "max. ankerpunt ongeveer {c} °C",
+      "height": "Ankerhoogte",
+      "heightValue": "Voor een bekleding van {t} mm: {range} mm",
+      "heightThin": "Houd de punt minstens 25 mm achter de hete zijde; vraag ons bij dunne bekledingen",
+      "spacing": "Hartafstand (vierkant patroon)",
+      "walls": "Wanden",
+      "roof": "Dak",
+      "spacingValue": "{mm} mm, ongeveer {n} ankers per m²",
+      "spacingNone": "niet in de standaardtabel; vraag ons",
+      "calcWeight": "Ankergewicht berekenen",
+      "notes": "Opmerkingen",
+      "contact": "Technisch advies aanvragen",
+      "types": {
+        "v": "V-anker",
+        "y": "Y-anker",
+        "h": "Gegolfd H-anker",
+        "bullhorn": "Bullhorn-anker",
+        "stud": "Vezelstiften en draadstiften",
+        "brick": "Steenklemmen, -consoles en -klauwen",
+        "tieBack": "Terugverankeringen",
+        "moveable": "Beweegbare ankers",
+        "strip": "Gegolfde strookankers"
+      },
+      "reasons": {
+        "tieBack": "om een stenen wand aan de stalen mantel te verankeren.",
+        "moveable": "waar mantelbeweging en temperatuurwisselingen een star verankerde bekleding zouden doen scheuren.",
+        "yMedium": "voor middeldikke bekledingen en vatdaken.",
+        "yRoof": "in kanaaldaken en andere bovenliggende delen, waar drie armen de bekleding tegen de zwaartekracht houden.",
+        "hDense": "in dicht beton dat extra mechanische hechting nodig heeft; ontworpen voor handlassen.",
+        "bullhornThick": "voor zeer dikke, zware bekledingen.",
+        "stripTube": "voor beton op ketelpijpwanden; ontworpen voor pistoollassen op de pijpen."
+      },
+      "noteText": {
+        "tip1200": "Bij deze temperatuur aan de hete zijde volstaat SS 310S meestal, omdat de punt koeler blijft; ligt de berekende punttemperatuur boven ongeveer 927 °C, gebruik dan Inconel 601.",
+        "tipHigh": "Bij deze temperatuur aan de hete zijde moet de temperatuur aan de ankerpunt thermisch worden berekend; Inconel 601 is aan de punt begrensd op ongeveer 1.093 °C.",
+        "fibre": "Stiften houden dekens en modules vast met ringen of clips; het stiftpatroon volgt het legplan van de vezelleverancier en het dekengewicht.",
+        "brick": "Type en patroon van steenankers volgen het steenformaat en het wandontwerp.",
+        "kiln": "Draaitrommelovens vragen meestal minstens SS 310S. Ankerpunten worden vaak gecoat, bijvoorbeeld met bitumen of kunststof kapjes, om uitzetting op te vangen.",
+        "ladle": "Mantels van gietpannen en vaten werken bij matige temperaturen, dus SS 304 of SS 310S volstaat meestal aan het anker.",
+        "duct": "Gebruik V-ankers op wanden en Y-ankers in daken. Kies SS 316 waar zuur kan condenseren.",
+        "plastic": "Plastische en stampmassa's worden hier als beton verankerd; bevestig het ankertype met de leverancier van de bekleding.",
+        "twoComponent": "De ankers gaan door de isolerende achterlaag en reiken 75–85 % in de dichte laag.",
+        "roofY": "Gebruik Y-ankers in het dak en andere bovenliggende delen.",
+        "boiler": "Mantel- en omkastingsbekledingen volgen de betonregels; pijpwanden krijgen op de pijpen gelaste ankers volgens de specificatie van de ketelbouwer.",
+        "alloy": "De legering is als voorzichtige richtlijn gebaseerd op de temperatuur aan de hete zijde; de definitieve keuze volgt de temperatuur aan de ankerpunt uit de thermische berekening van de ontwerper.",
+        "consult": "Stuur voor exacte specificaties uw bekledingsontwerp in voor technisch advies."
+      }
+    },
+    "typesTitle": "Ankertypes in één oogopslag",
+    "typesIntro": "Alle Santura-ankerfamilies en waarvoor ze het best geschikt zijn. Elke kaart linkt naar de productpagina's met tekeningen, maten en legeringen.",
+    "typeCards": {
+      "v": {
+        "name": "V-ankers",
+        "text": "Anker van rond draad met twee armen in V-vorm. Het meest gebruikte vuurvaste anker, voor enkellaags beton op wanden en algemeen ovenwerk."
+      },
+      "yRound": {
+        "name": "Ronde Y-ankers",
+        "text": "Anker van rond draad met een steel en twee armen. Hogere uittrekweerstand voor dikker beton en bovenliggende bekledingen."
+      },
+      "yFlat": {
+        "name": "Platte Y-ankers",
+        "text": "Y-ankers met plat profiel voor dik beton boven 150 mm, daken en tweelaagse bekledingen."
+      },
+      "splitY": {
+        "name": "Gespleten Y-ankers",
+        "text": "Plat Y-anker, aan de voet gespleten, voor een breder lasvlak in zwaar beton."
+      },
+      "corrugatedV": {
+        "name": "Gegolfde V-ankers",
+        "text": "V-anker met gegolfde armen die dicht beton grijpen en uittrekken bij stoten en temperatuurwisselingen weerstaan."
+      },
+      "h": {
+        "name": "Gegolfde H-ankers",
+        "text": "Plat gegolfd anker voor dicht beton dat extra mechanische hechting nodig heeft; ontworpen voor handlassen."
+      },
+      "bullhorn": {
+        "name": "Bullhorn-ankers",
+        "text": "Zwaar anker met gegolfde armen voor zeer dikke, zware bekledingen, zoals in gietpannen en vaten."
+      },
+      "strip": {
+        "name": "Gegolfde strookankers",
+        "text": "Platte strookankers voor pistoollassen op ketelpijpwanden onder dicht beton."
+      },
+      "moveable": {
+        "name": "Beweegbare ankers",
+        "text": "Ankers die beweging tussen mantel en bekleding toelaten, voor draaitrommelovens en installaties met sterke temperatuurwisselingen."
+      },
+      "studs": {
+        "name": "Stiften",
+        "text": "Vezelstiften, draadstiften en gespleten stiften voor keramische vezeldekens, modules, isolatie en licht beton."
+      },
+      "brick": {
+        "name": "Steenankers",
+        "text": "Steenklemmen, -consoles, -klauwen, schaarclips en terugverankeringen om steenbekledingen aan de omkasting te verankeren."
+      },
+      "other": {
+        "name": "Overige ankers",
+        "text": "Platte, multifunctionele, dubbelpens-, schroef- en diverse ankers, en deuvels, voor bijzondere bekledingsontwerpen."
+      }
+    },
+    "allAnchors": "Alle vuurvaste ankers",
+    "sizingTitle": "Ankerhoogte en hartafstand",
+    "sizingIntro": "Ankerhoogte en hartafstand bepalen hoe goed de bekleding wordt vastgehouden. Dit zijn de standaardregels voor betonbekledingen; de ontwerper kan ze aanpassen aan materiaal, vorm van de installatie en bedrijfsomstandigheden.",
+    "sizingRules": [
+      "De ankerhoogte is 75–85 % van de dikte van de hoofdbekleding.",
+      "De ankerpunt moet minstens 25 mm (1 in) achter de hete zijde liggen, zodat hij niet oververhit raakt.",
+      "Bij bekledingen dikker dan 175 mm (7 in) ligt de punt hooguit 50 mm (2 in) achter de hete zijde, zodat het buitenste deel van de bekleding ondersteund blijft."
+    ],
+    "diagram": {
+      "hotFace": "Hete zijde",
+      "shell": "Stalen mantel",
+      "lining": "Bekledingsdikte",
+      "height": "Ankerhoogte 75–85 %",
+      "tip": "Punt min. 25 mm achter de hete zijde"
+    },
+    "spacingTitle": "Aanbevolen hartafstand van ankers",
+    "spacingCols": {
+      "location": "Plaats",
+      "thickness": "Bekledingsdikte",
+      "spacing": "Hartafstand",
+      "perM2": "Ankers per m²"
+    },
+    "locations": {
+      "walls": "Wanden",
+      "roof": "Dak",
+      "floor": "Vloer"
+    },
+    "spacingNote": "Vierkant patroon; ankers per m² afgerond. Daken vragen een kleinere hartafstand dan wanden omdat de bekleding aan de ankers hangt; vloeren laten een grotere afstand toe.",
+    "alloyTitle": "De legering kiezen",
+    "alloyIntro": "De legering wordt gekozen op de temperatuur aan de ankerpunt en de atmosfeer. Geschatte maximale temperaturen aan de ankerpunt bij continu bedrijf:",
+    "alloyList": [
+      "Tot 816 °C (1.500 °F): SS 304, de voordeligste legering; SS 316 bij chloriden of zuurcondensaat.",
+      "Tot 927 °C (1.700 °F): SS 310S.",
+      "Tot 1.093 °C (2.000 °F): Inconel 601.",
+      "Chloriden bij hoge temperatuur: Inconel 625, levering op aanvraag."
+    ],
+    "alloyLink": "Volledige legeringsvergelijking",
+    "relatedTitle": "Gerelateerde tools en sectoren",
+    "related": {
+      "calculator": "Gewichtscalculator voor ankers",
+      "alloy": "Gids voor het vergelijken van legeringen",
+      "fibres": "Staalvezels voor vuurvast beton",
+      "rfq": "Offerte aanvragen"
+    },
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Hoe kies ik het juiste type vuurvast anker?",
+        "a": "Kies op vier factoren: de installatie, de maximale temperatuur, het type bekleding en de dikte. Voor enkellaags beton tot 150 mm zijn V-ankers de standaardkeuze. Voor dikker beton geven Y-ankers betere ondersteuning. Gegolfde H-ankers passen bij dicht beton, bullhorn-ankers bij zware bekledingen in gietpannen en vaten, stiften houden keramische vezelisolatie vast, en steenklemmen en -klauwen verankeren steenbekledingen."
+      },
+      {
+        "q": "Wat is het verschil tussen V-ankers en Y-ankers?",
+        "a": "V-ankers hebben twee armen in V-vorm gebogen en zijn het meest voorkomende type voor standaard betonbekledingen. Y-ankers hebben een steel en twee armen, wat een hogere uittrekweerstand geeft; ze hebben daarom de voorkeur bij bekledingen boven 150 mm, daken en andere bovenliggende delen, en tweelaagse bekledingen."
+      },
+      {
+        "q": "Hoe bepaal ik de hoogte van een vuurvast anker?",
+        "a": "De ankerhoogte moet 75–85 % van de dikte van de hoofdbekleding zijn. De punt moet minstens 25 mm (1 in) achter de hete zijde liggen zodat hij niet oververhit raakt. Bij bekledingen dikker dan 175 mm ligt de punt hooguit 50 mm achter de hete zijde, zodat het buitenste deel van de bekleding ondersteund blijft."
+      },
+      {
+        "q": "Welke hartafstand gebruik ik voor vuurvaste bekledingen?",
+        "a": "De hartafstand hangt af van de bekledingsdikte en de plaats. Voor wanden: 150 mm bij 50–100 mm bekleding, 225 mm bij 100–200 mm en 300 mm bij 200–300 mm. Daken vragen een kleinere afstand: 175 mm bij 100–200 mm en 250 mm boven 200 mm. Vloeren laten een grotere afstand toe, van 300 tot 500 mm afhankelijk van de dikte."
+      },
+      {
+        "q": "Welk ankertype is het best voor keramische vezelisolatie?",
+        "a": "Stiften zijn de standaardkeuze voor keramische vezeldekens en -modules. Ze worden op de mantel gelast, de vezel wordt erop geprikt en vastgezet met ringen of clips. De legering hangt af van de temperatuur aan de stift: SS 304 tot ongeveer 816 °C, SS 310S tot ongeveer 927 °C en daarboven Inconel 601."
+      }
+    ],
+    "ctaTitle": "Zullen wij uw verankeringsontwerp controleren?",
+    "ctaText": "Stuur het bekledingsontwerp, de temperaturen en de tekeningen; wij adviseren ankertype, legering en patroon en offreren met EN 10204 3.1-certificaten en PMI-rapporten.",
+    "ctaRfq": "Offerte aanvragen",
+    "ctaContact": "Neem contact op"
   },
   "swPage": {
     "metaTitle": "Stiftlassen voor vuurvaste ankers | Santura Engineering",

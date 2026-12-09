@@ -17,7 +17,7 @@ function entries(build: (locale: string) => Alternates): MetadataRoute.Sitemap {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPaths = ['/', '/products', '/refractory-anchors', '/rfq', '/about', '/quality', '/contact', '/privacy-policy', '/disclaimer'];
+  const staticPaths = ['/', '/products', '/refractory-anchors', '/rfq', '/about', '/quality', '/contact', '/privacy-policy', '/disclaimer', '/industries/cement', '/industries/oil-gas', '/industries/steel', '/industries/power', '/industries/waste-to-energy', '/tools/anchor-weight-calculator', '/guides/alloy-comparison', '/guides/anchor-selection'];
   // "Coming soon" products are noindex, so they stay out of the sitemap.
   const productPaths = PRODUCTS.filter((p) => !p.comingSoon).map((p) => `/products/${p.slug}`);
   // Only services with real content are indexable; the rest are noindex placeholders.

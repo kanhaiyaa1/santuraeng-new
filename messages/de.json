@@ -145,6 +145,10 @@
     "names": {
       "AE": "Vereinigte Arabische Emirate",
       "SA": "Saudi-Arabien",
+      "KW": "Kuwait",
+      "QA": "Katar",
+      "OM": "Oman",
+      "BH": "Bahrain",
       "DE": "Deutschland",
       "TR": "Türkei",
       "BR": "Brasilien",
@@ -156,7 +160,13 @@
       "ES": "Spanien",
       "MX": "Mexiko",
       "GB": "Vereinigtes Königreich",
-      "CA": "Kanada"
+      "CA": "Kanada",
+      "US": "USA",
+      "AT": "Österreich",
+      "CZ": "Tschechien",
+      "SE": "Schweden",
+      "NO": "Norwegen",
+      "FI": "Finnland"
     },
     "languages": {
       "en": "Englisch",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} für {lining}. Nach Zeichnung gefertigt von Santura Engineering, Hersteller von Feuerfestankern in Mumbai, Indien.",
       "fibre": "{title} zur Verstärkung von Feuerfestmaterial, von Santura Engineering, Hersteller von Feuerfestankern und Stahlfasern in Mumbai, Indien.",
@@ -235,7 +246,6 @@
       "ceramic": "Keramik"
     },
     "description": "Beschreibung",
-    "technicalEnglish": "Technische Beschreibungen sind auf Englisch verfügbar.",
     "alloys": "Verfügbare Werkstoffe",
     "grade": "Werkstoff",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Verifizierte Referenzen in Europa",
     "referencesNote": "Lieferungen an Zementwerke, von jedem Kunden bestätigt.",
     "clientNoteConfirmed": "Lieferung vom Kunden bestätigt.",
-    "qualityTitle": "Qualitätsnachweise"
+    "qualityTitle": "Qualitätsnachweise",
+    "faqTitle": "Häufige Fragen",
+    "alsoSuppliedTitle": "Außerdem lieferbar für {country}",
+    "nearbyTitle": "Nachbarmärkte"
   },
   "contactPage": {
     "metaTitle": "Kontakt Santura Engineering | Hersteller von Feuerfestankern, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "Einen PMI-Prüfbericht mit den gemessenen Elementanteilen, die Bestätigung des Werkstoffs gegenüber der Spezifikation und die Rückverfolgbarkeit über die Schmelzennummer bis zum ursprünglichen Werkszeugnis."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Feuerfestanker für Zement & Kalk | Santura",
+    "metaDescription": "Feuerfestanker seit 1980 für Zementdrehöfen, Vorwärmer, Kalzinatoren und Kühler: V-, Y- und Wellanker, meist aus AISI 310. Export in über 25 Länder.",
+    "navLabel": "Zement- und Kalkindustrie",
+    "breadcrumb": "Zement & Kalk",
+    "eyebrow": "Branchen · Zement & Kalk",
+    "h1": "Feuerfestanker für Zementdrehöfen, Vorwärmertürme, Kühler und Kalzinatoren",
+    "subheading": "Zementwerke setzen verankerte Feuerbetonauskleidungen von den Vorwärmerzyklonen bis zur Ofenhaube und zum Klinkerkühler ein. Wir fertigen V-, Y-, Well- und Steinhalteanker für Zement- und Kalkwerke, überwiegend aus AISI 310 mit Abnahmeprüfzeugnis EN 10204 3.1, und exportieren seit 1980 in über 25 Länder.",
+    "ctaHero": "Angebot für Zementwerksanker anfordern",
+    "whyTitle": "Warum Zementwerke Feuerfestanker brauchen",
+    "why": [
+      "Ein Zementdrehofen ist ein rotierendes Stahlrohr, typischerweise 50–100 m lang und 4–6 m im Durchmesser, in dem Rohmehl bei Materialtemperaturen von bis zu etwa 1.450 °C zu Klinker gebrannt wird. Davor erhitzen und entsäuern ein Zyklonvorwärmer und ein Kalzinator das Rohmehl; danach gewinnt ein Rostkühler Wärme aus dem Klinker zurück. Jedes dieser Aggregate ist feuerfest ausgekleidet, um den Stahlmantel zu schützen und die Wärme im Prozess zu halten.",
+      "Steinauskleidungen halten durch ihre eigene Geometrie, monolithische Feuerbetonauskleidungen dagegen nicht: Sie werden über Metallanker, die auf den Mantel geschweißt sind, befestigt. Feuerbeton wird überall dort eingesetzt, wo die Form komplex ist oder die Einbauzeit zählt – in Zyklonen, Kalzinatoren, Steig- und Tertiärluftleitungen, am Ofeneinlauf und -auslauf, in der Ofenhaube sowie an Wänden und Decke des Kühlers. Ersatzbrennstoffe wie Altreifen, aufbereitete Abfälle und Biomasse erhöhen die chemische Belastung dieser Auskleidungen, vor allem im Kalzinator und in den unteren Zyklonen.",
+      "Versagt eine Auskleidung, überhitzt der Mantel – sichtbar als Hot Spots am Ofen oder Gehäuse – und die Anlage muss meist abgestellt werden. Ankerkonstruktion, Werkstoff, Abstand und Montage gehören zu den ersten Punkten, die Feuerfestingenieure nach einem Schaden prüfen; deshalb legen Zementwerksspezifikationen sie genau fest."
+    ],
+    "zonesTitle": "Wo Anker im Zementwerk eingesetzt werden",
+    "zonesIntro": "Typische Bedingungen je Anlagenbereich. Die Temperaturen sind ungefähre Gas- oder Materialtemperaturen und hängen von Ofenbauart, Brennstoff und Leistung ab; an der Ankerspitze innerhalb der Auskleidung ist die Temperatur deutlich niedriger. Die endgültige Ankerauslegung folgt der Auskleidungsspezifikation des Feuerfestlieferanten.",
+    "labels": {
+      "temp": "Typische Temperatur",
+      "lining": "Auskleidung",
+      "stress": "Hauptbelastungen",
+      "anchor": "Ankertypen",
+      "alloy": "Übliche Legierung",
+      "notes": "Hinweise"
+    },
+    "zones": [
+      {
+        "name": "Vorwärmerturm (Zyklonstufen 1–5)",
+        "temp": "Etwa 300–900 °C, von der obersten zur untersten Stufe steigend",
+        "lining": "Feuerbetone: Schamotte in den oberen Zyklonen, tonerdereiche und alkalibeständige Sorten weiter unten",
+        "stress": "Abrieb durch Rohmehl, Alkali- und Schwefelangriff, Temperaturwechsel",
+        "anchor": "V-Anker an Zyklonwänden; Y-Anker an Zyklondecken und anderen Überkopfbereichen",
+        "alloy": "AISI 304 in den kühleren oberen Stufen; AISI 310 in den unteren Stufen und in alkalireichen Bereichen",
+        "notes": "Zyklondecken sind Überkopfeinbauten, bei denen die Anker das Gewicht des Feuerbetons tragen; Ankerform und -abstand sind daher entscheidend. Der Abstand wird durch die Auskleidungsplanung festgelegt und liegt häufig bei 200–300 mm."
+      },
+      {
+        "name": "Kalzinator und Steigleitung",
+        "temp": "Etwa 850–1.100 °C",
+        "lining": "Hochtonerdehaltige Feuerbetone, oft alkalibeständig oder mit Siliciumcarbid",
+        "stress": "Alkali-, Schwefel- und Chlorangriff, verstärkt durch Ersatzbrennstoffe; hohe Temperatur",
+        "anchor": "Gewellte V-Anker, gewellte H-Anker oder Y-Anker für dichte Feuerbetone",
+        "alloy": "AISI 310; 253MA oder höhere Legierungen an Brennern, wenn die Spezifikation es verlangt",
+        "notes": "Der Kalzinator verbrennt einen großen Teil des Brennstoffs, typischerweise rund 60 %. Feuerbetonauskleidungen werden in Kalzinatoren und Steigleitungen bevorzugt, weil sie sich im Stillstand schnell einbauen lassen."
+      },
+      {
+        "name": "Tertiärluftleitung",
+        "temp": "Etwa 800–1.000 °C",
+        "lining": "Abriebfeste Feuerbetone",
+        "stress": "Starker Abrieb durch Klinkerstaub, besonders an Bögen und Klappen",
+        "anchor": "V-Anker in geraden Abschnitten; gewellte Anker an Bögen, Klappen und anderen Verschleißzonen",
+        "alloy": "AISI 310",
+        "notes": "Die Leitung führt Heißluft von der Ofenhaube oder dem Kühler zum Kalzinator. Wegen der Klinkerstaubfracht ist die Abriebfestigkeit das wichtigste Auswahlkriterium."
+      },
+      {
+        "name": "Ofeneinlauf und Ofenauslauf",
+        "temp": "Einlauf etwa 900–1.100 °C; Auslauf etwa 1.000–1.200 °C",
+        "lining": "Feuerbeton am Einlaufkonus, am Auslauf und am Auslaufring; Steine entlang des Ofens",
+        "stress": "Temperaturwechsel, mechanische Belastung durch Drehung und Mantelovalität, Alkaliangriff am Einlauf",
+        "anchor": "V- oder Y-Anker in den Feuerbetonbereichen; schwere Anker in dichten Feuerbetonsegmenten am Auslaufring",
+        "alloy": "AISI 310",
+        "notes": "Nur die mit Feuerbeton ausgekleideten Ofenbereiche verwenden Metallanker. Die ausgemauerten Übergangs- und Sinterzonen werden nicht verankert (siehe nächster Abschnitt)."
+      },
+      {
+        "name": "Ofenhaube und Auslaufring",
+        "temp": "Etwa 1.000–1.400 °C an der Heißseite",
+        "lining": "Hochtonerde- oder siliciumcarbidhaltige Feuerbetone; bei manchen Bauarten Steine",
+        "stress": "Thermoschock, Abrieb durch fallenden Klinker und Staub, chemischer Angriff",
+        "anchor": "Y-Anker, gewellte V- und H-Anker; Steinhalter bei ausgemauerten Wänden",
+        "alloy": "AISI 310; höhere Legierungen wie 253MA oder Inconel 601 nur, wenn die Spezifikation es verlangt",
+        "notes": "Haube und Auslaufring am Ofenaustrag gehören zu den anspruchsvollsten Bereichen im Werk und werden oft mit Fertigteilen oder individuellen Anker-Feuerbeton-Systemen ausgekleidet."
+      },
+      {
+        "name": "Klinkerkühler",
+        "temp": "Bis etwa 1.200 °C im heißen Teil; unter etwa 400 °C im kalten Teil",
+        "lining": "Feuerbetone an Wänden und Decke; bei manchen Bauarten Steine oder Fertigteile",
+        "stress": "Schnelle Temperaturwechsel, Thermoschock, Klinkerabrieb",
+        "anchor": "V-Anker an Wänden; Y-Anker an der Decke und anderen Überkopfpositionen",
+        "alloy": "AISI 310 im heißen Teil; AISI 304 ist im kalten Teil möglich",
+        "notes": "Kühlerdecken sind eine häufige Schadensstelle: Staubablagerungen auf der Decke und unterschiedliche Wärmedehnung von Anker, Mantel und Feuerbeton erhöhen Ankertemperatur und Belastung. Richtige Legierung und richtiger Abstand sind hier am wichtigsten."
+      }
+    ],
+    "kilnTitle": "Im Drehofen: wo Anker eingesetzt werden und wo nicht",
+    "kilnIntro": "Der größte Teil der Ofenlänge ist ausgemauert. Metallanker werden nur in den Feuerbetonbereichen an beiden Enden verwendet.",
+    "kilnCols": {
+      "zone": "Ofenzone",
+      "temp": "Typische Temperatur",
+      "lining": "Auskleidung",
+      "anchors": "Metallanker"
+    },
+    "kiln": [
+      {
+        "zone": "Einlaufkonus und Einlaufzone",
+        "temp": "Etwa 900–1.100 °C",
+        "lining": "Feuerbeton",
+        "anchors": "Ja: V- oder Y-Anker"
+      },
+      {
+        "zone": "Obere Übergangszone",
+        "temp": "Etwa 1.100–1.300 °C",
+        "lining": "Steine",
+        "anchors": "Nein"
+      },
+      {
+        "zone": "Sinterzone",
+        "temp": "Material bis etwa 1.450 °C",
+        "lining": "Magnesia- oder Magnesia-Spinell-Steine",
+        "anchors": "Nein: jenseits der Grenze jeder Ankerlegierung"
+      },
+      {
+        "zone": "Untere Übergangszone",
+        "temp": "Etwa 1.100–1.350 °C",
+        "lining": "Steine",
+        "anchors": "Nein"
+      },
+      {
+        "zone": "Auslauf und Auslaufring",
+        "temp": "Etwa 1.000–1.200 °C",
+        "lining": "Feuerbeton oder Fertigteilsegmente",
+        "anchors": "Ja: schwere Anker"
+      }
+    ],
+    "kilnNote": "Die Sinterzone hat keine Metallanker. Ihre Ausmauerung wird durch die Ringgeometrie des Ofenmantels gehalten; Metallanker gibt es nur dort, wo Feuerbeton eingebaut ist.",
+    "selectionTitle": "Auswahl des Ankertyps",
+    "selectionCols": {
+      "type": "Ankertyp",
+      "product": "Produkt",
+      "bestFor": "Geeignet für",
+      "alloys": "Übliche Legierungen",
+      "advantage": "Warum er eingesetzt wird"
+    },
+    "selection": {
+      "v": {
+        "type": "V-Anker",
+        "bestFor": "Zyklonwände, gerade Abschnitte der Tertiärluftleitung, Kühlerwände",
+        "advantage": "Einfach, wirtschaftlich und schnell zu schweißen; für leichte bis sehr dichte Feuerbetone"
+      },
+      "corrugatedV": {
+        "type": "Gewellter runder V-Anker",
+        "bestFor": "Kalzinatorwände, Leitungsbögen, Ofeneinlauf",
+        "advantage": "Gewellte Schenkel greifen in dichten Feuerbeton und widerstehen dem Herausziehen bei Temperaturwechseln; für Bolzenschweißen geeignet"
+      },
+      "flatY": {
+        "type": "Flacher Y-Anker",
+        "bestFor": "Zyklondecken, Kühlerdecken und andere Überkopfpositionen",
+        "advantage": "Flache, nach dem Schweißen aufgebogene Zinken halten Feuerbeton gut über Kopf"
+      },
+      "splitY": {
+        "type": "Geschlitzter Y-Anker",
+        "bestFor": "Allgemeine Feuerbetonbereiche, Leitungen, Vorwärmer- und Kühlerwände",
+        "advantage": "Der meistverwendete Feuerbetonanker für leichte bis dichte Feuerfestmassen; für Bolzen- und Pistolenschweißen geeignet"
+      },
+      "h": {
+        "type": "Gewellter H-Anker",
+        "bestFor": "Dichter Feuerbeton in hoch belasteten Bereichen wie der Ofenhaube",
+        "advantage": "Für Handschweißung ausgelegt; die Wellung verbessert den Halt in dichten Feuerbetonen"
+      },
+      "bullhorn": {
+        "type": "Gewellter Bullhorn-Anker",
+        "bestFor": "Leichte und mittelschwere Feuerbetone in Leitungen und Gehäusen",
+        "advantage": "Ein in Zementwerken weit verbreiteter gewellter Anker; einige Ausführungen eignen sich zum Bolzenschweißen"
+      },
+      "brick": {
+        "type": "Steinhalter, Krallen und Klammern",
+        "bestFor": "Ausgemauerte Wände in Vorwärmer, Ofenhaube und Kühler",
+        "advantage": "Tragen und halten Steinauskleidungen; nach der Steingeometrie gefertigt"
+      }
+    },
+    "alloyTitle": "Legierungen und Temperaturen",
+    "alloyCols": {
+      "grade": "Legierung",
+      "temp": "Ca. Höchsttemperatur an der Ankerspitze",
+      "use": "Typischer Einsatz im Zementwerk"
+    },
+    "alloyUse": {
+      "304": "Obere Vorwärmerzyklone, kalter Kühlerteil",
+      "309": "Mittlere Temperaturen, wenn spezifiziert",
+      "310": "Die Standardlegierung für Zementwerksanker: untere Zyklone, Kalzinator, Leitungen, Ofeneinlauf und -auslauf, Haube, heißer Kühlerteil",
+      "601": "Nur in Ausnahmefällen, wenn die Spezifikation eine Nickellegierung verlangt",
+      "253MA": "Heiße, oxidierende Bereiche, in denen mehr Oxidations- und Kriechbeständigkeit als bei 310 gefragt ist"
+    },
+    "alloyNote": "Ungefähre Höchsttemperaturen an der Ankerspitze im Dauerbetrieb nach veröffentlichten Richtlinien zur Feuerfestverankerung. Die Spitze ist wegen des Temperaturgefälles in der Auskleidung deutlich kühler als die Heißseite; deshalb halten AISI-310-Anker auch in Bereichen, deren Heißseite über 927 °C liegt. Zementwerke achten auf die Kosten und verwenden 310 überall dort, wo es ausreicht; die Wärmeberechnung des Auskleidungsplaners legt die endgültige Werkstoffsorte fest.",
+    "limeTitle": "Kalköfen",
+    "lime": [
+      "Drehrohr-Kalköfen nutzen dieselben Aggregate wie Zementöfen in kleinerem Maßstab: Vorwärmer oder Einlaufbereich, Drehofen, Ofenhaube und Kühler. Die Brenntemperaturen liegen unter denen für Klinker. Feuerbeton wird an Einlauf, Auslauf und Haube eingesetzt und mit denselben V- und Y-Ankern gehalten, typischerweise AISI 310 in heißen und AISI 304 in kühleren Bereichen.",
+      "Schachtkalköfen haben einen feststehenden Mantel, ihre Anker tragen also keine Last aus der Drehung. Ihre mehrschichtigen Auskleidungen verwenden verankerten Feuerbeton dort, wo die Auskleidungsplanung es vorsieht, etwa an Übergängen und Öffnungen; wir liefern Anker nach der Zeichnung des Ofenbauers."
+    ],
+    "whyUsTitle": "Warum Zementwerke mit Santura arbeiten",
+    "whyUs": [
+      {
+        "title": "Anker seit 1980",
+        "text": "Feuerfestanker sind seit über vier Jahrzehnten unser Kernprodukt, und Zementwerke gehören zu unseren wichtigsten Märkten."
+      },
+      {
+        "title": "Europäische Zementreferenzen",
+        "text": "Wir haben CEMEX in Kroatien (Lieferungen für Ofenrevisionen, 2024–2026), Spanien (Werk Alcanar) und Tschechien (Instandhaltung und Neuzustellung) beliefert."
+      },
+      {
+        "title": "Alle Bereiche aus einer Hand",
+        "text": "V-, Y-, Well-, H- und Bullhorn-Anker, Steinhalter und Edelstahlfasern aus Kohlenstoffstahl, 304, 309, 310, 253MA und Nickellegierungen wie Inconel 601."
+      },
+      {
+        "title": "Nach Ihrer Zeichnung gefertigt",
+        "text": "Sonderhöhen, Schenkellängen, Zinkenwinkel und Fußformen für bestimmte Zyklon-, Kalzinator- oder Kühlerbauarten."
+      },
+      {
+        "title": "Zertifiziertes Material",
+        "text": "Originale Abnahmeprüfzeugnisse EN 10204 3.1 und PMI-Prüfung der Legierung bei jedem Auftrag."
+      }
+    ],
+    "moreTitle": "Verwandte Produkte",
+    "allAnchors": "Alle Feuerfestanker",
+    "steelFibres": "Stahlfasern für Feuerbetone",
+    "countriesTitle": "Zementmärkte, die wir beliefern",
+    "countriesText": "Länderseiten mit den Zementherstellern vor Ort, Versandwegen und Dokumentation:",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Welche Ankertypen werden in Vorwärmerzyklonen von Zementöfen eingesetzt?",
+        "a": "An den Zyklonwänden werden V-Anker verwendet, an Zyklondecken und anderen Überkopfbereichen Y-Anker, weil der Anker dort das Gewicht des Feuerbetons trägt. AISI 304 ist in den kühleren oberen Stufen üblich, AISI 310 in den unteren Stufen und bei starkem Alkaliangriff. Der Abstand folgt der Auskleidungsplanung und liegt je nach Feuerbetondichte und Auskleidungsdicke häufig bei 200–300 mm."
+      },
+      {
+        "q": "Warum gibt es in der Sinterzone des Zementofens keine Metallanker?",
+        "a": "Die Materialtemperatur in der Sinterzone erreicht etwa 1.450 °C, die Flammentemperatur liegt weit darüber – jenseits der Einsatzgrenze jeder praxistauglichen Ankerlegierung; selbst Inconel 601 ist auf etwa 1.093 °C begrenzt. Die Zone ist mit Magnesia- oder Magnesia-Spinell-Steinen ausgemauert, die durch die Ringgeometrie des Ofenmantels gehalten werden. Metallanker werden nur dort eingesetzt, wo Feuerbeton eingebaut ist, vor allem am Ofeneinlauf, am Auslauf und am Auslaufring."
+      },
+      {
+        "q": "Was führt zum Versagen von Feuerfestankern in Klinkerkühlern?",
+        "a": "Häufige Ursachen sind die Überhitzung der Anker, etwa wenn sich Staub auf der Kühlerdecke ablagert und die Temperatur von Auskleidung und Mantel erhöht, unterschiedliche Wärmedehnung von Anker, Mantel und Feuerbeton, ein für den Feuerbeton ungeeigneter Abstand sowie chemischer Angriff. AISI 310 statt 304 im heißen Teil und die Einhaltung der Abstände des Auskleidungsplaners verlängern die Lebensdauer der Anker."
+      },
+      {
+        "q": "Welche Legierung eignet sich für Anker in Zementkalzinatoren?",
+        "a": "AISI 310 (etwa 25 % Chrom und 20 % Nickel) ist die Standardwahl, mit einer maximalen Temperatur an der Ankerspitze von etwa 927 °C im Dauerbetrieb. Kalzinatoren arbeiten bei etwa 850–1.100 °C, und Ersatzbrennstoffe verstärken den Alkali-, Schwefel- und Chlorangriff. Wo die Spezifikation an Brennern mehr Reserve verlangt, werden höhere Legierungen wie 253MA eingesetzt. Gewellte Profile werden bevorzugt, weil sie sich besser mit den dichten Hochtonerde-Feuerbetonen im Kalzinator verzahnen."
+      },
+      {
+        "q": "Liefert Santura Anker für Kalköfen?",
+        "a": "Ja. Drehrohr-Kalköfen verwenden in den mit Feuerbeton ausgekleideten Bereichen an Einlauf, Auslauf und Haube dieselben V- und Y-Ankersysteme wie Zementöfen, typischerweise aus AISI 310 und AISI 304; für Schachtkalköfen liefern wir Anker nach der Zeichnung des Ofenbauers. Jeder Auftrag wird mit Abnahmeprüfzeugnissen EN 10204 3.1 geliefert."
+      }
+    ],
+    "ctaTitle": "Planen Sie einen Ofenstillstand oder eine Neuzustellung?",
+    "ctaText": "Senden Sie uns Ihre Zeichnung, Auskleidungsspezifikation oder Ankerliste, und wir bieten die Anker mit Werkstoff, Mengen und Liefertermin an.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt aufnehmen"
+  },
+  "oilGasPage": {
+    "metaTitle": "Feuerfestanker für Öl & Gas | Santura",
+    "metaDescription": "Feuerfestanker seit 1980 für Raffinerien, FCC-Anlagen, Röhrenöfen, Claus-Anlagen und Cracker: V-, Y-, Well- und Faserstiftanker. Export in 25+ Länder.",
+    "navLabel": "Öl- und Gasindustrie",
+    "breadcrumb": "Öl & Gas",
+    "eyebrow": "Branchen · Öl & Gas",
+    "h1": "Feuerfestanker für Ölraffinerien, Petrochemieanlagen und Gasaufbereitung",
+    "subheading": "FCC-Anlagen, Röhrenöfen, Schwefelrückgewinnungsanlagen, Reformer und Cracker sind auf verankerte Feuerfestauskleidungen angewiesen. Wir fertigen V-, Y-, Well- und Faserstiftanker sowie Ofenbauteile nach Ihrer Projektspezifikation, mit Abnahmeprüfzeugnissen EN 10204 3.1 und PMI-Berichten, und exportieren seit 1980 in über 25 Länder.",
+    "ctaHero": "Angebot für Öl- und Gasanker anfordern",
+    "whyTitle": "Warum Öl- und Gasanlagen Feuerfestanker brauchen",
+    "why": [
+      "Eine Raffinerie, ein Petrochemiewerk oder eine Gasaufbereitung betreibt Dutzende feuerfest ausgekleidete Behälter, Öfen, Kanäle und Transferleitungen. Ihre Auskleidungen sind hohen Temperaturen, Erosion durch Katalysator- und Kokspartikel sowie korrosiven Atmosphären mit Wasserstoff und Schwefelverbindungen ausgesetzt. Die Auskleidung schützt den Stahlmantel und hält das Gehäuse kühl; versagt sie, reichen die Folgen von Hot Spots und Energieverlust bis zum ungeplanten Stillstand.",
+      "Monolithische gegossene und gespritzte Auskleidungen werden über Metallanker gehalten, die auf das Gehäuse geschweißt sind. Keramikfasermatten und -module in Röhrenöfen werden mit aufgeschweißten Stiften und Bolzen befestigt. Steinauskleidungen, etwa die Heißseite eines Claus-Reaktionsofens, liegen auf einer verankerten Feuerbeton-Hinterschicht. Manche erosionsbeständigen Auskleidungen in FCC-Anlagen und Abhitzekesselkammern verwenden statt Einzelankern Hexmesh.",
+      "Ankerwerkstoff, Form, Abstand und Schweißung sind in der Projektspezifikation festgelegt, meist auf Grundlage von API 936 und den Normen des Betreibers oder Lizenzgebers. Die meisten Anker werden für geplante Turnarounds beschafft, mit festen Lieferterminen, und jeder Anker muss mit seiner Werkstoffdokumentation eintreffen."
+    ],
+    "unitsTitle": "Wo Anker in Raffinerien und Petrochemieanlagen eingesetzt werden",
+    "unitsIntro": "Typische Bedingungen je Anlage. Die Temperaturen sind ungefähre Prozess- oder Rauchgastemperaturen und hängen von Auslegung und Betrieb ab; an der Ankerspitze innerhalb der Auskleidung ist die Temperatur deutlich niedriger. Die endgültige Ankerauslegung folgt der Auskleidungsspezifikation.",
+    "cols": {
+      "component": "Bauteil",
+      "temp": "Typische Temperatur",
+      "lining": "Auskleidung",
+      "anchors": "Anker"
+    },
+    "units": [
+      {
+        "name": "Fluid Catalytic Cracking (FCC-Anlage)",
+        "intro": "Die FCC-Anlage verwendet mehr Kombinationen von Feuerfestmaterialien als jede andere Raffinerieanlage. Erosion durch den umlaufenden Katalysator ist die Hauptursache für Verschleiß, daher steht bei der Ankerwahl der Halt im dichten Feuerbeton an erster Stelle.",
+        "rows": [
+          {
+            "component": "Riser und Reaktor",
+            "temp": "Prozess etwa 500–550 °C; Katalysator kommt mit etwa 650–760 °C aus dem Regenerator",
+            "lining": "Erosionsbeständiger dichter Feuerbeton; Dämmhinterschicht bei Zweischichtbauweise",
+            "anchors": "Gewellte V-Anker oder Hexmesh für die Verschleißschicht; V-Anker für die Dämmschicht; AISI 304 oder 310"
+          },
+          {
+            "component": "Regenerator",
+            "temp": "Etwa 650–760 °C; höher bei Nachverbrennung",
+            "lining": "Erosionsbeständige und dämmende Feuerbetone",
+            "anchors": "V- und gewellte V-Anker an Wänden; Y-Anker an Kuppel und Überkopfbereichen; AISI 310"
+          },
+          {
+            "component": "Zyklone",
+            "temp": "Etwa 650–760 °C im Regenerator",
+            "lining": "Dünne Verschleißauskleidung auf gekrümmten Flächen",
+            "anchors": "Meist Hexmesh; Einzelanker für kleine Radien, wo die Auslegung es zulässt"
+          },
+          {
+            "component": "Standrohre und Transferleitungen",
+            "temp": "Etwa 500–760 °C",
+            "lining": "Erosionsbeständiger Feuerbeton",
+            "anchors": "Gewellte V-Anker oder Hexmesh; AISI 310"
+          },
+          {
+            "component": "Rauchgaskanäle und Schieber",
+            "temp": "Etwa 300–700 °C",
+            "lining": "Dämmbeton; erosionsbeständig bei hoher Geschwindigkeit",
+            "anchors": "V-Anker; AISI 304 in kühleren Kanälen, AISI 310 nahe dem Regenerator"
+          }
+        ],
+        "notes": [
+          "Nachverbrennung im Regenerator kann die Temperatur über den Auslegungswert heben, daher braucht die Ankerlegierung Reserve.",
+          "FCC-Turnarounds sind kurz; die Anker müssen vollständig, nach Bereichen sortiert und dokumentiert eintreffen."
+        ]
+      },
+      {
+        "name": "Röhrenöfen und Prozessöfen",
+        "intro": "Rohöl-, Vakuum-, Coker-, Visbreaker-, Hydrotreater- und Hydrocracker-Öfen werden nach API 560 gebaut. Ihre Auskleidungen bestehen aus Keramikfaser, Feuerbeton, Feuerleichtsteinen oder einer Kombination.",
+        "rows": [
+          {
+            "component": "Strahlungswände",
+            "temp": "Etwa 800–1.100 °C an der Heißseite",
+            "lining": "Keramikfasermatten oder -module; Feuerbeton; Feuerleichtsteine mit Hinterschicht",
+            "anchors": "Aufgeschweißte Faserstifte mit Klemmscheiben, Gewindebolzen für Module oder V-Anker für Feuerbeton; AISI 304 oder 310"
+          },
+          {
+            "component": "Boden",
+            "temp": "Etwa 800–1.000 °C",
+            "lining": "Feuerbeton, oft mit dichter Heißschicht, oder Steine",
+            "anchors": "V-Anker in den Feuerbetonschichten"
+          },
+          {
+            "component": "Decke und Gewölbe",
+            "temp": "Etwa 800–1.100 °C",
+            "lining": "Keramikfasermodule oder Feuerbeton",
+            "anchors": "Modulbolzen oder Y-Anker bei Feuerbeton über Kopf; AISI 310 im heißen Betrieb"
+          },
+          {
+            "component": "Konvektionsteil, Rauchgaskanal und Kamin",
+            "temp": "Etwa 200–600 °C",
+            "lining": "Dämmbeton oder Keramikfaser",
+            "anchors": "V-Anker oder Faserstifte; AISI 304 genügt meist"
+          }
+        ],
+        "notes": [
+          "Brennersteine sind Formteile, die durch die Brennerkonstruktion gehalten werden, nicht durch Drahtanker.",
+          "Öfen mit Schwerölfeuerung bilden Vanadium- und Natriumasche, die Feuerfestmaterial und Metallteile bei hoher Temperatur angreift.",
+          "Die Ankeranordnung darf keine Wärmebrücken bilden, die das Gehäuse überhitzen."
+        ]
+      },
+      {
+        "name": "Schwefelrückgewinnung (Claus-Anlage)",
+        "intro": "Der Reaktionsofen der Claus-Anlage gehört zu den anspruchsvollsten Feuerfestanwendungen in Raffinerien und Gasanlagen; ein Auskleidungsversagen kann Schwefelwasserstoff und Schwefeldioxid freisetzen.",
+        "rows": [
+          {
+            "component": "Reaktionsofen (thermischer Reaktor)",
+            "temp": "Über etwa 1.100 °C; höher bei Sauerstoffanreicherung, über 1.500 °C möglich",
+            "lining": "Hochtonerdesteine an der Heißseite auf einer Dämmbeton-Hinterschicht",
+            "anchors": "Metallanker halten nur die Hinterschicht; die Steinauskleidung wird nicht verankert. Üblich ist AISI 310"
+          },
+          {
+            "component": "Abhitzekessel: Kammer und Rohrboden",
+            "temp": "Ofengas am Eintrittsrohrboden",
+            "lining": "Feuerbeton an Kammer und Rohrboden, Keramikhülsen in den Rohren",
+            "anchors": "V-Anker oder Hexmesh an der Kammer; Keramikhülsen schützen die Rohreintritte"
+          },
+          {
+            "component": "Nachverbrennung und Kamin",
+            "temp": "Etwa 650–1.000 °C",
+            "lining": "Feuerbeton, Steine oder Keramikfaser",
+            "anchors": "V- und Y-Anker für Feuerbeton, Faserstifte für Matten; AISI 310 in den heißen Zonen"
+          },
+          {
+            "component": "Konverter, Kondensatoren und ausgekleidete Leitungen",
+            "temp": "Etwa 200–350 °C",
+            "lining": "Dämmbeton, wo innen ausgekleidet",
+            "anchors": "V-Anker; AISI 304"
+          }
+        ],
+        "notes": [
+          "Schwefelverbindungen greifen Metalle bei hoher Temperatur an, und hoch nickelhaltige Legierungen sind anfällig für Sulfidierung. Die Ankerlegierung folgt der Spezifikation des Lizenzgebers oder Betreibers für die jeweilige Zone.",
+          "Sauerstoffanreicherung zur Kapazitätssteigerung erhöht die Ofentemperatur und die Anforderungen an das gesamte Auskleidungssystem."
+        ]
+      },
+      {
+        "name": "Reformer und Wasserstoffanlagen",
+        "intro": "Dampfreformer und Reformeröfen kombinieren einen großen Feuerraum mit innen isolierten Heißgasleitungen.",
+        "rows": [
+          {
+            "component": "Feuerraum des Reformers",
+            "temp": "Rauchgas etwa 900–1.000 °C",
+            "lining": "Keramikfasermodule oder -matten; Dämmbeton oder Feuerleichtsteine",
+            "anchors": "Faserstifte und Modulbolzen; V-Anker für Feuerbeton; AISI 310"
+          },
+          {
+            "component": "Austrittssammler und Transferleitungen zum Abhitzekessel",
+            "temp": "Wasserstoffreiches Prozessgas, etwa 800–950 °C",
+            "lining": "Dichter, kieselsäurearmer, wasserstoffbeständiger Feuerbeton",
+            "anchors": "V- oder gewellte V-Anker; AISI 310 oder nach Spezifikation"
+          },
+          {
+            "component": "Rauchgaskanäle",
+            "temp": "Etwa 300–1.000 °C",
+            "lining": "Dämmbeton oder Keramikfaser",
+            "anchors": "V-Anker und Faserstifte"
+          }
+        ],
+        "notes": [
+          "Übergänge zwischen Sammlern, Transferleitungen und Kessel unterliegen unterschiedlicher Wärmedehnung; Ankeranordnung und Dehnfugen folgen den Details des Auskleidungsplaners."
+        ]
+      },
+      {
+        "name": "Ethylen-Cracker und petrochemische Öfen",
+        "intro": "Steamcracker-Öfen haben einige der höchsten Feuerraumtemperaturen der Prozessindustrie.",
+        "rows": [
+          {
+            "component": "Feuerraum des Spaltofens",
+            "temp": "Etwa 1.000–1.200 °C",
+            "lining": "Keramikfasermodule, Feuerleichtsteine oder Feuerbeton",
+            "anchors": "Modulbolzen und Faserstifte; V-Anker für Feuerbeton; AISI 310"
+          },
+          {
+            "component": "Eintritt des Spaltgaskühlers (TLE)",
+            "temp": "Spaltgas etwa 800–850 °C",
+            "lining": "Dichter erosionsbeständiger Feuerbeton",
+            "anchors": "V- oder gewellte V-Anker; AISI 310 oder 253MA nach Spezifikation"
+          },
+          {
+            "component": "Kanäle und Kamin",
+            "temp": "Etwa 200–500 °C",
+            "lining": "Dämmbeton oder Keramikfaser",
+            "anchors": "V-Anker oder Faserstifte; AISI 304"
+          }
+        ],
+        "notes": [
+          "Die Auskleidung am TLE-Eintritt ist ein regelmäßiges Instandhaltungsteil; ein haltbares Ankersystem verlängert die Intervalle zwischen den Neuzustellungen."
+        ]
+      }
+    ],
+    "hexmeshNote": "Hexmesh (Hexsteel) wird häufig für dünne Verschleißauskleidungen in FCC-Zyklonen sowie in manchen Transferleitungen und Kesselkammern vorgeschrieben. Wir stellen kein Hexmesh her. Wo die Auskleidung Einzelanker vorsieht, liefern wir gewellte V-Anker und andere Feuerbetonanker nach Zeichnung.",
+    "selectionTitle": "Auswahl des Ankertyps",
+    "selectionCols": {
+      "type": "Ankertyp",
+      "product": "Produkt",
+      "bestFor": "Geeignet für",
+      "alloys": "Übliche Legierungen",
+      "advantage": "Warum er eingesetzt wird"
+    },
+    "selection": {
+      "v": {
+        "type": "V-Anker",
+        "bestFor": "Feuerbetonwände von Öfen, Kanälen und Kaminen; Dämmhinterschichten; Claus-Konverter und Leitungen",
+        "advantage": "Der häufigste Feuerbetonanker in Raffinerien; einfach, wirtschaftlich und schnell zu schweißen"
+      },
+      "corrugatedV": {
+        "type": "Gewellter runder V-Anker",
+        "bestFor": "FCC-Verschleißauskleidungen, Transferleitungen, TLE-Eintritte, Claus-Hinterschicht",
+        "advantage": "Gewellte Schenkel greifen in dichten Feuerbeton und widerstehen dem Herausziehen bei Temperaturwechseln; für Bolzenschweißen geeignet"
+      },
+      "flatY": {
+        "type": "Flacher Y-Anker",
+        "bestFor": "Decken, Regeneratorkuppeln und andere Überkopf- oder dicke Feuerbetonauskleidungen",
+        "advantage": "Flache, nach dem Schweißen aufgebogene Zinken halten über Kopf zuverlässig"
+      },
+      "splitY": {
+        "type": "Geschlitzter Y-Anker",
+        "bestFor": "Ofenböden und -wände, Kanäle und Reformer-Feuerbeton",
+        "advantage": "Weit verbreitet für leichte bis dichte Feuerbetone; für Bolzen- und Pistolenschweißen geeignet"
+      },
+      "h": {
+        "type": "Gewellter H-Anker",
+        "bestFor": "Dichter Feuerbeton in hoch belasteten Bereichen",
+        "advantage": "Für Handschweißung ausgelegt; die Wellung verbessert den Halt in dichten Feuerbetonen"
+      },
+      "bullhorn": {
+        "type": "Gewellter Bullhorn-Anker",
+        "bestFor": "Ofenkästen und FCC-Gehäuse mit leichten und mittelschweren Feuerbetonen",
+        "advantage": "Gewellte Schenkel mit breitem Fuß; einige Ausführungen eignen sich zum Bolzenschweißen"
+      },
+      "fibre": {
+        "type": "Faserstifte, Gewindebolzen und Scheiben",
+        "bestFor": "Keramikfasermatten und -module in Röhrenöfen, Reformern und Crackern",
+        "advantage": "Aufgeschweißte Stifte mit Klemmscheiben, Gewindebolzen sowie Keramikhülsen und -scheiben für die heißesten Positionen"
+      },
+      "brick": {
+        "type": "Rückhalteanker und Steinhalter",
+        "bestFor": "Stein- und Leichtsteinwände in Öfen, Claus-Öfen und Nachverbrennungen",
+        "advantage": "Binden Steinwände an das Gehäuse zurück und tragen ihr Gewicht"
+      }
+    },
+    "alloyTitle": "Legierungen und Temperaturen",
+    "alloyCols": {
+      "grade": "Legierung",
+      "temp": "Ca. Höchsttemperatur an der Ankerspitze",
+      "use": "Typischer Einsatz in Öl und Gas"
+    },
+    "alloyUse": {
+      "304": "Kamine, Konvektionsteile, Claus-Konverter und -Kondensatoren, Dämmhinterschichten",
+      "309": "Mittlere Temperaturen, wenn spezifiziert",
+      "310": "Die übliche Wahl über etwa 800 °C: FCC-Anlagen, Strahlungsteile, Reformer und Cracker, Claus-Hinterschicht",
+      "601": "Ausnahmefälle in oxidierender Atmosphäre, wenn die Spezifikation eine Nickellegierung verlangt; keine Standardwahl in schwefelhaltiger Atmosphäre",
+      "253MA": "Heiße, oxidierende Positionen, an denen mehr Oxidations- und Kriechbeständigkeit als bei 310 gefragt ist"
+    },
+    "alloyNote": "Ungefähre Höchsttemperaturen an der Ankerspitze im Dauerbetrieb nach veröffentlichten Richtlinien zur Feuerfestverankerung. Die Spitze ist wegen des Temperaturgefälles in der Auskleidung deutlich kühler als die Heißseite. Die Atmosphäre zählt ebenso wie die Temperatur: Schwefelverbindungen, Vanadiumasche und reduzierende Bedingungen können eine Legierung ausschließen, die in sauberer, oxidierender Atmosphäre genügen würde. Auf Wunsch liefern wir auch 316, 321, 330 und Alloy 800.",
+    "standardsTitle": "Normen für die Feuerfestverankerung in Öl und Gas",
+    "standardsIntro": "Öl- und Gasprojekte legen Anker über wenige Branchen- und Werksnormen fest. Wir fertigen nach den Ankerzeichnungen, Werkstoffen und Prüfanforderungen der Spezifikation, die Sie uns senden.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Qualitätssicherung bei der Feuerfestmontage: Prüfung monolithischer Auskleidungen und Materialien einschließlich Anker. API zertifiziert außerdem einzelne Feuerfestprüfer nach API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Röhrenöfen für den allgemeinen Raffineriebetrieb, einschließlich Anforderungen an Feuerfestauskleidung und Verankerung von Ofengehäusen."
+      },
+      {
+        "code": "Saudi Aramco SAES-N-Reihe",
+        "text": "Die Feuerfestnormen von Saudi Aramco: SAES-N-100 für Feuerfestsysteme, weitere Normen für den Einbau von Feuerbetonen und extrem erosionsbeständigen Auskleidungen sowie Standardzeichnungen für Ankerdetails."
+      },
+      {
+        "code": "ADNOC-Normen",
+        "text": "Engineering-Normen und Projektspezifikationen der ADNOC-Gruppe, die Feuerfestsysteme und Ankerwerkstoffe für ADNOC-Anlagen festlegen."
+      },
+      {
+        "code": "Shell DEP und Lizenzgeberspezifikationen",
+        "text": "Shells Design and Engineering Practices und die Spezifikationen der Verfahrenslizenzgeber für FCC-, Reformer- und Claus-Anlagen legen Ankertypen, -raster und -werkstoffe fest."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: Einbaudetails für Feuerfestanker und Zubehör, mit Rastern für V-, Y- und Longhorn-Anker nach Auskleidungsdicke."
+      }
+    ],
+    "standardsNote": "Die Nennung einer Norm bedeutet keine Zulassung durch das herausgebende Unternehmen. Die Freigabe durch Betreiber und Auftragnehmer erfolgt projektbezogen.",
+    "accessoriesTitle": "Ofenbauteile, die wir ebenfalls fertigen",
+    "accessories": {
+      "tubeSupports": "Rohrstützen, Führungen und Hülsen",
+      "counterWeights": "Gegengewichtssysteme für Ofenrohre",
+      "doors": "Schau- und Beobachtungstüren",
+      "gaskets": "Keramikfaserdichtungen",
+      "pmi": "PMI-Prüfung von Legierungsteilen"
+    },
+    "whyUsTitle": "Warum Raffinerien und Auftragnehmer mit Santura arbeiten",
+    "whyUs": [
+      {
+        "title": "Anker seit 1980",
+        "text": "Feuerfestanker sind seit über vier Jahrzehnten unser Kernprodukt, für Öl- und Gasanlagen, Petrochemie und andere Hochtemperaturanlagen."
+      },
+      {
+        "title": "Raffineriereferenz",
+        "text": "Wir haben 2016 Feuerfestanker für die Isolierung von fünf Öfen im Grassroot-Refinery-Projekt von KNPC in Kuwait geliefert."
+      },
+      {
+        "title": "Alle Anlagen aus einer Hand",
+        "text": "Feuerbetonanker, Faserstifte und Bolzen, Rückhalteanker, Steinhalter und Ofenbauteile aus Kohlenstoffstahl, 304, 309, 310, 316, 321, 253MA und Nickellegierungen."
+      },
+      {
+        "title": "Nach Ihrer Spezifikation",
+        "text": "Ankerhöhen, Schenkellängen, Zinkenwinkel und Fußformen nach Projektzeichnung, auch für kleine Radien an Zyklonen und Stutzen."
+      },
+      {
+        "title": "Dokumentation für jedes Los",
+        "text": "Originale Abnahmeprüfzeugnisse EN 10204 3.1, PMI-Prüfung der Legierung und Maßprüfberichte, bereit für die Fremdabnahme."
+      }
+    ],
+    "allAnchors": "Alle Feuerfestanker",
+    "relatedIndustry": "Feuerfestanker für Zement- und Kalkwerke",
+    "countriesTitle": "Öl- und Gasmärkte, die wir beliefern",
+    "countriesText": "Länderseiten mit den Raffinerien und Gasanlagen vor Ort, Versandwegen und Dokumentation:",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Welche Ankertypen werden in FCC-Auskleidungen eingesetzt?",
+        "a": "Das hängt vom Bauteil ab. Erosionsbeständige Auskleidungen in Riser, Reaktor, Standrohren und Transferleitungen verwenden gewellte V-Anker oder Hexmesh, Dämmhinterschichten V-Anker, und die Regeneratorkuppel sowie andere Überkopfbereiche Y-Anker. Zyklone verwenden meist Hexmesh, weil ihre Auskleidungen dünn und ihre Flächen stark gekrümmt sind. AISI 310 ist die übliche Legierung für die heißen Teile der Anlage; der Regenerator arbeitet bei etwa 650–760 °C, bei Nachverbrennung auch darüber."
+      },
+      {
+        "q": "Welche Normen gelten für Feuerfestanker in Projekten von Saudi Aramco und ADNOC?",
+        "a": "Projekte von Saudi Aramco folgen der SAES-N-Reihe, beginnend mit SAES-N-100 für Feuerfestsysteme, zusammen mit Standardzeichnungen von Saudi Aramco für Ankerdetails. ADNOC-Anlagen folgen den Engineering-Normen und Projektspezifikationen der ADNOC-Gruppe. Beide werden meist zusammen mit API 936 für die Qualitätssicherung beim Einbau angewendet. Wir fertigen Anker nach den Zeichnungs- und Werkstoffanforderungen der Projektspezifikation, mit Zeugnissen EN 10204 3.1 und PMI-Berichten; die Zulassung als Lieferant erteilen Betreiber oder Auftragnehmer je Projekt."
+      },
+      {
+        "q": "Warum ist AISI 310 die übliche Ankerlegierung in Raffinerien?",
+        "a": "AISI 310 (etwa 25 % Chrom und 20 % Nickel) ist bis zu einer Ankerspitzentemperatur von etwa 927 °C oxidationsbeständig, behält seine Festigkeit bei Temperaturwechseln, lässt sich gut mit Bolzen- und Pistolenschweißgeräten verarbeiten und ist preislich angemessen. Daher ist sie über etwa 800 °C die übliche Wahl, während AISI 304 im kühleren Betrieb verwendet wird. In schwefelhaltiger Atmosphäre oder bei Schwerölfeuerung kann die Atmosphäre wichtiger sein als die Temperatur, und die Spezifikation kann eine andere Legierung verlangen."
+      },
+      {
+        "q": "Wie werden Röhrenöfen in Raffinerien verankert?",
+        "a": "Keramikfasermatten werden mit aufgeschweißten Stiften und Klemmscheiben gehalten, Fasermodule mit Bolzen und ihren eigenen Halteteilen. Feuerbetonauskleidungen verwenden V-Anker an Wänden und Böden und Y-Anker an Decken und anderen Überkopfpositionen. Steinwände werden an das Gehäuse zurückgebunden. AISI 304 ist in Konvektionsteilen und Kaminen üblich, AISI 310 in Strahlungsteilen. Die Öfen werden nach API 560 gebaut, und die Ankeranordnung darf das Gehäuse nicht überhitzen."
+      },
+      {
+        "q": "Liefern Sie Anker für Schwefelrückgewinnungsanlagen?",
+        "a": "Ja. Der Claus-Reaktionsofen hat meist eine Steinauskleidung an der Heißseite auf einer Dämmbeton-Hinterschicht; die Metallanker halten die Hinterschicht, nicht die Steine. Die Temperaturen liegen über etwa 1.100 °C, mit Sauerstoffanreicherung höher, und die Atmosphäre enthält Schwefelwasserstoff und Schwefeldioxid, daher folgt die Ankerlegierung der Spezifikation des Lizenzgebers oder Betreibers. Nachverbrennung, Abhitzekesselkammern, Konverter und ausgekleidete Leitungen verwenden je nach Temperatur V- und Y-Anker sowie Faserstifte aus AISI 304 oder 310."
+      }
+    ],
+    "ctaTitle": "Planen Sie einen Turnaround oder eine neue Anlage?",
+    "ctaText": "Senden Sie uns Ankerzeichnungen, Auskleidungsspezifikation oder Stückliste, und wir bieten mit Werkstoff, Mengen, Dokumentation und Liefertermin an.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt aufnehmen"
+  },
+  "steelPage": {
+    "metaTitle": "Feuerfestanker für Eisen & Stahl | Santura",
+    "metaDescription": "Feuerfestanker seit 1980 für EAF-Deckel, Pfannen, Tundishs, Hochofenrinnen, Wärmöfen und Koksöfen: V-, Y- und Wellanker. Export in über 25 Länder.",
+    "navLabel": "Eisen- und Stahlindustrie",
+    "breadcrumb": "Eisen & Stahl",
+    "eyebrow": "Branchen · Eisen & Stahl",
+    "h1": "Feuerfestanker für die Stahlerzeugung — Elektrolichtbogenofen, Pfanne, Tundish, Hochofen und Koksofen",
+    "subheading": "Deckel von Elektrolichtbogenöfen, Pfannen, Tundishs, Hochofenrinnen, Wärmöfen und Koksofentüren sind auf verankerte Feuerbeton-, Spritz- und Keramikfaserauskleidungen angewiesen. Wir fertigen V-, Y-, Well- und Faserstiftanker nach Ihren Zeichnungen, mit Abnahmeprüfzeugnissen EN 10204 3.1 und PMI-Berichten, und exportieren seit 1980 in über 25 Länder.",
+    "ctaHero": "Angebot für Stahlwerksanker anfordern",
+    "whyTitle": "Warum Stahlwerke Feuerfestanker brauchen",
+    "why": [
+      "Die Stahlerzeugung gehört zu den härtesten Einsatzbedingungen für Feuerfestmaterial. Elektrolichtbogenöfen erreichen etwa 1.800 °C, flüssiger Stahl wird in Pfannen bei etwa 1.550–1.700 °C transportiert, und jede Schmelze heizt die Auskleidungen erneut auf und kühlt sie wieder ab. Die Stahlindustrie ist der größte Verbraucher von Feuerfestmaterial, und ein integriertes Hüttenwerk oder Ministahlwerk betreibt Dutzende ausgekleideter Öfen, Gefäße, Rinnen und Kanäle.",
+      "Nicht jede Auskleidung wird verankert. Viele der heißesten Verschleißfutter sind Steinzustellungen, die durch die Gefäßform, durch Kühlplatten oder durch den Steinverband gehalten werden. Metallanker halten die monolithischen Auskleidungen: Feuerbeton- und Spritzmassen in Deckeln von Elektrolichtbogen- und Pfannenöfen, Abgassystemen, Pfannen-Sicherheitsfuttern, Tundish-Dauerfuttern, Hochofenrinnen und Heißwindleitungen, Wärmöfen und Koksofentüren sowie Keramikfaserauskleidungen in Wärm- und Wärmebehandlungsöfen.",
+      "Die meisten dieser Auskleidungen werden in festen Zyklen erneuert, von wenigen Wochen bei manchen Rinnenfuttern bis zu mehreren Jahren bei Ofendeckeln. Anker werden daher sowohl für Neuanlagen als auch für jede geplante Neuzustellung beschafft und müssen vollständig, nach Zeichnung und mit ihrer Werkstoffdokumentation vor Beginn des Stillstands eintreffen."
+    ],
+    "unitsTitle": "Wo Anker im Stahlwerk eingesetzt werden",
+    "unitsIntro": "Typische Bedingungen je Bereich. Die Temperaturen sind ungefähre Prozess- oder Heißseitentemperaturen und hängen von Auslegung und Betrieb ab; die Ankerspitze liegt hinter der Heißseite und ist deutlich kühler. Die endgültige Ankerauslegung folgt der Auskleidungsspezifikation.",
+    "cols": {
+      "component": "Bauteil",
+      "temp": "Typische Temperatur",
+      "lining": "Auskleidung",
+      "anchors": "Anker"
+    },
+    "units": [
+      {
+        "name": "Elektrolichtbogenofen und Pfannenofen",
+        "intro": "Wassergekühlte Paneele bedecken den Großteil von Wand und Deckel eines modernen Elektrolichtbogenofens. Verankertes Feuerfestmaterial konzentriert sich daher auf die Zonen, die nicht wassergekühlt werden können: das Deckelmittelstück um die Elektroden, Teile des Abgassystems und den Türbereich. Pfannenöfen haben einen ähnlichen Deckel mit feuerfestem Mittelstück.",
+        "rows": [
+          {
+            "component": "Deckelmittelstück (Delta) des Elektrolichtbogenofens",
+            "temp": "Ofentemperaturen bis etwa 1.800 °C; direkte Lichtbogenstrahlung und Spritzer",
+            "lining": "Vorgefertigtes Delta aus hochtonerdehaltigem Feuerbeton um die Elektrodenöffnungen",
+            "anchors": "V- oder Y-Anker im Fertigteil eingegossen oder am Deckelrahmen verschweißt; AISI 310, oder 253MA nach Spezifikation"
+          },
+          {
+            "component": "Abgassystem: Absetzkammer, Brennkammer und ausgekleidete Kanalabschnitte",
+            "temp": "Etwa 800–1.200 °C; staubbeladenes Gas",
+            "lining": "Erosionsbeständiger Feuerbeton",
+            "anchors": "V- oder gewellte V-Anker; AISI 310"
+          },
+          {
+            "component": "Schlackentürbereich und andere Feuerbetonflächen am Gefäß",
+            "temp": "Etwa 1.000–1.400 °C an der Heißseite",
+            "lining": "Feuerbeton oder Spritzmasse, wo die Auslegung es vorsieht",
+            "anchors": "V-Anker; AISI 310"
+          },
+          {
+            "component": "Deckelmittelstück des Pfannenofens",
+            "temp": "Lichtbogenstrahlung und Spritzer von Pfannenschlacke",
+            "lining": "Vorgefertigtes Feuerbeton-Mittelstück",
+            "anchors": "V- oder Y-Anker im Fertigteil; AISI 310"
+          }
+        ],
+        "notes": [
+          "Herd und Untergefäß sind mit Magnesiasteinen und Stampfmasse zugestellt, die nicht von Drahtankern gehalten werden.",
+          "Ein neuer Elektrolichtbogenofen braucht einen vollständigen Erstsatz Anker für Deckelmittelstück, Abgassystem und Nebenauskleidungen und danach bei jeder Neuzustellung weitere Sätze."
+        ]
+      },
+      {
+        "name": "Stahlgießpfannen",
+        "intro": "Die Pfanne bringt den flüssigen Stahl vom Ofen über die Sekundärmetallurgie zur Stranggießanlage. Ihre Auskleidung hat zwei Schichten: ein regelmäßig erneuertes Verschleißfutter und ein Sicherheits- oder Dauerfutter, das den Mantel deutlich länger schützt.",
+        "rows": [
+          {
+            "component": "Sicherheitsfutter",
+            "temp": "Hinter dem Verschleißfutter; am Mantel deutlich kühler",
+            "lining": "Feuerbeton oder Steine",
+            "anchors": "Ist das Sicherheitsfutter aus Feuerbeton, halten es am Mantel verschweißte V-Anker; AISI 304, oder 310 nach Spezifikation"
+          },
+          {
+            "component": "Verschleißfutter (Wand und Schlackenzone)",
+            "temp": "Etwa 1.550–1.700 °C im Kontakt mit Stahl und Schlacke",
+            "lining": "Magnesia-Kohlenstoff- oder Tonerde-Magnesia-Kohlenstoff-Steine",
+            "anchors": "Keine Drahtanker; das Steinfutter ist selbsttragend und wird am Rand gehalten"
+          },
+          {
+            "component": "Pfannenrand und Kopfring",
+            "temp": "Spritzer und Schlackenkontakt",
+            "lining": "Feuerbeton oder Fertigteile",
+            "anchors": "V-Anker; AISI 304 oder 310"
+          },
+          {
+            "component": "Pfannendeckel und Vorwärmhauben",
+            "temp": "Etwa 1.000–1.200 °C beim Vorwärmen",
+            "lining": "Feuerbeton oder Keramikfaser",
+            "anchors": "Y-Anker für Feuerbeton über Kopf, Faserstifte für Faserauskleidungen; AISI 310"
+          }
+        ],
+        "notes": [
+          "Spülsteine, Lochsteine und Prallplatten im Pfannenboden sind eingesetzte Fertigteile und werden nicht von Drahtankern gehalten.",
+          "Das Verschleißfutter wird viele Male erneuert, während Sicherheitsfutter und Anker bleiben; die Ankerqualität entscheidet daher über die Haltbarkeit des Sicherheitsfutters."
+        ]
+      },
+      {
+        "name": "Tundish und Stranggießen",
+        "intro": "Der Tundish verteilt den Stahl aus der Pfanne auf die Kokillen der Stranggießanlage. Sein Dauerfutter schützt den Mantel über viele Gießsequenzen; ein dünnes Verschleißfutter wird für jede Kampagne erneuert.",
+        "rows": [
+          {
+            "component": "Dauerfutter",
+            "temp": "Hinter dem Verschleißfutter; am Mantel deutlich kühler",
+            "lining": "Feuerbeton, teils Steine",
+            "anchors": "Am Mantel verschweißte V-Anker; AISI 304, oder 310 nach Spezifikation"
+          },
+          {
+            "component": "Verschleißfutter",
+            "temp": "Etwa 1.500–1.550 °C im Kontakt mit Stahl",
+            "lining": "Gespritzte oder trocken vibrierte Masse auf Magnesiabasis",
+            "anchors": "Keine Anker; die Schicht wird nach jeder Kampagne entfernt und erneuert"
+          },
+          {
+            "component": "Tundishdeckel",
+            "temp": "Etwa 800–1.200 °C an der Unterseite",
+            "lining": "Feuerbeton oder Keramikfaser",
+            "anchors": "Y-Anker für Feuerbeton über Kopf, sonst V-Anker; AISI 304 oder 310"
+          }
+        ],
+        "notes": [
+          "Prallplatten im Einlaufbereich des Pfannenstrahls werden durch Passung positioniert, nicht durch Drahtanker."
+        ]
+      },
+      {
+        "name": "Hochofen-Gießhalle und Heißwindsystem",
+        "intro": "Schacht, Rast und Gestell des Hochofens haben Stein- und Kohlenstoffauskleidungen, die von Kühlplatten (Staves) gekühlt werden; sie verwenden keine Drahtanker. Anker kommen in der Gießhalle sowie im Heißwind- und Gichtgassystem rund um den Ofen zum Einsatz.",
+        "rows": [
+          {
+            "component": "Hauptrinne und Eisenrinnen",
+            "temp": "Etwa 1.400–1.500 °C flüssiges Roheisen",
+            "lining": "Dichter Feuerbeton in einer Stahlrinne, auf einem Dauerfutter",
+            "anchors": "V- oder gewellte V-Anker, an der Rinne verschweißt; AISI 310"
+          },
+          {
+            "component": "Schlackenrinnen und Rinnenabdeckungen",
+            "temp": "Etwa 1.300–1.500 °C Schlacke; Abdeckungen über dem Strahl",
+            "lining": "Dichter Feuerbeton",
+            "anchors": "V-Anker; Y-Anker an der Unterseite der Abdeckungen; AISI 304 oder 310"
+          },
+          {
+            "component": "Winderhitzer, Heißwindleitung und Ringleitung",
+            "temp": "Heißwind etwa 1.100–1.300 °C",
+            "lining": "Steinfutter an der Heißseite mit Feuerbeton- oder Spritzdämmschichten am Mantel",
+            "anchors": "V-Anker in den Feuerbetonschichten; AISI 304 oder 310 je nach Position"
+          },
+          {
+            "component": "Gichtgassystem: Gasabzüge, Fallrohr und Staubsack",
+            "temp": "Etwa 200–500 °C",
+            "lining": "Feuerbeton, oft erosionsbeständig",
+            "anchors": "V-Anker; AISI 304"
+          }
+        ],
+        "notes": [
+          "Verschleißfutter von Rinnen werden in kurzen Abständen repariert oder neu gegossen; Anker für Rinnen sind daher ein regelmäßiger Instandhaltungsbedarf.",
+          "Das Gitterwerk der Winderhitzer besteht aus Steinen und hat keine Anker."
+        ]
+      },
+      {
+        "name": "Wärm- und Wärmebehandlungsöfen",
+        "intro": "Hubbalken-, Stoß- und Drehherdöfen erwärmen Brammen, Vorblöcke und Knüppel auf etwa 1.100–1.300 °C für das Walzen. Ihre großen Wände und Decken sind mit Keramikfasermodulen oder Feuerbeton ausgekleidet.",
+        "rows": [
+          {
+            "component": "Decke",
+            "temp": "Etwa 1.200–1.350 °C",
+            "lining": "Keramikfasermodule oder abgehängter Feuerbeton",
+            "anchors": "Modulbolzen für Faser; Y-Anker für Feuerbeton über Kopf; AISI 310"
+          },
+          {
+            "component": "Seitenwände",
+            "temp": "Etwa 1.100–1.300 °C",
+            "lining": "Keramikfasermodule oder Feuerbeton",
+            "anchors": "Faserstifte oder V-Anker für Feuerbeton; AISI 304 oder 310 je nach Zone"
+          },
+          {
+            "component": "Herd (Hubherdöfen)",
+            "temp": "Etwa 1.100–1.300 °C",
+            "lining": "Dichter Feuerbeton oder Fertigteilblöcke",
+            "anchors": "V-Anker; AISI 310"
+          },
+          {
+            "component": "Isolierung der Gleit- und Tragrohre",
+            "temp": "Ofenatmosphäre etwa 1.100–1.300 °C; Rohre wassergekühlt",
+            "lining": "Feuerbeton, Keramikfaser oder vorgefertigte Isolierteile um das Rohr",
+            "anchors": "Auf die Rohroberfläche geschweißte Anker; AISI 304 oder 310 nach Spezifikation"
+          },
+          {
+            "component": "Einsetz- und Ziehtüren",
+            "temp": "Wechselnd",
+            "lining": "Feuerbeton oder Keramikfaser",
+            "anchors": "V-Anker oder Faserstifte; AISI 304 oder 310"
+          }
+        ],
+        "notes": [
+          "Brennersteine sind Fertigteile, die durch die Brennerkonstruktion gehalten werden.",
+          "Glüh-, Normalisier- und andere Wärmebehandlungsöfen, Tieföfen und Pfannenvorwärmer verwenden dieselben Faser- und Feuerbeton-Verankerungssysteme."
+        ]
+      },
+      {
+        "name": "Koksöfen",
+        "intro": "Die Kammerwände der Koksöfen bestehen aus Silikasteinen und werden nicht verankert. Anker kommen an den Einrichtungen rund um die Batterie zum Einsatz, vor allem an den Ofentüren.",
+        "rows": [
+          {
+            "component": "Ofentürauskleidungen",
+            "temp": "Etwa 1.000–1.100 °C auf der Kammerseite; Abkühlung bei jedem Öffnen",
+            "lining": "Feuerbetonstopfen oder -auskleidung an der Stahltür",
+            "anchors": "V-Anker, die den Feuerbeton an der Tür halten; AISI 310"
+          },
+          {
+            "component": "Steigrohre",
+            "temp": "Etwa 400–800 °C",
+            "lining": "Feuerbeton oder Steine",
+            "anchors": "V-Anker für Feuerbetonauskleidungen; AISI 304"
+          },
+          {
+            "component": "Tunnel und Kanäle von Heat-Recovery-Koksöfen",
+            "temp": "Etwa 600–1.000 °C",
+            "lining": "Feuerbeton",
+            "anchors": "V-Anker an Wänden, Y-Anker an Decken; AISI 304 oder 310 je nach Zone"
+          }
+        ],
+        "notes": [
+          "Türauskleidungen erleben starke Temperaturwechsel, weil die Türen bei jedem Füllen und Drücken geöffnet werden; ein gut verankertes Türfutter hält länger zwischen den Reparaturen."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Wo keine Drahtanker eingesetzt werden",
+    "notAnchored": [
+      {
+        "title": "Schacht, Rast und Gestell des Hochofens",
+        "text": "Stein- und Kohlenstoffauskleidungen, gehalten und gekühlt von Kühlplatten aus Kupfer oder Gusseisen."
+      },
+      {
+        "title": "LD-Konverter",
+        "text": "Das Magnesia-Kohlenstoff-Steinfutter wird durch die Gefäßform gehalten. Verankerter Feuerbeton kommt nur in einigen Nebenbereichen vor."
+      },
+      {
+        "title": "Verschleißfutter von Pfanne und Tundish",
+        "text": "Stein- oder Spritzfutter, die selbsttragend sind oder je Kampagne erneuert werden."
+      },
+      {
+        "title": "Koksofen-Kammerwände und Winderhitzer-Gitterwerk",
+        "text": "Mauerwerk aus Silika- und anderen Feuerfeststeinen."
+      }
+    ],
+    "selectionTitle": "Auswahl des Ankertyps",
+    "selectionCols": {
+      "type": "Ankertyp",
+      "product": "Produkt",
+      "bestFor": "Geeignet für",
+      "alloys": "Übliche Legierungen",
+      "advantage": "Warum er eingesetzt wird"
+    },
+    "selection": {
+      "v": {
+        "type": "V-Anker",
+        "bestFor": "Sicherheitsfutter von Pfanne und Tundish, Rinnen, Koksofentüren, Wände von Wärmöfen, Abgaskanäle",
+        "advantage": "Der am häufigsten eingesetzte Feuerbetonanker im Stahlwerk; einfach, wirtschaftlich und schnell zu schweißen"
+      },
+      "corrugatedV": {
+        "type": "Gewellter runder V-Anker",
+        "bestFor": "Abgassysteme von Elektrolichtbogenöfen, Eisenrinnen und andere dichte, erosionsbeständige Feuerbetone",
+        "advantage": "Gewellte Schenkel greifen in dichten Feuerbeton und widerstehen dem Herausziehen bei Temperaturwechseln; für Bolzenschweißen geeignet"
+      },
+      "flatY": {
+        "type": "Flacher Y-Anker",
+        "bestFor": "Decken von Wärmöfen, Pfannen- und Tundishdeckel, Rinnenabdeckungen und anderer Feuerbeton über Kopf",
+        "advantage": "Flache, nach dem Schweißen aufgebogene Zinken halten über Kopf und in dicken Auskleidungen zuverlässig"
+      },
+      "splitY": {
+        "type": "Geschlitzter Y-Anker",
+        "bestFor": "Ofenwände und -herde, Deckelmittelstücke und allgemeine Feuerbetonauskleidungen",
+        "advantage": "Weit verbreitet für leichte bis dichte Feuerbetone; für Bolzen- und Pistolenschweißen geeignet"
+      },
+      "h": {
+        "type": "Gewellter H-Anker",
+        "bestFor": "Dichter Feuerbeton in hoch belasteten Bereichen mit Handschweißung",
+        "advantage": "Für Handschweißung ausgelegt; die Wellung verbessert den Halt in dichten Feuerbetonen"
+      },
+      "fibre": {
+        "type": "Faserstifte, Gewindebolzen und Scheiben",
+        "bestFor": "Keramikfaserauskleidungen in Wärm- und Wärmebehandlungsöfen, Pfannenvorwärmern und Deckeln",
+        "advantage": "Aufgeschweißte Stifte mit Scheiben, Gewindebolzen für Module sowie Keramikhülsen und -scheiben für die heißesten Positionen"
+      },
+      "brick": {
+        "type": "Steinklammern und Rückhalteanker",
+        "bestFor": "Sicherheits- und Dämmschichten aus Stein, Steinwände in Öfen und Kanälen",
+        "advantage": "Halten Steinlagen in Position und binden Steinwände an das Gehäuse zurück"
+      }
+    },
+    "alloyTitle": "Legierungen und Temperaturen",
+    "alloyCols": {
+      "grade": "Legierung",
+      "temp": "Ca. Höchsttemperatur an der Ankerspitze",
+      "use": "Typischer Einsatz im Stahlwerk"
+    },
+    "alloyUse": {
+      "304": "Sicherheitsfutter von Pfanne und Tundish, Gichtgas- und kühlere Kanäle, Steigrohre, kühlere Ofenzonen",
+      "309": "Mittlere Temperaturen, wenn spezifiziert",
+      "310": "Die übliche Wahl über etwa 800 °C: Deckel von Elektrolichtbogen- und Pfannenöfen, Abgassysteme, Rinnen, heiße Zonen von Wärmöfen, Koksofentüren",
+      "601": "Nur Ausnahmepositionen, an denen die Spezifikation eine Nickellegierung verlangt; im Stahlwerk selten nötig",
+      "253MA": "Heiße Positionen, an denen mehr Oxidations- und Kriechbeständigkeit als bei 310 gefragt ist, etwa manche Deckelmittelstücke"
+    },
+    "alloyNote": "Ungefähre Höchsttemperaturen an der Ankerspitze im Dauerbetrieb nach veröffentlichten Richtlinien zur Feuerfestverankerung. Die Spitze ist wegen des Temperaturgefälles in der Auskleidung deutlich kühler als die Heißseite. Im Stahlwerk zählen Temperaturwechsel ebenso wie die Spitzentemperatur, daher sollte die Legierung Abstand zu ihrer Grenze halten. Auf Wunsch liefern wir auch 316, 321, 330 und Alloy 800.",
+    "transitionTitle": "Neue Elektrolichtbogenöfen in Europa",
+    "transitionIntro": "Die weltweite Rohstahlerzeugung lag 2025 bei etwa 1.849 Millionen Tonnen, und der Anteil des Elektrolichtbogenofens stieg auf 30,3 % (worldsteel, World Steel in Figures 2026). In Europa ersetzen mehrere Stahlhersteller Hochöfen durch Elektrolichtbogenöfen. Jedes Projekt beendet eine Art von Feuerfestbedarf, die Neuzustellung von Hochofen und Kokerei, und schafft eine andere: Auskleidungen für Elektrolichtbogenofen, Pfannen und Sekundärmetallurgie.",
+    "transitionCols": {
+      "date": "Geplanter Start",
+      "plant": "Werk",
+      "change": "Änderung",
+      "demand": "Ankerbedarf"
+    },
+    "transition": [
+      {
+        "date": "Erstes Halbjahr 2027",
+        "plant": "voestalpine Linz (Österreich)",
+        "change": "Elektrolichtbogenofen, etwa 1,6 Millionen Tonnen pro Jahr",
+        "demand": "Neue Auskleidungen für Elektrolichtbogenofen, Pfannen und Sekundärmetallurgie"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Österreich)",
+        "change": "Elektrolichtbogenofen, etwa 850.000 Tonnen pro Jahr",
+        "demand": "Neue Auskleidungen für Elektrolichtbogenofen und Pfannen"
+      },
+      {
+        "date": "2. Quartal 2027",
+        "plant": "SSAB Oxelösund (Schweden)",
+        "change": "Elektrolichtbogenofen, 1,2 Millionen Tonnen pro Jahr, ersetzt Hochofen und Kokerei",
+        "demand": "Neue Auskleidungen für Elektrolichtbogenofen und Pfannen; Neuzustellungen von Hochofen und Koksöfen entfallen"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Deutschland), SALCOS Stufe 1",
+        "change": "Direktreduktionsanlage und Elektrolichtbogenofen mit etwa 1,9 Millionen Tonnen pro Jahr; weitere Stufen um etwa drei Jahre verschoben",
+        "demand": "Neue Auskleidungen für Elektrolichtbogenofen, Pfannen und Abgassystem"
+      },
+      {
+        "date": "Ende 2029",
+        "plant": "SSAB Luleå (Schweden)",
+        "change": "Ministahlwerk mit zwei Elektrolichtbogenöfen, 2,5 Millionen Tonnen pro Jahr",
+        "demand": "Neue Auskleidungen für Elektrolichtbogenöfen und Pfannen; Hochofen-Neuzustellungen entfallen"
+      }
+    ],
+    "transitionNote": "Termine nach Angaben der Unternehmen, geprüft im Dezember 2026; sie können sich ändern. Feuerfestanker fallen unter die KN-Positionen 7318 und 7326, die zum Anwendungsbereich des EU-CO₂-Grenzausgleichssystems (CBAM) für Eisen- und Stahlerzeugnisse gehören.",
+    "accessoriesTitle": "Weitere Produkte für Stahlwerke",
+    "accessories": {
+      "fibres": "Stahlfasern für Feuerbetone",
+      "doors": "Schau- und Beobachtungstüren",
+      "gaskets": "Keramikfaserdichtungen",
+      "pmi": "PMI-Prüfung von Legierungsteilen"
+    },
+    "whyUsTitle": "Warum Stahlwerke und Feuerfestfirmen mit Santura arbeiten",
+    "whyUs": [
+      {
+        "title": "Anker seit 1980",
+        "text": "Feuerfestanker sind seit über vier Jahrzehnten unser Kernprodukt, für Stahl, Zement, Öl und Gas und andere Hochtemperaturindustrien."
+      },
+      {
+        "title": "Alle Auskleidungen aus einer Hand",
+        "text": "Feuerbetonanker, Faserstifte, Steinklammern, Rückhalteanker und Stahlfasern aus Kohlenstoffstahl, 304, 309, 310, 316, 321, 253MA und Nickellegierungen."
+      },
+      {
+        "title": "Nach Ihrer Zeichnung",
+        "text": "Ankerhöhen, Schenkellängen, Zinkenwinkel und Fußformen nach Auskleidungszeichnung, für Pfannenmäntel, Rinnen, Deckelmittelstücke und andere Sondergeometrien."
+      },
+      {
+        "title": "Dokumentation für jedes Los",
+        "text": "Originale Abnahmeprüfzeugnisse EN 10204 3.1, PMI-Prüfung der Legierung und Maßprüfberichte, bereit für die Wareneingangsprüfung."
+      },
+      {
+        "title": "Pünktlich zum Stillstand",
+        "text": "Mengen nach dem Zustellplan bestätigt und nach Bereichen verpackt, damit die Anker vor Ort sind, bevor Ofen, Pfanne oder Rinne außer Betrieb geht."
+      }
+    ],
+    "allAnchors": "Alle Feuerfestanker",
+    "relatedCement": "Feuerfestanker für Zement- und Kalkwerke",
+    "relatedOilGas": "Feuerfestanker für Öl und Gas",
+    "countriesTitle": "Stahlmärkte, die wir beliefern",
+    "countriesText": "Länderseiten mit den Stahlwerken vor Ort, Versandwegen und Dokumentation:",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Welche Ankertypen werden in Auskleidungen von Elektrolichtbogenöfen eingesetzt?",
+        "a": "Der Großteil von Wand und Deckel eines modernen Elektrolichtbogenofens ist wassergekühlt, daher konzentriert sich verankertes Feuerfestmaterial auf die übrigen Zonen. Das Deckelmittelstück um die Elektroden ist meist ein Fertigteil aus hochtonerdehaltigem Feuerbeton mit V- oder Y-Ankern aus AISI 310, oder 253MA nach Spezifikation. Ausgekleidete Teile des Abgassystems wie Absetzkammer und Brennkammer verwenden V- oder gewellte V-Anker aus AISI 310 für erosionsbeständigen Feuerbeton. Herd und Untergefäß bestehen aus Magnesiasteinen und Stampfmasse und werden nicht von Drahtankern gehalten."
+      },
+      {
+        "q": "Welche Anker braucht die Auskleidung einer Stahlgießpfanne?",
+        "a": "Anker halten das Sicherheits- oder Dauerfutter der Pfanne, nicht das Verschleißfutter. Ist das Sicherheitsfutter aus Feuerbeton, halten es am Mantel verschweißte V-Anker, meist aus AISI 304, über viele Verschleißfutterkampagnen. Das Verschleißfutter aus Magnesia-Kohlenstoff- oder Tonerde-Magnesia-Kohlenstoff-Steinen ist selbsttragend, wird am Rand gehalten und braucht keine Drahtanker. Pfannenränder und Kopfringe verwenden V-Anker für ihren Feuerbeton, Pfannendeckel und Vorwärmhauben Y-Anker oder Faserstifte."
+      },
+      {
+        "q": "Werden in Hochöfen Feuerfestanker eingesetzt?",
+        "a": "Nicht in Schacht, Rast und Gestell: Deren Stein- und Kohlenstoffauskleidungen werden von Kühlplatten gehalten und gekühlt. Anker kommen rund um den Ofen zum Einsatz. Hauptrinnen und Eisenrinnen verwenden an der Stahlrinne verschweißte V- oder gewellte V-Anker aus AISI 310, und ihre Verschleißfutter werden in kurzen Abständen repariert. Auch Schlackenrinnen, Rinnenabdeckungen, die Feuerbetonschichten der Winderhitzer, Heißwind- und Ringleitung sowie das Gichtgassystem verwenden V- und Y-Anker aus AISI 304 oder 310 je nach Temperatur."
+      },
+      {
+        "q": "Welche Legierungen eignen sich für Feuerfestanker in der Stahlerzeugung?",
+        "a": "AISI 304 eignet sich für Anker hinter einem Verschleißfutter, etwa in Sicherheitsfuttern von Pfanne und Tundish, und für Kanäle unter etwa 750 °C an der Ankerspitze. AISI 310 (etwa 25 % Chrom und 20 % Nickel) ist über etwa 800 °C die übliche Wahl, für Deckel von Elektrolichtbogen- und Pfannenöfen, Abgassysteme, Rinnen, heiße Zonen von Wärmöfen und Koksofentüren; es ist bis zu einer Ankerspitzentemperatur von etwa 927 °C oxidationsbeständig. 253MA wird eingesetzt, wo mehr Oxidations- und Kriechbeständigkeit gefragt ist. Die Temperaturwechsel im Stahlwerk sind hart, daher sollte die gewählte Legierung Abstand zu ihrer Grenze halten."
+      },
+      {
+        "q": "Wie wirkt sich der Umstieg auf Elektrolichtbogenöfen in Europa auf den Ankerbedarf aus?",
+        "a": "Er verlagert den Bedarf, statt ihn zu beenden. voestalpine in Linz und Donawitz, SSAB in Oxelösund und Salzgitter planen den Start von Elektrolichtbogenöfen im Jahr 2027, und SSAB plant bis Ende 2029 ein Ministahlwerk mit zwei Öfen in Luleå. Jeder neue Elektrolichtbogenofen braucht einen Erstsatz Anker für Deckelmittelstück, Abgassystem, Pfannen und Nebenauskleidungen und danach weitere Sätze bei jeder Neuzustellung, während die Neuzustellungen von Hochöfen und Koksöfen entfallen. Der weltweite Anteil des Elektrolichtbogenofens an der Rohstahlerzeugung stieg 2025 auf 30,3 %."
+      }
+    ],
+    "ctaTitle": "Planen Sie eine Neuzustellung oder einen neuen Ofen?",
+    "ctaText": "Senden Sie uns Ankerzeichnungen, Auskleidungsspezifikation oder Stückliste, und wir bieten mit Werkstoff, Mengen, Dokumentation und Liefertermin an.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt aufnehmen"
+  },
+  "powerPage": {
+    "metaTitle": "Feuerfestanker für Kraftwerke | Santura",
+    "metaDescription": "Feuerfestanker seit 1980 für ZWS-Kessel, Zyklone, Kohlenstaub- und Biomassekessel und AHDE-Kanäle: Rohrwand-, V-, Y- und Faseranker. 25+ Länder.",
+    "navLabel": "Kraftwerksbranche",
+    "breadcrumb": "Energieerzeugung",
+    "eyebrow": "Branchen · Energieerzeugung",
+    "h1": "Feuerfestanker für die Energieerzeugung — ZWS-Kessel, Kohlenstaubfeuerung, Biomasse und AHDE-Kanäle",
+    "subheading": "Kesselrohrwände, ZWS-Zyklone und Siphons, Brennerdurchtritte, Rostfeuerungen und AHDE-Kanäle sind auf Feuerfestauskleidungen oder Dämmungen angewiesen, die von Ankern gehalten werden. Wir fertigen Rohrwandanker, V- und Y-Anker, gewellte Anker und Faserbolzen nach Ihren Zeichnungen, mit Zeugnissen nach EN 10204 3.1 und PMI-Berichten, und exportieren seit 1980 in mehr als 25 Länder.",
+    "ctaHero": "Angebot für Kraftwerksanker anfordern",
+    "whyTitle": "Warum Kraftwerke Feuerfestanker brauchen",
+    "why": [
+      "Ein Kessel besteht größtenteils aus wassergekühltem Stahl. Feuerfestmaterial wird daher dort eingesetzt, wo Rohre geschützt werden müssen oder wo es keine Rohre gibt. In Kesseln mit zirkulierender Wirbelschicht (ZWS) sind das große Flächen: die untere Brennkammer, die Zyklone, die Siphons und die Rückführungen, alle einem schnellen Strom von Bettmaterial ausgesetzt. In Kohlenstaubkesseln betrifft es Brennerdurchtritte, Öffnungen, Dichtungen und Kanäle. Biomasse- und Abfallkessel bringen zusätzlich chemischen Angriff durch Alkalien und Chlor aus dem Brennstoff.",
+      "Es werden zwei sehr unterschiedliche Verankerungssysteme verwendet. Auf wassergekühlten Rohrwänden hält ein dichtes Raster aus Bolzen oder Flachankern, die an Rohre und Steg geschweißt sind, eine dünne Feuerfestschicht; diese Schweißarbeiten sind Arbeiten an drucktragenden Teilen nach dem Kesselregelwerk. Auf ungekühlten Stahlgehäusen wie Zyklonen, Siphons und Kanälen hält eine dicke zweischichtige Auskleidung an V- oder Y-Ankern, die an das Gehäuse geschweißt sind. GuD-Kraftwerke nutzen ein drittes System: Keramikfaserdämmung hinter Linerblechen in den AHDE-Kanälen, gehalten von Bolzen und Scheiben.",
+      "Erosion, Temperaturwechsel und Brennstoffwechsel verschleißen diese Auskleidungen in regelmäßigen Abständen. Reparaturen an Zyklonen, Siphons und Brennern werden in Kesselrevisionen eingeplant. Anker werden deshalb für neue Kessel und für jede geplante Revision gekauft und müssen vollständig, zeichnungsgerecht und mit Werkstoffdokumenten eintreffen, bevor der Kessel abgefahren wird."
+    ],
+    "compareTitle": "ZWS, Kohlenstaub, Biomasse und AHDE im Vergleich",
+    "compareIntro": "Wo Feuerfestmaterial eingesetzt wird und wodurch es verschleißt, hängt vom Kesseltyp ab. Die Temperaturen sind ungefähre Gas- oder Betttemperaturen.",
+    "compareCols": {
+      "type": "Kesseltyp",
+      "temp": "Typische Temperatur",
+      "threat": "Hauptbelastung der Auskleidung",
+      "linings": "Verankerte Auskleidungen",
+      "anchors": "Typische Verankerung"
+    },
+    "compare": [
+      {
+        "type": "Zirkulierende Wirbelschicht (ZWS)",
+        "temp": "Bett etwa 850–900 °C",
+        "threat": "Erosion durch zirkulierendes Bettmaterial; Temperaturwechsel",
+        "linings": "Rohrwände der unteren Brennkammer, Zyklone, Siphons, Rückführungen, Kanäle",
+        "anchors": "Bolzen oder Flachanker auf Rohrwänden; gewellte V-, V- und Y-Anker auf Gehäusen"
+      },
+      {
+        "type": "Kohlenstaubfeuerung",
+        "temp": "Feuerraumgas deutlich über 1.000 °C",
+        "threat": "Flamme, Schlacke und Aschenerosion an Öffnungen",
+        "linings": "Brennerdurchtritte und -steine, Wandöffnungen, Dichtungen, Aschetrichter, Kanäle",
+        "anchors": "Rohrwandanker an Öffnungen; sonst V-Anker und Faserbolzen"
+      },
+      {
+        "type": "Rostfeuerung für Biomasse und Abfall",
+        "temp": "Mindestens 850 °C bei der Abfallverbrennung",
+        "threat": "Alkali- und Chlorangriff, Verschlackung, Abrieb",
+        "linings": "Rostseitenwände, Rohrwände im ersten Zug, Gewölbe, Aschetrichter",
+        "anchors": "Scherbolzen für Platten; V- und Y-Anker aus 310 oder höher legierten Werkstoffen"
+      },
+      {
+        "type": "AHDE (GuD-Kraftwerk)",
+        "temp": "Gasturbinenabgas etwa 540–650 °C; heißer mit Zusatzfeuerung",
+        "threat": "Lastwechsel, hohe Gasgeschwindigkeit",
+        "linings": "Eintritts- und Übergangskanäle, Zusatzfeuerungszone, Gehäuse",
+        "anchors": "Bolzen, Gewindebolzen und Scheiben für Faser und Linerbleche"
+      }
+    ],
+    "unitsTitle": "Wo Anker in Kraftwerkskesseln eingesetzt werden",
+    "unitsIntro": "Typische Bedingungen je Bereich. Die Temperaturen sind Näherungswerte und hängen von Konstruktion, Brennstoff und Betrieb ab; die Ankerspitze liegt hinter der Heißseite und ist deutlich kühler. Die endgültige Ankerauslegung richtet sich nach der Kessel- und Auskleidungsspezifikation.",
+    "cols": {
+      "component": "Bauteil",
+      "temp": "Typische Temperatur",
+      "lining": "Auskleidung",
+      "anchors": "Anker"
+    },
+    "units": [
+      {
+        "name": "Kessel mit zirkulierender Wirbelschicht (ZWS)",
+        "intro": "ZWS-Kessel verbrennen Steinkohle, Braunkohle, Petrolkoks oder Biomasse in einem Bett aus zirkulierenden Feststoffen bei etwa 850–900 °C. Das hält die Emissionen niedrig, schickt aber eine große Menge abrasiver Partikel durch Brennkammer, Zyklone und Rückführung. Sie enthalten mehr Feuerfestmaterial als jeder andere Kesseltyp, und Hauptursache für Auskleidungsschäden ist die Erosion, nicht die Temperatur.",
+        "rows": [
+          {
+            "component": "Untere Brennkammer (unterhalb der Sekundärluftdüsen)",
+            "temp": "Bett etwa 850–900 °C; reduzierende Atmosphäre",
+            "lining": "Dünne dichte, erosionsbeständige Gießmasse oder Stampfmasse auf den Rohrwänden",
+            "anchors": "Dichtes Raster aus Bolzen oder Flachankern, an Rohre und Steg geschweißt, nach dem Schweißverfahren des Kesselherstellers; Werkstoff nach Kesselspezifikation"
+          },
+          {
+            "component": "Zykloneintrittskanal und Prallwand",
+            "temp": "Etwa 850–950 °C bei hoher Feststoffbeladung",
+            "lining": "Dichte erosionsbeständige Gießmasse auf Isoliergießmasse",
+            "anchors": "Gewellte V- oder gewellte H-Anker auf dem Gehäuse; AISI 310, 253MA nach Spezifikation; Stahlfasern in der Gießmasse"
+          },
+          {
+            "component": "Zyklonzylinder, Konus und Decke",
+            "temp": "Etwa 850–950 °C",
+            "lining": "Dichte erosionsbeständige Gießmasse auf Isoliergießmasse",
+            "anchors": "V-Anker an Wänden und Konus, Y-Anker in der Decke; AISI 310"
+          },
+          {
+            "component": "Siphon und Rückführung",
+            "temp": "Rückgeführte Feststoffe bei etwa 800–900 °C",
+            "lining": "Dichte Gießmasse auf Isoliergießmasse",
+            "anchors": "V- oder Y-Anker auf dem Gehäuse; AISI 304 oder 310"
+          },
+          {
+            "component": "Brennkammeröffnungen: Brennstoffzufuhr, Sekundärluftdüsen, Anfahrbrenner",
+            "temp": "Bett- und Flammenbedingungen",
+            "lining": "Dichte Gießmasse oder Stampfmasse um die Öffnungen",
+            "anchors": "Rohrwandanker an Rohröffnungen, V-Anker an ungekühlten Teilen; AISI 310"
+          }
+        ],
+        "notes": [
+          "Einige ZWS-Bauarten verwenden wasser- oder dampfgekühlte Zyklone. Diese tragen eine dünne Auskleidung auf bestifteten Rohren, verankert wie die untere Brennkammer, statt einer dicken Auskleidung auf einem Stahlgehäuse.",
+          "Neuzustellungen von Zyklonen und Siphons gehören zu jeder Revision; ZWS-Kraftwerke kaufen Anker daher für geplante Revisionen ebenso wie für neue Kessel."
+        ]
+      },
+      {
+        "name": "Kohlenstaubkessel",
+        "intro": "Kohlenstaubkessel sind die häufigste Bauart der Kohlekraftwerke. Moderne Membranwände benötigen wenig Feuerfestmaterial; es konzentriert sich auf Brenner, Wandöffnungen, Dichtungen und Kanäle.",
+        "rows": [
+          {
+            "component": "Brennerdurchtritte und Brennersteine",
+            "temp": "Flammenkontakt",
+            "lining": "Dichte Gießmasse oder plastische Masse",
+            "anchors": "Rohrwandanker, wo der Durchtritt aus gebogenen Rohren gebildet wird; V-Anker in ungekühlten Brennerteilen; AISI 310"
+          },
+          {
+            "component": "Unterer Feuerraum von Schmelzkammer- und Zyklonfeuerungen",
+            "temp": "Flüssige Schlacke",
+            "lining": "Stampfmasse auf bestifteten Rohren",
+            "anchors": "An die Rohre geschweißte Bolzen nach Spezifikation des Kesselherstellers"
+          },
+          {
+            "component": "Wanddurchführungen, Penthouse- und Deckendichtungen",
+            "temp": "Je nach Lage",
+            "lining": "Gießmasse, plastische Masse oder Keramikfaserdichtungen",
+            "anchors": "V-Anker oder Faserbolzen; AISI 304 oder 310"
+          },
+          {
+            "component": "Luftkasten, Luftvorwärmer und Rauchgaskanäle",
+            "temp": "Meist unter etwa 400 °C",
+            "lining": "Isoliergießmasse, wo innen ausgekleidet",
+            "anchors": "V-Anker oder Schlitzbolzen; Kohlenstoffstahl oder AISI 304"
+          },
+          {
+            "component": "Aschetrichter",
+            "temp": "Heiße Asche",
+            "lining": "Abriebfeste Gießmasse",
+            "anchors": "V-Anker; AISI 304"
+          }
+        ],
+        "notes": [
+          "Ältere Kessel ohne Membranwände und Kessel, die auf andere Brennstoffe umgestellt werden, benötigen meist mehr Feuerfestmaterial als moderne Membranwandkessel."
+        ]
+      },
+      {
+        "name": "Rostfeuerungen für Biomasse und Abfall",
+        "intro": "Rostkessel verbrennen Hackschnitzel, Pellets, landwirtschaftliche Reststoffe oder Abfall. Ihre Asche enthält viel Kalium, Natrium und Chlor, die Feuerfestmaterial und Metall angreifen. Auskleidungswerkstoffe und Ankerlegierungen werden daher nach chemischer Beständigkeit ebenso wie nach Temperatur gewählt.",
+        "rows": [
+          {
+            "component": "Rostseitenwände und Brennkammer",
+            "temp": "Mindestens 850 °C über zwei Sekunden bei der Abfallverbrennung in der EU; oft höher",
+            "lining": "Siliziumkarbid-Gießmasse oder -Steine",
+            "anchors": "V-Anker; AISI 310, 253MA oder Nickellegierungen nach Spezifikation"
+          },
+          {
+            "component": "Rohrwände im ersten Zug",
+            "temp": "Rauchgas mit korrosiven Belägen",
+            "lining": "Siliziumkarbidplatten oder Gießmasse auf den Rohren; manche Betreiber nutzen stattdessen Auftragschweißung",
+            "anchors": "Scherbolzen für Platten oder Rohrwandanker für Gießmasse"
+          },
+          {
+            "component": "Zünd- und Ausbrandgewölbe, Feuerraumdecke",
+            "temp": "Nahe der Feuerraumtemperatur",
+            "lining": "Dichte Gießmasse",
+            "anchors": "Y-Anker; AISI 310 oder höher"
+          },
+          {
+            "component": "Aschetrichter, Schurren und Kanäle",
+            "temp": "Niedrigere Temperatur, abrasive Asche",
+            "lining": "Abriebfeste oder isolierende Gießmasse",
+            "anchors": "V-Anker; AISI 304"
+          }
+        ],
+        "notes": [
+          "Alkalien aus der Biomasse dringen in die Poren des Feuerfestmaterials ein, schwächen die Bindung und verursachen Ausdehnung und Abplatzungen; engere Ankerraster und geeignete Legierungen helfen, die Auskleidung zu halten.",
+          "Die Umstellung eines Kohlekessels auf Biomasse bedeutet eine Überprüfung der Feuerfestauskleidung und oft eine Neuzustellung mit alkalibeständigen Werkstoffen und neuen Ankern."
+        ]
+      },
+      {
+        "name": "AHDE-Kanäle in GuD-Kraftwerken",
+        "intro": "Der Abhitzedampferzeuger (AHDE) nutzt die Wärme des Gasturbinenabgases. Eintrittskanäle und Gehäuse sind meist innen gedämmt: Keramikfasermatten hinter schwimmend gelagerten Linerblechen, gehalten von auf das Gehäuse geschweißten Bolzen mit Scheiben und Muttern, damit sich der Liner frei ausdehnen kann.",
+        "rows": [
+          {
+            "component": "Eintritts- und Übergangskanäle",
+            "temp": "Gasturbinenabgas etwa 540–650 °C bei hoher Geschwindigkeit",
+            "lining": "Keramikfaser hinter schwimmenden Linerblechen",
+            "anchors": "Bolzen, Gewindebolzen, Scheiben und Muttern; AISI 304 oder nach Spezifikation"
+          },
+          {
+            "component": "Zusatzfeuerungszone",
+            "temp": "Höher, mit Zusatzfeuerung",
+            "lining": "Höherwertige Faser- und Linerwerkstoffe",
+            "anchors": "Bolzen und Scheiben aus höheren Legierungen, oft AISI 310; Keramikhülsen nach Spezifikation"
+          },
+          {
+            "component": "Gehäusewände und Decke um die Heizflächenmodule",
+            "temp": "Fällt im Kesselverlauf ab",
+            "lining": "Keramikfaser- oder Mineraldämmung hinter Linerblechen",
+            "anchors": "Bolzen und Scheiben; AISI 304 oder Kohlenstoffstahl in kühleren Bereichen"
+          },
+          {
+            "component": "Katalysatorbereiche, Austrittskanal und Kamin",
+            "temp": "Niedrigere Temperaturen",
+            "lining": "Dämmung hinter Linerblechen",
+            "anchors": "Bolzen und Scheiben; Kohlenstoffstahl oder AISI 304"
+          }
+        ],
+        "notes": [
+          "GuD-Kraftwerke, die täglich an- und abfahren, belasten Linerbleche, Bolzen und Scheiben mit wiederholten Dehnungszyklen; Bolzenwerkstoff und Schweißqualität sind daher wichtig.",
+          "Wir liefern Bolzen, Gewindebolzen und Scheiben nach Ihrer Linerzeichnung."
+        ]
+      }
+    ],
+    "tubeTitle": "Rohrwände und Gehäuse werden unterschiedlich verankert",
+    "tube": [
+      {
+        "title": "Wassergekühlte Rohrwände",
+        "text": "Untere ZWS-Brennkammern, Brenneröffnungen, Schmelzkammerfeuerungen und Wände im ersten Zug tragen eine dünne Auskleidung, die von einem dichten Raster aus Bolzen, Flachankern oder Scherbolzen gehalten wird, die an Rohre und Steg geschweißt sind. Das ist Schweißen an drucktragenden Teilen; Anker, Legierung und Verfahren folgen der Spezifikation des Kesselherstellers."
+      },
+      {
+        "title": "Ungekühlte Gehäuse und Kanäle",
+        "text": "Zyklone, Siphons, Rückführungen, Brenner und Rauchgaskanäle tragen eine dicke, meist zweischichtige Auskleidung, die von V-, Y- oder gewellten Ankern auf dem Stahlgehäuse gehalten wird. Hier wird die Ankerlegierung nach der Temperatur an der Ankerspitze gewählt."
+      }
+    ],
+    "selectionTitle": "Auswahl des Ankertyps",
+    "selectionCols": {
+      "type": "Ankertyp",
+      "product": "Produkt",
+      "bestFor": "Am besten für",
+      "alloys": "Übliche Legierungen",
+      "advantage": "Warum er verwendet wird"
+    },
+    "selection": {
+      "strip": {
+        "type": "Gewellter Flachanker",
+        "bestFor": "Rohrwände: untere ZWS-Brennkammer, Brenneröffnungen und andere bestiftete Bereiche",
+        "advantage": "Für das Bolzenschweißen auf Kesselrohrwände ausgelegt; der flache Querschnitt trägt schwere, dichte Auskleidungen"
+      },
+      "slit": {
+        "type": "Schlitzbolzen",
+        "bestFor": "Isolier- und Leichtgießmassen in Kanälen, Luftkästen und Gehäusen",
+        "advantage": "Kostengünstiger Bolzen für das Rapid-Arc-Schweißen"
+      },
+      "shear": {
+        "type": "Scherbolzen",
+        "bestFor": "Siliziumkarbidplatten auf Rohrwänden in Abfall- und Biomassekesseln",
+        "advantage": "Bolzengeschweißte Halterung für den Plattenschutz von Rohrwänden"
+      },
+      "corrugatedV": {
+        "type": "Gewellter runder V-Anker",
+        "bestFor": "ZWS-Zykloneintritte und Prallwände, Verbindungskanäle und andere stark erosive Bereiche",
+        "advantage": "Gewellte Schenkel greifen in dichte, erosionsbeständige Gießmasse und widerstehen dem Herausziehen bei Temperaturwechseln"
+      },
+      "v": {
+        "type": "V-Anker",
+        "bestFor": "Zyklonzylinder und -konen, Siphons, Rückführungen, Brenner, Aschetrichter und Kanäle",
+        "advantage": "Der häufigste Gehäuseanker; einfach, wirtschaftlich und schnell geschweißt"
+      },
+      "y": {
+        "type": "Y-Anker",
+        "bestFor": "Zyklondecken, Gewölbe, Kanaldecken und andere Überkopf- oder dicke Auskleidungen",
+        "advantage": "Hält Überkopf-Gießmasse und dicke Auskleidungen sicher"
+      },
+      "h": {
+        "type": "Gewellter H-Anker",
+        "bestFor": "Dichte Gießmasse in hoch beanspruchten Zyklonbereichen mit Handschweißung",
+        "advantage": "Für das Handschweißen ausgelegt; Wellungen verbessern den Halt in dichten Gießmassen"
+      },
+      "fibre": {
+        "type": "Faserbolzen, Gewindebolzen und Scheiben",
+        "bestFor": "AHDE-Kanaldämmung und Linerbleche, Keramikfaserdichtungen und Kesselgehäuse",
+        "advantage": "Geschweißte oder geschraubte Bolzen mit Scheiben und Keramikhülsen für Faser und Liner"
+      }
+    },
+    "alloyTitle": "Temperaturleitfaden für Legierungen",
+    "alloyCols": {
+      "grade": "Legierung",
+      "temp": "Ungefähre max. Temperatur an der Ankerspitze",
+      "use": "Typischer Einsatz in Kraftwerken"
+    },
+    "alloyUse": {
+      "304": "AHDE-Bolzen, Kanäle, Luftkästen, Aschetrichter, Hinterschichten von Siphons",
+      "309": "Mittlere Temperaturen und reine Kohlefeuerung, wenn spezifiziert",
+      "310": "Die übliche Wahl in ZWS-Zyklonen und Siphons, Brennerdurchtritten und Biomassefeuerräumen",
+      "601": "Nur wo die Spezifikation eine Nickellegierung verlangt, etwa in manchen Rostbereichen der Abfallverbrennung",
+      "253MA": "Zykloneintritte, Prallwände und Biomasse- oder Abfallbereiche, in denen bessere Oxidations- und Kriechbeständigkeit gefordert ist"
+    },
+    "alloyNote": "Ungefähre Höchsttemperaturen an der Ankerspitze im Dauerbetrieb nach veröffentlichten Richtlinien zur Feuerfestverankerung. Die Spitze ist wegen des Temperaturgefälles in der Auskleidung deutlich kühler als die Heißseite. Der Brennstoff beeinflusst die Wahl: Biomasse und Ersatzbrennstoffe rechtfertigen meist 310, 253MA oder höher. Wir liefern auch 316, 321, 330 und Alloy 800, wenn die Spezifikation dies verlangt.",
+    "marketTitle": "ZWS-Kessel in Polen und Biomasseumstellungen im Vereinigten Königreich",
+    "marketIntro": "Weltweit wurden 2025 Kohlekraftwerke mit 97,4 GW in Betrieb genommen, so viel wie seit zehn Jahren nicht, davon 78,1 GW in China und 10 GW in Indien (Global Energy Monitor, Boom and Bust Coal 2026). In Europa liegt der Bedarf bei bestehenden Kesseln: ZWS-Blöcke mit regelmäßigen Neuzustellungen von Zyklonen und Siphons sowie auf Biomasse umgestellte Kohleblöcke. Die folgenden Anlagen sind Branchenbeispiele für beides.",
+    "marketCols": {
+      "plant": "Anlage",
+      "boiler": "Kessel",
+      "detail": "Einzelheiten",
+      "demand": "Ankerbedarf"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polen)",
+        "boiler": "Sechs braunkohlebefeuerte ZWS-Blöcke",
+        "detail": "Drei 235-MW-Blöcke mit neuen ZWS-Kesseln und drei 261,6-MW-Compact-ZWS-Blöcke, Bauart Foster Wheeler",
+        "demand": "Neuzustellungen von Zyklonen, Siphons und unterer Brennkammer"
+      },
+      {
+        "plant": "Łagisza (Polen)",
+        "boiler": "460-MWe-ZWS-Block",
+        "detail": "Der weltweit erste überkritische ZWS-Kessel, in Betrieb seit 2009",
+        "demand": "Neuzustellungen von Zyklonen, Siphons und unterer Brennkammer"
+      },
+      {
+        "plant": "Drax (Vereinigtes Königreich)",
+        "boiler": "Vier auf Biomasse umgestellte Kohlenstaubblöcke",
+        "detail": "Zwischen 2013 und 2018 von Kohle umgestellt, etwa 2,6 GW mit Holzpellets",
+        "demand": "Feuerfestmaterial für Brenner und Feuerraum bei Biomassefeuerung"
+      },
+      {
+        "plant": "Lynemouth (Vereinigtes Königreich)",
+        "boiler": "Ehemaliges 420-MW-Kohlekraftwerk",
+        "detail": "2018 vollständig auf Biomasse umgestellt",
+        "demand": "Feuerfestmaterial für Brenner und Feuerraum bei Biomassefeuerung"
+      }
+    ],
+    "marketNote": "Die Anlagen werden als Branchenbeispiele aus öffentlichen Quellen genannt, Stand Dezember 2026; sie werden nicht als Kunden von Santura dargestellt. Feuerfestanker sind unter KN 7318 und 7326 eingereiht und gehören damit zu den Eisen- und Stahlerzeugnissen im Geltungsbereich des EU-CO2-Grenzausgleichssystems (CBAM).",
+    "accessoriesTitle": "Weitere Produkte für Kraftwerke",
+    "accessories": {
+      "fibres": "Stahlfasern für erosionsbeständige Gießmassen",
+      "doors": "Schau- und Inspektionstüren",
+      "gaskets": "Keramikfaserdichtungen",
+      "pmi": "PMI-Prüfung legierter Teile"
+    },
+    "whyUsTitle": "Warum Kesselhersteller und Kraftwerke mit Santura arbeiten",
+    "whyUs": [
+      {
+        "title": "Anker seit 1980",
+        "text": "Feuerfestanker sind seit über vierzig Jahren unser Kernprodukt, für Kraftwerke, Zement, Stahl, Öl und Gas und andere Hochtemperaturbranchen."
+      },
+      {
+        "title": "Rohrwand- und Gehäuseanker",
+        "text": "Flachanker und Schlitzbolzen für Rohrwände, Scherbolzen für Platten, V-, Y- und gewellte Anker für Gehäuse und Faserbolzen für AHDE-Kanäle aus einer Hand."
+      },
+      {
+        "title": "Nach Ihrer Zeichnung gefertigt",
+        "text": "Ankerhöhen, Schenkellängen, Spitzenwinkel und Fußformen nach Kessel- oder Auskleidungszeichnung, einschließlich Sonderausführungen für bestimmte Kessel."
+      },
+      {
+        "title": "Dokumente für jede Charge",
+        "text": "Original-Zeugnisse nach EN 10204 3.1, PMI-Prüfung der Legierung und Maßberichte, bereit für die Eingangsprüfung."
+      },
+      {
+        "title": "Lieferung zur Revision",
+        "text": "Mengen werden aus dem Revisionsumfang bestätigt und nach Bereichen verpackt, damit die Anker vor dem Abfahren des Kessels auf der Baustelle sind."
+      }
+    ],
+    "allAnchors": "Alle Feuerfestanker",
+    "relatedCement": "Feuerfestanker für Zement- und Kalkwerke",
+    "relatedOilGas": "Feuerfestanker für Öl und Gas",
+    "relatedSteel": "Feuerfestanker für Eisen und Stahl",
+    "countriesTitle": "Kraftwerksmärkte, die wir beliefern",
+    "countriesText": "Länderseiten mit lokalen Kraftwerken, Versandrouten und Dokumenten:",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Welche Feuerfestanker werden in ZWS-Zyklonen verwendet?",
+        "a": "In einem Zyklon mit Stahlgehäuse besteht die Auskleidung aus dichter, erosionsbeständiger Gießmasse auf einer Isolierschicht, gehalten von auf das Gehäuse geschweißten Ankern. Eintrittskanal und Prallwand sind der stärksten Partikelbelastung ausgesetzt und erhalten meist gewellte V- oder gewellte H-Anker aus AISI 310 oder nach Spezifikation 253MA, oft mit Stahlfasern in der Gießmasse. Zylinder und Konus verwenden V-Anker aus AISI 310, die Decke Y-Anker für die Überkopfauskleidung. Wasser- oder dampfgekühlte Zyklone sind anders aufgebaut: Sie tragen eine dünne Auskleidung auf an die Rohre geschweißten Bolzen."
+      },
+      {
+        "q": "Welche Anker werden für die Dämmung von AHDE-Kanälen verwendet?",
+        "a": "AHDE-Eintrittskanäle und -Gehäuse sind meist innen mit Keramikfasermatten hinter schwimmend gelagerten Linerblechen gedämmt. Auf das Gehäuse geschweißte Bolzen führen durch Dämmung und Liner, und Scheiben und Muttern halten den Liner, während er sich ausdehnen kann. Die Bolzen bestehen im Hauptkanal meist aus AISI 304, in der Zusatzfeuerungszone, wo die Gastemperatur steigt, aus höheren Legierungen wie AISI 310. Keramikhülsen werden eingesetzt, wenn die Spezifikation sie verlangt."
+      },
+      {
+        "q": "Was ist der Unterschied zwischen Rohrwandankern und Gehäuseankern?",
+        "a": "Auf wassergekühlten Rohrwänden, etwa in der unteren Brennkammer eines ZWS-Kessels, an Brenneröffnungen oder in Schmelzkammerfeuerungen, hält ein dichtes Raster aus Bolzen, Flachankern oder Scherbolzen, die an Rohre und Steg geschweißt sind, eine dünne Feuerfestschicht. Das ist Schweißen an drucktragenden Teilen nach Spezifikation des Kesselherstellers. Auf ungekühlten Gehäusen wie Zyklonen, Siphons und Kanälen hält eine dicke zweischichtige Auskleidung an V-, Y- oder gewellten Ankern auf dem Stahlgehäuse; die Legierung wird nach der Temperatur an der Ankerspitze gewählt."
+      },
+      {
+        "q": "Welche Legierungen eignen sich für Feuerfestanker in Kraftwerken?",
+        "a": "AISI 304 eignet sich für AHDE-Bolzen, Kanäle, Luftkästen und Aschetrichter, wo die Ankerspitze unter etwa 750 °C bleibt. AISI 310 (etwa 25 % Chrom und 20 % Nickel) ist die übliche Wahl für ZWS-Zyklone und Siphons, Brennerdurchtritte und Biomassefeuerräume und ist bis etwa 927 °C an der Ankerspitze oxidationsbeständig. 253MA wird an Zykloneintritten, Prallwänden und in Biomasse- oder Abfallbereichen eingesetzt, die bessere Oxidations- und Kriechbeständigkeit erfordern. Der Brennstoff zählt ebenso wie die Temperatur: Alkalien und Chlor aus Biomasse und Abfall rechtfertigen meist 310, 253MA oder eine Nickellegierung."
+      },
+      {
+        "q": "Liefern Sie Anker für die Umstellung von Kohlekesseln auf Biomasse?",
+        "a": "Ja. Die Umstellung eines Kohlekessels auf Biomasse verändert die Bedingungen für das Feuerfestmaterial: Biomasseasche enthält viel Kalium und Natrium, die in die Poren eindringen, die Bindung schwächen und Abplatzungen verursachen. Umstellungen umfassen daher meist eine Überprüfung der Auskleidung und die Neuzustellung von Brennern und Feuerraumbereichen mit alkalibeständigen Werkstoffen und neuen Ankern. Wir fertigen V-, Y- und Rohrwandanker sowie Faserbolzen für solche Projekte, aus den Legierungen, die die Kesselspezifikation für den neuen Brennstoff vorgibt, meist AISI 310 oder 253MA im Feuerraum und AISI 304 in kühleren Kanälen."
+      }
+    ],
+    "ctaTitle": "Planen Sie eine Kesselrevision oder einen neuen Block?",
+    "ctaText": "Senden Sie uns Ihre Ankerzeichnungen, Auskleidungsspezifikation oder Stückliste, und wir bieten Werkstoff, Mengen, Dokumente und Lieferzeit an.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt zu unserem Team"
+  },
+  "wtePage": {
+    "metaTitle": "Feuerfestanker für Müllverbrennungsanlagen | Santura",
+    "metaDescription": "Feuerfestanker seit 1980 für Rostkessel, Rohrwände, Drehrohröfen und Rauchgaskanäle der Abfallverbrennung: V, Y, Bolzen, Plattenhalter. 25+ Länder.",
+    "navLabel": "Branche Abfallverbrennung",
+    "breadcrumb": "Abfallverbrennung",
+    "eyebrow": "Branchen · Abfallverbrennung",
+    "h1": "Feuerfestanker für die Abfallverbrennung — Rostkessel, Rohrwandschutz und Rauchgassysteme",
+    "subheading": "Müllheizkraftwerke verbrennen den korrosivsten Brennstoff der Energiebranche. Rostseitenwände, Feuerraumdecken, Rohrwände im ersten Zug, Drehrohröfen und Rauchgaskanäle hängen von Feuerfestauskleidungen ab, die von Ankern gehalten werden und Chlor-, Schwefel- und Alkaliangriff überstehen müssen. Wir fertigen V-, Y- und gewellte Anker, Rohrwandanker, Plattenhalter und Faserbolzen nach Ihren Zeichnungen, mit Zeugnissen nach EN 10204 3.1 und PMI-Berichten, und exportieren seit 1980 in über 25 Länder.",
+    "ctaHero": "Angebot für Anker für Abfallverbrennungsanlagen anfordern",
+    "whyTitle": "Warum Müllverbrennungsanlagen Feuerfestanker brauchen",
+    "why": [
+      "Eine Abfallverbrennungsanlage verbrennt gemischten Siedlungs- oder Gewerbeabfall auf einem Vorschubrost und nutzt die Wärme in einem Wasserrohrkessel. Nach EU-Recht muss das Rauchgas nach der letzten Luftzufuhr mindestens zwei Sekunden lang über 850 °C bleiben, und über 1.100 °C, wenn gefährliche Abfälle mit mehr als 1 % halogenierten organischen Stoffen verbrannt werden. Feuerraum, erster Kesselzug und Ascheanlagen sind daher gleichzeitig hoher Temperatur, abrasiver Asche und Schlacke ausgesetzt.",
+      "Das größere Problem ist der Brennstoff. Abfall enthält Kunststoffe wie PVC, Salz, Schwefel, Alkalimetalle und Schwermetalle, die Chlorwasserstoff, Chlorid- und Sulfatbeläge und niedrig schmelzende Salze bilden. Diese greifen Kesselrohre und Feuerfestmaterial gleichermaßen an. Abfallkessel erzeugen Dampf meist mit niedrigeren Parametern als Kohlekraftwerke, üblich sind etwa 400 °C und 40 bar, um die Rohrkorrosion zu begrenzen, und der untere Feuerraum und der erste Zug werden durch Feuerfestmaterial oder Auftragschweißung geschützt.",
+      "Anker halten dieses Feuerfestmaterial an seinem Platz, und in einem Abfallkessel sitzen sie hinter der Auskleidung in einer korrosiven Umgebung. Werkstoffwahl, Ankerraster und Schweißqualität entscheiden über die Lebensdauer der Auskleidung. Die meisten Anlagen erneuern bei jedem geplanten Stillstand Teile des Feuerraums, daher werden Anker für jeden Stillstand ebenso beschafft wie für neue Linien und müssen vollständig, zeichnungsgerecht und mit Werkstoffnachweisen eintreffen, bevor die Linie abfährt."
+    ],
+    "corrosionTitle": "Warum Chlor und Schwefel Abfallkessel angreifen",
+    "corrosion": [
+      {
+        "title": "Chlor",
+        "text": "PVC besteht zu mehr als der Hälfte seines Gewichts aus Chlor, und Abfall enthält zudem Salz aus Lebensmitteln und anderen Quellen. Bei der Verbrennung entstehen Chlorwasserstoff sowie Alkali- und Schwermetallchloride, die sich auf Rohrwänden ablagern und in Fugen und Risse des Feuerfestmaterials bis zu den Ankern dahinter eindringen."
+      },
+      {
+        "title": "Schwefel",
+        "text": "Schwefeldioxid reagiert mit Chloridbelägen zu Sulfaten und setzt dabei Chlor direkt an der Rohroberfläche frei. Weiter hinten im Gasweg kondensieren Schwefel- und Salzsäure überall dort, wo Kanäle und Auskleidungen unter den Säuretaupunkt fallen."
+      },
+      {
+        "title": "Alkali- und Schwermetalle",
+        "text": "Kalium, Natrium, Zink und Blei bilden niedrig schmelzende Salze und klebrige Beläge. Sie dringen in das Feuerfestmaterial ein, schwächen dessen Bindung und verursachen Dehnung und Abplatzungen, weshalb Auskleidungen in Abfallanlagen geeignete Werkstoffe und eine gut ausgelegte Verankerung brauchen."
+      }
+    ],
+    "protectTitle": "Drei Wege, Rohrwände in Abfallkesseln zu schützen",
+    "protectIntro": "Der untere Feuerraum und der erste Zug eines Abfallkessels werden durch eines von drei Systemen geschützt, oft kombiniert im selben Kessel. Nur zwei davon verwenden Anker.",
+    "protectCols": {
+      "system": "System",
+      "where": "Einsatzort",
+      "how": "Funktionsweise",
+      "anchoring": "Verankerung",
+      "supply": "Was wir liefern"
+    },
+    "protect": [
+      {
+        "system": "Siliziumkarbid-Platten",
+        "where": "Wände des unteren Feuerraums und des ersten Zugs, in europäischen Anlagen weit verbreitet",
+        "how": "Nitridgebundene Siliziumkarbid-Platten vor der Rohrwand, mit Mörtelhinterfüllung oder belüftetem Spalt dahinter",
+        "anchoring": "Auf die Membranwand geschweißte Bolzen oder Anker, nach Auslegung des Plattenherstellers",
+        "supply": "Bolzengeschweißte Schubverbinder als Plattenhalter, nach Zeichnung des Plattenherstellers. Die Platten liefern wir nicht."
+      },
+      {
+        "system": "Nickellegierungs-Auftragschweißung (Inconel 625)",
+        "where": "Wände des unteren Feuerraums und des ersten Zugs, teils Überhitzerrohre",
+        "how": "Eine korrosionsbeständige Schicht aus Nickellegierung, direkt auf Rohre und Stege geschweißt",
+        "anchoring": "Keine: Die Auftragschweißung ersetzt dort, wo sie aufgebracht ist, das Feuerfestmaterial",
+        "supply": "Nicht unser Produkt. Auftragschweißung verkleinert die ausgekleidete Fläche, Decken, Öffnungen, Rostwände und Kanäle bleiben aber ausgekleidet."
+      },
+      {
+        "system": "Feuerbeton auf Rohrwandankern",
+        "where": "Feuerraumwände und -decken, Öffnungen, erster Zug bei Betonausführungen",
+        "how": "Siliziumkarbid- oder Tonerde-Feuerbeton über einem engen Raster von Ankern, die auf Rohre und Stege geschweißt sind",
+        "anchoring": "Flachanker, Bolzen, V- und Y-Anker",
+        "supply": "Unser Kernprodukt, nach Ihrer Zeichnung und Werkstoffvorgabe"
+      }
+    ],
+    "unitsTitle": "Wo Anker in Abfallverbrennungsanlagen eingesetzt werden",
+    "unitsIntro": "Typische Bedingungen nach Bereich. Die Temperaturen sind Richtwerte und hängen von Auslegung, Abfall und Betrieb ab; die Ankerspitze liegt hinter der heißen Seite und ist deutlich kühler. Die endgültige Ankerauslegung folgt der Kessel-, Platten- und Auskleidungsspezifikation.",
+    "cols": {
+      "component": "Bauteil",
+      "temp": "Typische Bedingungen",
+      "lining": "Auskleidung",
+      "anchors": "Anker"
+    },
+    "units": [
+      {
+        "name": "Rostfeuerung und erster Zug",
+        "intro": "Die Rostfeuerung ist die vorherrschende Technik der Abfallverbrennung. Der Abfall durchläuft auf dem Rost Trocknung, Zündung, Verbrennung und Ausbrand, während Luft von unten und oben eingeblasen wird. Die umgebenden Feuerraumwände, die Decke und der erste Kesselzug tragen den größten Teil des Feuerfestmaterials der Anlage.",
+        "rows": [
+          {
+            "component": "Aufgabetrichter und Schurre",
+            "temp": "Stoß und Abrieb durch Abfall; Wärme aus dem Feuerraum",
+            "lining": "Abriebfester dichter Feuerbeton oder Verschleißbleche",
+            "anchors": "V-Anker oder gewellte V-Anker; AISI 310"
+          },
+          {
+            "component": "Rostseitenwände",
+            "temp": "Brennender Abfall, Schlacke und Abrieb am Rostrand",
+            "lining": "Siliziumkarbid-Steine, Steine oder Feuerbeton; manche Ausführungen luft- oder wassergekühlt",
+            "anchors": "V-Anker in Betonbereichen; AISI 310, 253MA oder Nickellegierungen nach Vorgabe"
+          },
+          {
+            "component": "Feuerraumdecke, Stirnwand, Zünd- und Ausbranddecke",
+            "temp": "Strahlungswärme des brennenden Betts; oft das heißeste Feuerfestmaterial der Anlage",
+            "lining": "Dichter Feuerbeton oder Siliziumkarbid-Feuerbeton",
+            "anchors": "Y-Anker in Decke und Gewölben, V-Anker an Wänden; AISI 310 oder 253MA"
+          },
+          {
+            "component": "Rohrwände im unteren Feuerraum und ersten Zug",
+            "temp": "Rauchgas mit 850 °C oder mehr, mit Chloridbelägen",
+            "lining": "Siliziumkarbid-Platten, Siliziumkarbid-Feuerbeton oder Nickellegierungs-Auftragschweißung",
+            "anchors": "Schubverbinder für Platten; Flachanker oder Bolzen für Feuerbeton; nach Vorgabe des Kesselherstellers oder Plattenlieferanten"
+          },
+          {
+            "component": "Sekundärluftdüsen, Hilfsbrenner und Türen",
+            "temp": "Flammen- und Feuerraumbedingungen",
+            "lining": "Dichter Feuerbeton um die Öffnungen",
+            "anchors": "Rohrwandanker an Rohröffnungen, V-Anker an ungekühlten Teilen; AISI 310"
+          },
+          {
+            "component": "Entschlacker und Ascheschurren",
+            "temp": "Heiße, nasse und abrasive Asche",
+            "lining": "Abriebfester Feuerbeton oder Verschleißbleche",
+            "anchors": "V-Anker; AISI 304 oder 310"
+          }
+        ],
+        "notes": [
+          "Wie weit der Schutz im ersten Zug nach oben reicht, legt der Kesselhersteller anhand der Gastemperatur und der im Betrieb beobachteten Korrosion fest.",
+          "Feuerraumdecken sind eine kritische Stelle: Versagt der Überkopf-Feuerbeton, fällt er auf den Rost, und die Linie muss abfahren."
+        ]
+      },
+      {
+        "name": "Überhitzer und Konvektionszüge",
+        "intro": "Überhitzer leiden in einem Abfallkessel am stärksten unter Chloridkorrosion, weil sie die heißesten Rohrwandtemperaturen haben. Anlagen beherrschen dies mit moderaten Dampfparametern, indem sie das Gas durch leere Strahlungszüge führen, damit es die Überhitzer kühler erreicht, und indem sie die Rohre selbst schützen.",
+        "rows": [
+          {
+            "component": "Leere Strahlungszüge (zweiter und dritter Zug)",
+            "temp": "Gas kühlt auf dem Weg zu den Überhitzern ab",
+            "lining": "Blanke Rohrwände, in den unteren Teilen nach Vorgabe mit Platten, Feuerbeton oder Auftragschweißung",
+            "anchors": "Rohrwandanker oder Schubverbinder, wo ausgekleidet"
+          },
+          {
+            "component": "Überhitzer-Rohrbündel",
+            "temp": "Heißeste Rohrwand im Kessel",
+            "lining": "Nicht feuerfest ausgekleidet: geschützt durch Rohrschutzschalen, Nickellegierungs-Auftragschweißung oder höherlegierte Rohre",
+            "anchors": "Keine"
+          },
+          {
+            "component": "Wände, Leitbleche und Stützen um die Überhitzer",
+            "temp": "Gas mit korrosiver Asche",
+            "lining": "Feuerbeton nach Vorgabe",
+            "anchors": "V-Anker; AISI 310"
+          },
+          {
+            "component": "Kesseldecke, Dachraumabdichtungen und Inspektionstüren",
+            "temp": "Je nach Lage unterschiedlich",
+            "lining": "Feuerbeton oder Keramikfaserdichtungen",
+            "anchors": "V-Anker oder Faserbolzen; AISI 304 oder 310"
+          },
+          {
+            "component": "Economiser- und Kesselaschetrichter",
+            "temp": "Niedrigere Temperatur, abrasive Flugasche",
+            "lining": "Feuerbeton, wo innen ausgekleidet",
+            "anchors": "V-Anker; AISI 304"
+          }
+        ],
+        "notes": [
+          "Feuerfestmaterial schützt die Überhitzerrohre nicht direkt; seine Aufgabe liegt im Feuerraum und ersten Zug, vor den Überhitzern."
+        ]
+      },
+      {
+        "name": "Drehrohröfen und Nachbrennkammern für gefährliche Abfälle",
+        "intro": "Gefährliche und industrielle Abfälle werden oft in einem Drehrohrofen mit nachgeschalteter, feststehender Nachbrennkammer verbrannt. Die Schlacke dieser Abfälle ist sehr aggressiv, und Auskleidungen verschleißen schneller als in Rostanlagen.",
+        "rows": [
+          {
+            "component": "Ofenkopf und Aufgabebereich",
+            "temp": "Brennerflamme, Thermoschock durch kalte Aufgabe",
+            "lining": "Dichter Feuerbeton",
+            "anchors": "V-Anker an Wänden, Y-Anker überkopf; AISI 310"
+          },
+          {
+            "component": "Drehrohr",
+            "temp": "Heiße Zone über 1.000 °C mit flüssiger Schlacke",
+            "lining": "Meist hochtonerdehaltige oder Chrom-Tonerde-Steine; in manchen Ausführungen Feuerbeton",
+            "anchors": "V-Anker am Mantel nur bei Feuerbeton; AISI 310 oder 253MA"
+          },
+          {
+            "component": "Ofenauslauf und Auslaufring",
+            "temp": "Heißes Gas und Schlacke am Übergang zur feststehenden Kammer",
+            "lining": "Dichter Feuerbeton",
+            "anchors": "V- oder gewellte V-Anker; AISI 310 oder 253MA"
+          },
+          {
+            "component": "Nachbrennkammer",
+            "temp": "Mindestens 1.100 °C, wo die EU-Regel für halogenierte Abfälle gilt",
+            "lining": "Dichter Feuerbeton oder Steine",
+            "anchors": "V-Anker an Wänden, Y-Anker in der Decke; AISI 310 oder 253MA"
+          },
+          {
+            "component": "Schlackeaustrag und Quench",
+            "temp": "Schlacke und Wasser",
+            "lining": "Abriebfester Feuerbeton",
+            "anchors": "V-Anker; AISI 304 oder 310"
+          }
+        ],
+        "notes": [
+          "Die Drehung des Ofens belastet die Ankerschweißungen ständig, daher ist die Schweißqualität ebenso wichtig wie der Werkstoff."
+        ]
+      },
+      {
+        "name": "Rauchgasreinigung und Kanäle",
+        "intro": "Nach dem Kessel durchläuft das Rauchgas Entstaubung, Sauergasreinigung und in vielen Anlagen eine katalytische NOx-Minderung. Das Gas ist kühler, aber weiterhin korrosiv, und das Hauptrisiko wird die Säurekondensation.",
+        "rows": [
+          {
+            "component": "Kesselaustritts- und Economiserkanäle",
+            "temp": "Mäßige Temperatur, staubbeladenes Gas",
+            "lining": "Isolierbeton oder Keramikfaser, wo innen ausgekleidet",
+            "anchors": "V-Anker oder Faserbolzen; AISI 304"
+          },
+          {
+            "component": "SCR-Katalysatorkanäle",
+            "temp": "Gas im Arbeitsbereich des Katalysators gehalten",
+            "lining": "Keramikfaser oder Außenisolierung",
+            "anchors": "Faserbolzen, Gewindebolzen und Scheiben; AISI 304"
+          },
+          {
+            "component": "Quench- und Wäschereintrittskanäle",
+            "temp": "Nasses Gas, am oder unter dem Säuretaupunkt",
+            "lining": "Säurebeständige Auskleidung",
+            "anchors": "V-Anker oder Bolzen; AISI 316 oder höher, nach Vorgabe"
+          },
+          {
+            "component": "Gewebefiltergehäuse und Austrittskanäle",
+            "temp": "Über dem Säuretaupunkt gehalten",
+            "lining": "Überwiegend Außenisolierung",
+            "anchors": "Isolierbolzen und Scheiben; Kohlenstoffstahl oder AISI 304"
+          },
+          {
+            "component": "Schornstein",
+            "temp": "Niedrige Temperatur, saures Kondensat",
+            "lining": "Säurebeständige Auskleidung, wo verwendet",
+            "anchors": "AISI 316 oder höher, nach Vorgabe"
+          }
+        ],
+        "notes": [
+          "Unter dem Säuretaupunkt kondensieren Salz- und Schwefelsäure an den Kanalwänden; gute Isolierung und säurebeständige Ankerwerkstoffe schützen das Gehäuse."
+        ]
+      }
+    ],
+    "selectionTitle": "Auswahl des Ankertyps",
+    "selectionCols": {
+      "type": "Ankertyp",
+      "product": "Produkt",
+      "bestFor": "Geeignet für",
+      "alloys": "Übliche Werkstoffe",
+      "advantage": "Warum er eingesetzt wird"
+    },
+    "selection": {
+      "shear": {
+        "type": "Schubverbinder",
+        "bestFor": "Halterung von Siliziumkarbid-Platten an Rohrwänden im unteren Feuerraum und ersten Zug",
+        "advantage": "Bolzengeschweißter Plattenhalter, nach Zeichnung des Plattenherstellers gefertigt"
+      },
+      "strip": {
+        "type": "Gewellter Flachanker",
+        "bestFor": "Feuerbeton auf Rohrwänden: unterer Feuerraum, erster Zug und Öffnungen",
+        "advantage": "Für das Bolzenschweißen auf Kesselrohrwände ausgelegt; der flache Querschnitt trägt schwere, dichte Auskleidungen"
+      },
+      "v": {
+        "type": "V-Anker",
+        "bestFor": "Rostseitenwände, Feuerraumwände, Ofenenden, Nachbrennkammern, Aschetrichter und Kanäle",
+        "advantage": "Der gebräuchlichste Betonanker; einfach, wirtschaftlich und schnell zu schweißen"
+      },
+      "corrugatedV": {
+        "type": "Gewellter runder V-Anker",
+        "bestFor": "Aufgabeschurren, Auslaufringe von Drehrohröfen und andere Stoß- oder Erosionszonen",
+        "advantage": "Gewellte Schenkel greifen in dichten Feuerbeton und widerstehen dem Herausziehen bei Stoß und Temperaturwechseln"
+      },
+      "y": {
+        "type": "Y-Anker",
+        "bestFor": "Feuerraumdecken, Zünd- und Ausbranddecken, Decken von Nachbrennkammern und Kanälen",
+        "advantage": "Hält Überkopf- und dicken Feuerbeton sicher, wo ein Auskleidungsversagen die Linie stoppen würde"
+      },
+      "h": {
+        "type": "Gewellter H-Anker",
+        "bestFor": "Dichter Feuerbeton in hoch beanspruchten Feuerraum- und Ofenbereichen mit Handschweißung",
+        "advantage": "Für Handschweißung ausgelegt; Wellungen verbessern den Halt in dichten Feuerbetonen"
+      },
+      "fibre": {
+        "type": "Faserbolzen, Gewindebolzen und Scheiben",
+        "bestFor": "Keramikfaserdichtungen, SCR-Kanäle, Filtergehäuse und Kanalisolierung",
+        "advantage": "Bolzengeschweißte oder verschraubte Bolzen mit Scheiben und Keramikringen zur Befestigung von Faser und Isolierung"
+      }
+    },
+    "alloyTitle": "Temperaturleitfaden für Werkstoffe",
+    "alloyCols": {
+      "grade": "Werkstoff",
+      "temp": "Ca. max. Temperatur an der Ankerspitze",
+      "use": "Typischer Einsatz in Abfallverbrennungsanlagen"
+    },
+    "alloyUse": {
+      "304": "Economiser- und Filterkanäle, Aschetrichter und andere Bereiche ohne starke Chloridbelastung",
+      "309": "Mittlere Temperaturen, wo vorgeschrieben",
+      "310": "Übliche Mindestanforderung für Anker in Feuerraum, erstem Zug, Drehrohrofen und Nachbrennkammer",
+      "601": "Rostseitenwände und andere stark chloridbelastete Bereiche, wo die Spezifikation eine Nickellegierung verlangt",
+      "253MA": "Feuerraumdecken, Gewölbe und Ofenbereiche, die bessere Oxidations- und Kriechbeständigkeit als 310 erfordern"
+    },
+    "alloyNote": "Ungefähre Höchsttemperaturen an der Ankerspitze im Dauerbetrieb, nach veröffentlichten Leitfäden zur Feuerfestverankerung. In Abfallverbrennungsanlagen begrenzt der Chloridangriff die Ankerlebensdauer oft vor der Temperatur, daher verlangen viele Spezifikationen einen höheren Werkstoff, als die Temperatur allein erfordern würde. Wir liefern außerdem 316 für Bereiche mit Säurekondensation sowie 321, 330 und Alloy 800, wo die Spezifikation sie verlangt.",
+    "marketTitle": "Abfallverbrennung in Europa",
+    "marketIntro": "Europa hatte 2023 499 Abfallverbrennungsanlagen, die 101 Millionen Tonnen Restabfall behandelten, ohne Anlagen für gefährliche Abfälle (CEWEP). Die größten Märkte nach Menge sind Deutschland, das Vereinigte Königreich und Frankreich; Schweden, Dänemark und die Niederlande behandeln einen hohen Anteil ihres Abfalls auf diesem Weg. Jede Anlage erneuert bei regelmäßigen Stillständen Teile von Feuerraum und Kessel.",
+    "marketCols": {
+      "country": "Land",
+      "plants": "Anlagen",
+      "tonnes": "Behandelte Mio. Tonnen"
+    },
+    "marketNote": "Quelle: CEWEP, Waste-to-Energy in Europe in 2023, Daten von CEWEP-Mitgliedern und nationalen Quellen; Anlagen für gefährliche Abfälle nicht enthalten. Feuerfestanker fallen unter die KN-Positionen 7318 und 7326 und damit unter die vom EU-CO2-Grenzausgleichssystem (CBAM) erfassten Eisen- und Stahlerzeugnisse.",
+    "accessoriesTitle": "Weitere Produkte für Abfallverbrennungsanlagen",
+    "accessories": {
+      "fibres": "Stahlfasern für Feuerbeton",
+      "doors": "Schau- und Inspektionstüren",
+      "gaskets": "Keramikfaserdichtungen",
+      "pmi": "PMI-Prüfung von Legierungsteilen"
+    },
+    "whyUsTitle": "Warum Betreiber und Feuerfestfirmen mit Santura arbeiten",
+    "whyUs": [
+      {
+        "title": "Anker seit 1980",
+        "text": "Feuerfestanker sind seit mehr als vierzig Jahren unser Kernprodukt, für Abfallverbrennung, Energie, Zement, Stahl, Öl und Gas und andere Hochtemperaturbranchen."
+      },
+      {
+        "title": "Werkstoffe für Chloridbetrieb",
+        "text": "Anker aus 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 und Inconel 601, damit der Werkstoff den Korrosionsbedingungen folgen kann, nicht nur der Temperatur."
+      },
+      {
+        "title": "Nach Ihrer Zeichnung",
+        "text": "Ankerhöhen, Schenkellängen, Spitzenwinkel, Plattenhalter und Fußausführungen nach Kessel-, Platten- oder Auskleidungszeichnung."
+      },
+      {
+        "title": "Nachweise für jede Charge",
+        "text": "Originale Zeugnisse nach EN 10204 3.1, PMI-Prüfung des Werkstoffs und Maßberichte, bereit für die Eingangsprüfung."
+      },
+      {
+        "title": "Lieferung zum Stillstand",
+        "text": "Mengen werden aus dem Stillstandsumfang bestätigt und nach Bereichen verpackt, damit die Anker vor dem Abfahren der Linie vor Ort sind."
+      }
+    ],
+    "allAnchors": "Alle Feuerfestanker",
+    "relatedCement": "Feuerfestanker für Zement- und Kalkwerke",
+    "relatedOilGas": "Feuerfestanker für Öl und Gas",
+    "relatedSteel": "Feuerfestanker für Eisen und Stahl",
+    "relatedPower": "Feuerfestanker für die Energieerzeugung",
+    "countriesTitle": "Märkte der Abfallverbrennung, die wir beliefern",
+    "countriesText": "Länderseiten mit lokalen Anlagen, Versandrouten und Dokumenten:",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Welche Feuerfestanker werden in Rostkesseln der Abfallverbrennung eingesetzt?",
+        "a": "Rostseitenwände und Feuerraumwände verwenden V-Anker in dichtem oder Siliziumkarbid-Feuerbeton, meist aus AISI 310, 253MA oder einer Nickellegierung bei starkem Chloridangriff. Feuerraumdecke sowie Zünd- und Ausbranddecke verwenden Y-Anker für den Überkopf-Feuerbeton, denn ein Deckenversagen lässt Feuerfestmaterial auf den Rost fallen. Feuerbeton auf den Rohrwänden des unteren Feuerraums und ersten Zugs wird von Flachankern oder Bolzen gehalten, die auf Rohre und Stege geschweißt sind, und Siliziumkarbid-Platten hängen an bolzengeschweißten Haltern wie Schubverbindern. Aschetrichter und Kanäle verwenden V-Anker aus AISI 304."
+      },
+      {
+        "q": "Warum ist die Korrosion in Abfallkesseln so stark?",
+        "a": "Abfall enthält PVC, das zu mehr als der Hälfte seines Gewichts aus Chlor besteht, sowie Salz, Schwefel, Alkalimetalle und Schwermetalle. Bei der Verbrennung entstehen daraus Chlorwasserstoff, Chlorid- und Sulfatbeläge und niedrig schmelzende Salze, die Kesselrohre und Feuerfestmaterial angreifen, und Chloride dringen durch Fugen bis zu den Ankern vor. Schwefeldioxid setzt bei der Reaktion mit Chloridbelägen Chlor direkt an der Rohroberfläche frei. Deshalb arbeiten Abfallkessel meist mit niedrigeren Dampfparametern als Kohlekraftwerke, üblich sind etwa 400 °C und 40 bar, und Ankerwerkstoffe werden nach Korrosion wie nach Temperatur gewählt."
+      },
+      {
+        "q": "Liefern Sie Anker für Siliziumkarbid-Plattensysteme und Inconel-625-Auftragschweißung?",
+        "a": "Für Siliziumkarbid-Plattensysteme liefern wir bolzengeschweißte Schubverbinder als Plattenhalter, nach Zeichnung des Plattenherstellers; Platten und Systemauslegung kommen vom Plattenhersteller. Die Auftragschweißung mit Inconel 625 ist eine andere Technik: Eine Nickellegierungsschicht wird direkt auf die Rohre geschweißt und ersetzt dort das Feuerfestmaterial, braucht also keine Anker und ist nicht unser Produkt. Sie verkleinert die ausgekleidete Fläche, doch Feuerraumdecken, Rostseitenwände, Öffnungen, Ofenauskleidungen und Kanäle benötigen weiterhin verankertes Feuerfestmaterial."
+      },
+      {
+        "q": "Welche Werkstoffe werden für Anker in Abfallverbrennungsanlagen empfohlen?",
+        "a": "AISI 310 ist die übliche Mindestanforderung für Anker in Feuerraum, erstem Zug, Drehrohrofen und Nachbrennkammer. 253MA wird in Feuerraumdecken, Gewölben und Ofenbereichen eingesetzt, die bessere Oxidations- und Kriechbeständigkeit benötigen, und Nickellegierungen wie Inconel 601, wo die Spezifikation sie für stark chloridbelastete Bereiche wie Rostseitenwände verlangt. AISI 304 eignet sich für Economiserkanäle, Filtergehäuse und Aschetrichter ohne starke Chloridbelastung, und AISI 316 wird dort verwendet, wo Säure kondensieren kann, etwa in Quench- und Wäscherkanälen und Schornsteinen."
+      },
+      {
+        "q": "Liefern Sie Anker für Drehrohröfen zur Verbrennung gefährlicher Abfälle?",
+        "a": "Ja. In Drehrohröfen ist das Drehrohr meist mit hochtonerdehaltigen oder Chrom-Tonerde-Steinen ausgekleidet, während Ofenkopf, Aufgabebereich, Auslauf, Auslaufring und die feststehende Nachbrennkammer mit dichtem Feuerbeton auf Ankern ausgekleidet sind. Wir liefern V-, gewellte V-, Y- und gewellte H-Anker für diese Bereiche, typischerweise aus AISI 310 oder 253MA, auch für Ofenausführungen mit Feuerbeton im Drehrohr. Die Drehung des Ofens und die aggressive Schlacke machen Schweißqualität und Werkstoffwahl besonders wichtig."
+      }
+    ],
+    "ctaTitle": "Planen Sie einen Stillstand oder eine neue Verbrennungslinie?",
+    "ctaText": "Senden Sie Ihre Ankerzeichnungen, Auskleidungs- oder Plattenspezifikation oder Stückliste, und wir nennen Ihnen Werkstoff, Mengen, Dokumente und Lieferzeit.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Unser Team kontaktieren"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Gewichtsrechner für Feuerfestanker | Santura",
+    "metaDescription": "Kostenloser Gewichtsrechner für V-, Y-, Bullhorn-, H- und Bolzenanker in 16 Legierungen. Santura, Ankerhersteller seit 1980, Export in 25+ Länder.",
+    "navLabel": "Gewichtsrechner für Anker",
+    "breadcrumb": "Gewichtsrechner",
+    "eyebrow": "Tools · Feuerfestanker",
+    "h1": "Gewichtsrechner für Feuerfestanker",
+    "subheading": "Berechnen Sie das Gewicht metallischer Feuerfestanker aus Ankertyp, Legierung und Abmessungen. Die Ergebnisse werden bei der Eingabe aktualisiert, pro Stück und für Ihre Bestellmenge, metrisch oder imperial, für V-, Y-, Split-Y-, Bullhorn-, gewellte V-, H- und Bolzenanker.",
+    "calc": {
+      "title": "Gewichtsrechner",
+      "unitSystem": "Einheitensystem",
+      "metric": "Metrisch (mm, kg)",
+      "imperial": "Imperial (in, lb)",
+      "anchorType": "Ankertyp",
+      "alloy": "Legierung",
+      "group": {
+        "carbon": "Kohlenstoffstahl",
+        "stainless": "Edelstähle",
+        "nickel": "Nickellegierungen"
+      },
+      "carbonSteel": "Kohlenstoffstahl (CS)",
+      "onRequest": "auf Anfrage",
+      "quantity": "Menge",
+      "pcs": "Stk.",
+      "wireDia": "Drahtdurchmesser",
+      "wireDiaHint": "Übliche Größen: 5, 6, 8, 10 und 12 mm",
+      "width": "Bandbreite",
+      "widthHint": "Übliche Breiten: 20, 25, 30 und 40 mm",
+      "thickness": "Banddicke",
+      "thicknessHint": "Übliche Dicken: 2, 3, 4, 5 und 6 mm",
+      "armLength": "Armlänge",
+      "armLengthHint": "Länge jedes Arms, der in der Feuerfestmasse eingebettet ist",
+      "weldLeg": "Länge des Schweißfußes",
+      "weldLegHint": "Länge unterhalb der Biegung, die an den Mantel geschweißt wird",
+      "legs": "Anzahl der Arme",
+      "legsOption": {
+        "1": "1 (Bolzen)",
+        "2": "2 (V-Typ)",
+        "3": "3 (Y-Typ)",
+        "4": "4 (H-Typ oder Bullhorn)"
+      },
+      "results": "Ergebnisse",
+      "unitWeight": "Gewicht pro Anker",
+      "totalWeight": "Gesamt für {qty} Stk.",
+      "wireLength": "Material pro Anker",
+      "volume": "Volumen",
+      "density": "Dichte der Legierung",
+      "formulaLength": "Arm × Arme + Schweißfuß",
+      "viewProduct": "Produktseite {code} ansehen",
+      "disclaimer": "Die berechneten Gewichte sind theoretisch und beruhen auf Nennmaßen und veröffentlichten Legierungsdichten. Tatsächliche Gewichte weichen um etwa ±5 % ab, abhängig von Biegeradius, Wellung, Schweißgut und Fertigungstoleranzen. Für genaue Gewichte und Preise <link>kontaktieren Sie Santura Engineering</link> mit Ihrer Zeichnung."
+    },
+    "types": {
+      "vRound": "V-Anker (Runddraht)",
+      "yRound": "Y-Anker (Runddraht)",
+      "yFlat": "Y-Anker (Flachprofil)",
+      "splitY": "Split-Y-Anker (Flachprofil)",
+      "bullhorn": "Bullhorn-Anker (Runddraht)",
+      "corrugatedV": "Gewellter V-Anker (Runddraht)",
+      "hAnchor": "Gewellter H-Anker (Flachprofil)",
+      "stud": "Bolzenanker (Rundstab)",
+      "customRound": "Sonderform, Runddraht",
+      "customFlat": "Sonderform, Flachprofil"
+    },
+    "noscript": "Dieser Rechner benötigt JavaScript. Bitte aktivieren Sie es, oder kontaktieren Sie uns, und wir senden Ihnen die Ankergewichte für Ihre Zeichnung.",
+    "densityTitle": "Referenz für Dichte und Temperatur der Legierungen",
+    "densityIntro": "Dichten nach ASTM und Herstellerdatenblättern. Die Temperaturspalte nennt die ungefähre maximale Temperatur an der Ankerspitze im Dauerbetrieb nach veröffentlichten Richtlinien zur Feuerfestverankerung; die Spitze ist kühler als die Heißseite der Auskleidung.",
+    "densityCols": {
+      "grade": "Legierung",
+      "uns": "UNS",
+      "gcm3": "Dichte (g/cm³)",
+      "kgm3": "Dichte (kg/m³)",
+      "lbin3": "Dichte (lb/in³)",
+      "maxTemp": "Max. Temperatur an der Ankerspitze"
+    },
+    "densityNote": "Ein Strich bedeutet, dass die hier verwendete Richtlinie keinen Wert angibt; fragen Sie uns nach der Grenze der Legierung unter Ihren Bedingungen. 253MA ist mit der maximalen Einsatztemperatur in Luft laut Hersteller angegeben. Mit „auf Anfrage“ markierte Legierungen sind keine Standard-Katalogwerkstoffe und werden auf Bestellung geliefert.",
+    "methodTitle": "So wird das Gewicht von Feuerfestankern berechnet",
+    "methodIntro": "Das Gewicht eines metallischen Feuerfestankers hängt von drei Größen ab: dem Querschnitt des Drahts oder Bands, der gesamten Materiallänge im Anker und der Dichte der Legierung. Der Rechner multipliziert diese drei Werte.",
+    "methodWireTitle": "Runddrahtanker (V, Y, Bullhorn, gewellter V)",
+    "methodWireText": "Der Querschnitt von Runddraht ist π × (d/2)², wobei d der Drahtdurchmesser ist. Die Materiallänge ist die Armlänge mal Anzahl der Arme plus der Schweißfuß unterhalb der Biegung. Gewicht = π × (d/2)² × (Arm × Arme + Schweißfuß) × Dichte.",
+    "methodFlatTitle": "Flachprofilanker (flacher Y, Split-Y, H)",
+    "methodFlatText": "Bei Ankern aus Bandmaterial ist der Querschnitt die Bandbreite mal die Banddicke. Gewicht = Breite × Dicke × (Arm × Arme + Schweißfuß) × Dichte. Wellungen fügen etwas Material hinzu, das diese Berechnung über die gerade Länge nicht erfasst.",
+    "methodStudTitle": "Bolzenanker",
+    "methodStudText": "Ein Bolzen ist ein einzelner Rundstab, daher rechnet der Rechner mit einem Arm: Gewicht = π × (d/2)² × Länge × Dichte. Scheiben, Keramikringe und Schweißbunde sind nicht enthalten.",
+    "methodExample": "Beispiel: Ein V-Anker aus 6-mm-Draht in SS 304 mit zwei 75-mm-Armen und einem 30-mm-Schweißfuß benötigt 180 mm Draht, hat ein Volumen von etwa 5,09 cm³ und wiegt etwa 40 g. In Inconel 601 wiegt derselbe Anker etwa 41 g.",
+    "typesTitle": "Ankertypen im Rechner",
+    "typesIntro": "Jeder Typ verlinkt auf die Santura-Produktseite mit Zeichnungen, Größen und den verfügbaren Legierungen.",
+    "typeUse": {
+      "vRound": "Der am häufigsten verwendete Anker für einschichtige Feuerbetonauskleidungen an Wänden und für allgemeine Ofenarbeiten.",
+      "yRound": "Drei Arme für höhere Auszugsfestigkeit in dickerem Feuerbeton und Überkopfauskleidungen.",
+      "yFlat": "Y-Anker im Flachprofil für schwerere Feuerbetonauskleidungen und Decken.",
+      "splitY": "Flacher Y-Anker, am Fuß geteilt, für eine breitere Schweißfläche.",
+      "bullhorn": "Schwerer Anker mit gewellten Armen für dicke, schwere Auskleidungen.",
+      "corrugatedV": "V-Anker aus Runddraht mit gewellten Armen für besseren Halt in dichtem Feuerbeton.",
+      "hAnchor": "Flacher gewellter H-Anker für dichten Feuerbeton, für das Handschweißen ausgelegt.",
+      "stud": "Rundbolzen für Keramikfasermatten, Dämmung und leichten Feuerbeton."
+    },
+    "relatedTitle": "Verwandte Leitfäden und Produkte",
+    "related": {
+      "alloy": "Leitfaden zum Legierungsvergleich",
+      "selection": "Leitfaden zur Ankerauswahl",
+      "anchors": "Alle Feuerfestanker",
+      "fibres": "Stahlfasern für Feuerbeton",
+      "rfq": "Angebot anfordern"
+    },
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Wie berechne ich das Gewicht eines Feuerfestankers?",
+        "a": "Multiplizieren Sie den Querschnitt des Drahts oder Bands mit der gesamten Materiallänge im Anker und mit der Dichte der Legierung. Für Runddrahtanker wie V- und Y-Typen lautet die Formel Gewicht = π × (d/2)² × Gesamtlänge × Dichte, wobei die Gesamtlänge die Armlänge mal Anzahl der Arme plus der Schweißfuß ist. Der Rechner auf dieser Seite erledigt das für alle gängigen Ankertypen und Legierungen."
+      },
+      {
+        "q": "Welche Dichte hat SS 304 für Feuerfestanker?",
+        "a": "SS 304 hat eine Dichte von 7,93 g/cm³, also 7.930 kg/m³ oder 0,286 lb/in³. Es ist die am häufigsten verwendete Legierung für Feuerfestanker, mit einer ungefähren maximalen Temperatur an der Ankerspitze von 816 °C (1.500 °F) im Dauerbetrieb."
+      },
+      {
+        "q": "Welche Legierung ist für Feuerfestanker am schwersten?",
+        "a": "Von den Legierungen in diesem Rechner sind Inconel 600 (8,47 g/cm³) und Inconel 625 (8,44 g/cm³) am dichtesten; derselbe Anker wiegt darin etwa 7 % bzw. 6 % mehr als in SS 304 (7,93 g/cm³). 253MA (7,80 g/cm³) und SS 314 (7,72 g/cm³) sind die leichtesten der aufgeführten Edelstähle."
+      },
+      {
+        "q": "Wie viel wiegt ein V-Anker?",
+        "a": "Ein V-Anker aus 6-mm-Draht in SS 304 mit zwei 75-mm-Armen und einem 30-mm-Schweißfuß benötigt 180 mm Draht und wiegt etwa 40 g. Ein Anker derselben Form aus 8-mm-Draht wiegt etwa 72 g. Das Gewicht hängt von Drahtdurchmesser, Armlänge, Schweißfuß und Legierung ab; nutzen Sie den Rechner für Ihre genauen Maße."
+      },
+      {
+        "q": "Was ist der Unterschied zwischen theoretischem und tatsächlichem Ankergewicht?",
+        "a": "Das theoretische Gewicht wird aus Nennmaßen und der veröffentlichten Dichte der Legierung berechnet. Das tatsächliche Gewicht kann um etwa ±5 % abweichen, bedingt durch Fertigungstoleranzen, Biegeradius, Wellungen und Schweißgut am Fuß. Für Beschaffung und Fracht bestätigen Sie die Gewichte mit dem Hersteller."
+      }
+    ],
+    "ctaTitle": "Benötigen Sie Ankergewichte für eine vollständige Stückliste?",
+    "ctaText": "Senden Sie uns Ihre Ankerzeichnungen oder Stückliste, und wir bestätigen Gewichte, Legierungen, Mengen, Dokumente und Lieferzeit.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt aufnehmen"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Legierungsvergleich für Feuerfestanker | Santura",
+    "metaDescription": "SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 und 625 für Feuerfestanker im Vergleich. Santura, Ankerhersteller seit 1980, Export in 25+ Länder.",
+    "navLabel": "Legierungsvergleich für Anker",
+    "breadcrumb": "Legierungsvergleich",
+    "eyebrow": "Leitfäden · Feuerfestanker",
+    "h1": "Leitfaden zum Legierungsvergleich für Feuerfestanker",
+    "subheading": "Ein direkter Vergleich von neun Legierungen für metallische Feuerfestanker. Vergleichen Sie chemische Zusammensetzung, Dichte, maximale Temperatur an der Ankerspitze, Korrosionsbeständigkeit, relative Kosten und typische Anwendungen, um die richtige Legierung für Ihre Auskleidung zu wählen.",
+    "tableTitle": "Ankerlegierungen im direkten Vergleich",
+    "tableIntro": "Wählen Sie die Legierungen aus, die Sie vergleichen möchten, und klicken Sie auf eine Eigenschaft, um sie in der Tabelle hervorzuheben. Auf kleinen Bildschirmen lässt sich die Tabelle seitlich scrollen, die Eigenschaftsnamen bleiben fixiert.",
+    "table": {
+      "filter": "Zu vergleichende Legierungen",
+      "filterHint": "Mindestens zwei Legierungen auswählen.",
+      "property": "Eigenschaft",
+      "onRequest": "Auf Anfrage",
+      "bal": "Rest",
+      "costAria": "Relative Kosten {n} von 5",
+      "rows": {
+        "uns": "UNS-Nummer",
+        "cr": "Chrom, %",
+        "ni": "Nickel, %",
+        "fe": "Eisen, %",
+        "mo": "Molybdän, %",
+        "c": "Kohlenstoff, % max.",
+        "other": "Weitere Zusätze, %",
+        "density": "Dichte, g/cm³",
+        "maxTemp": "Max. Temperatur an der Ankerspitze",
+        "corrosion": "Korrosionsbeständigkeit",
+        "cost": "Relative Kosten",
+        "applications": "Typische Ankeranwendungen"
+      },
+      "corrosion": {
+        "ss304": "Gute allgemeine Korrosions- und Oxidationsbeständigkeit",
+        "ss304l": "Wie 304, mit besserer Korrosionsbeständigkeit nach dem Schweißen",
+        "ss310s": "Ausgezeichnete Oxidations- und Zunderbeständigkeit",
+        "ss316": "Gut, mit besserer Beständigkeit gegen Chloride und Lochfraß",
+        "ss321": "Gut; gegen Sensibilisierung stabilisiert",
+        "ss347": "Gut; gegen Sensibilisierung stabilisiert",
+        "incoloy800": "Gute Oxidations- und Aufkohlungsbeständigkeit",
+        "inconel601": "Ausgezeichnete Oxidations- und Sulfidierungsbeständigkeit",
+        "inconel625": "Ausgezeichnete Korrosionsbeständigkeit in allen Bereichen"
+      },
+      "applications": {
+        "ss304": "Standardanker für Vorwärmer, Kühler, Kesselgehäuse und kühlere Ofenzonen",
+        "ss304l": "Geschweißte Ankerbaugruppen, bei denen Korrosion nach dem Schweißen ein Thema ist",
+        "ss310s": "Heiße Zonen von Zementöfen, Stahl-Wärmöfen, befeuerten Erhitzern und Verbrennungsanlagen",
+        "ss316": "Kanäle, Kamine und Prozessanlagen mit Chloriden oder Säurekondensat",
+        "ss321": "Geschweißte Baugruppen bei zyklischer Erwärmung, z. B. Raffinerieöfen und Kraftwerkskanäle",
+        "ss347": "Geschweißte Baugruppen in Kraftwerken und Petrochemie mit höherem Kriechfestigkeitsbedarf",
+        "incoloy800": "Petrochemische Erhitzer, Reformer und andere aufkohlende Atmosphären",
+        "inconel601": "Die heißesten Ankerzonen von Zementöfen, Stahlwerksöfen und Verbrennungsanlagen",
+        "inconel625": "Chloride in Kombination mit hoher Temperatur, z. B. in Müllverbrennungsanlagen"
+      },
+      "note": "Zusammensetzungen in Gewichts-%: ASTM A240 für die Edelstähle und Herstellerdatenblätter für die Nickellegierungen. Einzelwerte sind Höchstwerte. Die maximalen Temperaturen an der Ankerspitze sind ungefähre Grenzen für den Dauerbetrieb nach veröffentlichten Richtlinien zur Feuerfestverankerung; die Spitze ist kühler als die Heißseite. Die Kosten sind nur relativ. Mit „auf Anfrage“ markierte Legierungen sind keine Standard-Katalogwerkstoffe und werden auf Bestellung geliefert."
+    },
+    "chooseTitle": "So wählen Sie die richtige Legierung für Feuerfestanker",
+    "chooseIntro": "Gehen Sie von der Temperatur an der Ankerspitze aus, die der Auskleidungsplaner aus der Heißseitentemperatur und dem Auskleidungsaufbau berechnet. Prüfen Sie dann die Atmosphäre und mögliches korrosives Kondensat, und wählen Sie die wirtschaftlichste Legierung, die beides erfüllt.",
+    "byTempTitle": "Nach Temperatur",
+    "byTemp": [
+      "Bis 816 °C (1.500 °F): SS 304 ist die wirtschaftlichste Wahl; SS 304L eignet sich für geschweißte Baugruppen, SS 316 für chloridhaltige Umgebungen, SS 321 oder SS 347 für zyklischen Betrieb und Incoloy 800 für aufkohlende Atmosphären.",
+      "Bis 871 °C (1.600 °F): SS 309S.",
+      "Bis 927 °C (1.700 °F): SS 310S.",
+      "Bis 982 °C (1.800 °F): Inconel 625.",
+      "Bis 1.093 °C (2.000 °F): Inconel 601.",
+      "253MA, nicht in der Vergleichstabelle enthalten, ist vom Hersteller für den Einsatz in Luft bis 1.150 °C ausgewiesen und wird in manchen oxidierenden Anwendungen als günstigere Alternative zu Nickellegierungen eingesetzt."
+    ],
+    "byEnvTitle": "Nach Umgebung",
+    "byEnv": [
+      "Allgemein oxidierende Atmosphären: SS 304 oder SS 304L.",
+      "Chloride oder Säurekondensat: SS 316 oder Inconel 625.",
+      "Sulfidierende Atmosphären: Inconel 601.",
+      "Aufkohlende Atmosphären: Incoloy 800.",
+      "Hohe Temperatur in Kombination mit Korrosion: Inconel 625."
+    ],
+    "byCostTitle": "Nach Kosten",
+    "byCost": [
+      "Die meisten Anwendungen: SS 304.",
+      "Höhere Temperatur oder bessere Korrosionsbeständigkeit: SS 310S oder SS 316.",
+      "Schwere Bedingungen: Inconel 601 oder Inconel 625."
+    ],
+    "profilesTitle": "Legierungsprofile",
+    "profiles": {
+      "ss304": {
+        "text": "Die Standardlegierung für Feuerfestanker. SS 304 bietet gute Oxidationsbeständigkeit bis zu einer Temperatur an der Ankerspitze von etwa 816 °C zu den niedrigsten Kosten der austenitischen Edelstähle und lässt sich leicht zu komplexen Ankerformen umformen.",
+        "points": [
+          "Wirtschaftlichste austenitische Legierung",
+          "Gut umformbar und schweißbar",
+          "Für Vorwärmer, Kühler, Kesselgehäuse und kühlere Ofenzonen"
+        ]
+      },
+      "ss304l": {
+        "text": "Die kohlenstoffarme Variante von 304. Ihre Kohlenstoffgrenze von 0,03 % statt 0,08 % verringert die Sensibilisierung und das Risiko interkristalliner Korrosion in der Wärmeeinflusszone nach dem Schweißen.",
+        "points": [
+          "Geringeres Korrosionsrisiko nach dem Schweißen",
+          "Gleiche Temperaturgrenze wie SS 304",
+          "Für geschweißte Baugruppen mit korrosivem Kondensat"
+        ]
+      },
+      "ss310s": {
+        "text": "Eine Legierung mit hohem Chrom- und Nickelgehalt für erhöhte Temperaturen. Mit 24–26 % Chrom und 19–22 % Nickel widersteht sie Oxidation und Verzunderung bis zu einer Temperatur an der Ankerspitze von etwa 927 °C.",
+        "points": [
+          "Die übliche Edelstahllegierung für heiße Zonen",
+          "Ausgezeichnete Zunderbeständigkeit",
+          "Für Zementöfen, Stahl-Wärmöfen, befeuerte Erhitzer und Verbrennungsanlagen"
+        ]
+      },
+      "ss316": {
+        "text": "Eine molybdänhaltige Legierung (2–3 % Mo) mit besserer Beständigkeit gegen Chloride und Lochfraß als 304. Ihre Temperaturgrenze entspricht der von 304; sie wird also wegen der Korrosion gewählt, nicht wegen der Hitze.",
+        "points": [
+          "Bessere Chlorid- und Lochfraßbeständigkeit als SS 304",
+          "Gleiche Grenze von 816 °C wie SS 304",
+          "Wo in Kanälen, Kaminen und Prozessanlagen Säure kondensiert"
+        ]
+      },
+      "ss321": {
+        "text": "Eine titanstabilisierte Legierung. Das Titan bindet den Kohlenstoff, sodass sich beim Schweißen oder im Betrieb im Sensibilisierungsbereich von etwa 425–860 °C keine Chromkarbide an den Korngrenzen bilden.",
+        "points": [
+          "Geeignet für zyklische Erwärmung",
+          "Beständig gegen Sensibilisierung im Bereich 425–860 °C",
+          "Für geschweißte Baugruppen in Raffinerieöfen und Kraftwerkskanälen"
+        ]
+      },
+      "ss347": {
+        "text": "Eine niobstabilisierte Legierung, ähnlich 321, jedoch mit Niob statt Titan stabilisiert und mit besserer Kriechfestigkeit bei erhöhter Temperatur.",
+        "points": [
+          "Bessere Kriechfestigkeit als SS 321",
+          "Beständig gegen Sensibilisierung",
+          "Für geschweißte Baugruppen in Kraftwerken und Petrochemie"
+        ]
+      },
+      "incoloy800": {
+        "text": "Eine Nickel-Eisen-Chrom-Legierung mit 30–35 % Nickel und 19–23 % Chrom. Sie widersteht Aufkohlung und Oxidation und behält im langen Hochtemperaturbetrieb ein stabiles Gefüge.",
+        "points": [
+          "Ausgezeichnete Aufkohlungsbeständigkeit",
+          "Gute Kriech- und Zeitstandeigenschaften",
+          "Für petrochemische Erhitzer, Reformer und Ethylen-Spaltöfen"
+        ]
+      },
+      "inconel601": {
+        "text": "Eine hochnickelhaltige Legierung (mindestens 58 % Nickel) mit Aluminiumzusatz für Oxidationsbeständigkeit bei sehr hoher Temperatur. Ihre Grenze an der Ankerspitze von etwa 1.093 °C ist die höchste der Legierungen in diesem Vergleich.",
+        "points": [
+          "Höchste Grenze an der Ankerspitze in diesem Vergleich",
+          "Ausgezeichnete Sulfidierungsbeständigkeit",
+          "Für die heißesten Zonen von Zementöfen, Stahlwerksöfen und Verbrennungsanlagen"
+        ]
+      },
+      "inconel625": {
+        "text": "Eine Nickel-Chrom-Molybdän-Niob-Legierung mit der besten allgemeinen Korrosionsbeständigkeit der hier aufgeführten Legierungen. Sie verbindet hohe Festigkeit mit Beständigkeit gegen Lochfraß, Spaltkorrosion und Spannungsrisskorrosion.",
+        "points": [
+          "Beste allgemeine Korrosionsbeständigkeit in diesem Vergleich",
+          "Stark bei kombinierter Chlorid- und Hochtemperaturbelastung",
+          "Für Müllverbrennungsanlagen und Rauchgasentschwefelung"
+        ]
+      }
+    },
+    "industriesLabel": "Branchen:",
+    "catalogueLink": "Anker in dieser Legierung",
+    "onRequestLink": "Anker in dieser Legierung anfragen",
+    "onRequestNote": "Lieferung auf Anfrage",
+    "relatedTitle": "Verwandte Tools und Leitfäden",
+    "related": {
+      "calculator": "Gewichtsrechner für Anker",
+      "selection": "Leitfaden zur Ankerauswahl",
+      "anchors": "Alle Feuerfestanker",
+      "rfq": "Angebot anfordern"
+    },
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Welche Legierung ist für Feuerfestanker am besten?",
+        "a": "SS 304 ist die am häufigsten verwendete Legierung für Feuerfestanker und eignet sich für Temperaturen an der Ankerspitze bis etwa 816 °C (1.500 °F). Für höhere Temperaturen wird SS 310S bis etwa 927 °C und Inconel 601 bis etwa 1.093 °C eingesetzt. Bei Chloriden oder Säurekondensat wählt man SS 316 oder Inconel 625. Die beste Legierung ist die wirtschaftlichste, die sowohl die Temperatur als auch die Atmosphäre erfüllt."
+      },
+      {
+        "q": "Wie hoch ist die maximale Temperatur für Feuerfestanker aus SS 304?",
+        "a": "Die ungefähre maximale Temperatur an der Ankerspitze für SS 304 im Dauerbetrieb beträgt 816 °C (1.500 °F). Darüber verzundert die Legierung schneller und verliert an Festigkeit. Für heißere Ankerspitzen kommen SS 310S (etwa 927 °C), Inconel 625 (etwa 982 °C) oder Inconel 601 (etwa 1.093 °C) in Frage."
+      },
+      {
+        "q": "Was ist der Unterschied zwischen SS 304 und SS 310S für Feuerfestanker?",
+        "a": "SS 310S enthält mehr Chrom (24–26 % gegenüber 18–20 %) und mehr Nickel (19–22 % gegenüber 8–10,5 %) als SS 304. Dadurch hat es eine bessere Oxidationsbeständigkeit und eine höhere maximale Temperatur an der Ankerspitze, etwa 927 °C gegenüber 816 °C. Es ist teurer und wird daher dort eingesetzt, wo die Temperatur es erfordert, etwa in Zementöfen und Stahl-Wärmöfen."
+      },
+      {
+        "q": "Wann sollte ich Inconel 601 statt Edelstahlankern verwenden?",
+        "a": "Verwenden Sie Inconel 601, wenn die Temperatur an der Ankerspitze über der Grenze von SS 310S von etwa 927 °C liegt, oder in sulfidierenden Atmosphären, die Edelstähle angreifen. Typische Anwendungen sind die heißesten Zonen von Zementöfen, etwa Einlaufring und Brennerbereich. 253MA, ein Edelstahl, den der Hersteller für den Einsatz in Luft bis 1.150 °C ausweist, ist in manchen oxidierenden Anwendungen eine günstigere Alternative; entscheiden sollte die thermische Berechnung des Auskleidungsplaners."
+      },
+      {
+        "q": "Ist SS 316 für Feuerfestanker besser als SS 304?",
+        "a": "SS 316 ist dank seines Molybdängehalts von 2–3 % nur dann besser als SS 304, wenn Chloride, Säurekondensat oder Lochfraß ein Risiko darstellen. Für die Oxidation bei hoher Temperatur haben beide dieselbe Grenze von etwa 816 °C. SS 316 ist teurer, daher wird SS 304 bevorzugt, sofern keine Chlorid- oder Säurekorrosion zu erwarten ist."
+      }
+    ],
+    "ctaTitle": "Unsicher, welche Legierung Ihre Auskleidung braucht?",
+    "ctaText": "Senden Sie uns Heißseitentemperatur, Auskleidungsaufbau und Atmosphäre; wir empfehlen eine Legierung und bieten Anker mit Zeugnissen nach EN 10204 3.1 und PMI-Berichten an.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt aufnehmen"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Leitfaden zur Auswahl von Feuerfestankern | Santura",
+    "metaDescription": "Feuerfestanker nach Anwendung, Temperatur und Auskleidung wählen: V-, Y-, H-, Bullhorn-, Bolzen- und Steinanker. Santura, seit 1980, 25+ Länder.",
+    "navLabel": "Leitfaden zur Ankerauswahl",
+    "breadcrumb": "Ankerauswahl",
+    "eyebrow": "Leitfäden · Feuerfestanker",
+    "h1": "Leitfaden zur Auswahl von Feuerfestankern",
+    "subheading": "Beantworten Sie vier Fragen zu Ihrer Anwendung und erhalten Sie eine Empfehlung für Ankertyp, Legierung, Ankerhöhe und Abstand. Der Leitfaden umfasst V-, Y-, gewellte H-, Bullhorn-, Bolzen-, bewegliche, Rohrwand- und Steinanker für Feuerbeton-, Zweischicht-, Keramikfaser- und Steinauskleidungen.",
+    "wizardTitle": "Den richtigen Anker finden",
+    "wizard": {
+      "stepOf": "Frage {n} von {total}",
+      "back": "Zurück",
+      "startOver": "Neu beginnen",
+      "q": {
+        "app": "Welche Anlage soll verankert werden?",
+        "temp": "Wie hoch ist die maximale Heißseitentemperatur?",
+        "lining": "Welche Art von Feuerfestauskleidung?",
+        "thick": "Wie dick ist die Auskleidung insgesamt?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Ofen (Wände und Decke)",
+          "boiler": "Kessel oder Wärmetauscher",
+          "ladle": "Pfanne, Verteiler oder Behälter",
+          "duct": "Kanal, Abgasleitung oder Kamin",
+          "rotaryKiln": "Drehrohrofen",
+          "fibre": "Keramikfaserdämmung"
+        },
+        "temp": {
+          "t800": "Bis 800 °C (1.472 °F)",
+          "t1000": "800–1.000 °C (1.472–1.832 °F)",
+          "t1200": "1.000–1.200 °C (1.832–2.192 °F)",
+          "t1400": "1.200–1.400 °C (2.192–2.552 °F)",
+          "t1400plus": "Über 1.400 °C (2.552 °F)"
+        },
+        "lining": {
+          "castable": "Feuerbeton oder Spritzmasse (einschichtig)",
+          "twoComponent": "Feuerbeton mit Dämmschicht (zweischichtig)",
+          "plastic": "Plastische Masse oder Stampfmasse",
+          "fibre": "Keramikfasermatten oder -module",
+          "brick": "Steinauskleidung"
+        },
+        "thick": {
+          "lt50": "Unter 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Über 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Empfohlenes Verankerungssystem",
+      "primary": "Hauptempfehlung",
+      "alternative": "Alternative",
+      "whenToUse": "Einsatz:",
+      "alloy": "Legierung",
+      "maxTip": "max. Ankerspitze etwa {c} °C",
+      "height": "Ankerhöhe",
+      "heightValue": "Für eine Auskleidung von {t} mm: {range} mm",
+      "heightThin": "Die Spitze mindestens 25 mm hinter der Heißseite halten; bei dünnen Auskleidungen fragen Sie uns",
+      "spacing": "Abstand (quadratisches Raster)",
+      "walls": "Wände",
+      "roof": "Decke",
+      "spacingValue": "{mm} mm, etwa {n} Anker pro m²",
+      "spacingNone": "nicht von der Standardtabelle abgedeckt; fragen Sie uns",
+      "calcWeight": "Ankergewicht berechnen",
+      "notes": "Hinweise",
+      "contact": "Technische Beratung anfordern",
+      "types": {
+        "v": "V-Anker",
+        "y": "Y-Anker",
+        "h": "Gewellter H-Anker",
+        "bullhorn": "Bullhorn-Anker",
+        "stud": "Faserbolzen und Gewindebolzen",
+        "brick": "Steinklammern, -konsolen und -krallen",
+        "tieBack": "Rückverankerungen",
+        "moveable": "Bewegliche Anker",
+        "strip": "Gewellte Bandanker"
+      },
+      "reasons": {
+        "tieBack": "um eine Steinwand am Stahlmantel rückzuverankern.",
+        "moveable": "wo Mantelbewegung und Temperaturwechsel eine starr verankerte Auskleidung reißen würden.",
+        "yMedium": "für mittlere Auskleidungsdicken und Behälterdecken.",
+        "yRoof": "in Kanaldecken und anderen Überkopfbereichen, wo drei Arme die Auskleidung gegen die Schwerkraft halten.",
+        "hDense": "in dichtem Feuerbeton, der zusätzliche mechanische Verzahnung braucht; für das Handschweißen ausgelegt.",
+        "bullhornThick": "für sehr dicke, schwere Auskleidungen.",
+        "stripTube": "für Feuerbeton auf Kesselrohrwänden; für das Bolzenschweißen auf Rohre ausgelegt."
+      },
+      "noteText": {
+        "tip1200": "Bei dieser Heißseitentemperatur reicht SS 310S meist aus, da die Spitze kühler bleibt; liegt die berechnete Spitzentemperatur über etwa 927 °C, verwenden Sie Inconel 601.",
+        "tipHigh": "Bei dieser Heißseitentemperatur muss die Temperatur an der Ankerspitze thermisch berechnet werden; Inconel 601 ist an der Spitze auf etwa 1.093 °C begrenzt.",
+        "fibre": "Bolzen halten Matten und Module mit Scheiben oder Klemmen; das Bolzenraster folgt dem Verlegeplan des Faserlieferanten und dem Mattengewicht.",
+        "brick": "Typ und Raster der Steinanker richten sich nach Steinformat und Wandkonstruktion.",
+        "kiln": "Drehrohröfen brauchen meist mindestens SS 310S. Ankerspitzen werden oft beschichtet, z. B. mit Bitumen oder Kunststoffkappen, um Dehnung aufzunehmen.",
+        "ladle": "Pfannen- und Behältermäntel laufen bei moderaten Temperaturen, daher reicht am Anker meist SS 304 oder SS 310S.",
+        "duct": "V-Anker an Wänden und Y-Anker in Decken verwenden. Wo Säure kondensieren kann, SS 316 wählen.",
+        "plastic": "Plastische Massen und Stampfmassen werden hier wie Feuerbeton verankert; bestätigen Sie den Ankertyp mit dem Auskleidungslieferanten.",
+        "twoComponent": "Die Anker führen durch die Dämmschicht und reichen 75–85 % in die dichte Schicht.",
+        "roofY": "Y-Anker in der Decke und in anderen Überkopfbereichen verwenden.",
+        "boiler": "Mantel- und Gehäuseauskleidungen folgen den Feuerbetonregeln; Rohrwände erhalten auf die Rohre geschweißte Anker nach Vorgabe des Kesselherstellers.",
+        "alloy": "Die Legierung beruht als konservativer Richtwert auf der Heißseitentemperatur; die endgültige Wahl folgt der Temperatur an der Ankerspitze aus der thermischen Berechnung des Auskleidungsplaners.",
+        "consult": "Für genaue Spezifikationen senden Sie uns Ihre Auskleidungsplanung für eine technische Beratung."
+      }
+    },
+    "typesTitle": "Ankertypen im Überblick",
+    "typesIntro": "Alle Santura-Ankerfamilien und ihr bester Einsatzbereich. Jede Karte verlinkt auf die Produktseiten mit Zeichnungen, Größen und Legierungen.",
+    "typeCards": {
+      "v": {
+        "name": "V-Anker",
+        "text": "Runddrahtanker mit zwei Armen in V-Form. Der am häufigsten verwendete Feuerfestanker, für einschichtigen Feuerbeton an Wänden und allgemeine Ofenarbeiten."
+      },
+      "yRound": {
+        "name": "Runde Y-Anker",
+        "text": "Runddrahtanker mit Schaft und zwei Armen. Höhere Auszugsfestigkeit für dickeren Feuerbeton und Überkopfauskleidungen."
+      },
+      "yFlat": {
+        "name": "Flache Y-Anker",
+        "text": "Y-Anker im Flachprofil für dicken Feuerbeton über 150 mm, Decken und Zweischichtauskleidungen."
+      },
+      "splitY": {
+        "name": "Split-Y-Anker",
+        "text": "Flacher Y-Anker, am Fuß geteilt, für eine breitere Schweißfläche in schwerem Feuerbeton."
+      },
+      "corrugatedV": {
+        "name": "Gewellte V-Anker",
+        "text": "V-Anker mit gewellten Armen, die dichten Feuerbeton greifen und Auszug unter Stoß und Temperaturwechsel widerstehen."
+      },
+      "h": {
+        "name": "Gewellte H-Anker",
+        "text": "Flacher gewellter Anker für dichten Feuerbeton, der zusätzliche mechanische Verzahnung braucht; für das Handschweißen ausgelegt."
+      },
+      "bullhorn": {
+        "name": "Bullhorn-Anker",
+        "text": "Schwerer Anker mit gewellten Armen für sehr dicke, schwere Auskleidungen wie in Pfannen und Behältern."
+      },
+      "strip": {
+        "name": "Gewellte Bandanker",
+        "text": "Flache Bandanker zum Bolzenschweißen auf Kesselrohrwände unter dichtem Feuerbeton."
+      },
+      "moveable": {
+        "name": "Bewegliche Anker",
+        "text": "Anker, die Bewegung zwischen Mantel und Auskleidung zulassen, für Drehrohröfen und Anlagen mit starken Temperaturwechseln."
+      },
+      "studs": {
+        "name": "Bolzen",
+        "text": "Faserbolzen, Gewindebolzen und Schlitzbolzen für Keramikfasermatten, Module, Dämmung und Leichtfeuerbeton."
+      },
+      "brick": {
+        "name": "Steinanker",
+        "text": "Steinklammern, -konsolen, -krallen, Scherenklammern und Rückverankerungen zur Befestigung von Steinauskleidungen am Gehäuse."
+      },
+      "other": {
+        "name": "Weitere Anker",
+        "text": "Flachprofil-, Mehrzweck-, Doppelstift-, Schraub- und Sonderanker sowie Kopfbolzen für besondere Auskleidungskonstruktionen."
+      }
+    },
+    "allAnchors": "Alle Feuerfestanker",
+    "sizingTitle": "Ankerhöhe und Ankerabstand",
+    "sizingIntro": "Ankerhöhe und Abstand bestimmen, wie gut die Auskleidung gehalten wird. Dies sind die Standardregeln für Feuerbetonauskleidungen; der Auskleidungsplaner kann sie an Material, Anlagenform und Betriebsbedingungen anpassen.",
+    "sizingRules": [
+      "Die Ankerhöhe beträgt 75–85 % der Dicke der Hauptauskleidung.",
+      "Die Ankerspitze muss mindestens 25 mm (1 in) hinter der Heißseite liegen, damit sie nicht überhitzt.",
+      "Bei Auskleidungen über 175 mm (7 in) sollte die Spitze höchstens 50 mm (2 in) hinter der Heißseite liegen, damit der äußere Teil der Auskleidung gehalten bleibt."
+    ],
+    "diagram": {
+      "hotFace": "Heißseite",
+      "shell": "Stahlmantel",
+      "lining": "Auskleidungsdicke",
+      "height": "Ankerhöhe 75–85 %",
+      "tip": "Spitze mind. 25 mm hinter der Heißseite"
+    },
+    "spacingTitle": "Empfohlene Ankerabstände",
+    "spacingCols": {
+      "location": "Bereich",
+      "thickness": "Auskleidungsdicke",
+      "spacing": "Abstand",
+      "perM2": "Anker pro m²"
+    },
+    "locations": {
+      "walls": "Wände",
+      "roof": "Decke",
+      "floor": "Boden"
+    },
+    "spacingNote": "Quadratisches Raster; Anker pro m² gerundet. Decken brauchen engere Abstände als Wände, weil die Auskleidung an den Ankern hängt; Böden erlauben größere Abstände.",
+    "alloyTitle": "Wahl der Legierung",
+    "alloyIntro": "Die Legierung wird nach der Temperatur an der Ankerspitze und der Atmosphäre gewählt. Ungefähre maximale Temperaturen an der Ankerspitze im Dauerbetrieb:",
+    "alloyList": [
+      "Bis 816 °C (1.500 °F): SS 304, die wirtschaftlichste Legierung; SS 316 bei Chloriden oder Säurekondensat.",
+      "Bis 927 °C (1.700 °F): SS 310S.",
+      "Bis 1.093 °C (2.000 °F): Inconel 601.",
+      "Chloride bei hoher Temperatur: Inconel 625, Lieferung auf Anfrage."
+    ],
+    "alloyLink": "Vollständiger Legierungsvergleich",
+    "relatedTitle": "Verwandte Tools und Branchen",
+    "related": {
+      "calculator": "Gewichtsrechner für Anker",
+      "alloy": "Leitfaden zum Legierungsvergleich",
+      "fibres": "Stahlfasern für Feuerbeton",
+      "rfq": "Angebot anfordern"
+    },
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Wie wähle ich den richtigen Feuerfestankertyp?",
+        "a": "Wählen Sie nach vier Kriterien: Anlage, maximale Temperatur, Auskleidungsart und Auskleidungsdicke. Für einschichtigen Feuerbeton bis 150 mm sind V-Anker die Standardwahl. Für dickeren Feuerbeton bieten Y-Anker besseren Halt. Gewellte H-Anker eignen sich für dichten Feuerbeton, Bullhorn-Anker für schwere Auskleidungen in Pfannen und Behältern, Bolzen halten Keramikfaserdämmung, und Steinklammern und -krallen verankern Steinauskleidungen."
+      },
+      {
+        "q": "Was ist der Unterschied zwischen V-Ankern und Y-Ankern?",
+        "a": "V-Anker haben zwei zu einem V gebogene Arme und sind der häufigste Typ für normale Feuerbetonauskleidungen. Y-Anker haben einen Schaft und zwei Arme, was eine höhere Auszugsfestigkeit ergibt; sie werden daher für Auskleidungen über 150 mm, Decken und andere Überkopfbereiche sowie Zweischichtauskleidungen bevorzugt."
+      },
+      {
+        "q": "Wie bestimme ich die Höhe eines Feuerfestankers?",
+        "a": "Die Ankerhöhe sollte 75–85 % der Dicke der Hauptauskleidung betragen. Die Spitze muss mindestens 25 mm (1 in) hinter der Heißseite liegen, damit sie nicht überhitzt. Bei Auskleidungen über 175 mm sollte die Spitze höchstens 50 mm hinter der Heißseite liegen, damit der äußere Teil der Auskleidung gehalten bleibt."
+      },
+      {
+        "q": "Welchen Ankerabstand sollte ich für Feuerfestauskleidungen verwenden?",
+        "a": "Der Abstand hängt von Auskleidungsdicke und Bereich ab. Für Wände: 150 mm bei 50–100 mm Auskleidung, 225 mm bei 100–200 mm und 300 mm bei 200–300 mm. Decken brauchen engere Abstände: 175 mm bei 100–200 mm Auskleidung und 250 mm über 200 mm. Böden erlauben größere Abstände, je nach Dicke 300 bis 500 mm."
+      },
+      {
+        "q": "Welcher Ankertyp eignet sich am besten für Keramikfaserdämmung?",
+        "a": "Bolzen sind die Standardwahl für Keramikfasermatten und -module. Sie werden auf den Mantel geschweißt, die Faser wird aufgespießt und mit Scheiben oder Klemmen gehalten. Die Legierung hängt von der Temperatur am Bolzen ab: SS 304 bis etwa 816 °C, SS 310S bis etwa 927 °C und darüber Inconel 601."
+      }
+    ],
+    "ctaTitle": "Sollen wir Ihre Verankerungsplanung prüfen?",
+    "ctaText": "Senden Sie uns Auskleidungsplanung, Temperaturen und Zeichnungen; wir empfehlen Ankertyp, Legierung und Raster und bieten mit Zeugnissen nach EN 10204 3.1 und PMI-Berichten an.",
+    "ctaRfq": "Angebot anfordern",
+    "ctaContact": "Kontakt aufnehmen"
   },
   "swPage": {
     "metaTitle": "Bolzenschweißen für Feuerfestanker | Santura Engineering",

@@ -51,6 +51,16 @@ export type CountryPage = {
 export const PHASE1_COUNTRIES: CountryPage[] = [
   { code: 'AE', slug: 'uae', locale: 'ar' },
   { code: 'SA', slug: 'saudi-arabia', locale: 'ar' },
+  { code: 'KW', slug: 'kuwait', locale: 'ar' }, // Phase 2
+  { code: 'QA', slug: 'qatar', locale: 'ar' }, // Phase 2
+  { code: 'OM', slug: 'oman', locale: 'ar' }, // Phase 2
+  { code: 'BH', slug: 'bahrain', locale: 'ar' }, // Phase 2
+  { code: 'US', slug: 'usa', locale: 'en' }, // Phase 2
+  { code: 'AT', slug: 'austria', locale: 'de' }, // Phase 2
+  { code: 'CZ', slug: 'czechia', locale: 'en' }, // Phase 2 (no Czech locale yet)
+  { code: 'SE', slug: 'sweden', locale: 'en' }, // Phase 2 (no Swedish locale yet)
+  { code: 'NO', slug: 'norway', locale: 'en' }, // Phase 2 (no Norwegian locale yet)
+  { code: 'FI', slug: 'finland', locale: 'en' }, // Phase 2 (no Finnish locale yet)
   { code: 'DE', slug: 'germany', locale: 'de' },
   { code: 'TR', slug: 'turkiye', locale: 'tr' },
   { code: 'BR', slug: 'brazil', locale: 'pt-BR' },

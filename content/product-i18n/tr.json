@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Tuğla zımbaları",
+    "sepl-02-brick-supports-consoles": "Tuğla destekleri / konsollar",
+    "sepl-03-brick-claws": "Tuğla pençeleri",
+    "sepl-04-scissor-clips": "Makas klipsler",
+    "sepl-05-tie-back-anchors": "Geri bağlama ankrajları",
+    "sepl-06-split-y-anchors": "Yarık Y ankrajlar",
+    "sepl-07-v-anchors": "V ankrajlar",
+    "sepl-08-corrugated-bullhorn-anchors": "Oluklu bullhorn ankrajlar",
+    "sepl-09-corrugated-h-anchors": "Oluklu H ankrajlar",
+    "sepl-10-y-anchors-flat": "Y ankrajlar (yassı)",
+    "sepl-11-flat-sectioned-anchors": "Yassı kesitli ankrajlar",
+    "sepl-13-corrugated-v-round-anchors": "Oluklu yuvarlak V ankrajlar",
+    "sepl-14-multipurpose-anchors": "Çok amaçlı ankrajlar",
+    "sepl-15-moveable-anchors": "Hareketli ankrajlar",
+    "sepl-16-shear-connectors": "Kayma bağlantı elemanları",
+    "sepl-17-round-y-anchors": "Yuvarlak Y ankrajlar",
+    "sepl-18-strip-corrugated-anchors": "Oluklu şerit ankrajlar",
+    "sepl-19-miscellaneous-anchors": "Çeşitli ankrajlar",
+    "sepl-20-dual-pin-anchors": "Çift pimli ankrajlar",
+    "sepl-21-v-anchor-with-nut": "Somunlu V ankraj",
+    "sepl-22-screw-on-anchors": "Vidalı ankrajlar",
+    "sepl-23-slit-stud-anchors": "Yarıklı saplamalar",
+    "sepl-24-fiber-stud-anchors": "Elyaf saplamaları",
+    "sepl-25-threaded-studs": "Dişli saplamalar",
+    "sepl-26-ceramic-ferrule-washers": "Seramik yüksük pullar",
+    "sepl-27-melt-extract-needles": "Ergiyik ekstraksiyon iğneleri",
+    "sepl-28-cold-drawn-needles-straight": "Soğuk çekilmiş iğneler (düz)",
+    "sepl-29-cold-drawn-needles-hooked": "Soğuk çekilmiş iğneler (kancalı)",
+    "sepl-30-cold-drawn-needles-wavy": "Soğuk çekilmiş iğneler (dalgalı)",
+    "washers": "Pullar, plakalar ve montaj klipsleri"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Refrakter ankrajlarımız yalıtım tuğlasını çok iyi tutar. Yüksek yoğunluklu tuğlalar için daha ağır ankrajlar kullanılabilir." },
+      { "type": "paragraph", "text": "Aşağıdaki çizimlerde sivri uçlu ve normal uçlu ankrajlar görülmektedir. Sivri uçlar, ankraj tuğlaya çekiçle çakıldığında kullanılır. Normal uçlar, önceden delinmiş tuğlalarda kullanılır." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering, müşteri gereksinimlerine göre özel refrakter ankrajlar üretir. Üretime geçmeden önce çizimlerin tam olarak anlaşıldığından emin oluruz. Bu parçalar konsol, tuğla desteği, «shark» ve destek braketi gibi pek çok adla bilinir. Santura Engineering, en iyi sonucu sunmak için imalatta ve üretim akışının optimizasyonunda uzun yıllara dayanan deneyime sahiptir." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Tuğla pençeleri yükü ankraj başına eşit olarak dağıtır. 80 mm genişliğe ve 9 mm kalınlığa kadar sunulur. Düz tasarımda 122 mm'ye kadar genişlik ve 11 mm'ye kadar kalınlık sunuyoruz. Elbette müşteri tasarımlarına göre de üretim yapıyoruz." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Bu refrakter ankrajlar, tuğla duvardan veya tavandan yerleştirildiğinde kullanılır." },
+      { "type": "paragraph", "text": "Çizimler aşağıdadır." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Geri bağlama ankrajları, tuğla yalıtımını kaplamaya asmak için idealdir. Sağlam bir taban, refrakter malzemeye güçlü destek sağlar." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Y ankrajlar en yaygın ankraj sistemleridir ve düşük maliyetleri ile kolay bulunabilmeleri nedeniyle çok kullanılır. Hafiften yoğuna refrakterler için uygundur. Tabanca ile kaynak yapılabilir, bu da montaj süresini büyük ölçüde kısaltır. 16 mm'nin üzerindeki genişliklerde taban daraltılmıştır." },
+      { "type": "paragraph", "text": "Y ankrajlar, refrakteri daha iyi tutması için genellikle olukludur. Farklı oluk tipleri yapılabilir. Aşağıda bu ankrajlara örnekler gösterilmiştir." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Bu V şeklindeki refrakter ankraj, basit ve standart bir ankraj sistemidir. Hafiften çok yoğuna refrakterlerle kullanılır. Termal şok içeren uygulamalarda refrakter malzemeye paslanmaz çelik elyaf eklenmesi önemle tavsiye edilir. Bu ankrajlar geleneksel kaynak yöntemleri için tasarlanmıştır." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Bu refrakter ankrajlar olukludur ve hafif ve orta yoğunluklu refrakterlerle kullanılır. Tipik olarak çimento endüstrisinde ve demir ve demir dışı metal endüstrisinde kullanılır. Bu ankrajların bir kısmı tabanca ile kaynak yapılabilir, geri kalanı elle kaynak edilir." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Bu refrakter ankrajlar özellikle elle kaynak için tasarlanmıştır ve hafiften yoğuna refrakterlerle kullanılabilir." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Bu refrakter ankrajlar, özellikle hafiften ortaya refrakterlerle çeşitli uygulamalar için yassı kesitlidir. İki veya üç uçlu yapılabilir. Kaynak ve montajdan sonra uçlar merkezden dışa doğru bükülür. Refrakter malzemeye takviye elyafı eklenmesi tavsiye edilir." },
+      { "type": "paragraph", "text": "Ankrajlar çelik gövdeye elle veya tabanca ile kaynak yapılabilir. Kaynaktan sonra bir yalıtım katmanı uçların üzerinden gövdeye kadar geçirilebilir. Ardından uçlar açılabilir; bu, refrakter betondan ankrajlara kuvvet aktarımını iyileştirir." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Yassı kesitli ankrajlar, özellikle hafiften ortaya refrakterlerle çeşitli uygulamalarda kullanılır. İki veya üç uçlu yapılabilir. Kaynak ve montajdan sonra uçlar merkezden dışa doğru bükülür. Refrakter malzemeye takviye elyafı eklenmesi tavsiye edilir." },
+      { "type": "paragraph", "text": "Ankrajlar çelik gövdeye elle veya tabanca ile kaynak yapılabilir. Kaynaktan sonra bir yalıtım katmanı uçların üzerinden gövdeye kadar geçirilebilir. Ardından uçlar açılabilir; bu, refrakter betondan ankrajlara kuvvet aktarımını iyileştirir." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Bu ankrajlar yuvarlak kesitlidir ve refrakter içinde tutunmayı artırmak için olukludur. Tabanca kaynağına uygundur ve hafif, orta ve yüksek yoğunluklu refrakterlerle kullanılır." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Bu ankrajlar her tür refrakter için uygundur. Geleneksel yöntemle kaynak edilir ve döner fırınlarda hareketli ankraj olarak da idealdir. Termal şok direnci için takviye elyafı tavsiye edilir." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Hareketli refrakter ankrajlar, refrakterdeki gerilmelerin harekete yol açtığı döner fırınlarda yaygın olarak kullanılır. Bu ankrajlar montaj sırasında sabittir, ancak işletmede hareketli hâle gelir. Böylece refrakter malzeme işletme sırasında kaydığında onunla birlikte hareket eder ve refrakterdeki gerilmeleri azaltır." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Kayma bağlantı elemanları, yakma tesislerinde fırının boru duvarlarını koruyan refrakter seramik karoları taşır. Santura Engineering, farklı alaşımlarda pek çok şekil ve boyutta kayma bağlantı elemanı sunar." },
+      { "type": "paragraph", "text": "Saplama kaynağı için alüminyum flakslı kayma bağlantı elemanı" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Bu refrakter ankrajlar, kazan boru duvarlarına tabanca ile kaynak için tasarlanmıştır. Yassı şekilleri, ağır malzemeli bölgelerde betonu daha iyi taşır." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "Bu bölümde çeşitli uygulamalarda kullanılan yaygın refrakter ankrajlardan bir seçki bulunmaktadır." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "Çift pimli ankraj, yalıtım katmanında kullanılan yuvarlak bir refrakter ankrajdır. Ekonomik ve çok yönlüdür. Hafiften orta yoğunluğa refrakterler için düz veya oluklu üretilebilir. Elle kaynak yapılabilir, cıvatalanabilir veya kancalanabilir ve plakaya saplama kaynağı ile tutturulabilir." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Bu sistem, bir somuna kaynatılmış V refrakter ankrajdır; böylece yalıtım betonu katmanının üzerine vidalanabilir. Neredeyse tüm ankrajlar farklı boyutlardaki somunlara kaynatılabilir." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Bu refrakter ankrajlara vidalı ankraj denir. Avantajları hızlı montaj, düşük maliyet ve hemen bulunabilmeleridir." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Yarıklı saplamalar, hafif betonlar için çok pratik ve ekonomik ankrajlardır ve hızlı ark kaynağına uygundur." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "SEPL-24 elyaf saplamaları, seramik elyaf battaniye ve modül kaplamalarını fırın gövdelerinin, proses ısıtıcı duvarlarının ve kap gövdelerinin iç yüzeyine sabitleyen ana mekanik bağlantı elemanıdır. Ankraj, yuvarlak kesitli, tekrarlanan ısıl döngülerde boyutsal olarak kararlı, tek bir ark deşarjıyla doğrudan sacın üzerine kaynatılan silindirik bir saplamadır. Ön delme yok, diş yok, cıvata yok. Sonuç, birden çok seramik elyaf yalıtım katmanını sıcak yüze sıkıca tutan; elyafın sarkmasını, ayrılmasını veya işletmedeki çekiş ve basınç dalgalanmalarıyla sökülmesini önleyen hızlı, düzgün ve sık bir ankraj ağıdır." },
+      { "type": "paragraph", "text": "Her SEPL-24 saplaması, elyaf katmanları geçirildikten sonra saplama ucuna takılan bir seramik yüksük pul ile kullanılır. Yüksüğün seramik gövdesi, sıcak taraftaki elyaf ile metal saplama arasındaki ısı iletimini keser ve ankraj noktasındaki ısı köprüsünü ortadan kaldırır. Önlem alınmazsa bu ısı köprüsü dış gövdede sıcak noktalar oluşturur ve korozyonunu hızlandırır." },
+      { "type": "paragraph", "text": "SEPL-24 elyaf saplamaları, aşağıdaki alaşımlarda filmaşinden çekilip işlenir. Alaşım seçimi, fırının çalışma sıcaklığına, sıcak yüzdeki atmosfere (oksitleyici, indirgeyici, karbürleyici, sülfürleyici) ve istenen kullanım ömrüne bağlıdır." },
+      { "type": "paragraph", "text": "Alloy 601, Haynes 230 ve diğer yüksek performanslı malzemeler gibi özel alaşımlar talep üzerine temin edilir. Alaşım önerisi için çalışma koşullarınızı teknik ekibimize gönderin." },
+      { "type": "paragraph", "text": "Eksiksiz bir SEPL-24 seramik elyaf kaplama sistemi şu sırayla monte edilir:" },
+      { "type": "list", "items": [
+        "Gövde hazırlığı: fırın gövdesi veya çelik muhafaza, ankraj bölgelerinde çıplak metale kadar temizlenir. Saplama düzeni, gereken ankraj yoğunluğuna göre işaretlenir (battaniye ağırlığına ve çalışma koşullarına bağlı olarak genellikle 400–900 saplama/m²).",
+        "Saplama kaynağı: her SEPL-24 saplaması bir saplama kaynak tabancasına yerleştirilir. Tabanca gövdeye dayanır ve tetiklenir; saplama, kaldırmalı ark yöntemiyle bir saniyeden kısa sürede kaynatılır. Kaynak tam nüfuziyetlidir: saplama yüzeysel bir bağlantı değil, gövdenin bir parçası olur. Özel alet veya gövdeye delik açmak gerekmez.",
+        "Elyafın geçirilmesi: battaniye şeritleri veya önceden kesilmiş seramik elyaf modüller, istenen yalıtım kalınlığına ulaşılana kadar katman katman saplama ağına geçirilir. Saplama katmanları hizada tutar ve yüksük takılmadan önce battaniyenin sarkmasını önler.",
+        "Yüksüğün takılması: seramik yüksük pul saplama ucuna itilir ve son elyaf katmanının dış yüzüne oturtulur; böylece tüm paket sıkıştırılmış hâlde kilitlenir. Seramik gövde, metal saplamayı sıcak yüzün en yüksek sıcaklıklarından yalıtır ve tüm elyaf paketini mekanik olarak tutar.",
+        "İsteğe bağlı plastik başlık: nakliye ve şantiye aşamalarında, elyaf katmanları takılmadan önce kişileri ve saplama ucunu korumak için her saplamaya plastik başlık takılabilir."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "SEPL-25 dişli saplamalar, ankrajın gevşek battaniye yerine önceden şekillendirilmiş seramik elyaf modüllerden geçmesi gerektiğinde kullanılır. İki gövde seçeneği vardır: standart battaniye paketleri için düz gövde ve dalgalı yüzeyi çevredeki elyafla mekanik olarak kenetlenerek titreşim veya basınç darbelerinden kaynaklanan sökülme riskini azaltan oluklu gövde." },
+      { "type": "paragraph", "text": "Serbest uçtaki tırtıllı uç, seramik yüksük pulu daha iyi tutar ve işletme sırasında kaymasını veya gevşemesini önler. Saplamalar vidalı (önceden kaynatılmış bir taban somununa) ve kaynaklı tipte sunulur; bu nedenle hem yeni yapım hem de gövdeye erişimin sınırlı olduğu bakım işleri için uygundur." },
+      { "type": "list", "items": [
+        "Seçenekler: düz gövde, oluklu gövde, tırtıllı uç",
+        "Bağlantı: vidalı (M10, M12, M16 diş) veya saplama kaynaklı",
+        "Alaşımlar: SS304, SS310, Inconel 600",
+        "Uygulamalar: seramik elyaf modüller, FCC ünitesi riser'ları, kazan kanalı kaplamaları, çimento ön ısıtıcı siklonları"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Ergiyik ekstraksiyon iğneleri, yaygın kabul görmeleri ve ekonomik olmaları nedeniyle refrakter endüstrisinde en çok kullanılan elyaflardır. Birçok alaşım, uzunluk ve çapta sunulurlar ve hortumlardan kolayca akarlar." },
+      { "type": "paragraph", "text": "Takviye elyaflarının avantajları:" },
+      { "type": "list", "items": [
+        "Yüksek termal şok direnci",
+        "Çatlamanın sınırlanması",
+        "Yüksek patlama direnci",
+        "Yüksek titreşim direnci",
+        "Monolitik bölümlerde daha yüksek taşıma kapasitesi"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Soğuk çekilmiş iğneler, soğuk çekme sayesinde kazandıkları dayanımla bilinir. Paslanmaz çelik ısıl işlemle sertleştirilemez, bu nedenle çözüm soğuk çekmedir. İğneler kesilerek elde edilir ve malzemeye kolayca karışır. Yaygın ölçüler: uzunluk 25–35 mm, çap 0,3–0,7 mm, çekme dayanımı 650 MPa'nın üzerinde." },
+      { "type": "paragraph", "text": "Takviye elyaflarının avantajları:" },
+      { "type": "list", "items": [
+        "Yüksek termal şok direnci",
+        "Çatlamanın sınırlanması",
+        "Yüksek patlama direnci",
+        "Yüksek titreşim direnci",
+        "Monolitik bölümlerde daha yüksek taşıma kapasitesi"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Kanca uçlu çelik elyaflar, yüksek kaliteli düşük karbonlu çelik telden üretilir; bu da düşük fiyata iyi tokluk sağlar." },
+      { "type": "paragraph", "text": "Takviye elyaflarının avantajları:" },
+      { "type": "list", "items": [
+        "Yüksek termal şok direnci",
+        "Çatlamanın sınırlanması",
+        "Yüksek patlama direnci",
+        "Yüksek titreşim direnci",
+        "Monolitik bölümlerde daha yüksek taşıma kapasitesi"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Bu elyaflar düz soğuk çekilmiş iğnelerle aynı özelliklere sahiptir, ancak refraktere en yüksek dayanımı vermek için dalgalı şekillendirilmiştir." },
+      { "type": "paragraph", "text": "Takviye elyaflarının avantajları:" },
+      { "type": "list", "items": [
+        "Yüksek termal şok direnci",
+        "Çatlamanın sınırlanması",
+        "Yüksek patlama direnci",
+        "Yüksek titreşim direnci",
+        "Monolitik bölümlerde daha yüksek taşıma kapasitesi"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering, refrakter ankrajlar ve genel uygulamalar için pek çok tipte pul, plaka ve klips tedarik eder." },
+      { "type": "paragraph", "text": "Yuvarlak ve kare pullar (dişli ve dişsiz), dikdörtgen pullar, dişli dikdörtgen pullar ve montaj sırasında kaplamayı tutmak için saplamaların üzerine geçirilen montaj klipsleri üretiyoruz." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Düşük sıcaklık yalıtımı, soğuk taraf ankrajları",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Orta sıcaklıkta genel kullanım, agresif olmayan atmosferler",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Oksitleyici atmosferler; aralıklı yüksek sıcaklık döngüleri",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Ateşli ısıtıcılar, reformer radyant bölümleri, standart seramik elyaf uygulamaları",
+    "High-temperature oxidising service with excellent creep resistance": "Mükemmel sürünme direnciyle yüksek sıcaklıkta oksitleyici hizmet",
+    "Corrosive or mildly reducing process atmospheres": "Korozif veya hafif indirgeyici proses atmosferleri",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Karbürleyici atmosferler: petrokimya kraking fırınları, karbonizasyon fırınları",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Yüksek sıcaklık reformerleri, etilen kraking fırınları, ağır oksitleyici hizmet",
+    "High-temperature applications with creep loading; hydrogen service": "Sürünme yüklü yüksek sıcaklık uygulamaları; hidrojen hizmeti"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Yüksek alüminalı seramik (Al₂O₃ ≥ %60)"
+  }
+}

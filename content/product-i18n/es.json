@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Grapas para ladrillo",
+    "sepl-02-brick-supports-consoles": "Soportes para ladrillo / ménsulas",
+    "sepl-03-brick-claws": "Garras para ladrillo",
+    "sepl-04-scissor-clips": "Clips de tijera",
+    "sepl-05-tie-back-anchors": "Anclajes de atado",
+    "sepl-06-split-y-anchors": "Anclajes Y partidos",
+    "sepl-07-v-anchors": "Anclajes V",
+    "sepl-08-corrugated-bullhorn-anchors": "Anclajes bullhorn corrugados",
+    "sepl-09-corrugated-h-anchors": "Anclajes H corrugados",
+    "sepl-10-y-anchors-flat": "Anclajes Y (planos)",
+    "sepl-11-flat-sectioned-anchors": "Anclajes de sección plana",
+    "sepl-13-corrugated-v-round-anchors": "Anclajes V redondos corrugados",
+    "sepl-14-multipurpose-anchors": "Anclajes multiuso",
+    "sepl-15-moveable-anchors": "Anclajes móviles",
+    "sepl-16-shear-connectors": "Conectores de cortante",
+    "sepl-17-round-y-anchors": "Anclajes Y redondos",
+    "sepl-18-strip-corrugated-anchors": "Anclajes de fleje corrugado",
+    "sepl-19-miscellaneous-anchors": "Anclajes varios",
+    "sepl-20-dual-pin-anchors": "Anclajes de doble pasador",
+    "sepl-21-v-anchor-with-nut": "Anclaje V con tuerca",
+    "sepl-22-screw-on-anchors": "Anclajes roscados",
+    "sepl-23-slit-stud-anchors": "Pernos ranurados",
+    "sepl-24-fiber-stud-anchors": "Pernos para fibra",
+    "sepl-25-threaded-studs": "Pernos roscados",
+    "sepl-26-ceramic-ferrule-washers": "Arandelas férula cerámicas",
+    "sepl-27-melt-extract-needles": "Agujas de extracción por fusión",
+    "sepl-28-cold-drawn-needles-straight": "Agujas trefiladas en frío (rectas)",
+    "sepl-29-cold-drawn-needles-hooked": "Agujas trefiladas en frío (con ganchos)",
+    "sepl-30-cold-drawn-needles-wavy": "Agujas trefiladas en frío (onduladas)",
+    "washers": "Arandelas, placas y clips de montaje"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Nuestros anclajes refractarios sujetan muy bien el ladrillo aislante. Para ladrillos de alta densidad pueden usarse anclajes más pesados." },
+      { "type": "paragraph", "text": "En los planos de abajo se ven anclajes con extremos afilados y con extremos normales. Los extremos afilados se usan cuando el anclaje se clava a martillo en el ladrillo. Los extremos normales se usan en ladrillos con agujeros ya hechos." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering fabrica anclajes refractarios a medida según los requisitos de sus clientes. Nos aseguramos de entender bien los planos antes de pasar a fabricación. Estas piezas reciben muchos nombres, como ménsulas, soportes para ladrillo, «sharks» y escuadras de soporte. Santura Engineering tiene años de experiencia en fabricación y en la optimización del flujo de producción para ofrecerle el mejor resultado." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Las garras para ladrillo reparten la carga de forma uniforme sobre la cabeza del anclaje. Están disponibles hasta 80 mm de ancho y 9 mm de espesor. En el diseño recto ofrecemos anchos de hasta 122 mm y espesores de hasta 11 mm. Por supuesto, también fabricamos según los diseños de nuestros clientes." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Estos anclajes refractarios se usan cuando el ladrillo se coloca desde la pared o el techo." },
+      { "type": "paragraph", "text": "Los planos se muestran abajo." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Los anclajes de atado son ideales para colgar el aislamiento de ladrillo del revestimiento. Una base gruesa da un apoyo firme al material refractario." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Los anclajes Y son los sistemas de anclaje más comunes y se usan mucho por su bajo coste y su disponibilidad. Sirven para refractarios ligeros a densos. Pueden soldarse con pistola, lo que reduce mucho el tiempo de instalación. En anchos superiores a 16 mm la base es reducida." },
+      { "type": "paragraph", "text": "Los anclajes Y suelen ser corrugados para sujetar mejor el refractario. Pueden fabricarse con distintos tipos de corrugado. Abajo se muestran ejemplos de estos anclajes." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Este anclaje refractario en forma de V es un sistema de anclaje sencillo y estándar. Se usa con refractarios ligeros a muy densos. En aplicaciones con choque térmico se recomienda encarecidamente añadir fibras de acero inoxidable al material refractario. Estos anclajes están diseñados para los métodos de soldadura tradicionales." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Estos anclajes refractarios son corrugados y se usan con refractarios de densidad ligera y media. Se emplean típicamente en la industria del cemento y en la industria de metales férreos y no férreos. Algunos de estos anclajes pueden soldarse con pistola; el resto se suelda manualmente." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Estos anclajes refractarios están diseñados especialmente para soldadura manual y pueden usarse con refractarios ligeros a densos." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Estos anclajes refractarios tienen sección plana para distintas aplicaciones, sobre todo con refractarios ligeros a medios. Pueden fabricarse con dos o tres puntas. Las puntas se doblan hacia fuera desde el centro tras la soldadura y la instalación. Se recomienda añadir fibras de refuerzo al material refractario." },
+      { "type": "paragraph", "text": "Los anclajes pueden soldarse a mano o con pistola sobre la carcasa de acero. Tras la soldadura, puede pasarse una capa aislante por encima de las puntas hasta la carcasa. Después pueden abrirse las puntas, lo que mejora la transmisión de esfuerzos del hormigón refractario a los anclajes." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Los anclajes de sección plana se usan en distintas aplicaciones, sobre todo con refractarios ligeros a medios. Pueden fabricarse con dos o tres puntas. Las puntas se doblan hacia fuera desde el centro tras la soldadura y la instalación. Se recomienda añadir fibras de refuerzo al material refractario." },
+      { "type": "paragraph", "text": "Los anclajes pueden soldarse a mano o con pistola sobre la carcasa de acero. Tras la soldadura, puede pasarse una capa aislante por encima de las puntas hasta la carcasa. Después pueden abrirse las puntas, lo que mejora la transmisión de esfuerzos del hormigón refractario a los anclajes." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Estos anclajes tienen sección redonda y son corrugados para aumentar su sujeción en el refractario. Son aptos para soldadura con pistola y se usan con refractarios de densidad ligera, media y alta." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Estos anclajes sirven para todo tipo de refractarios. Se sueldan de forma tradicional y también son ideales como anclajes móviles en hornos rotativos. Se recomiendan fibras de refuerzo para resistir el choque térmico." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Los anclajes refractarios móviles se usan habitualmente en hornos rotativos, donde las tensiones en el refractario provocan movimientos. Estos anclajes quedan fijos durante la instalación, pero se vuelven móviles en operación. Así pueden moverse con el material refractario cuando este se desplaza durante el servicio, lo que reduce las tensiones en el refractario." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Los conectores de cortante sujetan las placas cerámicas refractarias que protegen las paredes de tubos del horno en las incineradoras. Santura Engineering ofrece conectores de cortante de muchas formas y tamaños, en distintas aleaciones." },
+      { "type": "paragraph", "text": "Conector de cortante con fundente de aluminio para soldadura de pernos" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Estos anclajes refractarios están diseñados para soldarse con pistola sobre las paredes de tubos de calderas. Su forma plana sujeta mejor el hormigón en zonas con material pesado." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "Esta sección reúne una selección de anclajes refractarios comunes para distintas aplicaciones." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "El anclaje de doble pasador es un anclaje refractario redondo para aplicaciones en la capa aislante. Es económico y versátil. Puede fabricarse recto o corrugado para refractarios de densidad ligera a media. Puede soldarse a mano, atornillarse o engancharse, y soldarse por perno a la placa." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Este sistema es un anclaje refractario en V soldado a una tuerca, lo que permite roscarlo sobre una capa aislante de hormigón. Casi todos los anclajes pueden soldarse a tuercas de distintos tamaños." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Estos anclajes refractarios se llaman anclajes roscados. Sus ventajas son una instalación rápida, bajo coste y disponibilidad inmediata." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Los pernos ranurados son anclajes muy prácticos y económicos para hormigones ligeros y son aptos para soldadura por arco rápida." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "Los pernos para fibra SEPL-24 son la principal fijación mecánica de los revestimientos de manta y módulos de fibra cerámica contra la cara interior de carcasas de hornos, paredes de hornos de proceso y envolventes de recipientes. El anclaje es un perno cilíndrico, de sección redonda y dimensionalmente estable con ciclos térmicos repetidos, que se suelda directamente a la chapa en una sola descarga de arco. Sin taladrado previo, sin roscas y sin tornillos. El resultado es una matriz de anclajes rápida, uniforme y densa que sujeta firmemente varias capas de aislamiento de fibra cerámica contra la cara caliente sin que la fibra se descuelgue, se despegue o se arranque con las variaciones de tiro y presión en servicio." },
+      { "type": "paragraph", "text": "Cada perno SEPL-24 se usa con una arandela férula cerámica que se encaja en la punta del perno una vez ensartadas las capas de fibra. El cuerpo cerámico de la férula corta la conducción térmica entre la fibra del lado caliente y el perno metálico, lo que elimina el puente térmico en el punto de anclaje. Si no se corrige, ese puente térmico provoca puntos calientes en la carcasa exterior y acelera su corrosión." },
+      { "type": "paragraph", "text": "Los pernos para fibra SEPL-24 se trefilan y mecanizan a partir de alambrón en las siguientes aleaciones. La elección de la aleación depende de la temperatura de operación del horno, de la atmósfera en la cara caliente (oxidante, reductora, carburante, sulfurante) y de la vida útil requerida." },
+      { "type": "paragraph", "text": "Bajo pedido hay aleaciones especiales como Alloy 601, Haynes 230 y otras de alto rendimiento. Envíe sus condiciones de operación a nuestro equipo técnico para recibir una recomendación." },
+      { "type": "paragraph", "text": "Un sistema completo de revestimiento de fibra cerámica SEPL-24 se instala en esta secuencia:" },
+      { "type": "list", "items": [
+        "Preparación de la carcasa: la carcasa del horno o la envolvente de acero se limpia hasta el metal desnudo en las zonas de anclaje. Se marca el patrón de pernos según la densidad de anclaje necesaria (normalmente 400–900 pernos/m², según el peso de la manta y las condiciones de operación).",
+        "Soldadura de pernos: cada perno SEPL-24 se carga en una pistola de soldadura de pernos. La pistola se apoya en la carcasa y se dispara; el perno queda soldado en menos de un segundo mediante arco con elevación. La soldadura es de penetración completa: el perno pasa a formar parte de la carcasa y no es una simple fijación superficial. No se necesitan herramientas especiales ni perforar la carcasa.",
+        "Ensartado de la fibra: las tiras de manta o los módulos precortados de fibra cerámica se ensartan en la matriz de pernos, capa a capa, hasta alcanzar el espesor de aislamiento requerido. El perno mantiene las capas alineadas y evita que la manta se descuelgue antes de colocar la férula.",
+        "Colocación de la férula: una arandela férula cerámica se introduce en la punta del perno y se asienta contra la cara exterior de la última capa de fibra, lo que bloquea todo el conjunto en compresión. El cuerpo cerámico aísla el perno metálico de las temperaturas máximas de la cara caliente y retiene mecánicamente todo el paquete de fibra.",
+        "Capuchón de plástico opcional: durante el transporte y la obra, puede colocarse un capuchón de plástico en cada perno para proteger al personal y la punta del perno antes de instalar las capas de fibra."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "Los pernos roscados SEPL-25 se usan cuando el anclaje debe atravesar módulos de fibra cerámica preformados en lugar de manta suelta. Hay dos variantes de vástago: liso, para paquetes de manta estándar, y corrugado, cuya superficie ondulada se traba mecánicamente con la fibra que lo rodea y reduce el riesgo de arranque por vibración o golpes de presión." },
+      { "type": "paragraph", "text": "La punta moleteada del extremo libre agarra mejor la arandela férula cerámica y evita que se desplace o se afloje en operación. Los pernos están disponibles para atornillar (en una tuerca base soldada previamente) y para soldar, por lo que sirven tanto en obra nueva como en reparaciones con acceso limitado a la carcasa." },
+      { "type": "list", "items": [
+        "Variantes: vástago liso, vástago corrugado, punta moleteada",
+        "Fijación: atornillada (rosca M10, M12, M16) o soldada por perno",
+        "Aleaciones: SS304, SS310, Inconel 600",
+        "Aplicaciones: módulos de fibra cerámica, risers de unidades FCC, revestimientos de conductos de calderas, ciclones de precalentadores de cemento"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Las agujas de extracción por fusión son las fibras más usadas en la industria refractaria, porque están ampliamente aceptadas y son económicas. Se ofrecen en una amplia gama de aleaciones, longitudes y diámetros, y fluyen con facilidad por las mangueras." },
+      { "type": "paragraph", "text": "Ventajas de las fibras de refuerzo:" },
+      { "type": "list", "items": [
+        "Alta resistencia al choque térmico",
+        "Limitación de la fisuración",
+        "Alta resistencia al estallido",
+        "Alta resistencia a la vibración",
+        "Mayor capacidad portante de secciones monolíticas"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Las agujas trefiladas en frío destacan por su resistencia, gracias al trefilado en frío. El acero inoxidable no puede endurecerse mediante tratamiento térmico, por lo que el trefilado en frío es la solución. Se obtienen por corte y se integran fácilmente en el material. Medidas habituales: longitud 25–35 mm, diámetro 0,3–0,7 mm, resistencia a tracción superior a 650 MPa." },
+      { "type": "paragraph", "text": "Ventajas de las fibras de refuerzo:" },
+      { "type": "list", "items": [
+        "Alta resistencia al choque térmico",
+        "Limitación de la fisuración",
+        "Alta resistencia al estallido",
+        "Alta resistencia a la vibración",
+        "Mayor capacidad portante de secciones monolíticas"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Las fibras de acero con extremos en gancho se fabrican con alambre de acero de bajo carbono de alta calidad, lo que asegura buena tenacidad a bajo precio." },
+      { "type": "paragraph", "text": "Ventajas de las fibras de refuerzo:" },
+      { "type": "list", "items": [
+        "Alta resistencia al choque térmico",
+        "Limitación de la fisuración",
+        "Alta resistencia al estallido",
+        "Alta resistencia a la vibración",
+        "Mayor capacidad portante de secciones monolíticas"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Estas fibras tienen las mismas características que las agujas rectas trefiladas en frío, pero son onduladas para dar la máxima resistencia al refractario." },
+      { "type": "paragraph", "text": "Ventajas de las fibras de refuerzo:" },
+      { "type": "list", "items": [
+        "Alta resistencia al choque térmico",
+        "Limitación de la fisuración",
+        "Alta resistencia al estallido",
+        "Alta resistencia a la vibración",
+        "Mayor capacidad portante de secciones monolíticas"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering suministra muchos tipos de arandelas, placas y clips para anclajes refractarios y aplicaciones generales." },
+      { "type": "paragraph", "text": "Fabricamos arandelas redondas y cuadradas (con y sin rosca), arandelas rectangulares, arandelas rectangulares roscadas y clips de montaje que se encajan sobre los pernos para sujetar el revestimiento durante la instalación." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Aislamiento de baja temperatura, anclajes del lado frío",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Uso general a temperatura media, atmósferas no agresivas",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Atmósferas oxidantes; ciclos intermitentes a alta temperatura",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Hornos de proceso, secciones radiantes de reformadores, instalaciones estándar de fibra cerámica",
+    "High-temperature oxidising service with excellent creep resistance": "Servicio oxidante a alta temperatura con excelente resistencia a la fluencia",
+    "Corrosive or mildly reducing process atmospheres": "Atmósferas de proceso corrosivas o ligeramente reductoras",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Atmósferas carburantes: hornos de craqueo petroquímico, hornos de carbonización",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Reformadores de alta temperatura, hornos de craqueo de etileno, servicio muy oxidante",
+    "High-temperature applications with creep loading; hydrogen service": "Aplicaciones de alta temperatura con carga de fluencia; servicio con hidrógeno"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Cerámica de alta alúmina (Al₂O₃ ≥ 60 %)"
+  }
+}

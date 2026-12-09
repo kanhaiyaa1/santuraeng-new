@@ -5,6 +5,7 @@ import { Link } from '@/i18n/navigation';
 import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { getProduct } from '@/content/products';
+import { productName } from '@/content/product-i18n';
 import { btnPrimary } from '@/lib/ui';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
@@ -220,7 +221,7 @@ export default async function SupportPlatesPage({ params: { locale } }: Props) {
                   </ul>
                   {d.key === 'refractory' && CONSOLES && (
                     <Link href={`/products/${CONSOLES.slug}`} className={`mt-4 ${textLink}`}>
-                      <span dir="ltr">{CONSOLES.code}</span> {CONSOLES.name} →
+                      <span dir="ltr">{CONSOLES.code}</span> {productName(CONSOLES, locale)} →
                     </Link>
                   )}
                 </div>

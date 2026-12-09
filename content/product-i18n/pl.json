@@ -1,0 +1,191 @@
+{
+  "names": {
+    "sepl-01-brick-staples": "Klamry do cegieł",
+    "sepl-02-brick-supports-consoles": "Wsporniki do cegieł / konsole",
+    "sepl-03-brick-claws": "Pazury do cegieł",
+    "sepl-04-scissor-clips": "Klipsy nożycowe",
+    "sepl-05-tie-back-anchors": "Kotwy odciągowe",
+    "sepl-06-split-y-anchors": "Kotwy Y dzielone",
+    "sepl-07-v-anchors": "Kotwy V",
+    "sepl-08-corrugated-bullhorn-anchors": "Kotwy bullhorn karbowane",
+    "sepl-09-corrugated-h-anchors": "Kotwy H karbowane",
+    "sepl-10-y-anchors-flat": "Kotwy Y (płaskie)",
+    "sepl-11-flat-sectioned-anchors": "Kotwy o przekroju płaskim",
+    "sepl-13-corrugated-v-round-anchors": "Kotwy V okrągłe karbowane",
+    "sepl-14-multipurpose-anchors": "Kotwy uniwersalne",
+    "sepl-15-moveable-anchors": "Kotwy ruchome",
+    "sepl-16-shear-connectors": "Łączniki ścinane",
+    "sepl-17-round-y-anchors": "Kotwy Y okrągłe",
+    "sepl-18-strip-corrugated-anchors": "Kotwy z taśmy karbowanej",
+    "sepl-19-miscellaneous-anchors": "Kotwy różne",
+    "sepl-20-dual-pin-anchors": "Kotwy dwutrzpieniowe",
+    "sepl-21-v-anchor-with-nut": "Kotwa V z nakrętką",
+    "sepl-22-screw-on-anchors": "Kotwy wkręcane",
+    "sepl-23-slit-stud-anchors": "Trzpienie nacinane",
+    "sepl-24-fiber-stud-anchors": "Trzpienie do włókna",
+    "sepl-25-threaded-studs": "Trzpienie gwintowane",
+    "sepl-26-ceramic-ferrule-washers": "Ceramiczne podkładki pierścieniowe",
+    "sepl-27-melt-extract-needles": "Igły z ekstrakcji ze stopu",
+    "sepl-28-cold-drawn-needles-straight": "Igły ciągnione na zimno (proste)",
+    "sepl-29-cold-drawn-needles-hooked": "Igły ciągnione na zimno (haczykowe)",
+    "sepl-30-cold-drawn-needles-wavy": "Igły ciągnione na zimno (faliste)",
+    "washers": "Podkładki, płytki i klipsy montażowe"
+  },
+  "descriptions": {
+    "sepl-01-brick-staples": [
+      { "type": "paragraph", "text": "Nasze kotwy ogniotrwałe bardzo dobrze utrzymują cegłę izolacyjną. Do cegieł o dużej gęstości można stosować cięższe kotwy." },
+      { "type": "paragraph", "text": "Na poniższych rysunkach widać kotwy z ostrymi i ze zwykłymi końcami. Ostre końce stosuje się, gdy kotwę wbija się młotkiem w cegłę. Zwykłe końce stosuje się w cegłach z wywierconymi otworami." }
+    ],
+    "sepl-02-brick-supports-consoles": [
+      { "type": "paragraph", "text": "Santura Engineering wykonuje kotwy ogniotrwałe na zamówienie, zgodnie z wymaganiami klientów. Przed rozpoczęciem produkcji upewniamy się, że rysunki są w pełni zrozumiałe. Elementy te mają wiele nazw, takich jak konsole, wsporniki do cegieł, «sharks» i wsporniki nośne. Santura Engineering ma wieloletnie doświadczenie w produkcji i w optymalizacji przepływu produkcji, aby zapewnić najlepszy wynik." }
+    ],
+    "sepl-03-brick-claws": [
+      { "type": "paragraph", "text": "Pazury do cegieł równomiernie rozkładają obciążenie na głowicę kotwy. Są dostępne do 80 mm szerokości i 9 mm grubości. W wersji prostej oferujemy szerokości do 122 mm i grubości do 11 mm. Oczywiście produkujemy również według projektów klientów." }
+    ],
+    "sepl-04-scissor-clips": [
+      { "type": "paragraph", "text": "Te kotwy ogniotrwałe stosuje się, gdy cegłę osadza się od strony ściany lub sklepienia." },
+      { "type": "paragraph", "text": "Rysunki znajdują się poniżej." }
+    ],
+    "sepl-05-tie-back-anchors": [
+      { "type": "paragraph", "text": "Kotwy odciągowe świetnie nadają się do podwieszania izolacji z cegieł do okładziny. Mocna podstawa zapewnia solidne podparcie materiału ogniotrwałego." }
+    ],
+    "sepl-06-split-y-anchors": [
+      { "type": "paragraph", "text": "Kotwy Y to najczęściej stosowane systemy kotwienia, popularne dzięki niskiemu kosztowi i dostępności. Nadają się do materiałów ogniotrwałych od lekkich do gęstych. Można je przyspawać pistoletem, co znacznie skraca czas montażu. Przy szerokości powyżej 16 mm podstawa jest zwężona." },
+      { "type": "paragraph", "text": "Kotwy Y są zwykle karbowane, aby lepiej trzymały się w materiale ogniotrwałym. Możliwe są różne rodzaje karbowania. Poniżej przedstawiono przykłady takich kotew." }
+    ],
+    "sepl-07-v-anchors": [
+      { "type": "paragraph", "text": "Ta kotwa ogniotrwała w kształcie litery V to prosty, standardowy system kotwienia. Stosuje się ją z materiałami ogniotrwałymi od lekkich do bardzo gęstych. W zastosowaniach narażonych na szok termiczny zdecydowanie zaleca się dodanie włókien ze stali nierdzewnej do materiału ogniotrwałego. Kotwy te są przeznaczone do tradycyjnych metod spawania." }
+    ],
+    "sepl-08-corrugated-bullhorn-anchors": [
+      { "type": "paragraph", "text": "Te kotwy ogniotrwałe są karbowane i stosowane z materiałami ogniotrwałymi o lekkiej i średniej gęstości. Typowo używa się ich w przemyśle cementowym oraz w przemyśle metali żelaznych i nieżelaznych. Część tych kotew można spawać pistoletem, pozostałe spawa się ręcznie." }
+    ],
+    "sepl-09-corrugated-h-anchors": [
+      { "type": "paragraph", "text": "Te kotwy ogniotrwałe są zaprojektowane specjalnie do spawania ręcznego i mogą być stosowane z materiałami ogniotrwałymi od lekkich do gęstych." }
+    ],
+    "sepl-10-y-anchors-flat": [
+      { "type": "paragraph", "text": "Te kotwy ogniotrwałe mają przekrój płaski i służą do różnych zastosowań, głównie z materiałami ogniotrwałymi od lekkich do średnich. Mogą mieć dwa lub trzy ramiona. Po spawaniu i montażu ramiona odgina się na zewnątrz od środka. Zaleca się dodanie włókien zbrojących do materiału ogniotrwałego." },
+      { "type": "paragraph", "text": "Kotwy można przyspawać ręcznie lub pistoletem do stalowego płaszcza. Po spawaniu na ramiona można nasunąć warstwę izolacyjną aż do płaszcza. Następnie ramiona można rozgiąć, co poprawia przenoszenie sił z betonu ogniotrwałego na kotwy." }
+    ],
+    "sepl-11-flat-sectioned-anchors": [
+      { "type": "paragraph", "text": "Kotwy o przekroju płaskim stosuje się w różnych zastosowaniach, głównie z materiałami ogniotrwałymi od lekkich do średnich. Mogą mieć dwa lub trzy ramiona. Po spawaniu i montażu ramiona odgina się na zewnątrz od środka. Zaleca się dodanie włókien zbrojących do materiału ogniotrwałego." },
+      { "type": "paragraph", "text": "Kotwy można przyspawać ręcznie lub pistoletem do stalowego płaszcza. Po spawaniu na ramiona można nasunąć warstwę izolacyjną aż do płaszcza. Następnie ramiona można rozgiąć, co poprawia przenoszenie sił z betonu ogniotrwałego na kotwy." }
+    ],
+    "sepl-13-corrugated-v-round-anchors": [
+      { "type": "paragraph", "text": "Te kotwy mają przekrój okrągły i są karbowane, aby lepiej trzymały się w materiale ogniotrwałym. Nadają się do spawania pistoletem i są stosowane z materiałami ogniotrwałymi o lekkiej, średniej i dużej gęstości." }
+    ],
+    "sepl-14-multipurpose-anchors": [
+      { "type": "paragraph", "text": "Te kotwy nadają się do wszystkich rodzajów materiałów ogniotrwałych. Spawa się je tradycyjnie i świetnie sprawdzają się także jako kotwy ruchome w piecach obrotowych. Dla odporności na szok termiczny zaleca się włókna zbrojące." }
+    ],
+    "sepl-15-moveable-anchors": [
+      { "type": "paragraph", "text": "Ruchome kotwy ogniotrwałe są powszechnie stosowane w piecach obrotowych, gdzie naprężenia w materiale ogniotrwałym powodują ruchy. Kotwy te są nieruchome podczas montażu, ale stają się ruchome w czasie pracy. Dzięki temu przemieszczają się razem z materiałem ogniotrwałym, gdy ten przesuwa się podczas pracy, co zmniejsza naprężenia w materiale ogniotrwałym." }
+    ],
+    "sepl-16-shear-connectors": [
+      { "type": "paragraph", "text": "Łączniki ścinane podtrzymują ogniotrwałe płytki ceramiczne, które chronią ściany rurowe pieca w spalarniach. Santura Engineering oferuje łączniki ścinane w wielu kształtach i rozmiarach oraz z różnych stopów." },
+      { "type": "paragraph", "text": "Łącznik ścinany z topnikiem aluminiowym do zgrzewania trzpieni" }
+    ],
+    "sepl-18-strip-corrugated-anchors": [
+      { "type": "paragraph", "text": "Te kotwy ogniotrwałe są zaprojektowane do spawania pistoletem na ścianach rurowych kotłów. Płaski kształt lepiej podtrzymuje beton w strefach z ciężkim materiałem." }
+    ],
+    "sepl-19-miscellaneous-anchors": [
+      { "type": "paragraph", "text": "W tej sekcji zebrano wybrane, często stosowane kotwy ogniotrwałe do różnych zastosowań." }
+    ],
+    "sepl-20-dual-pin-anchors": [
+      { "type": "paragraph", "text": "Kotwa dwutrzpieniowa to okrągła kotwa ogniotrwała stosowana w warstwie izolacyjnej. Jest ekonomiczna i wszechstronna. Może być prosta lub karbowana, do materiałów ogniotrwałych o gęstości od lekkiej do średniej. Można ją przyspawać ręcznie, przykręcić lub zaczepić oraz przyzgrzać trzpieniowo do płyty." }
+    ],
+    "sepl-21-v-anchor-with-nut": [
+      { "type": "paragraph", "text": "Ten system to ogniotrwała kotwa V przyspawana do nakrętki, dzięki czemu można ją wkręcić na izolacyjną warstwę betonu. Niemal wszystkie kotwy można przyspawać do nakrętek różnych rozmiarów." }
+    ],
+    "sepl-22-screw-on-anchors": [
+      { "type": "paragraph", "text": "Te kotwy ogniotrwałe nazywane są kotwami wkręcanymi. Ich zalety to szybki montaż, niski koszt i natychmiastowa dostępność." }
+    ],
+    "sepl-23-slit-stud-anchors": [
+      { "type": "paragraph", "text": "Trzpienie nacinane to bardzo praktyczne i ekonomiczne kotwy do betonów lekkich, przystosowane do szybkiego spawania łukowego." }
+    ],
+    "sepl-24-fiber-stud-anchors": [
+      { "type": "paragraph", "text": "Trzpienie do włókna SEPL-24 to podstawowe mocowanie mechaniczne wyłożeń z mat i modułów z włókna ceramicznego do wewnętrznej powierzchni płaszczy pieców, ścian pieców procesowych i obudów zbiorników. Kotwa to cylindryczny trzpień o przekroju okrągłym, stabilny wymiarowo przy wielokrotnych cyklach cieplnych, przyspawany bezpośrednio do blachy jednym wyładowaniem łuku. Bez wiercenia, bez gwintów, bez śrub. Efektem jest szybka, równomierna i gęsta siatka kotew, która pewnie utrzymuje wiele warstw izolacji z włókna ceramicznego przy gorącej powierzchni, bez opadania, odspajania lub wyrywania włókna przez zmiany ciągu i ciśnienia podczas pracy." },
+      { "type": "paragraph", "text": "Każdy trzpień SEPL-24 stosuje się z ceramiczną podkładką pierścieniową, zatrzaskiwaną na końcówce trzpienia po nadzianiu warstw włókna. Ceramiczny korpus podkładki przerywa przewodzenie ciepła między włóknem po gorącej stronie a metalowym trzpieniem, eliminując mostek termiczny w punkcie kotwienia. Pozostawiony bez zabezpieczenia mostek termiczny tworzy gorące punkty na zewnętrznym płaszczu i przyspiesza jego korozję." },
+      { "type": "paragraph", "text": "Trzpienie do włókna SEPL-24 są ciągnione i obrabiane z walcówki z poniższych stopów. Wybór stopu zależy od temperatury pracy pieca, atmosfery po gorącej stronie (utleniająca, redukująca, nawęglająca, siarczkująca) i wymaganej trwałości." },
+      { "type": "paragraph", "text": "Na zamówienie dostępne są stopy specjalne, takie jak Alloy 601, Haynes 230 i inne materiały o wysokich parametrach. Prześlij warunki pracy naszemu zespołowi technicznemu, aby otrzymać rekomendację stopu." },
+      { "type": "paragraph", "text": "Kompletny system wyłożenia z włókna ceramicznego SEPL-24 montuje się w następującej kolejności:" },
+      { "type": "list", "items": [
+        "Przygotowanie płaszcza: płaszcz pieca lub stalową obudowę oczyszcza się do gołego metalu w strefach kotwienia. Rozkład trzpieni wyznacza się według wymaganej gęstości kotwienia (zwykle 400–900 trzpieni/m², zależnie od masy maty i warunków pracy).",
+        "Spawanie trzpieni: każdy trzpień SEPL-24 umieszcza się w pistolecie do zgrzewania trzpieni. Pistolet przykłada się do płaszcza i uruchamia; trzpień zostaje przyspawany w niecałą sekundę metodą łuku z podniesieniem. Spoina jest pełnoprzetopowa: trzpień staje się częścią płaszcza, a nie powierzchniowym mocowaniem. Nie są potrzebne specjalne narzędzia ani wiercenie płaszcza.",
+        "Nadziewanie włókna: pasy maty lub docięte moduły z włókna ceramicznego nadziewa się na siatkę trzpieni, warstwa po warstwie, do wymaganej grubości izolacji. Trzpień utrzymuje warstwy w linii i zapobiega opadaniu maty przed założeniem podkładki.",
+        "Założenie podkładki: ceramiczną podkładkę pierścieniową nasuwa się na końcówkę trzpienia i dociska do zewnętrznej powierzchni ostatniej warstwy włókna, blokując cały pakiet w stanie ściśniętym. Ceramiczny korpus izoluje metalowy trzpień od szczytowych temperatur gorącej strony i mechanicznie utrzymuje cały pakiet włókna.",
+        "Opcjonalna nasadka z tworzywa: podczas transportu i prac na budowie na każdy trzpień można założyć plastikową nasadkę, aby chronić ludzi i końcówkę trzpienia przed montażem warstw włókna."
+      ] }
+    ],
+    "sepl-25-threaded-studs": [
+      { "type": "paragraph", "text": "Trzpienie gwintowane SEPL-25 stosuje się, gdy kotwa musi przejść przez preformowane moduły z włókna ceramicznego zamiast luźnej maty. Dostępne są dwie wersje trzonu: gładki, do standardowych pakietów mat, oraz karbowany, którego falista powierzchnia blokuje się mechanicznie z otaczającym włóknem i zmniejsza ryzyko wyrwania przez drgania lub skoki ciśnienia." },
+      { "type": "paragraph", "text": "Radełkowana końcówka na wolnym końcu lepiej trzyma ceramiczną podkładkę pierścieniową i zapobiega jej przesuwaniu lub luzowaniu w czasie pracy. Trzpienie są dostępne w wersji wkręcanej (na wcześniej przyspawaną nakrętkę bazową) oraz spawanej, dlatego nadają się zarówno do nowych instalacji, jak i do remontów z ograniczonym dostępem do płaszcza." },
+      { "type": "list", "items": [
+        "Wersje: trzon gładki, trzon karbowany, końcówka radełkowana",
+        "Mocowanie: wkręcane (gwint M10, M12, M16) lub zgrzewane trzpieniowo",
+        "Stopy: SS304, SS310, Inconel 600",
+        "Zastosowania: moduły z włókna ceramicznego, risery instalacji FCC, wyłożenia kanałów kotłowych, cyklony podgrzewaczy w cementowniach"
+      ] }
+    ],
+    "sepl-27-melt-extract-needles": [
+      { "type": "paragraph", "text": "Igły z ekstrakcji ze stopu to najczęściej stosowane włókna w przemyśle materiałów ogniotrwałych, ponieważ są powszechnie akceptowane i ekonomiczne. Są dostępne w wielu stopach, długościach i średnicach i łatwo przepływają przez węże." },
+      { "type": "paragraph", "text": "Zalety włókien zbrojących:" },
+      { "type": "list", "items": [
+        "Wysoka odporność na szok termiczny",
+        "Ograniczenie pękania",
+        "Wysoka odporność na odpryskiwanie",
+        "Wysoka odporność na drgania",
+        "Większa nośność elementów monolitycznych"
+      ] }
+    ],
+    "sepl-28-cold-drawn-needles-straight": [
+      { "type": "paragraph", "text": "Igły ciągnione na zimno słyną z wytrzymałości, którą uzyskują dzięki ciągnieniu na zimno. Stali nierdzewnej nie można utwardzić obróbką cieplną, dlatego rozwiązaniem jest ciągnienie na zimno. Igły są cięte na długość i łatwo łączą się z materiałem. Typowe wymiary: długość 25–35 mm, średnica 0,3–0,7 mm, wytrzymałość na rozciąganie powyżej 650 MPa." },
+      { "type": "paragraph", "text": "Zalety włókien zbrojących:" },
+      { "type": "list", "items": [
+        "Wysoka odporność na szok termiczny",
+        "Ograniczenie pękania",
+        "Wysoka odporność na odpryskiwanie",
+        "Wysoka odporność na drgania",
+        "Większa nośność elementów monolitycznych"
+      ] }
+    ],
+    "sepl-29-cold-drawn-needles-hooked": [
+      { "type": "paragraph", "text": "Włókna stalowe z haczykowatymi końcami są wykonane z wysokiej jakości drutu stalowego niskowęglowego, co zapewnia dobrą ciągliwość przy niskiej cenie." },
+      { "type": "paragraph", "text": "Zalety włókien zbrojących:" },
+      { "type": "list", "items": [
+        "Wysoka odporność na szok termiczny",
+        "Ograniczenie pękania",
+        "Wysoka odporność na odpryskiwanie",
+        "Wysoka odporność na drgania",
+        "Większa nośność elementów monolitycznych"
+      ] }
+    ],
+    "sepl-30-cold-drawn-needles-wavy": [
+      { "type": "paragraph", "text": "Te włókna mają takie same właściwości jak proste igły ciągnione na zimno, ale są faliste, aby zapewnić materiałowi ogniotrwałemu maksymalną wytrzymałość." },
+      { "type": "paragraph", "text": "Zalety włókien zbrojących:" },
+      { "type": "list", "items": [
+        "Wysoka odporność na szok termiczny",
+        "Ograniczenie pękania",
+        "Wysoka odporność na odpryskiwanie",
+        "Wysoka odporność na drgania",
+        "Większa nośność elementów monolitycznych"
+      ] }
+    ],
+    "washers": [
+      { "type": "paragraph", "text": "Santura Engineering dostarcza wiele rodzajów podkładek, płytek i klipsów do kotew ogniotrwałych i zastosowań ogólnych." },
+      { "type": "paragraph", "text": "Wykonujemy podkładki okrągłe i kwadratowe (z gwintem i bez), podkładki prostokątne, prostokątne podkładki gwintowane oraz klipsy montażowe nasuwane na trzpienie, które utrzymują wyłożenie podczas montażu." }
+    ]
+  },
+  "alloyUse": {
+    "Low-temperature insulation, ambient-side anchors": "Izolacja niskotemperaturowa, kotwy po zimnej stronie",
+    "General-purpose medium temperature, non-aggressive atmospheres": "Zastosowania ogólne w średniej temperaturze, atmosfery nieagresywne",
+    "Oxidising atmospheres; intermittent high-temperature cycling": "Atmosfery utleniające; przerywane cykle wysokotemperaturowe",
+    "Fired heaters, reformer radiant sections, standard ceramic fiber installations": "Piece procesowe opalane, sekcje radiacyjne reformerów, standardowe instalacje z włókna ceramicznego",
+    "High-temperature oxidising service with excellent creep resistance": "Praca w wysokiej temperaturze w atmosferze utleniającej, doskonała odporność na pełzanie",
+    "Corrosive or mildly reducing process atmospheres": "Korozyjne lub lekko redukujące atmosfery procesowe",
+    "Carburising atmospheres — petrochemical crackers, carbonising furnaces": "Atmosfery nawęglające: petrochemiczne piece krakingowe, piece do karbonizacji",
+    "High-temperature reformers, ethylene crackers, severe oxidising service": "Reformery wysokotemperaturowe, piece krakingowe etylenu, silnie utleniające warunki pracy",
+    "High-temperature applications with creep loading; hydrogen service": "Zastosowania wysokotemperaturowe z obciążeniem pełzaniem; praca w wodorze"
+  },
+  "material": {
+    "High-alumina ceramic (Al₂O₃ ≥ 60%)": "Ceramika wysokoglinowa (Al₂O₃ ≥ 60%)"
+  }
+}

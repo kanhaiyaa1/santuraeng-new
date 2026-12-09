@@ -145,6 +145,10 @@
     "names": {
       "AE": "Émirats arabes unis",
       "SA": "Arabie saoudite",
+      "KW": "Koweït",
+      "QA": "Qatar",
+      "OM": "Oman",
+      "BH": "Bahreïn",
       "DE": "Allemagne",
       "TR": "Turquie",
       "BR": "Brésil",
@@ -156,7 +160,13 @@
       "ES": "Espagne",
       "MX": "Mexique",
       "GB": "Royaume-Uni",
-      "CA": "Canada"
+      "CA": "Canada",
+      "US": "États-Unis",
+      "AT": "Autriche",
+      "CZ": "Tchéquie",
+      "SE": "Suède",
+      "NO": "Norvège",
+      "FI": "Finlande"
     },
     "languages": {
       "en": "anglais",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{title} pour {lining}. Fabriqué sur plan par Santura Engineering, fabricant d'ancrages réfractaires à Mumbai, Inde.",
       "fibre": "{title} pour le renforcement des réfractaires, par Santura Engineering, fabricant d'ancrages réfractaires et de fibres d'acier à Mumbai, Inde.",
@@ -235,7 +246,6 @@
       "ceramic": "Céramique"
     },
     "description": "Description",
-    "technicalEnglish": "Les descriptions techniques sont fournies en anglais.",
     "alloys": "Alliages disponibles",
     "grade": "Nuance",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Références vérifiées en Europe",
     "referencesNote": "Fournitures à des cimenteries confirmées par chaque client.",
     "clientNoteConfirmed": "Fourniture confirmée par le client.",
-    "qualityTitle": "Agréments qualité"
+    "qualityTitle": "Agréments qualité",
+    "faqTitle": "Questions fréquentes",
+    "alsoSuppliedTitle": "Également fourni pour {country}",
+    "nearbyTitle": "Marchés voisins"
   },
   "contactPage": {
     "metaTitle": "Contacter Santura Engineering | Fabricant d’ancrages réfractaires, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "Un rapport PMI avec les pourcentages mesurés des éléments, la confirmation de la nuance par rapport à la spécification et la traçabilité par numéro de coulée jusqu'au certificat matière d'origine."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Ancrages Réfractaires pour Ciment et Chaux | Santura",
+    "metaDescription": "Ancrages réfractaires depuis 1980 pour fours à ciment, préchauffeurs, calcinateurs et refroidisseurs : types V, Y et ondulés en AISI 310. 25+ pays.",
+    "navLabel": "Industrie du ciment et de la chaux",
+    "breadcrumb": "Ciment et chaux",
+    "eyebrow": "Industries · Ciment et chaux",
+    "h1": "Ancrages Réfractaires pour Fours à Ciment, Tours de Préchauffage, Refroidisseurs et Calcinateurs",
+    "subheading": "Les cimenteries utilisent des garnissages en béton réfractaire ancrés, des cyclones du préchauffeur jusqu'au capot de four et au refroidisseur à clinker. Nous fabriquons des ancrages en V, en Y, ondulés et des supports de briques pour cimenteries et usines à chaux, principalement en AISI 310 avec certificats EN 10204 3.1, et exportons dans plus de 25 pays depuis 1980.",
+    "ctaHero": "Demander un devis d'ancrages pour cimenterie",
+    "whyTitle": "Pourquoi les cimenteries ont besoin d'ancrages réfractaires",
+    "why": [
+      "Un four rotatif à ciment est un tube d'acier en rotation, généralement long de 50 à 100 m pour 4 à 6 m de diamètre, dans lequel la farine crue est cuite en clinker à des températures de matière allant jusqu'à environ 1 450 °C. En amont, une tour de cyclones et un calcinateur chauffent et décarbonatent la farine ; en aval, un refroidisseur à grille récupère la chaleur du clinker. Chacun de ces équipements est garni de réfractaire pour protéger la virole d'acier et garder la chaleur dans le procédé.",
+      "Les garnissages en briques tiennent par leur propre géométrie, mais pas les bétons réfractaires monolithiques : ils sont fixés à la virole par des ancrages métalliques soudés sur la tôle. Le béton réfractaire est utilisé partout où la forme est complexe ou le temps de pose compte : cyclones, calcinateurs, gaines montantes et d'air tertiaire, entrée et sortie du four, capot de four, parois et voûte du refroidisseur. Les combustibles de substitution, comme les pneus, les CSR et la biomasse, augmentent la charge chimique sur ces garnissages, surtout dans le calcinateur et les cyclones inférieurs.",
+      "Quand un garnissage cède, la virole surchauffe, ce qui se voit par des points chauds sur le four ou l'enveloppe, et l'usine doit généralement s'arrêter. La conception, l'alliage, l'espacement et la pose des ancrages figurent parmi les premiers points que vérifient les ingénieurs réfractaires après une défaillance ; c'est pourquoi les cahiers des charges des cimenteries les définissent précisément."
+    ],
+    "zonesTitle": "Où les ancrages sont utilisés dans une cimenterie",
+    "zonesIntro": "Conditions typiques par zone d'équipement. Les températures sont des valeurs approximatives de gaz ou de matière et varient selon la conception du four, le combustible et la production ; la température à la pointe de l'ancrage, dans le garnissage, est nettement plus basse. La conception finale de l'ancrage suit la spécification de garnissage du fournisseur de réfractaires.",
+    "labels": {
+      "temp": "Température typique",
+      "lining": "Garnissage",
+      "stress": "Principales sollicitations",
+      "anchor": "Types d'ancrage",
+      "alloy": "Alliage usuel",
+      "notes": "Remarques"
+    },
+    "zones": [
+      {
+        "name": "Tour de préchauffage (étages de cyclones 1–5)",
+        "temp": "Environ 300–900 °C, en hausse de l'étage supérieur à l'étage inférieur",
+        "lining": "Bétons réfractaires : chamotte dans les cyclones supérieurs, qualités riches en alumine et résistantes aux alcalis plus bas",
+        "stress": "Abrasion par la farine crue, attaque des alcalis et du soufre, cycles thermiques",
+        "anchor": "Ancrages en V sur les parois des cyclones ; ancrages en Y sur les toits et autres zones en plafond",
+        "alloy": "AISI 304 dans les étages supérieurs, plus froids ; AISI 310 dans les étages inférieurs et les zones riches en alcalis",
+        "notes": "Les toits de cyclones sont des poses en plafond où les ancrages portent le poids du béton ; la forme et l'espacement des ancrages sont donc critiques. L'espacement est fixé par la conception du garnissage et se situe souvent entre 200 et 300 mm."
+      },
+      {
+        "name": "Calcinateur et gaine montante",
+        "temp": "Environ 850–1 100 °C",
+        "lining": "Bétons à haute teneur en alumine, souvent résistants aux alcalis ou additionnés de carbure de silicium",
+        "stress": "Attaque des alcalis, du soufre et du chlore, accrue par les combustibles de substitution ; haute température",
+        "anchor": "Ancrages en V ondulés, ancrages en H ondulés ou ancrages en Y pour bétons denses",
+        "alloy": "AISI 310 ; 253MA ou alliages supérieurs près des brûleurs si le cahier des charges l'exige",
+        "notes": "Le calcinateur brûle une grande part du combustible de l'usine, généralement autour de 60 %. Les bétons sont préférés dans les calcinateurs et gaines montantes car ils se posent rapidement pendant un arrêt."
+      },
+      {
+        "name": "Gaine d'air tertiaire",
+        "temp": "Environ 800–1 000 °C",
+        "lining": "Bétons résistants à l'abrasion",
+        "stress": "Forte abrasion par la poussière de clinker, surtout aux coudes et aux registres",
+        "anchor": "Ancrages en V dans les parties droites ; ancrages ondulés aux coudes, registres et autres zones d'usure",
+        "alloy": "AISI 310",
+        "notes": "La gaine amène l'air chaud du capot de four ou du refroidisseur au calcinateur. La charge en poussière de clinker fait de la résistance à l'abrasion le critère principal."
+      },
+      {
+        "name": "Entrée et sortie du four",
+        "temp": "Entrée environ 900–1 100 °C ; sortie environ 1 000–1 200 °C",
+        "lining": "Béton au cône d'entrée, à la sortie et à l'anneau de nez ; briques le long du four",
+        "stress": "Cycles thermiques, contraintes mécaniques dues à la rotation et à l'ovalisation de la virole, attaque alcaline à l'entrée",
+        "anchor": "Ancrages en V ou en Y dans les parties en béton ; ancrages lourds dans les segments denses de l'anneau de nez",
+        "alloy": "AISI 310",
+        "notes": "Seules les parties du four garnies de béton utilisent des ancrages métalliques. Les zones de transition et de cuisson garnies de briques ne sont pas ancrées (voir la section suivante)."
+      },
+      {
+        "name": "Capot de four et anneau de nez",
+        "temp": "Environ 1 000–1 400 °C en face chaude",
+        "lining": "Bétons à haute alumine ou au carbure de silicium ; briques dans certaines conceptions",
+        "stress": "Choc thermique, abrasion par la chute de clinker et la poussière, attaque chimique",
+        "anchor": "Ancrages en Y, ancrages en V et en H ondulés ; supports de briques là où les parois sont en briques",
+        "alloy": "AISI 310 ; alliages supérieurs comme le 253MA ou l'Inconel 601 seulement si le cahier des charges l'exige",
+        "notes": "Le capot et l'anneau de nez à la sortie du four figurent parmi les zones les plus sévères de l'usine et sont souvent garnis de pièces préfabriquées ou de systèmes ancrage-béton sur mesure."
+      },
+      {
+        "name": "Refroidisseur à clinker",
+        "temp": "Jusqu'à environ 1 200 °C en zone chaude ; moins d'environ 400 °C en zone froide",
+        "lining": "Bétons sur les parois et la voûte ; briques ou préfabriqués dans certaines conceptions",
+        "stress": "Variations rapides de température, choc thermique, abrasion par le clinker",
+        "anchor": "Ancrages en V sur les parois ; ancrages en Y sur la voûte et autres positions en plafond",
+        "alloy": "AISI 310 en zone chaude ; l'AISI 304 peut convenir en zone froide",
+        "notes": "Les voûtes de refroidisseur sont un lieu fréquent de défaillance : les dépôts de poussière sur la voûte et la dilatation différentielle entre ancrage, virole et béton augmentent la température et les contraintes de l'ancrage. Le bon alliage et le bon espacement y comptent plus que partout ailleurs."
+      }
+    ],
+    "kilnTitle": "Dans le four rotatif : où les ancrages sont utilisés et où ils ne le sont pas",
+    "kilnIntro": "La plus grande partie de la longueur du four est garnie de briques. Les ancrages métalliques ne sont utilisés que dans les parties en béton aux deux extrémités.",
+    "kilnCols": {
+      "zone": "Zone du four",
+      "temp": "Température typique",
+      "lining": "Garnissage",
+      "anchors": "Ancrages métalliques"
+    },
+    "kiln": [
+      {
+        "zone": "Cône et zone d'entrée",
+        "temp": "Environ 900–1 100 °C",
+        "lining": "Béton",
+        "anchors": "Oui : ancrages en V ou en Y"
+      },
+      {
+        "zone": "Zone de transition supérieure",
+        "temp": "Environ 1 100–1 300 °C",
+        "lining": "Briques",
+        "anchors": "Non"
+      },
+      {
+        "zone": "Zone de cuisson (clinkérisation)",
+        "temp": "Matière jusqu'à environ 1 450 °C",
+        "lining": "Briques de magnésie ou magnésie-spinelle",
+        "anchors": "Non : au-delà de la limite de tout alliage d'ancrage"
+      },
+      {
+        "zone": "Zone de transition inférieure",
+        "temp": "Environ 1 100–1 350 °C",
+        "lining": "Briques",
+        "anchors": "Non"
+      },
+      {
+        "zone": "Sortie et anneau de nez",
+        "temp": "Environ 1 000–1 200 °C",
+        "lining": "Béton ou segments préfabriqués",
+        "anchors": "Oui : ancrages lourds"
+      }
+    ],
+    "kilnNote": "La zone de cuisson n'utilise aucun ancrage métallique. Son garnissage en briques est maintenu par la géométrie annulaire de la virole ; les ancrages métalliques n'apparaissent que là où du béton est posé.",
+    "selectionTitle": "Choisir le type d'ancrage",
+    "selectionCols": {
+      "type": "Type d'ancrage",
+      "product": "Produit",
+      "bestFor": "Adapté à",
+      "alloys": "Alliages usuels",
+      "advantage": "Pourquoi on l'utilise"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancrage en V",
+        "bestFor": "Parois de cyclones, parties droites de la gaine d'air tertiaire, parois du refroidisseur",
+        "advantage": "Simple, économique et rapide à souder ; convient aux bétons légers à très denses"
+      },
+      "corrugatedV": {
+        "type": "Ancrage en V rond ondulé",
+        "bestFor": "Parois du calcinateur, coudes de gaines, entrée du four",
+        "advantage": "Les branches ondulées accrochent le béton dense et résistent à l'arrachement sous cycles thermiques ; adaptés au soudage au pistolet"
+      },
+      "flatY": {
+        "type": "Ancrage en Y plat",
+        "bestFor": "Toits de cyclones, voûtes de refroidisseur et autres positions en plafond",
+        "advantage": "Les dents plates, écartées après soudage, retiennent bien le béton en plafond"
+      },
+      "splitY": {
+        "type": "Ancrage en Y fendu",
+        "bestFor": "Zones courantes en béton, gaines, parois du préchauffeur et du refroidisseur",
+        "advantage": "L'ancrage pour béton le plus utilisé, pour réfractaires légers à denses ; adapté au soudage de goujons et au pistolet"
+      },
+      "h": {
+        "type": "Ancrage en H ondulé",
+        "bestFor": "Béton dense dans les zones très sollicitées comme le capot de four",
+        "advantage": "Conçu pour le soudage manuel ; l'ondulation améliore la tenue dans les bétons denses"
+      },
+      "bullhorn": {
+        "type": "Ancrage bullhorn ondulé",
+        "bestFor": "Bétons de densité légère et moyenne dans les gaines et carters",
+        "advantage": "Ancrage ondulé très répandu en cimenterie ; certaines versions se soudent au pistolet"
+      },
+      "brick": {
+        "type": "Supports, griffes et agrafes pour briques",
+        "bestFor": "Parois en briques du préchauffeur, du capot de four et du refroidisseur",
+        "advantage": "Portent et retiennent les garnissages en briques ; fabriqués selon la géométrie des briques"
+      }
+    },
+    "alloyTitle": "Guide des alliages et températures",
+    "alloyCols": {
+      "grade": "Alliage",
+      "temp": "Max. approx. en pointe d'ancrage",
+      "use": "Usage typique en cimenterie"
+    },
+    "alloyUse": {
+      "304": "Cyclones supérieurs du préchauffeur, zone froide du refroidisseur",
+      "309": "Températures intermédiaires, si spécifié",
+      "310": "L'alliage standard des ancrages de cimenterie : cyclones inférieurs, calcinateur, gaines, entrée et sortie du four, capot, zone chaude du refroidisseur",
+      "601": "Positions exceptionnelles uniquement, quand le cahier des charges impose un alliage de nickel",
+      "253MA": "Zones chaudes et oxydantes où l'on veut une meilleure tenue à l'oxydation et au fluage que le 310"
+    },
+    "alloyNote": "Températures maximales approximatives en pointe d'ancrage en service continu, d'après les guides publiés d'ancrage des réfractaires. La pointe est bien plus froide que la face chaude du fait du gradient de température dans le garnissage ; c'est pourquoi les ancrages en AISI 310 conviennent dans des zones dont la face chaude dépasse 927 °C. Les cimenteries surveillent les coûts et utilisent le 310 partout où il suffit ; le calcul thermique du concepteur du garnissage fixe la nuance finale.",
+    "limeTitle": "Fours à chaux",
+    "lime": [
+      "Les fours rotatifs à chaux utilisent le même type d'équipements que les fours à ciment, à plus petite échelle : préchauffeur ou entrée, four rotatif, capot et refroidisseur. Les températures de cuisson sont inférieures à celles du clinker. Le béton est utilisé à l'entrée, à la sortie et au capot, retenu par les mêmes ancrages en V et en Y, généralement en AISI 310 dans les zones chaudes et en AISI 304 dans les zones plus froides.",
+      "Les fours droits ont une virole fixe : leurs ancrages ne subissent donc aucune charge liée à la rotation. Leurs garnissages multicouches utilisent du béton ancré là où la conception le prévoit, par exemple aux transitions et aux ouvertures, et nous fournissons les ancrages selon le plan du constructeur du four."
+    ],
+    "whyUsTitle": "Pourquoi les cimenteries travaillent avec Santura",
+    "whyUs": [
+      {
+        "title": "Fabricant d'ancrages depuis 1980",
+        "text": "Les ancrages réfractaires sont notre produit principal depuis plus de quarante ans, et les cimenteries font partie de nos principaux marchés."
+      },
+      {
+        "title": "Références cimentières en Europe",
+        "text": "Nous avons fourni CEMEX en Croatie (fournitures pour révision de four, 2024–2026), en Espagne (usine d'Alcanar) et en République tchèque (maintenance et regarnissage d'usine)."
+      },
+      {
+        "title": "Toutes les zones, un seul fournisseur",
+        "text": "Ancrages en V, en Y, ondulés, en H et bullhorn, supports de briques et fibres d'acier inoxydable, en acier au carbone, 304, 309, 310, 253MA et alliages de nickel comme l'Inconel 601."
+      },
+      {
+        "title": "Fabriqués selon votre plan",
+        "text": "Hauteurs, longueurs de branches, angles de dents et embases spéciales pour des cyclones, calcinateurs ou refroidisseurs particuliers."
+      },
+      {
+        "title": "Matière certifiée",
+        "text": "Certificats d'usine originaux EN 10204 3.1 et vérification PMI de l'alliage pour chaque commande."
+      }
+    ],
+    "moreTitle": "Produits associés",
+    "allAnchors": "Tous les ancrages réfractaires",
+    "steelFibres": "Fibres d'acier pour bétons réfractaires",
+    "countriesTitle": "Marchés cimentiers que nous desservons",
+    "countriesText": "Pages pays avec les cimentiers locaux, les routes d'expédition et la documentation :",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Quels types d'ancrage utilise-t-on dans les cyclones du préchauffeur d'un four à ciment ?",
+        "a": "On utilise des ancrages en V sur les parois des cyclones et des ancrages en Y sur les toits et autres zones en plafond, où l'ancrage porte le poids du béton. L'AISI 304 est courant dans les étages supérieurs, plus froids, et l'AISI 310 dans les étages inférieurs et les zones à forte attaque alcaline. L'espacement suit la conception du garnissage et se situe souvent entre 200 et 300 mm selon la densité du béton et l'épaisseur du garnissage."
+      },
+      {
+        "q": "Pourquoi n'y a-t-il pas d'ancrages métalliques dans la zone de cuisson du four à ciment ?",
+        "a": "La température de la matière dans la zone de cuisson atteint environ 1 450 °C et celle de la flamme est bien plus élevée, au-delà de la limite de service de tout alliage d'ancrage utilisable ; même l'Inconel 601 est limité à environ 1 093 °C. La zone est garnie de briques de magnésie ou de magnésie-spinelle, maintenues par la géométrie annulaire de la virole. Les ancrages métalliques ne sont utilisés que là où du béton est posé, principalement à l'entrée du four, à la sortie et à l'anneau de nez."
+      },
+      {
+        "q": "Qu'est-ce qui provoque la défaillance des ancrages réfractaires dans les refroidisseurs à clinker ?",
+        "a": "Les causes les plus courantes sont la surchauffe des ancrages, par exemple quand la poussière s'accumule sur la voûte du refroidisseur et élève la température du garnissage et de la virole ; la dilatation différentielle entre ancrage, virole et béton ; un espacement inadapté au béton ; et l'attaque chimique. Utiliser de l'AISI 310 plutôt que du 304 en zone chaude et respecter l'espacement du concepteur prolonge la durée de vie des ancrages."
+      },
+      {
+        "q": "Quel alliage utiliser pour les ancrages du calcinateur ?",
+        "a": "L'AISI 310 (environ 25 % de chrome et 20 % de nickel) est le choix standard, avec une température maximale en pointe d'ancrage d'environ 927 °C en service continu. Les calcinateurs fonctionnent vers 850–1 100 °C, et les combustibles de substitution ajoutent une attaque par les alcalis, le soufre et le chlore. Quand le cahier des charges demande plus de marge près des brûleurs, on utilise des alliages supérieurs comme le 253MA. Les profils ondulés sont préférés car ils s'accrochent mieux dans les bétons denses à haute alumine des calcinateurs."
+      },
+      {
+        "q": "Santura fournit-elle des ancrages pour fours à chaux ?",
+        "a": "Oui. Les fours rotatifs à chaux utilisent les mêmes systèmes d'ancrages en V et en Y que les fours à ciment dans leurs zones d'entrée, de sortie et de capot garnies de béton, généralement en AISI 310 et AISI 304, et nous fournissons des ancrages pour fours droits selon le plan du constructeur du four. Chaque commande est livrée avec des certificats EN 10204 3.1."
+      }
+    ],
+    "ctaTitle": "Vous préparez un arrêt de four ou un regarnissage ?",
+    "ctaText": "Envoyez-nous votre plan, la spécification du garnissage ou la liste d'ancrages, et nous chiffrerons les ancrages avec matière, quantités et délai.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "oilGasPage": {
+    "metaTitle": "Ancrages Réfractaires Pétrole et Gaz | Santura",
+    "metaDescription": "Ancrages réfractaires depuis 1980 pour raffineries, unités FCC, fours, unités soufre et vapocraqueurs : types V, Y, ondulés et pour fibre. 25+ pays.",
+    "navLabel": "Industrie pétrolière et gazière",
+    "breadcrumb": "Pétrole et gaz",
+    "eyebrow": "Industries · Pétrole et gaz",
+    "h1": "Ancrages Réfractaires pour Raffineries, Usines Pétrochimiques et Traitement du Gaz",
+    "subheading": "Les unités FCC, les fours de procédé, les unités de récupération du soufre, les reformeurs et les vapocraqueurs reposent tous sur des revêtements réfractaires ancrés. Nous fabriquons des ancrages en V, en Y, ondulés et des goujons pour fibre, ainsi que des pièces de fours, selon la spécification de votre projet, avec certificats EN 10204 3.1 et rapports PMI, et exportons dans plus de 25 pays depuis 1980.",
+    "ctaHero": "Demander un devis d'ancrages pétrole et gaz",
+    "whyTitle": "Pourquoi les installations pétrolières et gazières ont besoin d'ancrages réfractaires",
+    "why": [
+      "Une raffinerie, une usine pétrochimique ou une unité de traitement du gaz exploite des dizaines de capacités, fours, gaines et lignes de transfert revêtus de réfractaire. Ces revêtements subissent des températures élevées, l'érosion par les particules de catalyseur et de coke, et des atmosphères corrosives contenant de l'hydrogène et des composés soufrés. Le revêtement protège la virole en acier et maintient la tôle froide ; lorsqu'il cède, les conséquences vont des points chauds et pertes d'énergie jusqu'à l'arrêt non planifié.",
+      "Les revêtements monolithiques coulés et projetés sont retenus par des ancrages métalliques soudés sur la tôle. Les nappes et modules en fibre céramique des fours de procédé sont fixés par des goujons et des tiges soudés. Les revêtements en briques, comme la face chaude du four de réaction d'une unité de récupération du soufre, reposent sur une couche arrière en béton réfractaire ancrée. Certains revêtements anti-érosion des unités FCC et des boîtes à eau de chaudières de récupération utilisent de l'hexmesh au lieu d'ancrages individuels.",
+      "Le matériau, la forme, l'espacement et le soudage des ancrages sont définis dans la spécification du projet, généralement fondée sur l'API 936 et sur les normes du propriétaire ou du bailleur de licence. La plupart des ancrages sont achetés pour des arrêts programmés, à dates de livraison fixes, et chaque ancrage doit arriver avec sa documentation matière."
+    ],
+    "unitsTitle": "Où les ancrages sont utilisés en raffinerie et en pétrochimie",
+    "unitsIntro": "Conditions typiques par unité. Les températures sont approximatives, de procédé ou de fumées, et varient selon la conception et l'exploitation ; la température en pointe d'ancrage, dans le revêtement, est nettement plus basse. La conception finale de l'ancrage suit la spécification du revêtement.",
+    "cols": {
+      "component": "Composant",
+      "temp": "Température typique",
+      "lining": "Revêtement",
+      "anchors": "Ancrages"
+    },
+    "units": [
+      {
+        "name": "Unité de craquage catalytique en lit fluidisé (FCC)",
+        "intro": "L'unité FCC associe plus de réfractaires différents que toute autre unité de raffinerie. L'érosion par le catalyseur en circulation est la principale cause d'usure du revêtement ; le choix de l'ancrage privilégie donc la tenue dans le béton dense.",
+        "rows": [
+          {
+            "component": "Riser et réacteur",
+            "temp": "Procédé vers 500–550 °C ; le catalyseur arrive du régénérateur vers 650–760 °C",
+            "lining": "Béton dense anti-érosion ; couche isolante dans les conceptions bicouches",
+            "anchors": "Ancrages en V ondulés ou hexmesh pour la couche anti-érosion ; ancrages en V pour la couche isolante ; AISI 304 ou 310"
+          },
+          {
+            "component": "Régénérateur",
+            "temp": "Vers 650–760 °C ; davantage en cas d'afterburn",
+            "lining": "Bétons anti-érosion et isolants",
+            "anchors": "Ancrages en V et en V ondulés sur les parois ; ancrages en Y sur le dôme et les zones en plafond ; AISI 310"
+          },
+          {
+            "component": "Cyclones",
+            "temp": "Vers 650–760 °C dans le régénérateur",
+            "lining": "Revêtement anti-érosion mince sur surfaces courbes",
+            "anchors": "Généralement hexmesh ; ancrages individuels dimensionnés pour petits rayons lorsque la conception le permet"
+          },
+          {
+            "component": "Standpipes et lignes de transfert",
+            "temp": "Vers 500–760 °C",
+            "lining": "Béton anti-érosion",
+            "anchors": "Ancrages en V ondulés ou hexmesh ; AISI 310"
+          },
+          {
+            "component": "Gaines de fumées et vannes à tiroir",
+            "temp": "Vers 300–700 °C",
+            "lining": "Béton isolant ; anti-érosion aux vitesses élevées",
+            "anchors": "Ancrages en V ; AISI 304 dans les gaines plus froides, AISI 310 près du régénérateur"
+          }
+        ],
+        "notes": [
+          "L'afterburn dans le régénérateur peut porter la température au-delà de la valeur de conception ; l'alliage de l'ancrage doit donc garder une marge.",
+          "Les arrêts FCC sont courts ; les ancrages doivent arriver complets, triés par zone et entièrement documentés."
+        ]
+      },
+      {
+        "name": "Fours de procédé et réchauffeurs",
+        "intro": "Les fours de brut, sous vide, de cokéfaction, de viscoréduction, d'hydrotraitement et d'hydrocraquage sont construits selon l'API 560. Leurs revêtements sont en fibre céramique, en béton réfractaire, en briques isolantes ou en combinaison.",
+        "rows": [
+          {
+            "component": "Parois de la zone de radiation",
+            "temp": "Vers 800–1 100 °C en face chaude",
+            "lining": "Nappe ou modules en fibre céramique ; béton réfractaire ; briques isolantes avec couche arrière",
+            "anchors": "Goujons pour fibre soudés avec rondelles autobloquantes, tiges filetées pour modules ou ancrages en V pour béton ; AISI 304 ou 310"
+          },
+          {
+            "component": "Sole",
+            "temp": "Vers 800–1 000 °C",
+            "lining": "Béton réfractaire, souvent avec face chaude dense, ou briques",
+            "anchors": "Ancrages en V dans les couches de béton"
+          },
+          {
+            "component": "Voûte et toit",
+            "temp": "Vers 800–1 100 °C",
+            "lining": "Modules en fibre céramique ou béton réfractaire",
+            "anchors": "Tiges de modules, ou ancrages en Y pour le béton en plafond ; AISI 310 en service chaud"
+          },
+          {
+            "component": "Zone de convection, carneau et cheminée",
+            "temp": "Vers 200–600 °C",
+            "lining": "Béton isolant ou fibre céramique",
+            "anchors": "Ancrages en V ou goujons pour fibre ; l'AISI 304 suffit généralement"
+          }
+        ],
+        "notes": [
+          "Les ouvreaux de brûleurs sont des pièces préfabriquées fixées par la conception du brûleur, et non par des ancrages en fil.",
+          "Les fours brûlant du fioul lourd produisent des cendres de vanadium et de sodium qui attaquent à haute température le réfractaire comme les pièces métalliques.",
+          "La disposition des ancrages ne doit pas créer de ponts thermiques qui surchauffent la tôle."
+        ]
+      },
+      {
+        "name": "Unité de récupération du soufre (procédé Claus)",
+        "intro": "Le four de réaction de l'unité de récupération du soufre est l'un des services réfractaires les plus exigeants d'une raffinerie ou d'une usine à gaz, et une défaillance du revêtement peut libérer du sulfure d'hydrogène et du dioxyde de soufre.",
+        "rows": [
+          {
+            "component": "Four de réaction (réacteur thermique)",
+            "temp": "Au-delà d'environ 1 100 °C ; davantage avec enrichissement en oxygène, jusqu'à plus de 1 500 °C",
+            "lining": "Face chaude en briques à haute teneur en alumine sur une couche arrière en béton isolant",
+            "anchors": "Les ancrages métalliques retiennent uniquement le béton arrière ; la face chaude en briques n'est pas ancrée. L'AISI 310 est courant"
+          },
+          {
+            "component": "Boîte à eau et plaque tubulaire de la chaudière de récupération",
+            "temp": "Gaz du four à la plaque tubulaire d'entrée",
+            "lining": "Béton sur la boîte à eau et la plaque tubulaire, avec férules céramiques dans les tubes",
+            "anchors": "Ancrages en V ou hexmesh sur la boîte à eau ; les férules céramiques protègent les entrées de tubes"
+          },
+          {
+            "component": "Incinérateur (oxydeur thermique) et cheminée",
+            "temp": "Vers 650–1 000 °C",
+            "lining": "Béton réfractaire, briques ou fibre céramique",
+            "anchors": "Ancrages en V et en Y pour le béton, goujons pour nappe ; AISI 310 dans les zones chaudes"
+          },
+          {
+            "component": "Convertisseurs, condenseurs et tuyauteries revêtues",
+            "temp": "Vers 200–350 °C",
+            "lining": "Béton isolant là où le revêtement est intérieur",
+            "anchors": "Ancrages en V ; AISI 304"
+          }
+        ],
+        "notes": [
+          "Les composés soufrés attaquent les métaux à haute température, et les alliages à forte teneur en nickel sont sensibles à la sulfuration. L'alliage de l'ancrage suit la spécification du bailleur de licence ou du propriétaire pour chaque zone.",
+          "L'enrichissement en oxygène, utilisé pour augmenter la capacité de l'unité, élève la température du four et les contraintes sur l'ensemble du système de revêtement."
+        ]
+      },
+      {
+        "name": "Reformeurs et unités d'hydrogène",
+        "intro": "Les reformeurs à la vapeur de méthane et les fours de reformage de naphta associent une grande chambre de combustion à des lignes de gaz chaud isolées intérieurement.",
+        "rows": [
+          {
+            "component": "Chambre de combustion du reformeur",
+            "temp": "Fumées vers 900–1 000 °C",
+            "lining": "Modules ou nappe en fibre céramique ; béton isolant ou briques isolantes",
+            "anchors": "Goujons pour fibre et tiges de modules ; ancrages en V pour béton ; AISI 310"
+          },
+          {
+            "component": "Collecteurs de sortie et lignes de transfert vers la chaudière de récupération",
+            "temp": "Gaz de procédé riche en hydrogène vers 800–950 °C",
+            "lining": "Béton dense à faible teneur en silice, résistant à l'hydrogène",
+            "anchors": "Ancrages en V ou en V ondulés ; AISI 310 ou selon spécification"
+          },
+          {
+            "component": "Gaines de fumées",
+            "temp": "Vers 300–1 000 °C",
+            "lining": "Béton isolant ou fibre céramique",
+            "anchors": "Ancrages en V et goujons pour fibre"
+          }
+        ],
+        "notes": [
+          "Les jonctions entre collecteurs, lignes de transfert et chaudière subissent des dilatations différentielles ; la disposition des ancrages et les joints de dilatation suivent les détails du concepteur du revêtement."
+        ]
+      },
+      {
+        "name": "Vapocraqueurs d'éthylène et fours pétrochimiques",
+        "intro": "Les fours de vapocraquage fonctionnent avec certaines des températures de chambre les plus élevées de l'industrie des procédés.",
+        "rows": [
+          {
+            "component": "Chambre du four de craquage",
+            "temp": "Vers 1 000–1 200 °C",
+            "lining": "Modules en fibre céramique, briques isolantes ou béton réfractaire",
+            "anchors": "Tiges de modules et goujons pour fibre ; ancrages en V pour béton ; AISI 310"
+          },
+          {
+            "component": "Entrée de l'échangeur de ligne de transfert (TLE)",
+            "temp": "Gaz craqué vers 800–850 °C",
+            "lining": "Béton dense anti-érosion",
+            "anchors": "Ancrages en V ou en V ondulés ; AISI 310 ou 253MA selon spécification"
+          },
+          {
+            "component": "Gaines et cheminée",
+            "temp": "Vers 200–500 °C",
+            "lining": "Béton isolant ou fibre céramique",
+            "anchors": "Ancrages en V ou goujons pour fibre ; AISI 304"
+          }
+        ],
+        "notes": [
+          "Le revêtement d'entrée du TLE est un poste d'entretien courant ; un système d'ancrage durable allonge l'intervalle entre deux réfections."
+        ]
+      }
+    ],
+    "hexmeshNote": "L'hexmesh (hex steel) est très souvent prescrit pour les revêtements anti-érosion minces des cyclones FCC et de certaines lignes de transfert et boîtes à eau de chaudières. Nous ne fabriquons pas d'hexmesh. Lorsque la conception du revêtement prévoit des ancrages individuels, nous fournissons des ancrages en V ondulés et d'autres ancrages pour béton selon plan.",
+    "selectionTitle": "Choisir le type d'ancrage",
+    "selectionCols": {
+      "type": "Type d'ancrage",
+      "product": "Produit",
+      "bestFor": "Usage recommandé",
+      "alloys": "Alliages courants",
+      "advantage": "Pourquoi il est utilisé"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancrage en V",
+        "bestFor": "Parois en béton des fours, gaines et cheminées ; couches isolantes arrière ; convertisseurs et tuyauteries de l'unité soufre",
+        "advantage": "L'ancrage pour béton le plus courant en raffinerie ; simple, économique et rapide à souder"
+      },
+      "corrugatedV": {
+        "type": "Ancrage en V rond ondulé",
+        "bestFor": "Revêtements anti-érosion FCC, lignes de transfert, entrées de TLE, béton arrière de l'unité soufre",
+        "advantage": "Les branches ondulées accrochent le béton dense et résistent à l'arrachement sous cycles thermiques ; adapté au soudage au pistolet"
+      },
+      "flatY": {
+        "type": "Ancrage en Y plat",
+        "bestFor": "Toits, dômes de régénérateur et autres revêtements en béton en plafond ou épais",
+        "advantage": "Les branches plates, écartées après soudage, assurent une tenue solide en plafond"
+      },
+      "splitY": {
+        "type": "Ancrage en Y fendu",
+        "bestFor": "Soles et parois de fours, gaines et béton de reformeurs",
+        "advantage": "Très utilisé pour les bétons légers à denses ; adapté au soudage par goujon et au pistolet"
+      },
+      "h": {
+        "type": "Ancrage en H ondulé",
+        "bestFor": "Béton dense dans les zones très sollicitées",
+        "advantage": "Conçu pour le soudage manuel ; l'ondulation améliore la tenue dans les bétons denses"
+      },
+      "bullhorn": {
+        "type": "Ancrage bullhorn ondulé",
+        "bestFor": "Caissons de fours et enveloppes FCC avec bétons légers et de densité moyenne",
+        "advantage": "Branches ondulées sur une base large ; certaines versions conviennent au soudage au pistolet"
+      },
+      "fibre": {
+        "type": "Goujons pour fibre, tiges filetées et rondelles",
+        "bestFor": "Revêtements en nappe et modules de fibre céramique des fours de procédé, reformeurs et vapocraqueurs",
+        "advantage": "Goujons soudés avec rondelles autobloquantes, tiges filetées, férules et rondelles céramiques pour les positions les plus chaudes"
+      },
+      "brick": {
+        "type": "Ancrages de retenue et supports de briques",
+        "bestFor": "Parois en briques et briques isolantes des fours, fours soufre et incinérateurs",
+        "advantage": "Relient les parois en briques à la tôle et en reprennent le poids"
+      }
+    },
+    "alloyTitle": "Guide des températures par alliage",
+    "alloyCols": {
+      "grade": "Alliage",
+      "temp": "Max. approx. en pointe d'ancrage",
+      "use": "Usage typique pétrole et gaz"
+    },
+    "alloyUse": {
+      "304": "Cheminées, zones de convection, convertisseurs et condenseurs de l'unité soufre, couches isolantes arrière",
+      "309": "Températures intermédiaires, lorsqu'il est prescrit",
+      "310": "Le choix courant au-delà d'environ 800 °C : unités FCC, zones de radiation, reformeurs et vapocraqueurs, béton arrière de l'unité soufre",
+      "601": "Positions oxydantes exceptionnelles où la spécification impose un alliage de nickel ; pas un choix par défaut en atmosphère soufrée",
+      "253MA": "Positions chaudes et oxydantes où l'on recherche une meilleure tenue à l'oxydation et au fluage que le 310"
+    },
+    "alloyNote": "Températures maximales approximatives en pointe d'ancrage en service continu, d'après les guides publiés sur l'ancrage des réfractaires. La pointe est bien plus froide que la face chaude en raison du gradient thermique dans le revêtement. L'atmosphère compte autant que la température : composés soufrés, cendres de vanadium et conditions réductrices peuvent exclure un alliage qui conviendrait en service propre et oxydant. Nous fournissons aussi du 316, 321, 330 et de l'Alloy 800 lorsque la spécification l'exige.",
+    "standardsTitle": "Normes d'ancrage réfractaire dans le pétrole et le gaz",
+    "standardsIntro": "Les projets pétroliers et gaziers définissent les ancrages au moyen d'un petit nombre de normes sectorielles et de normes d'entreprise. Nous fabriquons selon les plans d'ancrage, les matériaux et les exigences d'inspection de la spécification que vous nous transmettez.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Contrôle qualité de la pose des réfractaires : inspection et essais des revêtements et matériaux réfractaires monolithiques, ancrages compris. L'API certifie aussi des inspecteurs réfractaires selon l'API 936."
+      },
+      {
+        "code": "API 560",
+        "text": "Fours de procédé pour le service général en raffinerie, y compris les exigences de réfractaire et d'ancrage des tôles de four."
+      },
+      {
+        "code": "Saudi Aramco série SAES-N",
+        "text": "Les normes réfractaires de Saudi Aramco : SAES-N-100 pour les systèmes réfractaires, d'autres normes pour la pose des bétons et des revêtements à très haute résistance à l'érosion, et des plans types pour les détails d'ancrage."
+      },
+      {
+        "code": "Normes ADNOC",
+        "text": "Normes d'ingénierie et spécifications de projet du groupe ADNOC, qui définissent les systèmes réfractaires et les matériaux d'ancrage de ses installations."
+      },
+      {
+        "code": "Shell DEP et spécifications des bailleurs de licence",
+        "text": "Les Design and Engineering Practices de Shell et les spécifications des bailleurs de licence pour les unités FCC, de reformage et de récupération du soufre fixent les types, schémas et matériaux d'ancrage des unités sous licence."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices : détails de pose des ancrages et accessoires réfractaires, avec des schémas pour ancrages en V, en Y et longhorn selon l'épaisseur du revêtement."
+      }
+    ],
+    "standardsNote": "La mention d'une norme ici ne signifie pas une homologation par la société qui l'émet. L'approbation du propriétaire et de l'entrepreneur est accordée projet par projet.",
+    "accessoriesTitle": "Autres pièces de fours que nous fabriquons",
+    "accessories": {
+      "tubeSupports": "Supports, guides et fourreaux de tubes",
+      "counterWeights": "Systèmes de contrepoids pour tubes de fours",
+      "doors": "Portes d'observation et regards",
+      "gaskets": "Joints et garnitures en fibre céramique",
+      "pmi": "Contrôle PMI des pièces en alliage"
+    },
+    "whyUsTitle": "Pourquoi raffineries et entrepreneurs travaillent avec Santura",
+    "whyUs": [
+      {
+        "title": "Des ancrages depuis 1980",
+        "text": "Les ancrages réfractaires sont notre produit principal depuis plus de quatre décennies, pour les installations pétrolières et gazières, pétrochimiques et autres installations à haute température."
+      },
+      {
+        "title": "Référence en raffinerie",
+        "text": "En 2016, nous avons fourni des ancrages réfractaires pour l'isolation de cinq fours du projet Grassroot Refinery de KNPC au Koweït."
+      },
+      {
+        "title": "Toutes les unités, un seul fournisseur",
+        "text": "Ancrages pour béton, goujons et tiges pour fibre, ancrages de retenue, supports de briques et pièces de fours, en acier carbone, 304, 309, 310, 316, 321, 253MA et alliages de nickel."
+      },
+      {
+        "title": "Fabriqués selon votre spécification",
+        "text": "Hauteurs, longueurs de branches, angles et embases selon le plan du projet, y compris des modèles à petit rayon pour cyclones et piquages."
+      },
+      {
+        "title": "Documentation pour chaque lot",
+        "text": "Certificats d'origine EN 10204 3.1, vérification PMI de l'alliage et rapports de contrôle dimensionnel, prêts pour l'inspection tierce partie."
+      }
+    ],
+    "allAnchors": "Tous les ancrages réfractaires",
+    "relatedIndustry": "Ancrages réfractaires pour cimenteries et usines de chaux",
+    "countriesTitle": "Marchés pétroliers et gaziers que nous desservons",
+    "countriesText": "Pages pays avec raffineries, usines à gaz, routes d'expédition et documentation locales :",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Quels types d'ancrages utilise-t-on dans les revêtements réfractaires d'une unité FCC ?",
+        "a": "Cela dépend du composant. Les revêtements anti-érosion du riser, du réacteur, des standpipes et des lignes de transfert utilisent des ancrages en V ondulés ou de l'hexmesh, les couches isolantes arrière des ancrages en V, et le dôme du régénérateur et les autres zones en plafond des ancrages en Y. Les cyclones utilisent généralement de l'hexmesh car leurs revêtements sont minces et leurs surfaces très courbes. L'AISI 310 est l'alliage courant pour les parties chaudes de l'unité, avec des températures de régénérateur d'environ 650–760 °C et davantage en cas d'afterburn."
+      },
+      {
+        "q": "Quelles normes s'appliquent aux ancrages réfractaires sur les projets Saudi Aramco et ADNOC ?",
+        "a": "Les projets Saudi Aramco suivent la série SAES-N, à commencer par SAES-N-100 pour les systèmes réfractaires, avec les plans types Saudi Aramco pour les détails d'ancrage. Les installations ADNOC suivent les normes d'ingénierie et les spécifications de projet du groupe ADNOC. Les deux s'appliquent généralement avec l'API 936 pour le contrôle qualité de la pose. Nous fabriquons les ancrages selon les exigences de plan et de matériau de la spécification du projet, avec certificats EN 10204 3.1 et rapports PMI ; l'agrément du fournisseur est accordé par le propriétaire ou l'entrepreneur pour chaque projet."
+      },
+      {
+        "q": "Pourquoi l'AISI 310 est-il l'alliage d'ancrage courant en raffinerie ?",
+        "a": "L'AISI 310 (environ 25 % de chrome et 20 % de nickel) résiste à l'oxydation jusqu'à une température en pointe d'ancrage d'environ 927 °C, conserve sa résistance sous cycles thermiques, se soude facilement avec les équipements de soudage par goujon et au pistolet et reste d'un prix raisonnable. C'est donc le choix courant au-delà d'environ 800 °C, l'AISI 304 étant utilisé en service plus froid. En atmosphère soufrée ou avec du fioul lourd, l'atmosphère peut compter davantage que la température, et la spécification peut imposer un autre alliage."
+      },
+      {
+        "q": "Comment ancre-t-on les fours de procédé de raffinerie ?",
+        "a": "La nappe de fibre céramique est retenue par des goujons soudés avec rondelles autobloquantes, et les modules de fibre par des tiges et leur propre quincaillerie. Les revêtements en béton utilisent des ancrages en V sur les parois et les soles, et des ancrages en Y sur les toits et autres positions en plafond. Les parois en briques sont reliées à la tôle. L'AISI 304 est courant en zone de convection et en cheminée, l'AISI 310 en zone de radiation. Les fours sont construits selon l'API 560, et la disposition des ancrages ne doit pas surchauffer la tôle."
+      },
+      {
+        "q": "Fournissez-vous des ancrages pour les unités de récupération du soufre ?",
+        "a": "Oui. Le four de réaction de l'unité comporte généralement une face chaude en briques sur une couche arrière en béton isolant, et les ancrages métalliques retiennent la couche arrière, pas les briques. Les températures dépassent environ 1 100 °C, davantage avec enrichissement en oxygène, et l'atmosphère contient du sulfure d'hydrogène et du dioxyde de soufre ; l'alliage de l'ancrage suit donc la spécification du bailleur de licence ou du propriétaire. Les incinérateurs, boîtes à eau de chaudières de récupération, convertisseurs et tuyauteries revêtues utilisent des ancrages en V et en Y et des goujons pour fibre en AISI 304 ou 310 selon la température."
+      }
+    ],
+    "ctaTitle": "Vous préparez un arrêt ou une nouvelle unité ?",
+    "ctaText": "Envoyez-nous vos plans d'ancrage, la spécification du revêtement ou la nomenclature, et nous établirons un devis avec matériau, quantités, documentation et délai.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "steelPage": {
+    "metaTitle": "Ancrages Réfractaires pour la Sidérurgie | Santura",
+    "metaDescription": "Ancrages réfractaires depuis 1980 pour voûtes de FEA, poches, répartiteurs, rigoles de haut fourneau, fours de réchauffage et cokeries : V, Y. 25+ pays.",
+    "navLabel": "Industrie sidérurgique",
+    "breadcrumb": "Sidérurgie",
+    "eyebrow": "Industries · Sidérurgie",
+    "h1": "Ancrages Réfractaires pour la Sidérurgie — Four Électrique à Arc, Poches, Répartiteurs, Haut Fourneau et Cokeries",
+    "subheading": "Les voûtes de fours électriques à arc, les poches, les répartiteurs, les rigoles de haut fourneau, les fours de réchauffage et les portes de fours à coke reposent tous sur des revêtements ancrés en béton réfractaire, projetés ou en fibre céramique. Nous fabriquons des ancrages en V, en Y, ondulés et des goujons pour fibre selon vos plans, avec certificats EN 10204 3.1 et rapports PMI, et exportons dans plus de 25 pays depuis 1980.",
+    "ctaHero": "Demander un devis d'ancrages pour aciérie",
+    "whyTitle": "Pourquoi les aciéries ont besoin d'ancrages réfractaires",
+    "why": [
+      "L'élaboration de l'acier impose aux réfractaires l'un des services les plus durs de l'industrie. Les fours électriques à arc atteignent environ 1 800 °C, l'acier liquide est transporté en poche vers 1 550–1 700 °C, et chaque coulée réchauffe puis refroidit les revêtements. La sidérurgie est le premier consommateur de réfractaires, et une usine intégrée ou une mini-aciérie exploite des dizaines de fours, capacités, rigoles et gaines revêtus.",
+      "Tous les revêtements ne sont pas ancrés. Beaucoup de revêtements d'usure parmi les plus chauds sont en briques, tenus par la forme de la capacité, par des plaques de refroidissement ou par l'appareillage lui-même. Les ancrages métalliques retiennent les revêtements monolithiques : bétons et projetés des voûtes de fours électriques et de fours poche, des systèmes de fumées, des revêtements de sécurité des poches, des revêtements permanents des répartiteurs, des rigoles de haut fourneau et des conduites de vent chaud, des fours de réchauffage et des portes de fours à coke, ainsi que les revêtements en fibre céramique des fours de réchauffage et de traitement thermique.",
+      "La plupart de ces revêtements sont refaits selon des cycles fixes, de quelques semaines pour certaines rigoles à plusieurs années pour les voûtes. Les ancrages sont donc achetés à la fois pour les installations neuves et pour chaque réfection programmée, et doivent arriver complets, conformes au plan et avec leur documentation matière avant le début de l'arrêt."
+    ],
+    "unitsTitle": "Où les ancrages sont utilisés dans une aciérie",
+    "unitsIntro": "Conditions typiques par zone. Les températures sont approximatives, de procédé ou de face chaude, et varient selon la conception et l'exploitation ; la pointe de l'ancrage se trouve derrière la face chaude et reste nettement plus froide. La conception finale de l'ancrage suit la spécification du revêtement.",
+    "cols": {
+      "component": "Composant",
+      "temp": "Température typique",
+      "lining": "Revêtement",
+      "anchors": "Ancrages"
+    },
+    "units": [
+      {
+        "name": "Four électrique à arc et four poche",
+        "intro": "Des panneaux refroidis à l'eau couvrent l'essentiel des parois et de la voûte d'un four électrique à arc moderne ; le réfractaire ancré se concentre donc dans les zones qui ne peuvent pas être refroidies : le delta central de voûte autour des électrodes, une partie du système de fumées et la zone de porte. Les fours poche utilisent une voûte semblable avec une partie centrale réfractaire.",
+        "rows": [
+          {
+            "component": "Delta de voûte du four électrique (partie centrale)",
+            "temp": "Températures du four jusqu'à environ 1 800 °C ; rayonnement direct de l'arc et projections",
+            "lining": "Delta préfabriqué en béton à haute teneur en alumine autour des passages d'électrodes",
+            "anchors": "Ancrages en V ou en Y noyés dans la pièce préfabriquée ou soudés au cadre de voûte ; AISI 310, ou 253MA selon spécification"
+          },
+          {
+            "component": "Système de fumées : chambre de décantation, chambre de combustion et tronçons de gaine revêtus",
+            "temp": "Vers 800–1 200 °C ; gaz chargé de poussières",
+            "lining": "Béton anti-érosion",
+            "anchors": "Ancrages en V ou en V ondulés ; AISI 310"
+          },
+          {
+            "component": "Pourtour de la porte de décrassage et autres zones bétonnées de la cuve",
+            "temp": "Vers 1 000–1 400 °C en face chaude",
+            "lining": "Béton ou projeté là où la conception le prévoit",
+            "anchors": "Ancrages en V ; AISI 310"
+          },
+          {
+            "component": "Delta de voûte du four poche",
+            "temp": "Rayonnement de l'arc et projections de laitier de poche",
+            "lining": "Partie centrale préfabriquée en béton",
+            "anchors": "Ancrages en V ou en Y dans la pièce préfabriquée ; AISI 310"
+          }
+        ],
+        "notes": [
+          "La sole et la cuve inférieure sont garnies de briques de magnésie et de masses pisées, qui ne sont pas tenues par des ancrages en fil.",
+          "Un four électrique neuf nécessite un premier jeu complet d'ancrages pour le delta, le système de fumées et les revêtements annexes, puis des jeux de remplacement à chaque réfection."
+        ]
+      },
+      {
+        "name": "Poches à acier",
+        "intro": "La poche transporte l'acier liquide du four, en passant par la métallurgie secondaire, jusqu'à la coulée continue. Son revêtement comporte deux couches : un revêtement d'usure refait régulièrement et un revêtement de sécurité (permanent) qui protège la virole beaucoup plus longtemps.",
+        "rows": [
+          {
+            "component": "Revêtement de sécurité",
+            "temp": "Derrière le revêtement d'usure ; beaucoup plus froid à la virole",
+            "lining": "Béton ou briques",
+            "anchors": "Lorsque le revêtement de sécurité est en béton, des ancrages en V soudés à la virole le retiennent ; AISI 304, ou 310 selon spécification"
+          },
+          {
+            "component": "Revêtement d'usure (paroi et ligne de laitier)",
+            "temp": "Vers 1 550–1 700 °C au contact de l'acier et du laitier",
+            "lining": "Briques magnésie-carbone ou alumine-magnésie-carbone",
+            "anchors": "Pas d'ancrages en fil ; le revêtement en briques est autoportant et tenu en partie haute"
+          },
+          {
+            "component": "Bec et anneau supérieur de la poche",
+            "temp": "Projections et contact avec le laitier",
+            "lining": "Béton ou pièces préfabriquées",
+            "anchors": "Ancrages en V ; AISI 304 ou 310"
+          },
+          {
+            "component": "Couvercles de poche et hottes de préchauffage",
+            "temp": "Vers 1 000–1 200 °C en préchauffage",
+            "lining": "Béton ou fibre céramique",
+            "anchors": "Ancrages en Y pour le béton en plafond, goujons pour fibre ; AISI 310"
+          }
+        ],
+        "notes": [
+          "Les briques de busette et les dalles d'impact du fond sont des pièces préfabriquées mises en place, non tenues par des ancrages en fil.",
+          "Le revêtement d'usure est refait de nombreuses fois tandis que le revêtement de sécurité et ses ancrages restent en place ; la qualité de l'ancrage décide donc de la durée du revêtement de sécurité."
+        ]
+      },
+      {
+        "name": "Répartiteur et coulée continue",
+        "intro": "Le répartiteur (tundish) distribue l'acier de la poche vers les lingotières de la coulée continue. Son revêtement permanent protège la virole pendant de nombreuses séquences ; un mince revêtement d'usure est refait à chaque campagne.",
+        "rows": [
+          {
+            "component": "Revêtement permanent",
+            "temp": "Derrière le revêtement d'usure ; beaucoup plus froid à la virole",
+            "lining": "Béton, parfois briques",
+            "anchors": "Ancrages en V soudés à la virole ; AISI 304, ou 310 selon spécification"
+          },
+          {
+            "component": "Revêtement d'usure",
+            "temp": "Vers 1 500–1 550 °C au contact de l'acier",
+            "lining": "Masse à base de magnésie projetée ou vibrée à sec",
+            "anchors": "Pas d'ancrages ; la couche est retirée et refaite après chaque campagne"
+          },
+          {
+            "component": "Couvercle du répartiteur",
+            "temp": "Vers 800–1 200 °C en sous-face",
+            "lining": "Béton ou fibre céramique",
+            "anchors": "Ancrages en Y pour le béton en plafond, ancrages en V ailleurs ; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "Les dalles d'impact à l'arrivée du jet de poche sont positionnées par emboîtement, non par des ancrages en fil."
+        ]
+      },
+      {
+        "name": "Plancher de coulée du haut fourneau et système de vent chaud",
+        "intro": "La cuve, les étalages et le creuset du haut fourneau ont des revêtements en briques et en carbone refroidis par des plaques (staves) ; ils n'utilisent pas d'ancrages en fil. Les ancrages servent au plancher de coulée et dans les systèmes de vent chaud et de gaz autour du fourneau.",
+        "rows": [
+          {
+            "component": "Rigole principale et rigoles à fonte",
+            "temp": "Fonte liquide vers 1 400–1 500 °C",
+            "lining": "Béton dense dans une rigole en acier, sur un revêtement permanent",
+            "anchors": "Ancrages en V ou en V ondulés soudés à la rigole ; AISI 310"
+          },
+          {
+            "component": "Rigoles à laitier et couvercles de rigole",
+            "temp": "Laitier vers 1 300–1 500 °C ; couvercles au-dessus du jet",
+            "lining": "Béton dense",
+            "anchors": "Ancrages en V ; ancrages en Y en sous-face des couvercles ; AISI 304 ou 310"
+          },
+          {
+            "component": "Cowpers, conduite de vent chaud et circulaire",
+            "temp": "Vent chaud vers 1 100–1 300 °C",
+            "lining": "Face chaude en briques avec couches isolantes en béton ou projetées côté virole",
+            "anchors": "Ancrages en V dans les couches de béton ; AISI 304 ou 310 selon la position"
+          },
+          {
+            "component": "Circuit de gaz de gueulard : prises, descente et pot à poussières",
+            "temp": "Vers 200–500 °C",
+            "lining": "Béton, souvent anti-érosion",
+            "anchors": "Ancrages en V ; AISI 304"
+          }
+        ],
+        "notes": [
+          "Les revêtements d'usure des rigoles sont réparés ou recoulés sur des cycles courts ; les ancrages pour rigoles sont donc un achat d'entretien régulier.",
+          "L'empilage des cowpers est en briques et ne comporte pas d'ancrages."
+        ]
+      },
+      {
+        "name": "Fours de réchauffage et de traitement thermique",
+        "intro": "Les fours à longerons mobiles, poussants et à sole tournante réchauffent brames, blooms et billettes vers 1 100–1 300 °C pour le laminage. Leurs grandes parois et voûtes sont garnies de modules en fibre céramique ou de béton réfractaire.",
+        "rows": [
+          {
+            "component": "Voûte",
+            "temp": "Vers 1 200–1 350 °C",
+            "lining": "Modules en fibre céramique ou béton suspendu",
+            "anchors": "Tiges de modules pour la fibre ; ancrages en Y pour le béton en plafond ; AISI 310"
+          },
+          {
+            "component": "Parois latérales",
+            "temp": "Vers 1 100–1 300 °C",
+            "lining": "Modules en fibre céramique ou béton",
+            "anchors": "Goujons pour fibre ou ancrages en V pour béton ; AISI 304 ou 310 selon la zone"
+          },
+          {
+            "component": "Sole (fours à sole mobile)",
+            "temp": "Vers 1 100–1 300 °C",
+            "lining": "Béton dense ou blocs préfabriqués",
+            "anchors": "Ancrages en V ; AISI 310"
+          },
+          {
+            "component": "Isolation des tubes de glissière et de support",
+            "temp": "Atmosphère du four vers 1 100–1 300 °C ; tubes refroidis à l'eau",
+            "lining": "Béton, fibre céramique ou éléments isolants préfabriqués autour du tube",
+            "anchors": "Ancrages soudés sur la surface du tube ; AISI 304 ou 310 selon spécification"
+          },
+          {
+            "component": "Portes d'enfournement et de défournement",
+            "temp": "Variable",
+            "lining": "Béton ou fibre céramique",
+            "anchors": "Ancrages en V ou goujons pour fibre ; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "Les ouvreaux de brûleurs sont des pièces préfabriquées fixées par la conception du brûleur.",
+          "Les fours de recuit, de normalisation et autres traitements thermiques, les fours pits et les réchauffeurs de poche utilisent les mêmes systèmes d'ancrage pour fibre et béton."
+        ]
+      },
+      {
+        "name": "Fours à coke",
+        "intro": "Les piédroits des fours à coke sont en briques de silice et ne sont pas ancrés. Les ancrages servent aux équipements autour de la batterie, avant tout aux portes des fours.",
+        "rows": [
+          {
+            "component": "Garnissage des portes",
+            "temp": "Vers 1 000–1 100 °C côté chambre ; refroidi à chaque ouverture",
+            "lining": "Bouchon ou garnissage en béton sur la porte en acier",
+            "anchors": "Ancrages en V fixant le béton à la porte ; AISI 310"
+          },
+          {
+            "component": "Colonnes montantes",
+            "temp": "Vers 400–800 °C",
+            "lining": "Béton ou briques",
+            "anchors": "Ancrages en V pour les revêtements en béton ; AISI 304"
+          },
+          {
+            "component": "Tunnels et gaines des fours à récupération de chaleur",
+            "temp": "Vers 600–1 000 °C",
+            "lining": "Béton",
+            "anchors": "Ancrages en V sur les parois, ancrages en Y en voûte ; AISI 304 ou 310 selon la zone"
+          }
+        ],
+        "notes": [
+          "Les garnissages de portes subissent de forts cycles thermiques car les portes s'ouvrent à chaque enfournement et défournement ; un garnissage bien ancré dure plus longtemps entre deux réparations."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Là où les ancrages en fil ne sont pas utilisés",
+    "notAnchored": [
+      {
+        "title": "Cuve, étalages et creuset du haut fourneau",
+        "text": "Revêtements en briques et en carbone retenus et refroidis par des staves en cuivre ou en fonte."
+      },
+      {
+        "title": "Convertisseur BOF",
+        "text": "Le revêtement en briques magnésie-carbone est tenu par la forme de la capacité. Le béton ancré n'apparaît que dans certaines zones annexes."
+      },
+      {
+        "title": "Revêtements d'usure des poches et répartiteurs",
+        "text": "Briques ou masses projetées autoportantes ou refaites à chaque campagne."
+      },
+      {
+        "title": "Piédroits des fours à coke et empilage des cowpers",
+        "text": "Maçonnerie de briques de silice et d'autres briques réfractaires."
+      }
+    ],
+    "selectionTitle": "Choisir le type d'ancrage",
+    "selectionCols": {
+      "type": "Type d'ancrage",
+      "product": "Produit",
+      "bestFor": "Usage recommandé",
+      "alloys": "Alliages courants",
+      "advantage": "Pourquoi il est utilisé"
+    },
+    "selection": {
+      "v": {
+        "type": "Ancrage en V",
+        "bestFor": "Revêtements de sécurité des poches et répartiteurs, rigoles, portes de fours à coke, parois de fours de réchauffage, gaines de fumées",
+        "advantage": "L'ancrage pour béton le plus utilisé en aciérie ; simple, économique et rapide à souder"
+      },
+      "corrugatedV": {
+        "type": "Ancrage en V rond ondulé",
+        "bestFor": "Systèmes de fumées des fours électriques, rigoles à fonte et autres bétons denses anti-érosion",
+        "advantage": "Les branches ondulées accrochent le béton dense et résistent à l'arrachement sous cycles thermiques ; adapté au soudage au pistolet"
+      },
+      "flatY": {
+        "type": "Ancrage en Y plat",
+        "bestFor": "Voûtes de fours de réchauffage, couvercles de poche et de répartiteur, couvercles de rigole et autres bétons en plafond",
+        "advantage": "Les branches plates, écartées après soudage, assurent une tenue solide en plafond et dans les revêtements épais"
+      },
+      "splitY": {
+        "type": "Ancrage en Y fendu",
+        "bestFor": "Parois et soles de fours, deltas de voûte et revêtements en béton en général",
+        "advantage": "Très utilisé pour les bétons légers à denses ; adapté au soudage par goujon et au pistolet"
+      },
+      "h": {
+        "type": "Ancrage en H ondulé",
+        "bestFor": "Béton dense dans les zones très sollicitées soudées à la main",
+        "advantage": "Conçu pour le soudage manuel ; l'ondulation améliore la tenue dans les bétons denses"
+      },
+      "fibre": {
+        "type": "Goujons pour fibre, tiges filetées et rondelles",
+        "bestFor": "Revêtements en fibre céramique des fours de réchauffage et de traitement thermique, réchauffeurs et couvercles de poche",
+        "advantage": "Goujons soudés avec rondelles, tiges filetées pour modules, férules et rondelles céramiques pour les positions les plus chaudes"
+      },
+      "brick": {
+        "type": "Agrafes pour briques et ancrages de retenue",
+        "bestFor": "Couches de sécurité et d'isolation en briques, parois en briques des fours et gaines",
+        "advantage": "Maintiennent les rangs de briques en place et relient les parois à la tôle"
+      }
+    },
+    "alloyTitle": "Guide des températures par alliage",
+    "alloyCols": {
+      "grade": "Alliage",
+      "temp": "Max. approx. en pointe d'ancrage",
+      "use": "Usage typique en aciérie"
+    },
+    "alloyUse": {
+      "304": "Revêtements de sécurité des poches et répartiteurs, gaz de gueulard et gaines plus froides, colonnes montantes, zones froides des fours",
+      "309": "Températures intermédiaires, lorsqu'il est prescrit",
+      "310": "Le choix courant au-delà d'environ 800 °C : voûtes de fours électriques et de fours poche, systèmes de fumées, rigoles, zones chaudes des fours de réchauffage, portes de fours à coke",
+      "601": "Uniquement des positions exceptionnelles où la spécification impose un alliage de nickel ; rarement nécessaire en aciérie",
+      "253MA": "Positions chaudes où l'on recherche une meilleure tenue à l'oxydation et au fluage que le 310, comme certains deltas de voûte"
+    },
+    "alloyNote": "Températures maximales approximatives en pointe d'ancrage en service continu, d'après les guides publiés sur l'ancrage des réfractaires. La pointe est bien plus froide que la face chaude en raison du gradient thermique dans le revêtement. En aciérie, les cycles thermiques comptent autant que la température maximale ; l'alliage doit donc garder une marge par rapport à sa limite. Nous fournissons aussi du 316, 321, 330 et de l'Alloy 800 lorsque la spécification l'exige.",
+    "transitionTitle": "Nouveaux fours électriques à arc en Europe",
+    "transitionIntro": "La production mondiale d'acier brut a atteint environ 1 849 millions de tonnes en 2025, et la part du four électrique à arc est passée à 30,3 % (worldsteel, World Steel in Figures 2026). En Europe, plusieurs sidérurgistes remplacent des hauts fourneaux par des fours électriques à arc. Chaque projet met fin à un type de demande réfractaire, les réfections de haut fourneau et de cokerie, et en crée un autre : revêtements de four électrique, de poches et de métallurgie secondaire.",
+    "transitionCols": {
+      "date": "Démarrage prévu",
+      "plant": "Usine",
+      "change": "Changement",
+      "demand": "Demande d'ancrages"
+    },
+    "transition": [
+      {
+        "date": "Premier semestre 2027",
+        "plant": "voestalpine Linz (Autriche)",
+        "change": "Four électrique à arc, environ 1,6 million de tonnes par an",
+        "demand": "Nouveaux revêtements de four électrique, de poches et de métallurgie secondaire"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Autriche)",
+        "change": "Four électrique à arc, environ 850 000 tonnes par an",
+        "demand": "Nouveaux revêtements de four électrique et de poches"
+      },
+      {
+        "date": "2e trimestre 2027",
+        "plant": "SSAB Oxelösund (Suède)",
+        "change": "Four électrique à arc de 1,2 million de tonnes par an remplaçant le haut fourneau et la cokerie",
+        "demand": "Nouveaux revêtements de four électrique et de poches ; fin des réfections de haut fourneau et de fours à coke"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Allemagne), SALCOS étape 1",
+        "change": "Unité de réduction directe et four électrique à arc d'environ 1,9 million de tonnes par an ; étapes suivantes reportées d'environ trois ans",
+        "demand": "Nouveaux revêtements de four électrique, de poches et de système de fumées"
+      },
+      {
+        "date": "Fin 2029",
+        "plant": "SSAB Luleå (Suède)",
+        "change": "Mini-aciérie à deux fours électriques à arc, 2,5 millions de tonnes par an",
+        "demand": "Nouveaux revêtements de fours électriques et de poches ; fin des réfections de haut fourneau"
+      }
+    ],
+    "transitionNote": "Dates annoncées par les entreprises et vérifiées en décembre 2026 ; elles peuvent changer. Les ancrages réfractaires relèvent des codes NC 7318 et 7326, inclus dans le champ du mécanisme d'ajustement carbone aux frontières (MACF/CBAM) de l'UE pour les produits en fer et en acier.",
+    "accessoriesTitle": "Autres produits pour les aciéries",
+    "accessories": {
+      "fibres": "Fibres d'acier pour bétons réfractaires",
+      "doors": "Portes d'observation et regards",
+      "gaskets": "Joints et garnitures en fibre céramique",
+      "pmi": "Contrôle PMI des pièces en alliage"
+    },
+    "whyUsTitle": "Pourquoi aciéries et entreprises de réfractaires travaillent avec Santura",
+    "whyUs": [
+      {
+        "title": "Des ancrages depuis 1980",
+        "text": "Les ancrages réfractaires sont notre produit principal depuis plus de quatre décennies, pour la sidérurgie, le ciment, le pétrole et le gaz et d'autres industries à haute température."
+      },
+      {
+        "title": "Tous les revêtements, un seul fournisseur",
+        "text": "Ancrages pour béton, goujons pour fibre, agrafes pour briques, ancrages de retenue et fibres d'acier, en acier carbone, 304, 309, 310, 316, 321, 253MA et alliages de nickel."
+      },
+      {
+        "title": "Fabriqués selon votre plan",
+        "text": "Hauteurs, longueurs de branches, angles et embases selon le plan du revêtement, pour viroles de poche, rigoles, deltas de voûte et autres géométries spéciales."
+      },
+      {
+        "title": "Documentation pour chaque lot",
+        "text": "Certificats d'origine EN 10204 3.1, vérification PMI de l'alliage et rapports de contrôle dimensionnel, prêts pour le contrôle de réception."
+      },
+      {
+        "title": "Livrés pour l'arrêt",
+        "text": "Quantités confirmées d'après le planning de réfection et emballées par zone, pour que les ancrages soient sur site avant la mise hors service du four, de la poche ou de la rigole."
+      }
+    ],
+    "allAnchors": "Tous les ancrages réfractaires",
+    "relatedCement": "Ancrages réfractaires pour cimenteries et usines de chaux",
+    "relatedOilGas": "Ancrages réfractaires pour le pétrole et le gaz",
+    "countriesTitle": "Marchés sidérurgiques que nous desservons",
+    "countriesText": "Pages pays avec aciéries, routes d'expédition et documentation locales :",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Quels types d'ancrages utilise-t-on dans les revêtements d'un four électrique à arc ?",
+        "a": "L'essentiel des parois et de la voûte d'un four électrique moderne est refroidi à l'eau ; le réfractaire ancré se concentre donc dans les autres zones. Le delta de voûte autour des électrodes est généralement une pièce préfabriquée en béton à haute teneur en alumine avec des ancrages en V ou en Y en AISI 310, ou en 253MA selon spécification. Les parties revêtues du système de fumées, comme la chambre de décantation et la chambre de combustion, utilisent des ancrages en V ou en V ondulés en AISI 310 pour un béton anti-érosion. La sole et la cuve inférieure sont en briques de magnésie et en masse pisée et ne sont pas tenues par des ancrages en fil."
+      },
+      {
+        "q": "Quels ancrages faut-il pour le revêtement d'une poche à acier ?",
+        "a": "Les ancrages retiennent le revêtement de sécurité (permanent) de la poche, pas le revêtement d'usure. Lorsque le revêtement de sécurité est en béton, des ancrages en V soudés à la virole, généralement en AISI 304, le maintiennent pendant de nombreuses campagnes du revêtement d'usure. Le revêtement d'usure en briques magnésie-carbone ou alumine-magnésie-carbone est autoportant et tenu en partie haute ; il n'utilise donc pas d'ancrages en fil. Les becs et anneaux supérieurs utilisent des ancrages en V pour leur béton, et les couvercles et hottes de préchauffage des ancrages en Y ou des goujons pour fibre."
+      },
+      {
+        "q": "Les hauts fourneaux utilisent-ils des ancrages réfractaires ?",
+        "a": "Pas dans la cuve, les étalages ni le creuset : leurs revêtements en briques et en carbone sont retenus et refroidis par des staves. Les ancrages sont utilisés autour du fourneau. Les rigoles principales et rigoles à fonte utilisent des ancrages en V ou en V ondulés en AISI 310 soudés à la rigole en acier, et leurs revêtements d'usure sont réparés sur des cycles courts. Les rigoles à laitier, les couvercles de rigole, les couches de béton des cowpers, la conduite de vent chaud, la circulaire et le circuit de gaz de gueulard utilisent aussi des ancrages en V et en Y en AISI 304 ou 310 selon la température."
+      },
+      {
+        "q": "Quels alliages utiliser pour les ancrages réfractaires en aciérie ?",
+        "a": "L'AISI 304 convient aux ancrages protégés derrière un revêtement d'usure, comme ceux des revêtements de sécurité des poches et répartiteurs, et aux gaines en dessous d'environ 750 °C en pointe d'ancrage. L'AISI 310 (environ 25 % de chrome et 20 % de nickel) est le choix courant au-delà d'environ 800 °C, pour les voûtes de fours électriques et de fours poche, les systèmes de fumées, les rigoles, les zones chaudes des fours de réchauffage et les portes de fours à coke ; il résiste à l'oxydation jusqu'à une température en pointe d'environ 927 °C. Le 253MA est utilisé lorsqu'une meilleure tenue à l'oxydation et au fluage est recherchée. Les cycles thermiques sont sévères en aciérie ; l'alliage retenu doit donc garder une marge par rapport à sa limite."
+      },
+      {
+        "q": "Quel est l'effet du passage aux fours électriques à arc en Europe sur la demande d'ancrages ?",
+        "a": "Il déplace la demande au lieu de la supprimer. voestalpine à Linz et Donawitz, SSAB à Oxelösund et Salzgitter prévoient de démarrer des fours électriques à arc en 2027, et SSAB prévoit une mini-aciérie à deux fours à Luleå d'ici fin 2029. Chaque nouveau four électrique nécessite un premier jeu d'ancrages pour le delta, le système de fumées, les poches et les revêtements annexes, puis des jeux de remplacement à chaque réfection, tandis que les réfections de hauts fourneaux et de fours à coke prennent fin. La part mondiale du four électrique dans la production d'acier brut est passée à 30,3 % en 2025."
+      }
+    ],
+    "ctaTitle": "Vous préparez une réfection ou un nouveau four ?",
+    "ctaText": "Envoyez-nous vos plans d'ancrage, la spécification du revêtement ou la nomenclature, et nous établirons un devis avec matériau, quantités, documentation et délai.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "powerPage": {
+    "metaTitle": "Ancrages réfractaires pour centrales électriques | Santura",
+    "metaDescription": "Ancrages réfractaires depuis 1980 pour chaudières LFC, cyclones, charbon pulvérisé, biomasse et gaines HRSG : écrans tubulaires, V, Y, fibre. 25+ pays.",
+    "navLabel": "Secteur de la production d'énergie",
+    "breadcrumb": "Production d'énergie",
+    "eyebrow": "Secteurs · Production d'énergie",
+    "h1": "Ancrages réfractaires pour la production d'énergie — chaudières LFC, charbon pulvérisé, biomasse et gaines HRSG",
+    "subheading": "Écrans tubulaires des chaudières, cyclones et siphons des chaudières LFC, ouvreaux de brûleurs, foyers à grille et gaines HRSG reposent sur du réfractaire ou de l'isolation maintenus par des ancrages. Nous fabriquons des ancrages pour écrans tubulaires, des ancrages en V et en Y, des ancrages ondulés et des goujons pour fibre selon vos plans, avec certificats EN 10204 3.1 et rapports PMI, et exportons dans plus de 25 pays depuis 1980.",
+    "ctaHero": "Demander un devis d'ancrages pour centrales",
+    "whyTitle": "Pourquoi les centrales électriques ont besoin d'ancrages réfractaires",
+    "why": [
+      "Une chaudière est surtout faite d'acier refroidi par eau ; le réfractaire est donc utilisé là où les tubes doivent être protégés ou là où il n'y a pas de tubes. Dans les chaudières à lit fluidisé circulant (LFC), cela représente de grandes surfaces : le bas du foyer, les cyclones, les siphons (loop seals) et les jambes de retour, tous exposés à un flux rapide de matériau du lit. Dans les chaudières à charbon pulvérisé, cela concerne les ouvreaux de brûleurs, les ouvertures, les étanchéités et les gaines. Les chaudières biomasse et à déchets ajoutent l'attaque chimique des alcalins et du chlore du combustible.",
+      "Deux systèmes d'ancrage très différents sont utilisés. Sur les écrans tubulaires refroidis, une fine couche de réfractaire est tenue par un maillage serré de goujons ou d'ancrages plats soudés aux tubes et à l'ailette ; ce soudage est un travail sur appareil à pression soumis au code chaudière. Sur les enveloppes en acier non refroidies, comme les cyclones, les siphons et les gaines, un revêtement épais en deux couches est tenu par des ancrages en V ou en Y soudés à l'enveloppe. Les centrales à cycle combiné utilisent un troisième système : une isolation en fibre céramique derrière des tôles de bardage dans les gaines HRSG, tenue par des goujons et des rondelles.",
+      "L'érosion, les cycles thermiques et les changements de combustible usent ces revêtements selon un cycle régulier. Les réparations des cyclones, des siphons et des brûleurs sont planifiées dans les arrêts de chaudière ; les ancrages sont donc achetés pour les chaudières neuves et pour chaque arrêt programmé, et doivent arriver complets, conformes au plan et avec leurs documents matière avant l'arrêt de la chaudière."
+    ],
+    "compareTitle": "LFC, charbon pulvérisé, biomasse et HRSG comparés",
+    "compareIntro": "L'emplacement du réfractaire et ce qui l'use dépendent du type de chaudière. Les températures sont des températures approximatives de gaz ou de lit.",
+    "compareCols": {
+      "type": "Type de chaudière",
+      "temp": "Température typique",
+      "threat": "Principale menace pour le revêtement",
+      "linings": "Emplacement des revêtements ancrés",
+      "anchors": "Ancrage typique"
+    },
+    "compare": [
+      {
+        "type": "Lit fluidisé circulant (LFC)",
+        "temp": "Lit vers 850–900 °C",
+        "threat": "Érosion par le matériau du lit circulant ; cycles thermiques",
+        "linings": "Écrans du bas de foyer, cyclones, siphons, jambes de retour, gaines",
+        "anchors": "Goujons ou ancrages plats sur les écrans ; V ondulés, V et Y sur les enveloppes"
+      },
+      {
+        "type": "Charbon pulvérisé (CP)",
+        "temp": "Gaz du foyer bien au-delà de 1 000 °C",
+        "threat": "Flamme, laitier et érosion par les cendres aux ouvertures",
+        "linings": "Ouvreaux et blocs de brûleurs, ouvertures de paroi, étanchéités, trémies à cendres, gaines",
+        "anchors": "Ancrages d'écran aux ouvertures ; ancrages en V et goujons pour fibre ailleurs"
+      },
+      {
+        "type": "Grille pour biomasse et valorisation énergétique des déchets",
+        "temp": "Au moins 850 °C en incinération des déchets",
+        "threat": "Attaque des alcalins et du chlore, encrassement, abrasion",
+        "linings": "Parois latérales de grille, écrans du premier parcours, voûtes, trémies à cendres",
+        "anchors": "Connecteurs de cisaillement pour carreaux ; ancrages en V et en Y en 310 ou alliages supérieurs"
+      },
+      {
+        "type": "HRSG (cycle combiné)",
+        "temp": "Échappement de turbine à gaz vers 540–650 °C ; plus chaud avec postcombustion",
+        "threat": "Cycles de charge, vitesse de gaz élevée",
+        "linings": "Gaines d'entrée et de transition, zone de postcombustion, enveloppe",
+        "anchors": "Goujons, goujons filetés et rondelles tenant la fibre et les tôles de bardage"
+      }
+    ],
+    "unitsTitle": "Où les ancrages sont utilisés dans les chaudières de centrales",
+    "unitsIntro": "Conditions typiques par zone. Les températures sont approximatives et varient selon la conception, le combustible et l'exploitation ; la pointe de l'ancrage se trouve derrière la face chaude et fonctionne nettement plus froid. La conception finale de l'ancrage suit la spécification de la chaudière et du revêtement.",
+    "cols": {
+      "component": "Élément",
+      "temp": "Température typique",
+      "lining": "Revêtement",
+      "anchors": "Ancrages"
+    },
+    "units": [
+      {
+        "name": "Chaudières à lit fluidisé circulant (LFC)",
+        "intro": "Les chaudières LFC brûlent charbon, lignite, coke de pétrole ou biomasse dans un lit de solides circulants vers 850–900 °C, ce qui limite les émissions mais fait passer une grande masse de particules abrasives dans le foyer, les cyclones et le circuit de retour. Elles comportent plus de réfractaire que tout autre type de chaudière, et la principale cause de défaillance des revêtements est l'érosion, non la température.",
+        "rows": [
+          {
+            "component": "Bas de foyer (sous les injecteurs d'air secondaire)",
+            "temp": "Lit vers 850–900 °C ; atmosphère réductrice",
+            "lining": "Béton ou masse plastique dense et résistant à l'érosion, en couche mince sur les écrans",
+            "anchors": "Maillage serré de goujons ou d'ancrages plats soudés aux tubes et à l'ailette, selon le mode opératoire de soudage du chaudiériste ; alliage selon la spécification de la chaudière"
+          },
+          {
+            "component": "Gaine d'entrée du cyclone et paroi d'impact",
+            "temp": "Vers 850–950 °C avec forte charge de solides",
+            "lining": "Béton dense résistant à l'érosion sur béton isolant",
+            "anchors": "Ancrages en V ondulés ou en H ondulés sur l'enveloppe ; AISI 310, 253MA selon spécification ; fibres d'acier dans le béton"
+          },
+          {
+            "component": "Corps, cône et toit du cyclone",
+            "temp": "Vers 850–950 °C",
+            "lining": "Béton dense résistant à l'érosion sur béton isolant",
+            "anchors": "Ancrages en V sur les parois et le cône, ancrages en Y au toit ; AISI 310"
+          },
+          {
+            "component": "Siphon et jambe de retour",
+            "temp": "Solides de retour vers 800–900 °C",
+            "lining": "Béton dense sur béton isolant",
+            "anchors": "Ancrages en V ou en Y sur l'enveloppe ; AISI 304 ou 310"
+          },
+          {
+            "component": "Ouvertures du foyer : alimentation en combustible, injecteurs d'air secondaire, brûleurs de démarrage",
+            "temp": "Conditions de lit et de flamme",
+            "lining": "Béton ou masse plastique dense autour des ouvertures",
+            "anchors": "Ancrages d'écran aux ouvertures de tubes, ancrages en V sur les parties non refroidies ; AISI 310"
+          }
+        ],
+        "notes": [
+          "Certaines conceptions LFC utilisent des cyclones refroidis par eau ou par vapeur. Ceux-ci portent un revêtement mince sur tubes goujonnés, ancré comme le bas de foyer, au lieu d'un revêtement épais sur une enveloppe en acier.",
+          "La réfection des cyclones et des siphons est une opération courante d'arrêt ; les centrales LFC achètent donc des ancrages pour les arrêts programmés autant que pour les chaudières neuves."
+        ]
+      },
+      {
+        "name": "Chaudières à charbon pulvérisé",
+        "intro": "Les chaudières à charbon pulvérisé sont la conception au charbon la plus répandue. Les écrans membranes modernes demandent peu de réfractaire, concentré aux brûleurs, aux ouvertures de paroi, aux étanchéités et aux gaines.",
+        "rows": [
+          {
+            "component": "Ouvreaux et blocs de brûleurs",
+            "temp": "Contact avec la flamme",
+            "lining": "Béton dense ou réfractaire plastique",
+            "anchors": "Ancrages d'écran là où l'ouvreau est formé par des tubes cintrés ; ancrages en V dans les parties non refroidies du brûleur ; AISI 310"
+          },
+          {
+            "component": "Bas de foyer des chaudières à fond humide (laitier liquide) et à foyer cyclone",
+            "temp": "Laitier fondu",
+            "lining": "Pisé sur tubes goujonnés",
+            "anchors": "Goujons soudés aux tubes, selon la spécification du chaudiériste"
+          },
+          {
+            "component": "Traversées de paroi, étanchéités du penthouse et du toit",
+            "temp": "Variable selon l'emplacement",
+            "lining": "Béton, masse plastique ou étanchéités en fibre céramique",
+            "anchors": "Ancrages en V ou goujons pour fibre ; AISI 304 ou 310"
+          },
+          {
+            "component": "Caisson d'air, réchauffeur d'air et gaines de fumées",
+            "temp": "Le plus souvent sous 400 °C environ",
+            "lining": "Béton isolant là où il y a un revêtement intérieur",
+            "anchors": "Ancrages en V ou goujons fendus ; acier au carbone ou AISI 304"
+          },
+          {
+            "component": "Trémies à cendres",
+            "temp": "Cendres chaudes",
+            "lining": "Béton résistant à l'abrasion",
+            "anchors": "Ancrages en V ; AISI 304"
+          }
+        ],
+        "notes": [
+          "Les chaudières anciennes sans écrans membranes et celles converties à d'autres combustibles demandent généralement plus de réfractaire que les unités modernes à écrans membranes."
+        ]
+      },
+      {
+        "name": "Chaudières à grille pour biomasse et valorisation énergétique des déchets",
+        "intro": "Les chaudières à grille brûlent plaquettes, granulés, résidus agricoles ou déchets. Leurs cendres sont riches en potassium, sodium et chlore, qui attaquent le réfractaire comme le métal ; les matériaux de revêtement et les alliages d'ancrage sont donc choisis pour leur tenue chimique autant que pour la température.",
+        "rows": [
+          {
+            "component": "Parois latérales de grille et chambre de combustion",
+            "temp": "Au moins 850 °C pendant deux secondes en incinération des déchets dans l'UE ; souvent plus",
+            "lining": "Béton ou briques au carbure de silicium",
+            "anchors": "Ancrages en V ; AISI 310, 253MA ou alliages de nickel selon spécification"
+          },
+          {
+            "component": "Écrans du premier parcours",
+            "temp": "Fumées chargées de dépôts corrosifs",
+            "lining": "Carreaux ou béton au carbure de silicium sur les tubes ; certains exploitants utilisent plutôt un rechargement par soudage",
+            "anchors": "Connecteurs de cisaillement pour les carreaux, ou ancrages d'écran pour le béton"
+          },
+          {
+            "component": "Voûtes d'allumage et de fin de combustion, toit du foyer",
+            "temp": "Proche de la température du foyer",
+            "lining": "Béton dense",
+            "anchors": "Ancrages en Y ; AISI 310 ou supérieur"
+          },
+          {
+            "component": "Trémies à cendres, goulottes et gaines",
+            "temp": "Température plus basse, cendres abrasives",
+            "lining": "Béton résistant à l'abrasion ou isolant",
+            "anchors": "Ancrages en V ; AISI 304"
+          }
+        ],
+        "notes": [
+          "Les alcalins de la biomasse pénètrent dans les pores du réfractaire, affaiblissent la liaison et provoquent gonflement et écaillage ; un maillage d'ancrages plus serré et des alliages adaptés aident le revêtement à rester en place.",
+          "Convertir une chaudière charbon à la biomasse implique de revoir le réfractaire et souvent de refaire le revêtement avec des matériaux résistant aux alcalins et de nouveaux ancrages."
+        ]
+      },
+      {
+        "name": "Gaines HRSG des centrales à cycle combiné",
+        "intro": "La chaudière de récupération (HRSG) récupère la chaleur de l'échappement de la turbine à gaz. Ses gaines d'entrée et son enveloppe sont en général isolées intérieurement : matelas de fibre céramique derrière des tôles de bardage flottantes, tenues par des goujons soudés à l'enveloppe avec rondelles et écrous, pour que le bardage puisse se dilater librement.",
+        "rows": [
+          {
+            "component": "Gaines d'entrée et de transition",
+            "temp": "Échappement de turbine à gaz vers 540–650 °C à grande vitesse",
+            "lining": "Fibre céramique derrière des tôles de bardage flottantes",
+            "anchors": "Goujons, goujons filetés, rondelles et écrous ; AISI 304 ou selon spécification"
+          },
+          {
+            "component": "Zone des brûleurs de postcombustion",
+            "temp": "Plus élevée, avec postcombustion",
+            "lining": "Matériaux de fibre et de bardage de qualité supérieure",
+            "anchors": "Goujons et rondelles en alliages supérieurs, souvent AISI 310 ; férules céramiques selon spécification"
+          },
+          {
+            "component": "Parois et toit de l'enveloppe autour des modules d'échange",
+            "temp": "Décroît le long de la chaudière",
+            "lining": "Isolation en fibre céramique ou minérale derrière les tôles de bardage",
+            "anchors": "Goujons et rondelles ; AISI 304 ou acier au carbone dans les zones plus froides"
+          },
+          {
+            "component": "Sections catalytiques, gaine de sortie et cheminée",
+            "temp": "Températures plus basses",
+            "lining": "Isolation derrière les tôles de bardage",
+            "anchors": "Goujons et rondelles ; acier au carbone ou AISI 304"
+          }
+        ],
+        "notes": [
+          "Les centrales à cycle combiné qui démarrent et s'arrêtent chaque jour imposent des cycles de dilatation répétés aux tôles, goujons et rondelles ; le matériau des goujons et la qualité de soudage sont donc importants.",
+          "Nous fournissons goujons, goujons filetés et rondelles selon votre plan de bardage."
+        ]
+      }
+    ],
+    "tubeTitle": "Écrans tubulaires et enveloppes ne s'ancrent pas de la même façon",
+    "tube": [
+      {
+        "title": "Écrans tubulaires refroidis par eau",
+        "text": "Bas de foyer LFC, ouvertures de brûleurs, foyers à laitier liquide et parois du premier parcours portent un revêtement mince tenu par un maillage serré de goujons, d'ancrages plats ou de connecteurs de cisaillement soudés aux tubes et à l'ailette. Il s'agit de soudage sur appareil à pression ; l'ancrage, l'alliage et le mode opératoire suivent la spécification du chaudiériste."
+      },
+      {
+        "title": "Enveloppes et gaines non refroidies",
+        "text": "Cyclones, siphons, jambes de retour, brûleurs et gaines de fumées portent un revêtement épais, généralement en deux couches, tenu par des ancrages en V, en Y ou ondulés soudés à l'enveloppe en acier. L'alliage de l'ancrage est alors choisi d'après la température à sa pointe."
+      }
+    ],
+    "selectionTitle": "Choisir le type d'ancrage",
+    "selectionCols": {
+      "type": "Type d'ancrage",
+      "product": "Produit",
+      "bestFor": "Idéal pour",
+      "alloys": "Alliages courants",
+      "advantage": "Pourquoi l'utiliser"
+    },
+    "selection": {
+      "strip": {
+        "type": "Ancrage plat ondulé",
+        "bestFor": "Écrans tubulaires : bas de foyer LFC, ouvertures de brûleurs et autres zones goujonnées",
+        "advantage": "Conçu pour le soudage au pistolet sur les écrans de chaudière ; la section plate porte des revêtements denses et lourds"
+      },
+      "slit": {
+        "type": "Goujon fendu",
+        "bestFor": "Bétons isolants et légers dans les gaines, caissons d'air et enveloppes",
+        "advantage": "Goujon économique pour le soudage Rapid Arc"
+      },
+      "shear": {
+        "type": "Connecteur de cisaillement",
+        "bestFor": "Carreaux au carbure de silicium sur les écrans des chaudières à déchets et biomasse",
+        "advantage": "Support soudé par goujon pour la protection par carreaux des écrans"
+      },
+      "corrugatedV": {
+        "type": "Ancrage en V rond ondulé",
+        "bestFor": "Entrées et parois d'impact des cyclones LFC, gaines de liaison et autres zones de forte érosion",
+        "advantage": "Les jambes ondulées accrochent le béton dense résistant à l'érosion et résistent à l'arrachement lors des cycles"
+      },
+      "v": {
+        "type": "Ancrage en V",
+        "bestFor": "Corps et cônes de cyclones, siphons, jambes de retour, brûleurs, trémies à cendres et gaines",
+        "advantage": "L'ancrage d'enveloppe le plus courant ; simple, économique et rapide à souder"
+      },
+      "y": {
+        "type": "Ancrage en Y",
+        "bestFor": "Toits de cyclones, voûtes, toits de gaines et autres revêtements en plafond ou épais",
+        "advantage": "Tient solidement le béton en plafond et les revêtements épais"
+      },
+      "h": {
+        "type": "Ancrage en H ondulé",
+        "bestFor": "Béton dense dans les zones de cyclone très sollicitées avec soudage manuel",
+        "advantage": "Conçu pour le soudage manuel ; les ondulations améliorent l'accroche dans les bétons denses"
+      },
+      "fibre": {
+        "type": "Goujons pour fibre, goujons filetés et rondelles",
+        "bestFor": "Isolation et tôles de bardage des gaines HRSG, étanchéités en fibre céramique et enveloppes de chaudière",
+        "advantage": "Goujons soudés ou vissés avec rondelles et férules céramiques pour tenir la fibre et le bardage"
+      }
+    },
+    "alloyTitle": "Guide des températures par alliage",
+    "alloyCols": {
+      "grade": "Alliage",
+      "temp": "Température max. approx. en pointe d'ancrage",
+      "use": "Usage typique en centrale"
+    },
+    "alloyUse": {
+      "304": "Goujons HRSG, gaines, caissons d'air, trémies à cendres, couches arrière des siphons",
+      "309": "Températures intermédiaires et combustion du charbon seul, si spécifié",
+      "310": "Le choix habituel dans les cyclones et siphons LFC, les ouvreaux de brûleurs et les foyers biomasse",
+      "601": "Uniquement là où la spécification impose un alliage de nickel, comme certaines zones de grille en incinération des déchets",
+      "253MA": "Entrées de cyclones, parois d'impact et zones biomasse ou déchets où l'on recherche une meilleure tenue à l'oxydation et au fluage"
+    },
+    "alloyNote": "Températures maximales approximatives en pointe d'ancrage en service continu, d'après les guides publiés d'ancrage réfractaire. La pointe fonctionne nettement plus froid que la face chaude en raison du gradient de température dans le revêtement. Le combustible oriente le choix : la biomasse et les combustibles dérivés de déchets justifient généralement le 310, le 253MA ou mieux. Nous fournissons aussi 316, 321, 330 et Alloy 800 lorsque la spécification l'exige.",
+    "marketTitle": "Chaudières LFC en Pologne et conversions biomasse au Royaume-Uni",
+    "marketIntro": "En 2025, 97,4 GW de capacité charbon ont été mis en service dans le monde, le niveau le plus élevé depuis dix ans, dont 78,1 GW en Chine et 10 GW en Inde (Global Energy Monitor, Boom and Bust Coal 2026). En Europe, la demande vient des chaudières existantes : des tranches LFC qui demandent des réfections régulières des cyclones et des siphons, et des tranches charbon converties à la biomasse. Les centrales ci-dessous en sont des exemples sectoriels.",
+    "marketCols": {
+      "plant": "Centrale",
+      "boiler": "Chaudières",
+      "detail": "Détail",
+      "demand": "Besoin en ancrages"
+    },
+    "market": [
+      {
+        "plant": "Turów (Pologne)",
+        "boiler": "Six tranches LFC au lignite",
+        "detail": "Trois tranches de 235 MW reconstruites avec des chaudières LFC et trois tranches Compact LFC de 261,6 MW, conception Foster Wheeler",
+        "demand": "Réfections des cyclones, siphons et bas de foyer"
+      },
+      {
+        "plant": "Łagisza (Pologne)",
+        "boiler": "Tranche LFC de 460 MWe",
+        "detail": "La première chaudière LFC supercritique au monde, en service depuis 2009",
+        "demand": "Réfections des cyclones, siphons et bas de foyer"
+      },
+      {
+        "plant": "Drax (Royaume-Uni)",
+        "boiler": "Quatre tranches au charbon pulvérisé converties à la biomasse",
+        "detail": "Converties du charbon entre 2013 et 2018, environ 2,6 GW aux granulés de bois",
+        "demand": "Réfractaire des brûleurs et du foyer pour la combustion de biomasse"
+      },
+      {
+        "plant": "Lynemouth (Royaume-Uni)",
+        "boiler": "Ancienne centrale charbon de 420 MW",
+        "detail": "Entièrement convertie à la biomasse en 2018",
+        "demand": "Réfractaire des brûleurs et du foyer pour la combustion de biomasse"
+      }
+    ],
+    "marketNote": "Les centrales sont citées comme exemples sectoriels d'après des informations publiques, vérifiées en décembre 2026 ; elles ne sont pas présentées comme clientes de Santura. Les ancrages réfractaires relèvent des codes NC 7318 et 7326, parmi les produits en fer et en acier couverts par le mécanisme d'ajustement carbone aux frontières de l'UE (MACF/CBAM).",
+    "accessoriesTitle": "Autres produits pour centrales électriques",
+    "accessories": {
+      "fibres": "Fibres d'acier pour bétons résistant à l'érosion",
+      "doors": "Portes de regard et d'inspection",
+      "gaskets": "Joints et étanchéités en fibre céramique",
+      "pmi": "Contrôle PMI des pièces en alliage"
+    },
+    "whyUsTitle": "Pourquoi chaudiéristes et centrales travaillent avec Santura",
+    "whyUs": [
+      {
+        "title": "Des ancrages depuis 1980",
+        "text": "Les ancrages réfractaires sont notre produit principal depuis plus de quarante ans, pour l'énergie, le ciment, l'acier, le pétrole et le gaz et d'autres industries à haute température."
+      },
+      {
+        "title": "Ancrages pour écrans et enveloppes",
+        "text": "Ancrages plats et goujons fendus pour écrans tubulaires, connecteurs de cisaillement pour carreaux, ancrages en V, en Y et ondulés pour enveloppes et goujons pour fibre pour gaines HRSG, chez un seul fournisseur."
+      },
+      {
+        "title": "Fabriqués selon votre plan",
+        "text": "Hauteurs d'ancrage, longueurs de jambes, angles de pointe et embases selon le plan de chaudière ou de revêtement, y compris des modèles spéciaux pour des chaudières particulières."
+      },
+      {
+        "title": "Documents pour chaque lot",
+        "text": "Certificats EN 10204 3.1 originaux, vérification PMI de l'alliage et rapports dimensionnels, prêts pour le contrôle de réception."
+      },
+      {
+        "title": "Livraison calée sur l'arrêt",
+        "text": "Les quantités sont confirmées d'après le périmètre de l'arrêt et emballées par zone, pour que les ancrages soient sur site avant l'arrêt de la chaudière."
+      }
+    ],
+    "allAnchors": "Tous les ancrages réfractaires",
+    "relatedCement": "Ancrages réfractaires pour cimenteries et usines à chaux",
+    "relatedOilGas": "Ancrages réfractaires pour le pétrole et le gaz",
+    "relatedSteel": "Ancrages réfractaires pour la sidérurgie",
+    "countriesTitle": "Marchés de l'énergie que nous servons",
+    "countriesText": "Pages pays avec centrales locales, itinéraires d'expédition et documents :",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Quels ancrages réfractaires utilise-t-on dans les cyclones des chaudières LFC ?",
+        "a": "Dans un cyclone à enveloppe en acier, le revêtement est un béton dense résistant à l'érosion sur une couche isolante, tenu par des ancrages soudés à l'enveloppe. La gaine d'entrée et la paroi d'impact subissent le plus fort impact de particules et reçoivent généralement des ancrages en V ondulés ou en H ondulés en AISI 310, ou en 253MA selon spécification, souvent avec des fibres d'acier dans le béton. Le corps et le cône utilisent des ancrages en V en AISI 310, le toit des ancrages en Y pour le revêtement en plafond. Les cyclones refroidis par eau ou par vapeur sont différents : ils portent un revêtement mince sur des goujons soudés aux tubes."
+      },
+      {
+        "q": "Quels ancrages utilise-t-on pour l'isolation des gaines HRSG ?",
+        "a": "Les gaines d'entrée et l'enveloppe des HRSG sont en général isolées intérieurement par un matelas de fibre céramique derrière des tôles de bardage flottantes. Des goujons soudés à l'enveloppe traversent l'isolation et le bardage, et des rondelles et écrous tiennent le bardage tout en le laissant se dilater. Les goujons sont généralement en AISI 304 dans la gaine principale, avec des alliages supérieurs comme l'AISI 310 dans la zone de postcombustion, où la température des gaz augmente. Des férules céramiques sont utilisées lorsque la spécification les impose."
+      },
+      {
+        "q": "Quelle différence entre ancrages d'écran tubulaire et ancrages d'enveloppe ?",
+        "a": "Sur les écrans tubulaires refroidis par eau, comme le bas de foyer d'une chaudière LFC, les ouvertures de brûleurs ou les foyers à laitier liquide, une fine couche de réfractaire est tenue par un maillage serré de goujons, d'ancrages plats ou de connecteurs de cisaillement soudés aux tubes et à l'ailette. C'est du soudage sur appareil à pression, qui suit la spécification du chaudiériste. Sur les enveloppes non refroidies, comme les cyclones, les siphons et les gaines, un revêtement épais en deux couches est tenu par des ancrages en V, en Y ou ondulés soudés à l'enveloppe en acier, l'alliage étant choisi d'après la température en pointe d'ancrage."
+      },
+      {
+        "q": "Quels alliages utiliser pour les ancrages réfractaires en centrale ?",
+        "a": "L'AISI 304 convient aux goujons HRSG, aux gaines, aux caissons d'air et aux trémies à cendres, où la pointe d'ancrage reste sous 750 °C environ. L'AISI 310 (environ 25 % de chrome et 20 % de nickel) est le choix habituel pour les cyclones et siphons LFC, les ouvreaux de brûleurs et les foyers biomasse, et résiste à l'oxydation jusqu'à environ 927 °C en pointe d'ancrage. Le 253MA est utilisé aux entrées de cyclones, sur les parois d'impact et dans les zones biomasse ou déchets qui demandent une meilleure tenue à l'oxydation et au fluage. Le combustible compte autant que la température : les alcalins et le chlore de la biomasse et des déchets justifient généralement le 310, le 253MA ou un alliage de nickel."
+      },
+      {
+        "q": "Fournissez-vous des ancrages pour la conversion de chaudières charbon à la biomasse ?",
+        "a": "Oui. Convertir une chaudière charbon à la biomasse change les conditions vues par le réfractaire : les cendres de biomasse sont riches en potassium et en sodium, qui pénètrent dans les pores, affaiblissent la liaison et provoquent l'écaillage. Les conversions impliquent donc généralement de revoir le revêtement et de refaire les brûleurs et les zones du foyer avec des matériaux résistant aux alcalins et de nouveaux ancrages. Nous fabriquons des ancrages en V, en Y, d'écran et des goujons pour fibre pour ces projets, dans les alliages que la spécification de la chaudière fixe pour le nouveau combustible, généralement AISI 310 ou 253MA dans le foyer et AISI 304 dans les gaines plus froides."
+      }
+    ],
+    "ctaTitle": "Vous préparez un arrêt de chaudière ou une nouvelle tranche ?",
+    "ctaText": "Envoyez vos plans d'ancrages, votre spécification de revêtement ou votre nomenclature, et nous chiffrerons matière, quantités, documents et délai.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "wtePage": {
+    "metaTitle": "Ancrages réfractaires pour UVE et incinérateurs | Santura",
+    "metaDescription": "Ancrages réfractaires depuis 1980 pour chaudières à grille d'UVE, parois tubulaires, fours rotatifs et gaines de fumées : V, Y, goujons. 25+ pays.",
+    "navLabel": "Secteur de la valorisation énergétique",
+    "breadcrumb": "Valorisation énergétique des déchets",
+    "eyebrow": "Secteurs · Valorisation énergétique",
+    "h1": "Ancrages réfractaires pour la valorisation énergétique des déchets — chaudières à grille, protection des parois tubulaires et traitement des fumées",
+    "subheading": "Les unités de valorisation énergétique (UVE) brûlent le combustible le plus corrosif du secteur de l'énergie. Parois latérales de grille, voûtes de foyer, parois tubulaires du premier parcours, fours rotatifs et gaines de fumées dépendent tous de réfractaires tenus par des ancrages qui doivent résister au chlore, au soufre et aux alcalins. Nous fabriquons des ancrages en V, en Y et ondulés, des ancrages pour parois tubulaires, des supports de tuiles et des goujons pour fibre selon vos plans, avec certificats EN 10204 3.1 et rapports PMI, et exportons vers plus de 25 pays depuis 1980.",
+    "ctaHero": "Demander un devis d'ancrages pour UVE",
+    "whyTitle": "Pourquoi les UVE ont besoin d'ancrages réfractaires",
+    "why": [
+      "Une unité de valorisation énergétique brûle des déchets ménagers ou d'activités économiques en mélange sur une grille mobile et récupère la chaleur dans une chaudière à tubes d'eau. La réglementation européenne impose que les fumées restent au-dessus de 850 °C pendant au moins deux secondes après la dernière injection d'air, et au-dessus de 1 100 °C lorsque des déchets dangereux contenant plus de 1 % de substances organiques halogénées sont incinérés. Le foyer, le premier parcours de la chaudière et les systèmes de mâchefers sont donc exposés en même temps à une température élevée, à des cendres abrasives et à des scories.",
+      "Le problème principal reste le combustible. Les déchets contiennent des plastiques comme le PVC, du sel, du soufre, des métaux alcalins et des métaux lourds, qui forment du chlorure d'hydrogène, des dépôts de chlorures et de sulfates et des sels à bas point de fusion. Ceux-ci attaquent aussi bien les tubes de chaudière que les réfractaires. Les chaudières d'UVE produisent généralement de la vapeur à des conditions plus basses que les centrales au charbon, couramment autour de 400 °C et 40 bar, pour limiter la corrosion des tubes, et le bas du foyer et le premier parcours sont protégés par des réfractaires ou un rechargement par soudage.",
+      "Les ancrages maintiennent ces réfractaires en place et, dans une chaudière d'UVE, ils se trouvent derrière le revêtement dans un milieu corrosif. Le choix de l'alliage, le maillage d'ancrage et la qualité de soudage déterminent la durée de vie du revêtement. La plupart des unités réfectionnent une partie du foyer à chaque arrêt programmé ; les ancrages sont donc achetés pour chaque arrêt comme pour les nouvelles lignes, et doivent arriver complets, conformes au plan et avec leurs documents matière avant l'arrêt de la ligne."
+    ],
+    "corrosionTitle": "Pourquoi le chlore et le soufre attaquent les chaudières d'UVE",
+    "corrosion": [
+      {
+        "title": "Chlore",
+        "text": "Le PVC est composé de chlore pour plus de la moitié de sa masse, et les déchets contiennent aussi du sel d'origine alimentaire et autre. La combustion libère du chlorure d'hydrogène et des chlorures alcalins et de métaux lourds, qui se déposent sur les parois tubulaires et pénètrent dans les joints et fissures du réfractaire jusqu'aux ancrages situés derrière."
+      },
+      {
+        "title": "Soufre",
+        "text": "Le dioxyde de soufre réagit avec les dépôts de chlorures pour former des sulfates, en libérant du chlore directement à la surface des tubes. Plus loin sur le circuit des fumées, les acides sulfurique et chlorhydrique se condensent partout où les gaines et les revêtements passent sous le point de rosée acide."
+      },
+      {
+        "title": "Alcalins et métaux lourds",
+        "text": "Le potassium, le sodium, le zinc et le plomb forment des sels à bas point de fusion et des dépôts collants. Ils s'infiltrent dans le réfractaire, affaiblissent sa liaison et provoquent gonflement et écaillage ; les revêtements d'UVE exigent donc des matériaux adaptés et un ancrage bien conçu."
+      }
+    ],
+    "protectTitle": "Trois façons de protéger les parois tubulaires d'une UVE",
+    "protectIntro": "Le bas du foyer et le premier parcours d'une chaudière d'UVE sont protégés par l'un de trois systèmes, souvent combinés dans la même chaudière. Seuls deux d'entre eux utilisent des ancrages.",
+    "protectCols": {
+      "system": "Système",
+      "where": "Utilisation",
+      "how": "Principe",
+      "anchoring": "Ancrage",
+      "supply": "Ce que nous fournissons"
+    },
+    "protect": [
+      {
+        "system": "Tuiles en carbure de silicium",
+        "where": "Parois du bas du foyer et du premier parcours, très répandues dans les unités européennes",
+        "how": "Tuiles en carbure de silicium à liaison nitrure accrochées devant la paroi tubulaire, avec remplissage au mortier ou lame d'air ventilée derrière",
+        "anchoring": "Goujons ou ancrages soudés sur la paroi membranée, selon la conception du fournisseur de tuiles",
+        "supply": "Connecteurs soudés par goujonnage pour supporter les tuiles, fabriqués selon le plan du fournisseur de tuiles. Nous ne fournissons pas les tuiles."
+      },
+      {
+        "system": "Rechargement en alliage de nickel (Inconel 625)",
+        "where": "Parois du bas du foyer et du premier parcours, parfois tubes de surchauffeur",
+        "how": "Une couche d'alliage de nickel résistant à la corrosion soudée directement sur les tubes et les ailettes",
+        "anchoring": "Aucun : le rechargement remplace le réfractaire là où il est appliqué",
+        "supply": "Pas notre produit. Le rechargement réduit la surface revêtue, mais voûtes, ouvertures, parois de grille et gaines restent revêtues."
+      },
+      {
+        "system": "Béton réfractaire sur ancrages de paroi tubulaire",
+        "where": "Parois et voûtes du foyer, ouvertures, premier parcours dans les conceptions en béton",
+        "how": "Béton réfractaire au carbure de silicium ou à l'alumine sur un maillage serré d'ancrages soudés sur les tubes et les ailettes",
+        "anchoring": "Ancrages plats, goujons, ancrages en V et en Y",
+        "supply": "Notre produit principal, selon votre plan et votre spécification d'alliage"
+      }
+    ],
+    "unitsTitle": "Où les ancrages sont utilisés dans les UVE",
+    "unitsIntro": "Conditions types par zone. Les températures sont approximatives et varient selon la conception, les déchets et l'exploitation ; la pointe de l'ancrage se trouve derrière la face chaude et reste beaucoup plus froide. La conception finale de l'ancrage suit la spécification de la chaudière, des tuiles et du revêtement.",
+    "cols": {
+      "component": "Élément",
+      "temp": "Conditions types",
+      "lining": "Revêtement",
+      "anchors": "Ancrages"
+    },
+    "units": [
+      {
+        "name": "Foyer à grille mobile et premier parcours",
+        "intro": "L'incinération sur grille mobile est la technologie dominante de la valorisation énergétique. Les déchets traversent sur la grille les zones de séchage, d'allumage, de combustion et d'épuisement, tandis que l'air est soufflé par-dessous et par-dessus. Les parois du foyer, la voûte et le premier parcours de la chaudière portent l'essentiel des réfractaires de l'unité.",
+        "rows": [
+          {
+            "component": "Col de trémie et goulotte d'alimentation",
+            "temp": "Chocs et abrasion des déchets ; chaleur du foyer",
+            "lining": "Béton dense résistant à l'abrasion ou tôles d'usure",
+            "anchors": "Ancrages en V ou en V ondulés ; AISI 310"
+          },
+          {
+            "component": "Parois latérales de grille",
+            "temp": "Déchets en combustion, scories et abrasion en bord de grille",
+            "lining": "Blocs en carbure de silicium, briques ou béton ; certaines conceptions refroidies à l'air ou à l'eau",
+            "anchors": "Ancrages en V dans les zones en béton ; AISI 310, 253MA ou alliages de nickel selon spécification"
+          },
+          {
+            "component": "Voûte du foyer, paroi avant, voûtes d'allumage et d'épuisement",
+            "temp": "Chaleur rayonnée par le lit en combustion ; souvent le réfractaire le plus chaud de l'unité",
+            "lining": "Béton dense ou béton au carbure de silicium",
+            "anchors": "Ancrages en Y en voûte, ancrages en V sur les parois ; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Parois tubulaires du bas du foyer et du premier parcours",
+            "temp": "Fumées à 850 °C ou plus, avec dépôts de chlorures",
+            "lining": "Tuiles en carbure de silicium, béton au carbure de silicium ou rechargement en alliage de nickel",
+            "anchors": "Connecteurs pour les tuiles ; ancrages plats ou goujons pour le béton ; selon la spécification du chaudiériste ou du fournisseur de tuiles"
+          },
+          {
+            "component": "Buses d'air secondaire, brûleurs d'appoint et portes",
+            "temp": "Conditions de flamme et de foyer",
+            "lining": "Béton dense autour des ouvertures",
+            "anchors": "Ancrages de paroi tubulaire aux passages, ancrages en V sur les parties non refroidies ; AISI 310"
+          },
+          {
+            "component": "Extracteur de mâchefers et goulottes",
+            "temp": "Mâchefers chauds, humides et abrasifs",
+            "lining": "Béton résistant à l'abrasion ou tôles d'usure",
+            "anchors": "Ancrages en V ; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "La hauteur de protection dans le premier parcours est fixée par le chaudiériste, d'après la température des fumées et la corrosion observée en exploitation.",
+          "Les voûtes de foyer sont un point critique : si le béton en voûte cède, il tombe sur la grille et la ligne doit s'arrêter."
+        ]
+      },
+      {
+        "name": "Surchauffeurs et parcours de convection",
+        "intro": "Les surchauffeurs subissent la corrosion par les chlorures la plus sévère d'une chaudière d'UVE, car ils portent le métal de tube le plus chaud. Les unités la maîtrisent par des conditions de vapeur modérées, en faisant passer les fumées dans des parcours radiants vides pour qu'elles atteignent les surchauffeurs plus froides, et en protégeant les tubes eux-mêmes.",
+        "rows": [
+          {
+            "component": "Parcours radiants vides (deuxième et troisième parcours)",
+            "temp": "Refroidissement des fumées avant les surchauffeurs",
+            "lining": "Parois tubulaires nues, avec tuiles, béton ou rechargement en partie basse selon spécification",
+            "anchors": "Ancrages de paroi tubulaire ou connecteurs là où il y a un revêtement"
+          },
+          {
+            "component": "Faisceaux de surchauffeur",
+            "temp": "Métal de tube le plus chaud de la chaudière",
+            "lining": "Sans réfractaire : protégés par des coquilles de protection, un rechargement en alliage de nickel ou des tubes plus alliés",
+            "anchors": "Aucun"
+          },
+          {
+            "component": "Parois, chicanes et supports autour des surchauffeurs",
+            "temp": "Fumées chargées de cendres corrosives",
+            "lining": "Béton selon spécification",
+            "anchors": "Ancrages en V ; AISI 310"
+          },
+          {
+            "component": "Toit de chaudière, étanchéités de penthouse et portes de visite",
+            "temp": "Variable selon l'emplacement",
+            "lining": "Béton ou joints en fibre céramique",
+            "anchors": "Ancrages en V ou goujons pour fibre ; AISI 304 ou 310"
+          },
+          {
+            "component": "Trémies de cendres de l'économiseur et de la chaudière",
+            "temp": "Température plus basse, cendres volantes abrasives",
+            "lining": "Béton là où il y a un revêtement intérieur",
+            "anchors": "Ancrages en V ; AISI 304"
+          }
+        ],
+        "notes": [
+          "Le réfractaire ne protège pas directement les tubes de surchauffeur ; son rôle se situe dans le foyer et le premier parcours, en amont des surchauffeurs."
+        ]
+      },
+      {
+        "name": "Fours rotatifs et chambres de post-combustion pour déchets dangereux",
+        "intro": "Les déchets dangereux et industriels sont souvent incinérés dans un four rotatif suivi d'une chambre de post-combustion fixe. Les scories de ces déchets sont très agressives, et les revêtements s'usent plus vite que dans les unités à grille.",
+        "rows": [
+          {
+            "component": "Paroi frontale du four et zone d'alimentation",
+            "temp": "Flamme du brûleur, choc thermique dû à l'alimentation froide",
+            "lining": "Béton dense",
+            "anchors": "Ancrages en V sur les parois, en Y en voûte ; AISI 310"
+          },
+          {
+            "component": "Virole du four",
+            "temp": "Zone chaude au-dessus de 1 000 °C avec scories en fusion",
+            "lining": "Généralement briques à haute teneur en alumine ou chrome-alumine ; béton dans certaines conceptions",
+            "anchors": "Ancrages en V sur la virole uniquement en cas de béton ; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Sortie du four et anneau de nez",
+            "temp": "Fumées chaudes et scories à la transition vers la chambre fixe",
+            "lining": "Béton dense",
+            "anchors": "Ancrages en V ou en V ondulés ; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Chambre de post-combustion",
+            "temp": "Au moins 1 100 °C lorsque la règle européenne pour les déchets halogénés s'applique",
+            "lining": "Béton dense ou briques",
+            "anchors": "Ancrages en V sur les parois, en Y en voûte ; AISI 310 ou 253MA"
+          },
+          {
+            "component": "Évacuation des scories et trempe",
+            "temp": "Scories et eau",
+            "lining": "Béton résistant à l'abrasion",
+            "anchors": "Ancrages en V ; AISI 304 ou 310"
+          }
+        ],
+        "notes": [
+          "La rotation du four sollicite en permanence les soudures des ancrages ; la qualité de soudage compte autant que l'alliage."
+        ]
+      },
+      {
+        "name": "Traitement des fumées et gaines",
+        "intro": "Après la chaudière, les fumées passent par le dépoussiérage, le traitement des gaz acides et, dans de nombreuses unités, la réduction catalytique des NOx. Les fumées sont plus froides mais restent corrosives, et le risque principal devient la condensation acide.",
+        "rows": [
+          {
+            "component": "Gaines de sortie chaudière et d'économiseur",
+            "temp": "Température modérée, fumées chargées de poussières",
+            "lining": "Béton isolant ou fibre céramique là où il y a un revêtement intérieur",
+            "anchors": "Ancrages en V ou goujons pour fibre ; AISI 304"
+          },
+          {
+            "component": "Gaines du catalyseur SCR",
+            "temp": "Fumées maintenues dans la plage de fonctionnement du catalyseur",
+            "lining": "Fibre céramique ou isolation extérieure",
+            "anchors": "Goujons pour fibre, goujons filetés et rondelles ; AISI 304"
+          },
+          {
+            "component": "Gaines de trempe et d'entrée de laveur",
+            "temp": "Fumées humides, au point de rosée acide ou en dessous",
+            "lining": "Revêtement antiacide",
+            "anchors": "Ancrages en V ou goujons ; AISI 316 ou supérieur, selon spécification"
+          },
+          {
+            "component": "Caissons de filtre à manches et gaines de sortie",
+            "temp": "Maintenus au-dessus du point de rosée acide",
+            "lining": "Surtout isolation extérieure",
+            "anchors": "Goujons d'isolation et rondelles ; acier au carbone ou AISI 304"
+          },
+          {
+            "component": "Cheminée",
+            "temp": "Basse température, condensats acides",
+            "lining": "Revêtement antiacide le cas échéant",
+            "anchors": "AISI 316 ou supérieur, selon spécification"
+          }
+        ],
+        "notes": [
+          "Sous le point de rosée acide, les acides chlorhydrique et sulfurique se condensent sur les parois des gaines ; une bonne isolation et des alliages d'ancrage résistants aux acides protègent l'enveloppe."
+        ]
+      }
+    ],
+    "selectionTitle": "Choisir le type d'ancrage",
+    "selectionCols": {
+      "type": "Type d'ancrage",
+      "product": "Produit",
+      "bestFor": "Idéal pour",
+      "alloys": "Alliages courants",
+      "advantage": "Pourquoi il est utilisé"
+    },
+    "selection": {
+      "shear": {
+        "type": "Connecteur",
+        "bestFor": "Support des tuiles en carbure de silicium sur les parois tubulaires du bas du foyer et du premier parcours",
+        "advantage": "Support de tuiles soudé par goujonnage, fabriqué selon le plan du fournisseur de tuiles"
+      },
+      "strip": {
+        "type": "Ancrage plat ondulé",
+        "bestFor": "Béton sur parois tubulaires : bas du foyer, premier parcours et ouvertures",
+        "advantage": "Conçu pour le soudage au pistolet sur les parois tubulaires de chaudière ; la section plate supporte des revêtements lourds et denses"
+      },
+      "v": {
+        "type": "Ancrage en V",
+        "bestFor": "Parois latérales de grille, parois de foyer, extrémités de four, chambres de post-combustion, trémies de cendres et gaines",
+        "advantage": "L'ancrage pour béton le plus courant ; simple, économique et rapide à souder"
+      },
+      "corrugatedV": {
+        "type": "Ancrage en V rond ondulé",
+        "bestFor": "Goulottes d'alimentation, anneaux de nez de four et autres zones de chocs ou de forte érosion",
+        "advantage": "Les branches ondulées accrochent le béton dense et résistent à l'arrachement sous chocs et cycles thermiques"
+      },
+      "y": {
+        "type": "Ancrage en Y",
+        "bestFor": "Voûtes de foyer, voûtes d'allumage et d'épuisement, voûtes de chambres de post-combustion et de gaines",
+        "advantage": "Tient solidement le béton en voûte et en forte épaisseur, là où une défaillance du revêtement arrêterait la ligne"
+      },
+      "h": {
+        "type": "Ancrage en H ondulé",
+        "bestFor": "Béton dense dans les zones très sollicitées du foyer et du four, soudées à la main",
+        "advantage": "Conçu pour le soudage manuel ; les ondulations améliorent l'accroche dans les bétons denses"
+      },
+      "fibre": {
+        "type": "Goujons pour fibre, goujons filetés et rondelles",
+        "bestFor": "Joints en fibre céramique, gaines SCR, caissons de filtre et isolation des gaines",
+        "advantage": "Goujons soudés ou boulonnés avec rondelles et bagues céramiques pour fixer la fibre et l'isolation"
+      }
+    },
+    "alloyTitle": "Guide des températures par alliage",
+    "alloyCols": {
+      "grade": "Alliage",
+      "temp": "Température max. approx. en pointe d'ancrage",
+      "use": "Usage type dans les UVE"
+    },
+    "alloyUse": {
+      "304": "Gaines d'économiseur et de filtre, trémies de cendres et autres zones sans forte exposition aux chlorures",
+      "309": "Températures intermédiaires, selon spécification",
+      "310": "Minimum habituel pour les ancrages du foyer, du premier parcours, du four rotatif et de la chambre de post-combustion",
+      "601": "Parois latérales de grille et autres zones à forte attaque par les chlorures, lorsque la spécification exige un alliage de nickel",
+      "253MA": "Voûtes de foyer, voûtes et zones de four nécessitant une meilleure tenue à l'oxydation et au fluage que le 310"
+    },
+    "alloyNote": "Températures maximales approximatives en pointe d'ancrage en service continu, d'après les guides publiés sur l'ancrage des réfractaires. Dans les UVE, l'attaque par les chlorures limite souvent la durée de vie des ancrages avant la température ; de nombreuses spécifications exigent donc un alliage supérieur à ce que la température seule imposerait. Nous fournissons aussi du 316 pour les zones de condensation acide, ainsi que du 321, du 330 et de l'Alloy 800 lorsque la spécification les demande.",
+    "marketTitle": "La valorisation énergétique en Europe",
+    "marketIntro": "L'Europe comptait 499 unités de valorisation énergétique en 2023, traitant 101 millions de tonnes de déchets résiduels, hors incinérateurs de déchets dangereux (CEWEP). Les plus grands marchés en tonnage sont l'Allemagne, le Royaume-Uni et la France ; la Suède, le Danemark et les Pays-Bas traitent ainsi une part élevée de leurs déchets. Chaque unité réfectionne une partie de son foyer et de sa chaudière lors d'arrêts réguliers.",
+    "marketCols": {
+      "country": "Pays",
+      "plants": "Unités",
+      "tonnes": "Millions de tonnes traitées"
+    },
+    "marketNote": "Source : CEWEP, Waste-to-Energy in Europe in 2023, données des membres du CEWEP et de sources nationales ; incinérateurs de déchets dangereux non inclus. Les ancrages réfractaires relèvent des positions NC 7318 et 7326, parmi les produits sidérurgiques couverts par le mécanisme d'ajustement carbone aux frontières de l'UE (MACF/CBAM).",
+    "accessoriesTitle": "Autres produits pour les UVE",
+    "accessories": {
+      "fibres": "Fibres métalliques pour bétons réfractaires",
+      "doors": "Portes de regard et de visite",
+      "gaskets": "Joints et garnitures en fibre céramique",
+      "pmi": "Contrôle PMI des pièces en alliage"
+    },
+    "whyUsTitle": "Pourquoi exploitants d'UVE et entreprises de réfractaires travaillent avec Santura",
+    "whyUs": [
+      {
+        "title": "Des ancrages depuis 1980",
+        "text": "Les ancrages réfractaires sont notre produit principal depuis plus de quarante ans, pour la valorisation énergétique, l'énergie, le ciment, la sidérurgie, le pétrole et le gaz et d'autres industries à haute température."
+      },
+      {
+        "title": "Des alliages pour milieux chlorés",
+        "text": "Ancrages en 304, 309, 310, 316, 321, 253MA, 330, Alloy 800 et Inconel 601, pour que l'alliage suive les conditions de corrosion, pas seulement la température."
+      },
+      {
+        "title": "Fabriqués selon votre plan",
+        "text": "Hauteurs d'ancrage, longueurs de branches, angles de pointe, supports de tuiles et embases selon le plan de la chaudière, des tuiles ou du revêtement."
+      },
+      {
+        "title": "Documents pour chaque lot",
+        "text": "Certificats EN 10204 3.1 originaux, vérification PMI de l'alliage et rapports dimensionnels, prêts pour le contrôle à réception."
+      },
+      {
+        "title": "Livraison pour l'arrêt",
+        "text": "Les quantités sont confirmées d'après le périmètre de l'arrêt et emballées par zone, pour que les ancrages soient sur site avant l'arrêt de la ligne."
+      }
+    ],
+    "allAnchors": "Tous les ancrages réfractaires",
+    "relatedCement": "Ancrages réfractaires pour cimenteries et usines à chaux",
+    "relatedOilGas": "Ancrages réfractaires pour le pétrole et le gaz",
+    "relatedSteel": "Ancrages réfractaires pour la sidérurgie",
+    "relatedPower": "Ancrages réfractaires pour la production d'énergie",
+    "countriesTitle": "Marchés de la valorisation énergétique que nous desservons",
+    "countriesText": "Pages pays avec unités locales, routes d'expédition et documents :",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Quels ancrages réfractaires sont utilisés dans les chaudières à grille des UVE ?",
+        "a": "Les parois latérales de grille et les parois du foyer utilisent des ancrages en V dans un béton dense ou au carbure de silicium, généralement en AISI 310, 253MA ou en alliage de nickel lorsque l'attaque par les chlorures est sévère. La voûte du foyer et les voûtes d'allumage et d'épuisement utilisent des ancrages en Y pour tenir le béton en voûte, car une défaillance de la voûte fait tomber le réfractaire sur la grille. Le béton des parois tubulaires du bas du foyer et du premier parcours est tenu par des ancrages plats ou des goujons soudés sur les tubes et les ailettes, et les tuiles en carbure de silicium sont accrochées à des supports soudés par goujonnage, comme les connecteurs. Les trémies de cendres et les gaines utilisent des ancrages en V en AISI 304."
+      },
+      {
+        "q": "Pourquoi la corrosion est-elle si sévère dans les chaudières d'UVE ?",
+        "a": "Les déchets contiennent du PVC, composé de chlore pour plus de la moitié de sa masse, ainsi que du sel, du soufre, des métaux alcalins et des métaux lourds. La combustion les transforme en chlorure d'hydrogène, en dépôts de chlorures et de sulfates et en sels à bas point de fusion qui attaquent tubes et réfractaires, et les chlorures pénètrent par les joints jusqu'aux ancrages. Le dioxyde de soufre, en réagissant avec les dépôts de chlorures, libère du chlore directement à la surface des tubes. C'est pourquoi les chaudières d'UVE fonctionnent généralement à des conditions de vapeur plus basses que les centrales au charbon, couramment autour de 400 °C et 40 bar, et pourquoi les alliages d'ancrage sont choisis en fonction de la corrosion autant que de la température."
+      },
+      {
+        "q": "Fournissez-vous des ancrages pour les systèmes de tuiles en carbure de silicium et le rechargement Inconel 625 ?",
+        "a": "Pour les systèmes de tuiles en carbure de silicium, nous fournissons des connecteurs soudés par goujonnage qui supportent les tuiles, fabriqués selon le plan du fournisseur de tuiles ; les tuiles et la conception du système viennent du fournisseur de tuiles. Le rechargement Inconel 625 est une autre technologie : une couche d'alliage de nickel soudée directement sur les tubes, qui remplace le réfractaire là où elle est appliquée ; il ne nécessite donc pas d'ancrages et n'est pas notre produit. Le rechargement réduit la surface revêtue, mais les voûtes de foyer, les parois latérales de grille, les ouvertures, les revêtements de four et les gaines ont toujours besoin de réfractaires ancrés."
+      },
+      {
+        "q": "Quels alliages recommandez-vous pour les ancrages en UVE ?",
+        "a": "L'AISI 310 est le minimum habituel pour les ancrages du foyer, du premier parcours, du four rotatif et de la chambre de post-combustion. Le 253MA est utilisé dans les voûtes de foyer, les voûtes et les zones de four qui demandent une meilleure tenue à l'oxydation et au fluage, et les alliages de nickel comme l'Inconel 601 lorsque la spécification les exige dans des zones à forte attaque par les chlorures, comme les parois latérales de grille. L'AISI 304 convient aux gaines d'économiseur, aux caissons de filtre et aux trémies de cendres sans forte exposition aux chlorures, et l'AISI 316 est utilisé là où l'acide peut se condenser, comme dans les gaines de trempe et de laveur et les cheminées."
+      },
+      {
+        "q": "Fournissez-vous des ancrages pour les fours rotatifs d'incinération de déchets dangereux ?",
+        "a": "Oui. Dans les incinérateurs à four rotatif, la virole est généralement revêtue de briques à haute teneur en alumine ou chrome-alumine, tandis que la paroi frontale, la zone d'alimentation, la sortie, l'anneau de nez et la chambre de post-combustion fixe sont revêtus de béton dense sur ancrages. Nous fournissons des ancrages en V, en V ondulés, en Y et en H ondulés pour ces zones, généralement en AISI 310 ou 253MA, y compris pour les fours dont la virole est bétonnée. La rotation du four et l'agressivité des scories rendent la qualité de soudage et le choix de l'alliage particulièrement importants."
+      }
+    ],
+    "ctaTitle": "Vous préparez un arrêt ou une nouvelle ligne d'UVE ?",
+    "ctaText": "Envoyez vos plans d'ancrage, votre spécification de revêtement ou de tuiles ou votre nomenclature, et nous chiffrerons matière, quantités, documents et délai.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Calculateur de poids d'ancrages réfractaires | Santura",
+    "metaDescription": "Calculateur gratuit du poids des ancrages V, Y, bullhorn, H et goujons en 16 alliages. Santura, fabricant d'ancrages depuis 1980, exporte dans 25+ pays.",
+    "navLabel": "Calculateur de poids d'ancrages",
+    "breadcrumb": "Calculateur de poids",
+    "eyebrow": "Outils · Ancrages réfractaires",
+    "h1": "Calculateur de poids d'ancrages réfractaires",
+    "subheading": "Calculez le poids des ancrages réfractaires métalliques à partir du type d'ancrage, de la nuance d'alliage et des dimensions. Les résultats se mettent à jour pendant la saisie, à la pièce et pour votre quantité, en unités métriques ou impériales, pour les ancrages V, Y, Y fendu, bullhorn, V ondulé, H et les goujons.",
+    "calc": {
+      "title": "Calculateur de poids",
+      "unitSystem": "Système d'unités",
+      "metric": "Métrique (mm, kg)",
+      "imperial": "Impérial (in, lb)",
+      "anchorType": "Type d'ancrage",
+      "alloy": "Nuance d'alliage",
+      "group": {
+        "carbon": "Acier au carbone",
+        "stainless": "Aciers inoxydables",
+        "nickel": "Alliages de nickel"
+      },
+      "carbonSteel": "Acier au carbone (CS)",
+      "onRequest": "sur demande",
+      "quantity": "Quantité",
+      "pcs": "pcs",
+      "wireDia": "Diamètre du fil",
+      "wireDiaHint": "Tailles courantes : 5, 6, 8, 10 et 12 mm",
+      "width": "Largeur du feuillard",
+      "widthHint": "Largeurs courantes : 20, 25, 30 et 40 mm",
+      "thickness": "Épaisseur du feuillard",
+      "thicknessHint": "Épaisseurs courantes : 2, 3, 4, 5 et 6 mm",
+      "armLength": "Longueur de bras",
+      "armLengthHint": "Longueur de chaque bras noyé dans le réfractaire",
+      "weldLeg": "Longueur du pied de soudure",
+      "weldLegHint": "Longueur sous le pli, soudée sur la tôle",
+      "legs": "Nombre de bras",
+      "legsOption": {
+        "1": "1 (goujon)",
+        "2": "2 (type V)",
+        "3": "3 (type Y)",
+        "4": "4 (type H ou bullhorn)"
+      },
+      "results": "Résultats",
+      "unitWeight": "Poids par ancrage",
+      "totalWeight": "Total pour {qty} pcs",
+      "wireLength": "Matière par ancrage",
+      "volume": "Volume",
+      "density": "Masse volumique de l'alliage",
+      "formulaLength": "bras × nombre de bras + pied de soudure",
+      "viewProduct": "Voir la page produit {code}",
+      "disclaimer": "Les poids calculés sont théoriques, basés sur les dimensions nominales et les masses volumiques publiées. Les poids réels varient d'environ ±5 % selon le rayon de pliage, l'ondulation, le dépôt de soudure et les tolérances de fabrication. Pour des poids et prix exacts, <link>contactez Santura Engineering</link> avec votre plan."
+    },
+    "types": {
+      "vRound": "Ancrage V (fil rond)",
+      "yRound": "Ancrage Y (fil rond)",
+      "yFlat": "Ancrage Y (section plate)",
+      "splitY": "Ancrage Y fendu (section plate)",
+      "bullhorn": "Ancrage bullhorn (fil rond)",
+      "corrugatedV": "Ancrage V ondulé (fil rond)",
+      "hAnchor": "Ancrage H ondulé (section plate)",
+      "stud": "Goujon (barre ronde)",
+      "customRound": "Sur mesure, fil rond",
+      "customFlat": "Sur mesure, section plate"
+    },
+    "noscript": "Ce calculateur nécessite JavaScript. Activez-le, ou contactez-nous et nous vous enverrons les poids d'ancrages pour votre plan.",
+    "densityTitle": "Référence de masse volumique et de température des alliages",
+    "densityIntro": "Masses volumiques issues de l'ASTM et des fiches techniques des producteurs. La colonne température indique la température maximale approximative en pointe d'ancrage en service continu, d'après les recommandations publiées d'ancrage réfractaire ; la pointe est plus froide que la face chaude du revêtement.",
+    "densityCols": {
+      "grade": "Nuance",
+      "uns": "UNS",
+      "gcm3": "Masse vol. (g/cm³)",
+      "kgm3": "Masse vol. (kg/m³)",
+      "lbin3": "Masse vol. (lb/in³)",
+      "maxTemp": "Temp. max. en pointe d'ancrage"
+    },
+    "densityNote": "Un tiret signifie que les recommandations utilisées ici ne donnent pas de valeur ; demandez-nous la limite de la nuance dans vos conditions. Le 253MA est indiqué à la température maximale de service sous air annoncée par son producteur. Les nuances marquées sur demande ne sont pas des nuances standard du catalogue et sont fournies à la commande.",
+    "methodTitle": "Comment se calcule le poids d'un ancrage réfractaire",
+    "methodIntro": "Le poids d'un ancrage réfractaire métallique dépend de trois éléments : la section du fil ou du feuillard, la longueur totale de matière dans l'ancrage et la masse volumique de l'alliage. Le calculateur multiplie ces trois valeurs.",
+    "methodWireTitle": "Ancrages en fil rond (V, Y, bullhorn, V ondulé)",
+    "methodWireText": "La section d'un fil rond est π × (d/2)², où d est le diamètre du fil. La longueur de matière est la longueur de bras multipliée par le nombre de bras, plus le pied de soudure sous le pli. Poids = π × (d/2)² × (bras × nombre de bras + pied de soudure) × masse volumique.",
+    "methodFlatTitle": "Ancrages en section plate (Y plat, Y fendu, H)",
+    "methodFlatText": "Pour les ancrages découpés ou formés dans du feuillard, la section est la largeur multipliée par l'épaisseur. Poids = largeur × épaisseur × (bras × nombre de bras + pied de soudure) × masse volumique. Les ondulations ajoutent un peu de matière que ce calcul en longueur droite ne compte pas.",
+    "methodStudTitle": "Goujons",
+    "methodStudText": "Un goujon est une seule barre ronde ; le calculateur utilise donc un bras : poids = π × (d/2)² × longueur × masse volumique. Rondelles, viroles et collerettes de soudage ne sont pas incluses.",
+    "methodExample": "Exemple : un ancrage V en fil SS 304 de 6 mm avec deux bras de 75 mm et un pied de soudure de 30 mm utilise 180 mm de fil, un volume d'environ 5,09 cm³, et pèse environ 40 g. En Inconel 601, le même ancrage pèse environ 41 g.",
+    "typesTitle": "Types d'ancrages du calculateur",
+    "typesIntro": "Chaque type renvoie vers la page produit Santura avec plans, dimensions et alliages disponibles.",
+    "typeUse": {
+      "vRound": "L'ancrage le plus utilisé pour les revêtements en béton réfractaire monocouche sur les parois et les travaux généraux de fours.",
+      "yRound": "Trois bras pour une meilleure résistance à l'arrachement dans les bétons plus épais et les revêtements en plafond.",
+      "yFlat": "Ancrage Y en section plate pour les revêtements en béton plus lourds et les voûtes.",
+      "splitY": "Ancrage Y plat fendu à la base pour une surface de soudure plus large.",
+      "bullhorn": "Ancrage lourd à bras ondulés pour les revêtements épais et lourds.",
+      "corrugatedV": "Ancrage V en fil rond à bras ondulés pour une meilleure accroche dans le béton dense.",
+      "hAnchor": "Ancrage H plat ondulé pour béton dense, conçu pour le soudage manuel.",
+      "stud": "Goujons ronds pour nappes de fibre céramique, isolation et béton léger."
+    },
+    "relatedTitle": "Guides et produits associés",
+    "related": {
+      "alloy": "Guide de comparaison des alliages",
+      "selection": "Guide de sélection des ancrages",
+      "anchors": "Tous les ancrages réfractaires",
+      "fibres": "Fibres d'acier pour bétons réfractaires",
+      "rfq": "Demander un devis"
+    },
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Comment calculer le poids d'un ancrage réfractaire ?",
+        "a": "Multipliez la section du fil ou du feuillard par la longueur totale de matière dans l'ancrage et par la masse volumique de l'alliage. Pour les ancrages en fil rond comme les types V et Y, la formule est poids = π × (d/2)² × longueur totale × masse volumique, la longueur totale étant la longueur de bras multipliée par le nombre de bras, plus le pied de soudure. Le calculateur de cette page le fait pour tous les types d'ancrages et alliages courants."
+      },
+      {
+        "q": "Quelle est la masse volumique du SS 304 utilisé pour les ancrages réfractaires ?",
+        "a": "Le SS 304 a une masse volumique de 7,93 g/cm³, soit 7 930 kg/m³ ou 0,286 lb/in³. C'est l'alliage le plus utilisé pour les ancrages réfractaires, avec une température maximale approximative en pointe d'ancrage de 816 °C (1 500 °F) en service continu."
+      },
+      {
+        "q": "Quel alliage est le plus lourd pour les ancrages réfractaires ?",
+        "a": "Parmi les nuances de ce calculateur, l'Inconel 600 (8,47 g/cm³) et l'Inconel 625 (8,44 g/cm³) sont les plus denses : le même ancrage pèse environ 7 % et 6 % de plus qu'en SS 304 (7,93 g/cm³). Le 253MA (7,80 g/cm³) et le SS 314 (7,72 g/cm³) sont les inox les plus légers de la liste."
+      },
+      {
+        "q": "Combien pèse un ancrage V ?",
+        "a": "Un ancrage V en fil SS 304 de 6 mm avec deux bras de 75 mm et un pied de soudure de 30 mm utilise 180 mm de fil et pèse environ 40 g. Un ancrage de même forme en fil de 8 mm pèse environ 72 g. Le poids dépend du diamètre du fil, de la longueur de bras, du pied de soudure et de l'alliage ; utilisez le calculateur pour vos dimensions exactes."
+      },
+      {
+        "q": "Quelle est la différence entre poids théorique et poids réel d'un ancrage ?",
+        "a": "Le poids théorique est calculé à partir des dimensions nominales et de la masse volumique publiée de l'alliage. Le poids réel peut différer d'environ ±5 % en raison des tolérances de fabrication, du rayon de pliage, des ondulations et de la soudure à la base. Pour les achats et le fret, confirmez les poids avec le fabricant."
+      }
+    ],
+    "ctaTitle": "Besoin des poids d'ancrages pour une nomenclature complète ?",
+    "ctaText": "Envoyez vos plans d'ancrages ou votre nomenclature, et nous confirmerons poids, alliages, quantités, documents et délai.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Comparatif des alliages d'ancrages réfractaires | Santura",
+    "metaDescription": "Comparez SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 et 625 pour ancrages réfractaires. Santura, fabricant depuis 1980, exporte dans 25+ pays.",
+    "navLabel": "Comparatif des alliages d'ancrages",
+    "breadcrumb": "Comparatif des alliages",
+    "eyebrow": "Guides · Ancrages réfractaires",
+    "h1": "Guide comparatif des alliages pour ancrages réfractaires",
+    "subheading": "Une comparaison côte à côte de neuf nuances d'alliage utilisées pour les ancrages réfractaires métalliques. Comparez composition chimique, masse volumique, température maximale en pointe d'ancrage, résistance à la corrosion, coût relatif et applications types pour choisir l'alliage adapté à votre revêtement.",
+    "tableTitle": "Comparer les alliages d'ancrage côte à côte",
+    "tableIntro": "Sélectionnez les nuances à comparer, puis cliquez sur une propriété pour la mettre en évidence dans le tableau. Sur petit écran, le tableau défile horizontalement avec les noms des propriétés fixés.",
+    "table": {
+      "filter": "Alliages à comparer",
+      "filterHint": "Gardez au moins deux nuances sélectionnées.",
+      "property": "Propriété",
+      "onRequest": "Sur demande",
+      "bal": "Solde",
+      "costAria": "Coût relatif {n} sur 5",
+      "rows": {
+        "uns": "Numéro UNS",
+        "cr": "Chrome, %",
+        "ni": "Nickel, %",
+        "fe": "Fer, %",
+        "mo": "Molybdène, %",
+        "c": "Carbone, % max.",
+        "other": "Autres additions, %",
+        "density": "Masse volumique, g/cm³",
+        "maxTemp": "Temp. max. en pointe d'ancrage",
+        "corrosion": "Résistance à la corrosion",
+        "cost": "Coût relatif",
+        "applications": "Applications types des ancrages"
+      },
+      "corrosion": {
+        "ss304": "Bonne résistance générale à la corrosion et à l'oxydation",
+        "ss304l": "Comme le 304, avec une meilleure résistance à la corrosion après soudage",
+        "ss310s": "Excellente résistance à l'oxydation et à la calamine",
+        "ss316": "Bonne, avec une meilleure résistance aux chlorures et à la piqûre",
+        "ss321": "Bonne ; stabilisé contre la sensibilisation",
+        "ss347": "Bonne ; stabilisé contre la sensibilisation",
+        "incoloy800": "Bonne résistance à l'oxydation et à la carburation",
+        "inconel601": "Excellente résistance à l'oxydation et à la sulfuration",
+        "inconel625": "Excellente résistance à la corrosion dans tous les milieux"
+      },
+      "applications": {
+        "ss304": "Ancrages courants pour préchauffeurs, refroidisseurs, caissons de chaudières et zones de four moins chaudes",
+        "ss304l": "Ensembles d'ancrages soudés lorsque la corrosion après soudage est un enjeu",
+        "ss310s": "Zones chaudes des fours à ciment, fours de réchauffage sidérurgiques, fours de procédé et incinérateurs",
+        "ss316": "Gaines, cheminées et unités de procédé avec chlorures ou condensation acide",
+        "ss321": "Ensembles soudés en chauffage cyclique, comme les fours de raffinerie et les gaines de centrales",
+        "ss347": "Ensembles soudés en centrales et pétrochimie exigeant une meilleure tenue au fluage",
+        "incoloy800": "Fours pétrochimiques, reformeurs et autres atmosphères carburantes",
+        "inconel601": "Les zones d'ancrage les plus chaudes des fours à ciment, fours sidérurgiques et incinérateurs",
+        "inconel625": "Chlorures combinés à une haute température, comme dans les UVE"
+      },
+      "note": "Compositions en % massique : ASTM A240 pour les inox et fiches techniques des producteurs pour les alliages de nickel. Les valeurs uniques sont des maximums. Les températures maximales en pointe d'ancrage sont des limites approximatives en service continu, d'après les recommandations publiées d'ancrage réfractaire ; la pointe est plus froide que la face chaude. Le coût est uniquement relatif. Les nuances marquées sur demande ne sont pas des nuances standard du catalogue et sont fournies à la commande."
+    },
+    "chooseTitle": "Comment choisir l'alliage adapté aux ancrages réfractaires",
+    "chooseIntro": "Partez de la température en pointe d'ancrage, que le concepteur du revêtement calcule à partir de la température de face chaude et de la composition du revêtement. Vérifiez ensuite l'atmosphère et tout condensat corrosif, puis choisissez la nuance la plus économique qui satisfait les deux.",
+    "byTempTitle": "Selon la température",
+    "byTemp": [
+      "Jusqu'à 816 °C (1 500 °F) : le SS 304 est le choix le plus économique ; le SS 304L convient aux ensembles soudés, le SS 316 aux milieux chlorurés, le SS 321 ou SS 347 au service cyclique et l'Incoloy 800 aux atmosphères carburantes.",
+      "Jusqu'à 871 °C (1 600 °F) : SS 309S.",
+      "Jusqu'à 927 °C (1 700 °F) : SS 310S.",
+      "Jusqu'à 982 °C (1 800 °F) : Inconel 625.",
+      "Jusqu'à 1 093 °C (2 000 °F) : Inconel 601.",
+      "Le 253MA, absent du tableau comparatif, est donné par son producteur pour un service sous air jusqu'à 1 150 °C et sert d'alternative moins coûteuse aux alliages de nickel dans certains services oxydants."
+    ],
+    "byEnvTitle": "Selon l'environnement",
+    "byEnv": [
+      "Atmosphères oxydantes courantes : SS 304 ou SS 304L.",
+      "Chlorures ou condensation acide : SS 316 ou Inconel 625.",
+      "Atmosphères sulfurantes : Inconel 601.",
+      "Atmosphères carburantes : Incoloy 800.",
+      "Haute température combinée à la corrosion : Inconel 625."
+    ],
+    "byCostTitle": "Selon le coût",
+    "byCost": [
+      "La plupart des applications : SS 304.",
+      "Température plus élevée ou meilleure résistance à la corrosion : SS 310S ou SS 316.",
+      "Conditions sévères : Inconel 601 ou Inconel 625."
+    ],
+    "profilesTitle": "Profils des alliages",
+    "profiles": {
+      "ss304": {
+        "text": "La nuance standard des ancrages réfractaires. Le SS 304 offre une bonne résistance à l'oxydation jusqu'à une température en pointe d'ancrage d'environ 816 °C, au coût le plus bas des inox austénitiques, et se forme facilement en ancrages de formes complexes.",
+        "points": [
+          "Nuance austénitique la plus économique",
+          "Bonne aptitude au formage et au soudage",
+          "Pour préchauffeurs, refroidisseurs, caissons de chaudières et zones de four moins chaudes"
+        ]
+      },
+      "ss304l": {
+        "text": "La version bas carbone du 304. Sa limite de carbone de 0,03 % au lieu de 0,08 % réduit la sensibilisation et le risque de corrosion intergranulaire dans la zone affectée thermiquement après soudage.",
+        "points": [
+          "Moindre risque de corrosion après soudage",
+          "Même limite de température que le SS 304",
+          "Pour ensembles soudés exposés à un condensat corrosif"
+        ]
+      },
+      "ss310s": {
+        "text": "Une nuance à haute teneur en chrome et en nickel pour températures élevées. Avec 24–26 % de chrome et 19–22 % de nickel, elle résiste à l'oxydation et à la calamine jusqu'à une température en pointe d'ancrage d'environ 927 °C.",
+        "points": [
+          "La nuance inox habituelle des zones chaudes",
+          "Excellente résistance à la calamine",
+          "Pour fours à ciment, fours de réchauffage, fours de procédé et incinérateurs"
+        ]
+      },
+      "ss316": {
+        "text": "Une nuance au molybdène (2–3 % Mo) plus résistante aux chlorures et à la piqûre que le 304. Sa limite de température est la même que celle du 304 : on la choisit pour la corrosion, pas pour la chaleur.",
+        "points": [
+          "Meilleure résistance aux chlorures et à la piqûre que le SS 304",
+          "Même limite de 816 °C que le SS 304",
+          "Là où de l'acide condense dans les gaines, cheminées et unités de procédé"
+        ]
+      },
+      "ss321": {
+        "text": "Une nuance stabilisée au titane. Le titane fixe le carbone, de sorte que des carbures de chrome ne se forment pas aux joints de grains lors du soudage ou en service dans la plage de sensibilisation d'environ 425–860 °C.",
+        "points": [
+          "Adapté au chauffage cyclique",
+          "Résiste à la sensibilisation entre 425 et 860 °C",
+          "Pour ensembles soudés de fours de raffinerie et gaines de centrales"
+        ]
+      },
+      "ss347": {
+        "text": "Une nuance stabilisée au niobium, proche du 321 mais stabilisée au niobium plutôt qu'au titane, avec une meilleure tenue au fluage à température élevée.",
+        "points": [
+          "Meilleure tenue au fluage que le SS 321",
+          "Résiste à la sensibilisation",
+          "Pour ensembles soudés en centrales et pétrochimie"
+        ]
+      },
+      "incoloy800": {
+        "text": "Un alliage nickel-fer-chrome à 30–35 % de nickel et 19–23 % de chrome. Il résiste à la carburation et à l'oxydation et conserve une structure stable lors de longs services à haute température.",
+        "points": [
+          "Excellente résistance à la carburation",
+          "Bonnes propriétés de fluage et de rupture",
+          "Pour fours pétrochimiques, reformeurs et fours de vapocraquage"
+        ]
+      },
+      "inconel601": {
+        "text": "Un alliage à forte teneur en nickel (58 % minimum) avec ajout d'aluminium pour résister à l'oxydation à très haute température. Sa limite en pointe d'ancrage d'environ 1 093 °C est la plus élevée des nuances de ce comparatif.",
+        "points": [
+          "Limite en pointe la plus élevée de ce comparatif",
+          "Excellente résistance à la sulfuration",
+          "Pour les zones les plus chaudes des fours à ciment, fours sidérurgiques et incinérateurs"
+        ]
+      },
+      "inconel625": {
+        "text": "Un alliage nickel-chrome-molybdène-niobium offrant la meilleure résistance générale à la corrosion des nuances présentées. Il associe haute résistance mécanique et tenue à la piqûre, à la corrosion caverneuse et à la corrosion sous contrainte.",
+        "points": [
+          "Meilleure résistance générale à la corrosion de ce comparatif",
+          "Performant face aux chlorures combinés à la haute température",
+          "Pour les UVE et la désulfuration des fumées"
+        ]
+      }
+    },
+    "industriesLabel": "Industries :",
+    "catalogueLink": "Ancrages dans cet alliage",
+    "onRequestLink": "Demander des ancrages dans cet alliage",
+    "onRequestNote": "Fourni sur demande",
+    "relatedTitle": "Outils et guides associés",
+    "related": {
+      "calculator": "Calculateur de poids d'ancrages",
+      "selection": "Guide de sélection des ancrages",
+      "anchors": "Tous les ancrages réfractaires",
+      "rfq": "Demander un devis"
+    },
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Quel est le meilleur alliage pour les ancrages réfractaires ?",
+        "a": "Le SS 304 est l'alliage le plus utilisé pour les ancrages réfractaires et convient jusqu'à une température en pointe d'ancrage d'environ 816 °C (1 500 °F). Pour des températures plus élevées, on utilise le SS 310S jusqu'à environ 927 °C et l'Inconel 601 jusqu'à environ 1 093 °C. En présence de chlorures ou de condensat acide, on choisit le SS 316 ou l'Inconel 625. Le meilleur alliage est le plus économique qui satisfait à la fois la température et l'atmosphère."
+      },
+      {
+        "q": "Quelle est la température maximale des ancrages réfractaires en SS 304 ?",
+        "a": "La température maximale approximative en pointe d'ancrage pour le SS 304 en service continu est de 816 °C (1 500 °F). Au-delà, l'alliage s'oxyde plus vite et perd de sa résistance. Pour des pointes plus chaudes, envisagez le SS 310S (environ 927 °C), l'Inconel 625 (environ 982 °C) ou l'Inconel 601 (environ 1 093 °C)."
+      },
+      {
+        "q": "Quelle est la différence entre le SS 304 et le SS 310S pour les ancrages réfractaires ?",
+        "a": "Le SS 310S contient plus de chrome (24–26 % contre 18–20 %) et plus de nickel (19–22 % contre 8–10,5 %) que le SS 304. Il offre ainsi une meilleure résistance à l'oxydation et une température maximale en pointe plus élevée, environ 927 °C contre 816 °C. Il coûte plus cher et s'utilise donc là où la température l'exige, comme dans les fours à ciment et les fours de réchauffage sidérurgiques."
+      },
+      {
+        "q": "Quand utiliser l'Inconel 601 plutôt que des ancrages en inox ?",
+        "a": "Utilisez l'Inconel 601 lorsque la température en pointe d'ancrage dépasse la limite du SS 310S, environ 927 °C, ou dans les atmosphères sulfurantes qui attaquent les inox. Les applications types sont les zones les plus chaudes des fours à ciment, comme l'anneau de sortie et la zone du brûleur. Le 253MA, un inox donné par son producteur pour un service sous air jusqu'à 1 150 °C, est une alternative moins coûteuse dans certains services oxydants ; le calcul thermique du concepteur du revêtement doit trancher."
+      },
+      {
+        "q": "Le SS 316 est-il meilleur que le SS 304 pour les ancrages réfractaires ?",
+        "a": "Le SS 316 n'est meilleur que le SS 304 que si les chlorures, la condensation acide ou la piqûre représentent un risque, grâce à ses 2–3 % de molybdène. Pour l'oxydation à haute température, les deux nuances ont la même limite d'environ 816 °C. Le SS 316 coûte plus cher ; le SS 304 est donc préféré sauf en cas de corrosion par chlorures ou acides."
+      }
+    ],
+    "ctaTitle": "Vous ne savez pas quel alliage choisir pour votre revêtement ?",
+    "ctaText": "Envoyez la température de face chaude, la composition du revêtement et l'atmosphère ; nous recommanderons une nuance et chiffrerons les ancrages avec certificats EN 10204 3.1 et rapports PMI.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Guide de sélection des ancrages réfractaires | Santura",
+    "metaDescription": "Choisir l'ancrage réfractaire selon l'application, la température et le revêtement : V, Y, H, bullhorn, goujons, briques. Santura, depuis 1980, 25+ pays.",
+    "navLabel": "Guide de sélection des ancrages",
+    "breadcrumb": "Sélection des ancrages",
+    "eyebrow": "Guides · Ancrages réfractaires",
+    "h1": "Guide de sélection des ancrages réfractaires",
+    "subheading": "Répondez à quatre questions sur votre application pour obtenir une recommandation de type d'ancrage, de nuance d'alliage, de hauteur et d'entraxe. Le guide couvre les ancrages V, Y, H ondulés, bullhorn, goujons, mobiles, pour parois tubulaires et pour briques, pour revêtements en béton, bicouches, en fibre céramique et en briques.",
+    "wizardTitle": "Trouver le bon ancrage",
+    "wizard": {
+      "stepOf": "Question {n} sur {total}",
+      "back": "Retour",
+      "startOver": "Recommencer",
+      "q": {
+        "app": "Quel type d'équipement faut-il ancrer ?",
+        "temp": "Quelle est la température maximale de face chaude ?",
+        "lining": "Quel type de revêtement réfractaire ?",
+        "thick": "Quelle est l'épaisseur totale du revêtement ?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Four (parois et voûte)",
+          "boiler": "Chaudière ou échangeur",
+          "ladle": "Poche, répartiteur ou cuve",
+          "duct": "Gaine, carneau ou cheminée",
+          "rotaryKiln": "Four rotatif",
+          "fibre": "Isolation en fibre céramique"
+        },
+        "temp": {
+          "t800": "Jusqu'à 800 °C (1 472 °F)",
+          "t1000": "800–1 000 °C (1 472–1 832 °F)",
+          "t1200": "1 000–1 200 °C (1 832–2 192 °F)",
+          "t1400": "1 200–1 400 °C (2 192–2 552 °F)",
+          "t1400plus": "Au-delà de 1 400 °C (2 552 °F)"
+        },
+        "lining": {
+          "castable": "Béton ou gunite (monocouche)",
+          "twoComponent": "Béton avec couche isolante (bicouche)",
+          "plastic": "Plastique ou pisé",
+          "fibre": "Nappes ou modules en fibre céramique",
+          "brick": "Revêtement en briques"
+        },
+        "thick": {
+          "lt50": "Moins de 50 mm (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "Plus de 300 mm (12 in)"
+        }
+      },
+      "resultTitle": "Système d'ancrage recommandé",
+      "primary": "Recommandation principale",
+      "alternative": "Alternative",
+      "whenToUse": "Quand l'utiliser :",
+      "alloy": "Alliage",
+      "maxTip": "pointe max. environ {c} °C",
+      "height": "Hauteur d'ancrage",
+      "heightValue": "Pour un revêtement de {t} mm : {range} mm",
+      "heightThin": "Gardez la pointe à au moins 25 mm de la face chaude ; consultez-nous pour les revêtements minces",
+      "spacing": "Entraxe (maillage carré)",
+      "walls": "Parois",
+      "roof": "Voûte",
+      "spacingValue": "{mm} mm, environ {n} ancrages par m²",
+      "spacingNone": "non couvert par le tableau standard ; consultez-nous",
+      "calcWeight": "Calculer le poids des ancrages",
+      "notes": "Remarques",
+      "contact": "Demander une consultation technique",
+      "types": {
+        "v": "Ancrage V",
+        "y": "Ancrage Y",
+        "h": "Ancrage H ondulé",
+        "bullhorn": "Ancrage bullhorn",
+        "stud": "Goujons pour fibre et goujons filetés",
+        "brick": "Agrafes, consoles et griffes pour briques",
+        "tieBack": "Ancrages de retenue",
+        "moveable": "Ancrages mobiles",
+        "strip": "Ancrages en feuillard ondulé"
+      },
+      "reasons": {
+        "tieBack": "pour retenir une paroi en briques contre la tôle.",
+        "moveable": "là où les mouvements de la tôle et les cycles thermiques fissureraient un revêtement ancré de façon rigide.",
+        "yMedium": "pour les revêtements d'épaisseur moyenne et les voûtes de cuves.",
+        "yRoof": "dans les plafonds de gaines et autres zones en surplomb, où trois bras retiennent le revêtement contre la gravité.",
+        "hDense": "dans le béton dense qui demande un accrochage mécanique supplémentaire ; conçu pour le soudage manuel.",
+        "bullhornThick": "pour les revêtements très épais et lourds.",
+        "stripTube": "pour le béton sur parois tubulaires de chaudières ; conçu pour le soudage au pistolet sur les tubes."
+      },
+      "noteText": {
+        "tip1200": "À cette température de face chaude, le SS 310S suffit généralement car la pointe est plus froide ; si la température calculée en pointe dépasse environ 927 °C, utilisez l'Inconel 601.",
+        "tipHigh": "À cette température de face chaude, la température en pointe d'ancrage doit être vérifiée par calcul thermique ; l'Inconel 601 est limité à environ 1 093 °C en pointe.",
+        "fibre": "Les goujons retiennent nappes et modules avec rondelles ou clips ; le maillage suit le calepinage du fournisseur de fibre et le poids des nappes.",
+        "brick": "Le type et le maillage des ancrages pour briques dépendent du format des briques et de la conception de la paroi.",
+        "kiln": "Les fours rotatifs demandent généralement au moins du SS 310S. Les pointes sont souvent revêtues, par exemple de bitume ou de capuchons plastiques, pour absorber la dilatation.",
+        "ladle": "Les tôles de poches et de cuves restent à température modérée ; le SS 304 ou le SS 310S suffit donc généralement à l'ancrage.",
+        "duct": "Ancrages V sur les parois et Y en plafond. Là où de l'acide peut condenser, choisissez le SS 316.",
+        "plastic": "Les plastiques et pisés sont ici ancrés comme des bétons ; confirmez le type d'ancrage avec le fournisseur du revêtement.",
+        "twoComponent": "Les ancrages traversent la couche isolante et pénètrent de 75–85 % dans la couche dense.",
+        "roofY": "Ancrages Y en voûte et dans les autres zones en surplomb.",
+        "boiler": "Les revêtements de tôle et de caisson suivent les règles des bétons ; les parois tubulaires reçoivent des ancrages soudés aux tubes selon la spécification du chaudiériste.",
+        "alloy": "L'alliage est basé sur la température de face chaude, à titre prudent ; la nuance finale dépend de la température en pointe issue du calcul thermique du concepteur du revêtement.",
+        "consult": "Pour des spécifications exactes, envoyez-nous la conception de votre revêtement pour une consultation technique."
+      }
+    },
+    "typesTitle": "Les types d'ancrages en un coup d'œil",
+    "typesIntro": "Toutes les familles d'ancrages Santura, avec leur meilleur usage. Chaque carte renvoie aux pages produits avec plans, dimensions et alliages.",
+    "typeCards": {
+      "v": {
+        "name": "Ancrages V",
+        "text": "Ancrage en fil rond à deux bras en V. L'ancrage réfractaire le plus utilisé, pour béton monocouche sur parois et travaux généraux de fours."
+      },
+      "yRound": {
+        "name": "Ancrages Y ronds",
+        "text": "Ancrage en fil rond avec une tige et deux bras. Meilleure résistance à l'arrachement pour bétons plus épais et revêtements en surplomb."
+      },
+      "yFlat": {
+        "name": "Ancrages Y plats",
+        "text": "Ancrages Y en section plate pour béton épais de plus de 150 mm, voûtes et revêtements bicouches."
+      },
+      "splitY": {
+        "name": "Ancrages Y fendus",
+        "text": "Ancrage Y plat fendu à la base pour une surface de soudure plus large dans les bétons lourds."
+      },
+      "corrugatedV": {
+        "name": "Ancrages V ondulés",
+        "text": "Ancrage V à bras ondulés qui accrochent le béton dense et résistent à l'arrachement sous chocs et cycles thermiques."
+      },
+      "h": {
+        "name": "Ancrages H ondulés",
+        "text": "Ancrage plat ondulé pour béton dense demandant un accrochage mécanique supplémentaire ; conçu pour le soudage manuel."
+      },
+      "bullhorn": {
+        "name": "Ancrages bullhorn",
+        "text": "Ancrage lourd à bras ondulés pour revêtements très épais et lourds, comme dans les poches et les cuves."
+      },
+      "strip": {
+        "name": "Ancrages en feuillard ondulé",
+        "text": "Ancrages plats en feuillard, soudés au pistolet sur les parois tubulaires de chaudières sous béton dense."
+      },
+      "moveable": {
+        "name": "Ancrages mobiles",
+        "text": "Ancrages qui autorisent un mouvement entre tôle et revêtement, pour fours rotatifs et équipements à forts cycles thermiques."
+      },
+      "studs": {
+        "name": "Goujons",
+        "text": "Goujons pour fibre, goujons filetés et goujons fendus pour nappes et modules en fibre céramique, isolation et béton léger."
+      },
+      "brick": {
+        "name": "Ancrages pour briques",
+        "text": "Agrafes, consoles, griffes, clips ciseaux et ancrages de retenue pour fixer les revêtements en briques au caisson."
+      },
+      "other": {
+        "name": "Autres ancrages",
+        "text": "Ancrages en section plate, polyvalents, à double broche, vissés et divers, ainsi que connecteurs de cisaillement, pour des conceptions de revêtement particulières."
+      }
+    },
+    "allAnchors": "Tous les ancrages réfractaires",
+    "sizingTitle": "Hauteur et entraxe des ancrages",
+    "sizingIntro": "La hauteur et l'entraxe des ancrages déterminent la bonne tenue du revêtement. Voici les règles standard pour les revêtements en béton ; le concepteur peut les adapter au matériau, à la forme de l'équipement et aux conditions d'exploitation.",
+    "sizingRules": [
+      "La hauteur d'ancrage est de 75–85 % de l'épaisseur du revêtement principal.",
+      "La pointe doit se trouver à au moins 25 mm (1 in) de la face chaude, pour ne pas surchauffer.",
+      "Pour les revêtements de plus de 175 mm (7 in), gardez la pointe à 50 mm (2 in) au plus de la face chaude, pour que la partie extérieure du revêtement reste soutenue."
+    ],
+    "diagram": {
+      "hotFace": "Face chaude",
+      "shell": "Tôle acier",
+      "lining": "Épaisseur du revêtement",
+      "height": "Hauteur d'ancrage 75–85 %",
+      "tip": "Pointe à 25 mm min. de la face chaude"
+    },
+    "spacingTitle": "Entraxes d'ancrage recommandés",
+    "spacingCols": {
+      "location": "Zone",
+      "thickness": "Épaisseur du revêtement",
+      "spacing": "Entraxe",
+      "perM2": "Ancrages par m²"
+    },
+    "locations": {
+      "walls": "Parois",
+      "roof": "Voûte",
+      "floor": "Sole"
+    },
+    "spacingNote": "Maillage carré ; nombre d'ancrages par m² arrondi. Les voûtes demandent un entraxe plus serré que les parois car le revêtement est suspendu aux ancrages ; les soles admettent un entraxe plus large.",
+    "alloyTitle": "Choisir l'alliage",
+    "alloyIntro": "L'alliage se choisit selon la température en pointe d'ancrage et l'atmosphère. Températures maximales approximatives en pointe en service continu :",
+    "alloyList": [
+      "Jusqu'à 816 °C (1 500 °F) : SS 304, la nuance la plus économique ; SS 316 en présence de chlorures ou de condensat acide.",
+      "Jusqu'à 927 °C (1 700 °F) : SS 310S.",
+      "Jusqu'à 1 093 °C (2 000 °F) : Inconel 601.",
+      "Chlorures à haute température : Inconel 625, fourni sur demande."
+    ],
+    "alloyLink": "Comparatif complet des alliages",
+    "relatedTitle": "Outils et industries associés",
+    "related": {
+      "calculator": "Calculateur de poids d'ancrages",
+      "alloy": "Guide de comparaison des alliages",
+      "fibres": "Fibres d'acier pour bétons réfractaires",
+      "rfq": "Demander un devis"
+    },
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Comment choisir le bon type d'ancrage réfractaire ?",
+        "a": "Choisissez selon quatre critères : l'équipement, la température maximale, le type de revêtement et son épaisseur. Pour un béton monocouche jusqu'à 150 mm, les ancrages V sont le choix standard. Pour des bétons plus épais, les ancrages Y offrent un meilleur maintien. Les ancrages H ondulés conviennent au béton dense, les bullhorn aux revêtements lourds des poches et cuves, les goujons retiennent l'isolation en fibre céramique, et les agrafes et griffes ancrent les revêtements en briques."
+      },
+      {
+        "q": "Quelle est la différence entre ancrages V et ancrages Y ?",
+        "a": "Les ancrages V ont deux bras pliés en V et sont le type le plus courant pour les revêtements en béton standard. Les ancrages Y ont une tige et deux bras, ce qui donne une meilleure résistance à l'arrachement ; ils sont donc préférés pour les revêtements de plus de 150 mm, les voûtes et autres zones en surplomb, et les revêtements bicouches."
+      },
+      {
+        "q": "Comment déterminer la hauteur d'un ancrage réfractaire ?",
+        "a": "La hauteur d'ancrage doit être de 75–85 % de l'épaisseur du revêtement principal. La pointe doit se trouver à au moins 25 mm (1 in) de la face chaude pour ne pas surchauffer. Pour les revêtements de plus de 175 mm, gardez la pointe à 50 mm au plus de la face chaude, afin que la partie extérieure du revêtement reste soutenue."
+      },
+      {
+        "q": "Quel entraxe d'ancrage utiliser pour les revêtements réfractaires ?",
+        "a": "L'entraxe dépend de l'épaisseur du revêtement et de la zone. Pour les parois : 150 mm pour 50–100 mm de revêtement, 225 mm pour 100–200 mm et 300 mm pour 200–300 mm. Les voûtes demandent un entraxe plus serré : 175 mm pour 100–200 mm et 250 mm au-delà de 200 mm. Les soles admettent un entraxe plus large, de 300 à 500 mm selon l'épaisseur."
+      },
+      {
+        "q": "Quel type d'ancrage convient le mieux à l'isolation en fibre céramique ?",
+        "a": "Les goujons sont le choix standard pour les nappes et modules en fibre céramique. Ils sont soudés sur la tôle, la fibre y est embrochée puis retenue par des rondelles ou des clips. L'alliage dépend de la température au goujon : SS 304 jusqu'à environ 816 °C, SS 310S jusqu'à environ 927 °C et Inconel 601 au-delà."
+      }
+    ],
+    "ctaTitle": "Voulez-vous que nous vérifiions votre conception d'ancrage ?",
+    "ctaText": "Envoyez la conception du revêtement, les températures et les plans ; nous recommanderons type d'ancrage, alliage et maillage, et chiffrerons avec certificats EN 10204 3.1 et rapports PMI.",
+    "ctaRfq": "Demander un devis",
+    "ctaContact": "Contacter notre équipe"
   },
   "swPage": {
     "metaTitle": "Soudage de goujons pour ancrages réfractaires | Santura Engineering",

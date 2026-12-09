@@ -145,6 +145,10 @@
     "names": {
       "AE": "Birleşik Arap Emirlikleri",
       "SA": "Suudi Arabistan",
+      "KW": "Kuveyt",
+      "QA": "Katar",
+      "OM": "Umman",
+      "BH": "Bahreyn",
       "DE": "Almanya",
       "TR": "Türkiye",
       "BR": "Brezilya",
@@ -156,7 +160,13 @@
       "ES": "İspanya",
       "MX": "Meksika",
       "GB": "Birleşik Krallık",
-      "CA": "Kanada"
+      "CA": "Kanada",
+      "US": "ABD",
+      "AT": "Avusturya",
+      "CZ": "Çekya",
+      "SE": "İsveç",
+      "NO": "Norveç",
+      "FI": "Finlandiya"
     },
     "languages": {
       "en": "İngilizce",
@@ -212,6 +222,7 @@
   },
   "productPage": {
     "metaTitle": "{title} | Santura Engineering",
+    "metaTitleShort": "{title} | Santura",
     "metaDescription": {
       "anchor": "{lining} için {title}. Mumbai, Hindistan'daki refrakter ankraj üreticisi Santura Engineering tarafından çizime göre üretilir.",
       "fibre": "Refrakter takviyesi için {title}; Mumbai, Hindistan'daki refrakter ankraj ve çelik lif üreticisi Santura Engineering'den.",
@@ -235,7 +246,6 @@
       "ceramic": "Seramik"
     },
     "description": "Açıklama",
-    "technicalEnglish": "Teknik açıklamalar İngilizce olarak sunulmaktadır.",
     "alloys": "Mevcut alaşımlar",
     "grade": "Sınıf",
     "forms": {
@@ -302,7 +312,10 @@
     "referencesTitle": "Avrupa'da doğrulanmış referanslar",
     "referencesNote": "Çimento fabrikası tedariki her müşteri tarafından onaylanmıştır.",
     "clientNoteConfirmed": "Tedarik müşteri tarafından onaylanmıştır.",
-    "qualityTitle": "Kalite onayları"
+    "qualityTitle": "Kalite onayları",
+    "faqTitle": "Sıkça sorulan sorular",
+    "alsoSuppliedTitle": "{country} için ayrıca tedarik ettiklerimiz",
+    "nearbyTitle": "Yakın pazarlar"
   },
   "contactPage": {
     "metaTitle": "İletişim Santura Engineering | Refrakter Ankraj Üreticisi, Mumbai",
@@ -1239,6 +1252,2302 @@
         "a": "Ölçülen element yüzdelerini içeren bir PMI raporu, şartnameye göre alaşım kalitesi teyidi ve döküm numarasıyla orijinal malzeme sertifikasına kadar izlenebilirlik."
       }
     ]
+  },
+  "cementPage": {
+    "metaTitle": "Çimento ve Kireç için Refrakter Ankrajlar | Santura",
+    "metaDescription": "1980'den beri çimento fırınları, ön ısıtıcılar, kalsinatörler ve soğutucular için V, Y ve oluklu refrakter ankrajlar, çoğunlukla AISI 310. 25+ ülke.",
+    "navLabel": "Çimento ve kireç sanayisi",
+    "breadcrumb": "Çimento ve kireç",
+    "eyebrow": "Sektörler · Çimento ve kireç",
+    "h1": "Çimento Döner Fırınları, Ön Isıtıcı Kuleleri, Soğutucular ve Kalsinatörler için Refrakter Ankrajlar",
+    "subheading": "Çimento fabrikaları ön ısıtıcı siklonlarından fırın başlığına ve klinker soğutucusuna kadar ankrajlı dökülebilir refrakter astarlar kullanır. Çimento ve kireç tesisleri için V, Y, oluklu ankrajlar ve tuğla destekleri üretiyoruz; çoğunlukla AISI 310'dan, EN 10204 3.1 sertifikalı olarak ve 1980'den beri 25'ten fazla ülkeye ihracatla.",
+    "ctaHero": "Çimento tesisi ankrajları için teklif isteyin",
+    "whyTitle": "Çimento fabrikaları neden refrakter ankraja ihtiyaç duyar",
+    "why": [
+      "Çimento döner fırını, genellikle 50–100 m uzunluğunda ve 4–6 m çapında dönen bir çelik borudur; farin burada yaklaşık 1.450 °C'ye varan malzeme sıcaklıklarında klinkere pişirilir. Fırından önce bir siklon kulesi ve kalsinatör farini ısıtıp kalsine eder; fırından sonra ızgaralı soğutucu klinkerin ısısını geri kazanır. Bu ekipmanların her biri, çelik gövdeyi koruyan ve ısıyı proseste tutan refrakter bir astarla kaplıdır.",
+      "Tuğla astarlar kendi geometrileriyle yerinde durur, monolitik dökülebilir refrakterler ise durmaz: gövde sacına kaynatılan metal ankrajlarla gövdeye bağlanırlar. Dökülebilir refrakter, şeklin karmaşık olduğu veya montaj süresinin önemli olduğu her yerde kullanılır: siklonlar, kalsinatörler, yükselen ve tersiyer hava kanalları, fırın girişi ve çıkışı, fırın başlığı, soğutucu duvarları ve tavanı. Lastik, atıktan türetilmiş yakıt ve biyokütle gibi alternatif yakıtlar, özellikle kalsinatörde ve alt siklonlarda bu astarlar üzerindeki kimyasal yükü artırır.",
+      "Bir astar çöktüğünde gövde aşırı ısınır, bu da fırında veya kasada sıcak noktalar olarak görülür ve tesis genellikle durmak zorunda kalır. Ankraj tasarımı, alaşımı, aralığı ve montajı, refrakter mühendislerinin bir hasardan sonra ilk kontrol ettiği konular arasındadır; bu nedenle çimento tesisi şartnameleri bunları ayrıntılı olarak tanımlar."
+    ],
+    "zonesTitle": "Bir çimento fabrikasında ankrajların kullanıldığı yerler",
+    "zonesIntro": "Ekipman bölgesine göre tipik koşullar. Sıcaklıklar bölgedeki yaklaşık gaz veya malzeme sıcaklıklarıdır ve fırın tasarımına, yakıta ve üretim hızına göre değişir; astarın içindeki ankraj ucundaki sıcaklık çok daha düşüktür. Nihai ankraj tasarımı, refrakter tedarikçisinin astar şartnamesine göre belirlenir.",
+    "labels": {
+      "temp": "Tipik sıcaklık",
+      "lining": "Astar",
+      "stress": "Ana zorlanmalar",
+      "anchor": "Ankraj tipleri",
+      "alloy": "Yaygın alaşım",
+      "notes": "Notlar"
+    },
+    "zones": [
+      {
+        "name": "Ön ısıtıcı kulesi (siklon kademeleri 1–5)",
+        "temp": "Yaklaşık 300–900 °C, üst kademeden alt kademeye doğru artar",
+        "lining": "Dökülebilir refrakterler: üst siklonlarda şamot, aşağıda yüksek alüminalı ve alkaliye dayanıklı kaliteler",
+        "stress": "Farinden kaynaklı aşınma, alkali ve kükürt saldırısı, ısıl çevrimler",
+        "anchor": "Siklon duvarlarında V-ankrajlar; siklon tavanlarında ve diğer tavan bölgelerinde Y-ankrajlar",
+        "alloy": "Daha serin üst kademelerde AISI 304; alt kademelerde ve alkali yoğun bölgelerde AISI 310",
+        "notes": "Siklon tavanları, ankrajların dökülebilir malzemenin ağırlığını taşıdığı tavan uygulamalarıdır; bu yüzden ankraj şekli ve aralığı kritiktir. Aralık astar tasarımıyla belirlenir ve genellikle 200–300 mm arasındadır."
+      },
+      {
+        "name": "Kalsinatör ve yükselen kanal",
+        "temp": "Yaklaşık 850–1.100 °C",
+        "lining": "Yüksek alüminalı dökülebilirler, çoğu zaman alkaliye dayanıklı veya silisyum karbür katkılı",
+        "stress": "Alternatif yakıtlarla artan alkali, kükürt ve klor saldırısı; yüksek sıcaklık",
+        "anchor": "Yoğun dökülebilirler için oluklu V-ankrajlar, oluklu H-ankrajlar veya Y-ankrajlar",
+        "alloy": "AISI 310; şartname gerektirdiğinde brülörler yakınında 253MA veya daha yüksek alaşımlar",
+        "notes": "Kalsinatör, tesisin yakıtının büyük bölümünü, genellikle yaklaşık %60'ını yakar. Kalsinatörlerde ve yükselen kanallarda dökülebilir astarlar tercih edilir, çünkü duruş sırasında hızla uygulanabilirler."
+      },
+      {
+        "name": "Tersiyer hava kanalı",
+        "temp": "Yaklaşık 800–1.000 °C",
+        "lining": "Aşınmaya dayanıklı dökülebilirler",
+        "stress": "Özellikle dirseklerde ve damperlerde klinker tozundan kaynaklanan şiddetli aşınma",
+        "anchor": "Düz bölümlerde V-ankrajlar; dirsekler, damperler ve diğer aşınma bölgelerinde oluklu ankrajlar",
+        "alloy": "AISI 310",
+        "notes": "Kanal, sıcak havayı fırın başlığından veya soğutucudan kalsinatöre taşır. Klinker tozu yükü nedeniyle aşınma direnci ana seçim kriteridir."
+      },
+      {
+        "name": "Fırın girişi ve çıkışı",
+        "temp": "Giriş yaklaşık 900–1.100 °C; çıkış yaklaşık 1.000–1.200 °C",
+        "lining": "Giriş konisinde, çıkışta ve burun halkasında dökülebilir; fırın boyunca tuğla",
+        "stress": "Isıl çevrimler, dönme ve gövde ovalliğinden kaynaklanan mekanik zorlanma, girişte alkali saldırısı",
+        "anchor": "Dökülebilir bölümlerde V- veya Y-ankrajlar; yoğun dökülebilir burun halkası segmentlerinde ağır ankrajlar",
+        "alloy": "AISI 310",
+        "notes": "Fırında yalnızca dökülebilir astarlı bölümler metal ankraj kullanır. Tuğla astarlı geçiş ve pişirme bölgeleri ankrajlanmaz (bir sonraki bölüme bakın)."
+      },
+      {
+        "name": "Fırın başlığı ve burun halkası",
+        "temp": "Sıcak yüzde yaklaşık 1.000–1.400 °C",
+        "lining": "Yüksek alüminalı veya silisyum karbürlü dökülebilirler; bazı tasarımlarda tuğla",
+        "stress": "Isıl şok, düşen klinker ve tozdan kaynaklanan aşınma, kimyasal saldırı",
+        "anchor": "Y-ankrajlar, oluklu V- ve H-ankrajlar; duvarlar tuğla ise tuğla destekleri",
+        "alloy": "AISI 310; 253MA veya Inconel 601 gibi daha yüksek alaşımlar yalnızca şartname gerektirdiğinde",
+        "notes": "Fırın çıkışındaki başlık ve burun halkası tesisin en zorlu bölgeleri arasındadır ve genellikle prefabrik parçalarla veya özel ankraj-dökülebilir sistemlerle kaplanır."
+      },
+      {
+        "name": "Klinker soğutucusu",
+        "temp": "Sıcak bölümde yaklaşık 1.200 °C'ye kadar; soğuk bölümde yaklaşık 400 °C'nin altında",
+        "lining": "Duvarlarda ve tavanda dökülebilirler; bazı tasarımlarda tuğla veya prefabrik parçalar",
+        "stress": "Hızlı sıcaklık değişimleri, ısıl şok, klinker aşınması",
+        "anchor": "Duvarlarda V-ankrajlar; tavanda ve diğer tavan konumlarında Y-ankrajlar",
+        "alloy": "Sıcak bölümde AISI 310; soğuk bölümde AISI 304 kullanılabilir",
+        "notes": "Soğutucu tavanları sık görülen bir ankraj hasarı noktasıdır: tavan üzerinde biriken toz ve ankraj, gövde ile dökülebilir arasındaki farklı genleşme, ankraj sıcaklığını ve gerilmesini artırır. Burada doğru alaşım ve aralık en önemli konudur."
+      }
+    ],
+    "kilnTitle": "Döner fırının içinde: ankrajların kullanıldığı ve kullanılmadığı yerler",
+    "kilnIntro": "Fırın boyunun büyük kısmı tuğla ile kaplıdır. Metal ankrajlar yalnızca iki uçtaki dökülebilir bölümlerde kullanılır.",
+    "kilnCols": {
+      "zone": "Fırın bölgesi",
+      "temp": "Tipik sıcaklık",
+      "lining": "Astar",
+      "anchors": "Metal ankraj"
+    },
+    "kiln": [
+      {
+        "zone": "Giriş konisi ve giriş bölgesi",
+        "temp": "Yaklaşık 900–1.100 °C",
+        "lining": "Dökülebilir",
+        "anchors": "Evet: V- veya Y-ankrajlar"
+      },
+      {
+        "zone": "Üst geçiş bölgesi",
+        "temp": "Yaklaşık 1.100–1.300 °C",
+        "lining": "Tuğla",
+        "anchors": "Hayır"
+      },
+      {
+        "zone": "Pişirme (sinterleme) bölgesi",
+        "temp": "Malzeme yaklaşık 1.450 °C'ye kadar",
+        "lining": "Manyezit veya manyezit-spinel tuğla",
+        "anchors": "Hayır: tüm ankraj alaşımlarının sınırının üzerinde"
+      },
+      {
+        "zone": "Alt geçiş bölgesi",
+        "temp": "Yaklaşık 1.100–1.350 °C",
+        "lining": "Tuğla",
+        "anchors": "Hayır"
+      },
+      {
+        "zone": "Çıkış ve burun halkası",
+        "temp": "Yaklaşık 1.000–1.200 °C",
+        "lining": "Dökülebilir veya prefabrik segmentler",
+        "anchors": "Evet: ağır ankrajlar"
+      }
+    ],
+    "kilnNote": "Pişirme bölgesinde metal ankraj kullanılmaz. Bu bölgenin tuğla astarı fırın gövdesinin halka geometrisiyle yerinde durur; metal ankrajlar yalnızca dökülebilir uygulanan yerlerde bulunur.",
+    "selectionTitle": "Ankraj tipinin seçimi",
+    "selectionCols": {
+      "type": "Ankraj tipi",
+      "product": "Ürün",
+      "bestFor": "Uygun olduğu yer",
+      "alloys": "Yaygın alaşımlar",
+      "advantage": "Neden kullanılır"
+    },
+    "selection": {
+      "v": {
+        "type": "V-ankraj",
+        "bestFor": "Siklon duvarları, tersiyer hava kanalının düz bölümleri, soğutucu duvarları",
+        "advantage": "Basit, ekonomik ve hızlı kaynaklanır; hafiften çok yoğuna kadar dökülebilirlere uygundur"
+      },
+      "corrugatedV": {
+        "type": "Oluklu yuvarlak V-ankraj",
+        "bestFor": "Kalsinatör duvarları, kanal dirsekleri, fırın girişi",
+        "advantage": "Oluklu bacaklar yoğun dökülebiliri kavrar ve ısıl çevrimlerde sökülmeye direnir; tabanca kaynağına uygundur"
+      },
+      "flatY": {
+        "type": "Yassı Y-ankraj",
+        "bestFor": "Siklon tavanları, soğutucu tavanları ve diğer tavan konumları",
+        "advantage": "Kaynaktan sonra dışa bükülen yassı uçlar dökülebiliri tavanda iyi tutar"
+      },
+      "splitY": {
+        "type": "Yarık Y-ankraj",
+        "bestFor": "Genel dökülebilir bölgeler, kanallar, ön ısıtıcı ve soğutucu duvarları",
+        "advantage": "Hafiften yoğuna refrakterler için en yaygın dökülebilir ankrajdır; saplama ve tabanca kaynağına uygundur"
+      },
+      "h": {
+        "type": "Oluklu H-ankraj",
+        "bestFor": "Fırın başlığı gibi yüksek zorlanmalı bölgelerde yoğun dökülebilir",
+        "advantage": "Elle kaynak için tasarlanmıştır; oluklar yoğun dökülebilirlerde tutunmayı artırır"
+      },
+      "bullhorn": {
+        "type": "Oluklu bullhorn ankraj",
+        "bestFor": "Kanal ve muhafazalarda hafif ve orta yoğunluklu dökülebilirler",
+        "advantage": "Çimento tesislerinde yaygın kullanılan oluklu ankraj; bazı tipleri tabanca kaynağına uygundur"
+      },
+      "brick": {
+        "type": "Tuğla destekleri, pençeleri ve zımbaları",
+        "bestFor": "Ön ısıtıcı, fırın başlığı ve soğutucudaki tuğla duvarlar",
+        "advantage": "Tuğla astarları taşır ve tutar; tuğla geometrisine göre üretilir"
+      }
+    },
+    "alloyTitle": "Alaşım ve sıcaklık rehberi",
+    "alloyCols": {
+      "grade": "Alaşım",
+      "temp": "Ankraj ucunda yaklaşık azami",
+      "use": "Çimento tesisinde tipik kullanım"
+    },
+    "alloyUse": {
+      "304": "Üst ön ısıtıcı siklonları, soğutucunun soğuk bölümü",
+      "309": "Ara sıcaklıklar, belirtildiğinde",
+      "310": "Çimento tesisi ankrajlarının standart alaşımı: alt siklonlar, kalsinatör, kanallar, fırın girişi ve çıkışı, başlık, soğutucunun sıcak bölümü",
+      "601": "Yalnızca şartnamenin nikel alaşımı istediği istisnai konumlar",
+      "253MA": "310'dan daha iyi oksidasyon ve sürünme direncinin istendiği sıcak, oksitleyici bölgeler"
+    },
+    "alloyNote": "Yayımlanmış refrakter ankraj kılavuzlarına göre, sürekli çalışmada ankraj ucundaki yaklaşık azami sıcaklıklar. Astardaki sıcaklık gradyanı nedeniyle uç, sıcak yüzden çok daha serindir; bu yüzden AISI 310 ankrajlar sıcak yüzü 927 °C'nin üzerinde olan bölgelerde de kullanılabilir. Çimento tesisleri maliyete dikkat eder ve yeterli olduğu her yerde 310 kullanır; nihai kaliteyi astar tasarımcısının ısıl hesabı belirler.",
+    "limeTitle": "Kireç fırınları",
+    "lime": [
+      "Döner kireç fırınları, çimento fırınlarıyla aynı tür ekipmanı daha küçük ölçekte kullanır: ön ısıtıcı veya giriş bölümü, döner fırın, fırın başlığı ve soğutucu. Pişirme sıcaklıkları klinkerden düşüktür. Dökülebilir; giriş, çıkış ve başlık bölgelerinde kullanılır ve aynı V- ve Y-ankrajlarla tutulur; genellikle sıcak bölgelerde AISI 310, daha serin bölgelerde AISI 304.",
+      "Dikey şaft fırınlarının gövdesi sabittir, bu nedenle ankrajları dönmeden kaynaklanan yük taşımaz. Çok katmanlı astarlarında, tasarımın öngördüğü yerlerde, örneğin geçişlerde ve açıklıklarda ankrajlı dökülebilir kullanılır; ankrajları fırın üreticisinin çizimine göre tedarik ediyoruz."
+    ],
+    "whyUsTitle": "Çimento tesisleri neden Santura ile çalışır",
+    "whyUs": [
+      {
+        "title": "1980'den beri ankraj üretimi",
+        "text": "Refrakter ankrajlar kırk yılı aşkın süredir ana ürünümüzdür ve çimento tesisleri başlıca pazarlarımız arasındadır."
+      },
+      {
+        "title": "Avrupa'da çimento referansları",
+        "text": "Hırvatistan (fırın revizyonu tedariki, 2024–2026), İspanya (Alcanar fabrikası) ve Çek Cumhuriyeti'nde (bakım ve yeniden astarlama) CEMEX'e tedarik yaptık."
+      },
+      {
+        "title": "Tüm bölgeler tek tedarikçiden",
+        "text": "Karbon çeliği, 304, 309, 310, 253MA ve Inconel 601 gibi nikel alaşımlarından V, Y, oluklu, H ve bullhorn ankrajlar, tuğla destekleri ve paslanmaz çelik lifler."
+      },
+      {
+        "title": "Çiziminize göre üretim",
+        "text": "Belirli siklon, kalsinatör veya soğutucu tasarımları için standart dışı yükseklikler, bacak boyları, uç açıları ve tabanlar."
+      },
+      {
+        "title": "Sertifikalı malzeme",
+        "text": "Her siparişte orijinal EN 10204 3.1 malzeme sertifikaları ve alaşımın PMI ile doğrulanması."
+      }
+    ],
+    "moreTitle": "İlgili ürünler",
+    "allAnchors": "Tüm refrakter ankrajlar",
+    "steelFibres": "Dökülebilir refrakterler için çelik lifler",
+    "countriesTitle": "Hizmet verdiğimiz çimento pazarları",
+    "countriesText": "Yerel çimento üreticileri, sevkiyat rotaları ve dokümantasyon içeren ülke sayfaları:",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Çimento fırını ön ısıtıcı siklonlarında hangi ankraj tipleri kullanılır?",
+        "a": "Siklon duvarlarında V-ankrajlar, siklon tavanlarında ve diğer tavan bölgelerinde ise Y-ankrajlar kullanılır, çünkü orada ankraj dökülebilirin ağırlığını taşır. Daha serin üst kademelerde AISI 304, alt kademelerde ve yoğun alkali saldırısı olan bölgelerde AISI 310 yaygındır. Aralık astar tasarımına göre belirlenir ve dökülebilir yoğunluğu ile astar kalınlığına bağlı olarak genellikle 200–300 mm'dir."
+      },
+      {
+        "q": "Çimento fırınının pişirme bölgesinde neden metal ankraj yoktur?",
+        "a": "Pişirme bölgesinde malzeme sıcaklığı yaklaşık 1.450 °C'ye ulaşır ve alev sıcaklığı çok daha yüksektir; bu, pratik her ankraj alaşımının kullanım sınırının üzerindedir; Inconel 601 bile yaklaşık 1.093 °C ile sınırlıdır. Bölge, fırın gövdesinin halka geometrisiyle yerinde duran manyezit veya manyezit-spinel tuğla ile kaplıdır. Metal ankrajlar yalnızca dökülebilir uygulanan yerlerde, başlıca fırın girişinde, çıkışında ve burun halkasında kullanılır."
+      },
+      {
+        "q": "Klinker soğutucularında refrakter ankraj hasarına ne yol açar?",
+        "a": "Yaygın nedenler; örneğin soğutucu tavanında biriken tozun astar ve gövde sıcaklığını yükseltmesiyle ankrajların aşırı ısınması, ankraj, gövde ve dökülebilir arasındaki farklı ısıl genleşme, dökülebilire uymayan aralık ve kimyasal saldırıdır. Sıcak bölümde 304 yerine AISI 310 kullanmak ve astar tasarımcısının aralığına uymak ankraj ömrünü uzatır."
+      },
+      {
+        "q": "Çimento kalsinatörü ankrajlarında hangi alaşım kullanılmalıdır?",
+        "a": "AISI 310 (yaklaşık %25 krom ve %20 nikel), sürekli çalışmada ankraj ucunda yaklaşık 927 °C azami sıcaklıkla standart seçimdir. Kalsinatörler yaklaşık 850–1.100 °C'de çalışır ve alternatif yakıtlar alkali, kükürt ve klor saldırısını artırır. Şartname brülörler yakınında daha fazla pay istediğinde 253MA gibi daha yüksek alaşımlar kullanılır. Oluklu profiller, kalsinatörlerde kullanılan yoğun yüksek alüminalı dökülebilirlere daha iyi kenetlendiği için tercih edilir."
+      },
+      {
+        "q": "Santura kireç fırınları için ankraj tedarik ediyor mu?",
+        "a": "Evet. Döner kireç fırınları, dökülebilir astarlı giriş, çıkış ve başlık bölgelerinde çimento fırınlarıyla aynı V- ve Y-ankraj sistemlerini, genellikle AISI 310 ve AISI 304'ten kullanır; dikey şaft fırınları için ankrajları fırın üreticisinin çizimine göre tedarik ediyoruz. Her sipariş EN 10204 3.1 sertifikalarıyla gönderilir."
+      }
+    ],
+    "ctaTitle": "Fırın duruşu veya yeniden astarlama mı planlıyorsunuz?",
+    "ctaText": "Çiziminizi, astar şartnamenizi veya ankraj listenizi gönderin; ankrajları malzeme, miktar ve teslim süresiyle teklif edelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "oilGasPage": {
+    "metaTitle": "Petrol ve Gaz için Refrakter Ankrajlar | Santura",
+    "metaDescription": "1980'den beri rafineriler, FCC üniteleri, fırınlar, kükürt üniteleri ve kraker fırınları için V, Y, oluklu ve elyaf refrakter ankrajlar. 25+ ülke.",
+    "navLabel": "Petrol ve gaz sektörü",
+    "breadcrumb": "Petrol ve Gaz",
+    "eyebrow": "Sektörler · Petrol ve Gaz",
+    "h1": "Petrol Rafinerileri, Petrokimya Tesisleri ve Gaz İşleme için Refrakter Ankrajlar",
+    "subheading": "FCC üniteleri, proses fırınları, kükürt geri kazanım üniteleri, reformerler ve kraker fırınları ankrajlı refrakter kaplamalara dayanır. V, Y, oluklu ankrajları ve elyaf pimlerini, ayrıca fırın parçalarını projenizin şartnamesine göre, EN 10204 3.1 sertifikaları ve PMI raporlarıyla üretiyor ve 1980'den beri 25'ten fazla ülkeye ihraç ediyoruz.",
+    "ctaHero": "Petrol ve gaz ankrajları için teklif isteyin",
+    "whyTitle": "Petrol ve gaz tesisleri neden refrakter ankraja ihtiyaç duyar",
+    "why": [
+      "Bir rafineri, petrokimya tesisi veya gaz işleme tesisi, refrakter kaplı onlarca kap, fırın, kanal ve transfer hattı işletir. Bu kaplamalar yüksek sıcaklıklara, katalizör ve kok parçacıklarının erozyonuna, hidrojen ve kükürt bileşikleri içeren korozif atmosferlere maruz kalır. Kaplama çelik gövdeyi korur ve dış yüzeyi serin tutar; kaplama hasar gördüğünde sonuç sıcak noktalar ve enerji kaybından plansız duruşa kadar uzanabilir.",
+      "Monolitik dökme ve püskürtme kaplamalar, gövdeye kaynaklanan metal ankrajlarla tutulur. Proses fırınlarındaki seramik elyaf battaniye ve modüller kaynaklı pim ve saplamalarla sabitlenir. Kükürt geri kazanım ünitesi reaksiyon fırınının sıcak yüzü gibi tuğla kaplamalar, ankrajlı bir refrakter beton destek tabakası üzerine oturur. FCC ünitelerinde ve atık ısı kazanı kanallarında bazı erozyona dayanıklı kaplamalar tekil ankraj yerine hexmesh kullanır.",
+      "Ankraj malzemesi, şekli, aralığı ve kaynağı proje şartnamesinde tanımlanır; bu şartname genellikle API 936'ya ve işletmecinin veya lisans verenin standartlarına dayanır. Ankrajların çoğu, teslim tarihleri sabit olan planlı bakım duruşları için alınır ve her ankrajın malzeme belgeleriyle birlikte gelmesi gerekir."
+    ],
+    "unitsTitle": "Rafinerilerde ve petrokimya tesislerinde ankrajların kullanıldığı yerler",
+    "unitsIntro": "Ünitelere göre tipik koşullar. Sıcaklıklar yaklaşık proses veya baca gazı sıcaklıklarıdır ve tasarıma ve işletmeye göre değişir; kaplamanın içindeki ankraj ucunda sıcaklık çok daha düşüktür. Nihai ankraj tasarımı kaplama şartnamesine göre yapılır.",
+    "cols": {
+      "component": "Bileşen",
+      "temp": "Tipik sıcaklık",
+      "lining": "Kaplama",
+      "anchors": "Ankrajlar"
+    },
+    "units": [
+      {
+        "name": "Akışkan yataklı katalitik kraking ünitesi (FCC)",
+        "intro": "FCC ünitesi, diğer tüm rafineri ünitelerinden daha fazla refrakter kombinasyonu kullanır. Dolaşan katalizörün erozyonu kaplama aşınmasının başlıca nedenidir; bu yüzden ankraj seçiminde yoğun betondaki tutunma önceliklidir.",
+        "rows": [
+          {
+            "component": "Riser ve reaktör",
+            "temp": "Proses yaklaşık 500–550 °C; katalizör rejeneratörden yaklaşık 650–760 °C'de gelir",
+            "lining": "Erozyona dayanıklı yoğun beton; çift katmanlı tasarımlarda yalıtım destek tabakası",
+            "anchors": "Erozyon tabakası için oluklu V-ankrajlar veya hexmesh; yalıtım tabakası için V-ankrajlar; AISI 304 veya 310"
+          },
+          {
+            "component": "Rejeneratör",
+            "temp": "Yaklaşık 650–760 °C; afterburn sırasında daha yüksek",
+            "lining": "Erozyona dayanıklı ve yalıtkan betonlar",
+            "anchors": "Duvarlarda V ve oluklu V-ankrajlar; kubbe ve tavan bölgelerinde Y-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Siklonlar",
+            "temp": "Rejeneratörde yaklaşık 650–760 °C",
+            "lining": "Kavisli yüzeylerde ince erozyon kaplaması",
+            "anchors": "Genellikle hexmesh; tasarım uygunsa küçük yarıçaplara göre boyutlandırılmış tekil ankrajlar"
+          },
+          {
+            "component": "Standpipe'lar ve transfer hatları",
+            "temp": "Yaklaşık 500–760 °C",
+            "lining": "Erozyona dayanıklı beton",
+            "anchors": "Oluklu V-ankrajlar veya hexmesh; AISI 310"
+          },
+          {
+            "component": "Baca gazı kanalları ve sürgülü vanalar",
+            "temp": "Yaklaşık 300–700 °C",
+            "lining": "Yalıtkan beton; yüksek hızda erozyona dayanıklı",
+            "anchors": "V-ankrajlar; serin kanallarda AISI 304, rejeneratör yakınında AISI 310"
+          }
+        ],
+        "notes": [
+          "Rejeneratördeki afterburn sıcaklığı tasarım değerinin üzerine çıkarabilir; bu nedenle ankraj alaşımının pay bırakması gerekir.",
+          "FCC duruşları kısadır; ankrajlar eksiksiz, bölgelere göre ayrılmış ve tam belgelenmiş olarak gelmelidir."
+        ]
+      },
+      {
+        "name": "Proses fırınları ve ısıtıcılar",
+        "intro": "Ham petrol, vakum, koker, visbreaker, hidrotreater ve hidrokraker fırınları API 560'a göre inşa edilir. Kaplamaları seramik elyaf, refrakter beton, yalıtım tuğlası veya bunların bir kombinasyonudur.",
+        "rows": [
+          {
+            "component": "Radyasyon duvarları",
+            "temp": "Sıcak yüzde yaklaşık 800–1.100 °C",
+            "lining": "Seramik elyaf battaniye veya modüller; refrakter beton; destek tabakalı yalıtım tuğlası",
+            "anchors": "Hızlı kilitleme pullu kaynaklı elyaf pimleri, modüller için dişli saplamalar veya beton için V-ankrajlar; AISI 304 veya 310"
+          },
+          {
+            "component": "Taban",
+            "temp": "Yaklaşık 800–1.000 °C",
+            "lining": "Çoğunlukla yoğun sıcak yüzlü refrakter beton veya tuğla",
+            "anchors": "Beton katmanlarında V-ankrajlar"
+          },
+          {
+            "component": "Tavan ve kemer",
+            "temp": "Yaklaşık 800–1.100 °C",
+            "lining": "Seramik elyaf modüller veya refrakter beton",
+            "anchors": "Modül saplamaları veya tavandaki beton için Y-ankrajlar; sıcak serviste AISI 310"
+          },
+          {
+            "component": "Konveksiyon bölümü, duman kanalı ve baca",
+            "temp": "Yaklaşık 200–600 °C",
+            "lining": "Yalıtkan beton veya seramik elyaf",
+            "anchors": "V-ankrajlar veya elyaf pimleri; genellikle AISI 304 yeterlidir"
+          }
+        ],
+        "notes": [
+          "Brülör blokları, tel ankrajlarla değil brülör tasarımıyla sabitlenen hazır parçalardır.",
+          "Ağır fuel oil yakan fırınlar, yüksek sıcaklıkta hem refrakteri hem metal parçaları aşındıran vanadyum ve sodyum külü üretir.",
+          "Ankraj yerleşimi, gövdeyi aşırı ısıtan ısı köprüleri oluşturmamalıdır."
+        ]
+      },
+      {
+        "name": "Kükürt geri kazanım ünitesi (Claus prosesi)",
+        "intro": "Kükürt geri kazanım ünitesinin reaksiyon fırını, bir rafineri veya gaz tesisindeki en zorlu refrakter uygulamalarından biridir; kaplama hasarı hidrojen sülfür ve kükürt dioksit salınımına yol açabilir.",
+        "rows": [
+          {
+            "component": "Reaksiyon fırını (termal reaktör)",
+            "temp": "Yaklaşık 1.100 °C'nin üzerinde; oksijen zenginleştirmede 1.500 °C'yi aşabilir",
+            "lining": "Yalıtkan beton destek tabakası üzerinde yüksek aluminalı tuğla sıcak yüz",
+            "anchors": "Metal ankrajlar yalnızca destek betonunu tutar; tuğla sıcak yüz ankrajlanmaz. Genellikle AISI 310"
+          },
+          {
+            "component": "Atık ısı kazanı kanalı ve ayna plakası",
+            "temp": "Giriş ayna plakasında fırın gazı",
+            "lining": "Kanal ve ayna plakasında beton, borularda seramik yüksükler",
+            "anchors": "Kanalda V-ankrajlar veya hexmesh; seramik yüksükler boru girişlerini korur"
+          },
+          {
+            "component": "Yakma ünitesi (termal oksitleyici) ve baca",
+            "temp": "Yaklaşık 650–1.000 °C",
+            "lining": "Refrakter beton, tuğla veya seramik elyaf",
+            "anchors": "Beton için V ve Y-ankrajlar, battaniye için elyaf pimleri; sıcak bölgelerde AISI 310"
+          },
+          {
+            "component": "Konvertörler, kondenserler ve kaplı borular",
+            "temp": "Yaklaşık 200–350 °C",
+            "lining": "İçten kaplı yerlerde yalıtkan beton",
+            "anchors": "V-ankrajlar; AISI 304"
+          }
+        ],
+        "notes": [
+          "Kükürt bileşikleri yüksek sıcaklıkta metallere saldırır ve yüksek nikelli alaşımlar sülfürlenmeye karşı hassastır. Ankraj alaşımı her bölge için lisans verenin veya işletmecinin şartnamesine göre seçilir.",
+          "Ünite kapasitesini artırmak için kullanılan oksijen zenginleştirme, fırın sıcaklığını ve tüm kaplama sistemine binen yükü artırır."
+        ]
+      },
+      {
+        "name": "Reformerler ve hidrojen tesisleri",
+        "intro": "Buharlı metan reformerleri ve nafta reformer fırınları, büyük bir yanma odasını içten yalıtılmış sıcak gaz hatlarıyla birleştirir.",
+        "rows": [
+          {
+            "component": "Reformer yanma odası",
+            "temp": "Yaklaşık 900–1.000 °C baca gazı",
+            "lining": "Seramik elyaf modüller veya battaniye; yalıtkan beton veya yalıtım tuğlası",
+            "anchors": "Elyaf pimleri ve modül saplamaları; beton için V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Çıkış kolektörleri ve atık ısı kazanına giden transfer hatları",
+            "temp": "Yaklaşık 800–950 °C hidrojence zengin proses gazı",
+            "lining": "Yoğun, düşük silisli, hidrojene dayanıklı beton",
+            "anchors": "V veya oluklu V-ankrajlar; AISI 310 veya şartnameye göre"
+          },
+          {
+            "component": "Baca gazı kanalları",
+            "temp": "Yaklaşık 300–1.000 °C",
+            "lining": "Yalıtkan beton veya seramik elyaf",
+            "anchors": "V-ankrajlar ve elyaf pimleri"
+          }
+        ],
+        "notes": [
+          "Kolektörler, transfer hatları ve kazan arasındaki birleşimler farklı genleşmeye maruz kalır; ankraj yerleşimi ve genleşme derzleri kaplama tasarımcısının detaylarına göre yapılır."
+        ]
+      },
+      {
+        "name": "Etilen krakerleri ve petrokimya fırınları",
+        "intro": "Buharlı kraking fırınları, proses endüstrisindeki en yüksek yanma odası sıcaklıklarından bazılarıyla çalışır.",
+        "rows": [
+          {
+            "component": "Kraking fırını yanma odası",
+            "temp": "Yaklaşık 1.000–1.200 °C",
+            "lining": "Seramik elyaf modüller, yalıtım tuğlası veya refrakter beton",
+            "anchors": "Modül saplamaları ve elyaf pimleri; beton için V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Transfer hattı eşanjörü (TLE) girişi",
+            "temp": "Yaklaşık 800–850 °C kraking gazı",
+            "lining": "Yoğun, erozyona dayanıklı beton",
+            "anchors": "V veya oluklu V-ankrajlar; şartnameye göre AISI 310 veya 253MA"
+          },
+          {
+            "component": "Kanallar ve baca",
+            "temp": "Yaklaşık 200–500 °C",
+            "lining": "Yalıtkan beton veya seramik elyaf",
+            "anchors": "V-ankrajlar veya elyaf pimleri; AISI 304"
+          }
+        ],
+        "notes": [
+          "TLE giriş kaplaması rutin bir bakım kalemidir; dayanıklı bir ankraj sistemi yeniden kaplamalar arasındaki süreyi uzatır."
+        ]
+      }
+    ],
+    "hexmeshNote": "Hexmesh (hex steel), FCC siklonlarındaki ve bazı transfer hatları ile kazan kanallarındaki ince erozyon kaplamaları için yaygın olarak şart koşulur. Hexmesh üretmiyoruz. Kaplama tasarımı tekil ankraj kullandığında, çizime göre oluklu V-ankrajlar ve diğer beton ankrajlarını tedarik ediyoruz.",
+    "selectionTitle": "Ankraj tipinin seçimi",
+    "selectionCols": {
+      "type": "Ankraj tipi",
+      "product": "Ürün",
+      "bestFor": "En uygun olduğu yer",
+      "alloys": "Yaygın alaşımlar",
+      "advantage": "Neden kullanılır"
+    },
+    "selection": {
+      "v": {
+        "type": "V-ankraj",
+        "bestFor": "Fırın, kanal ve bacaların beton duvarları; yalıtım destek tabakaları; kükürt ünitesi konvertörleri ve boruları",
+        "advantage": "Rafinerilerde en yaygın beton ankrajıdır; basit, ekonomik ve hızlı kaynaklanır"
+      },
+      "corrugatedV": {
+        "type": "Oluklu yuvarlak V-ankraj",
+        "bestFor": "FCC erozyon kaplamaları, transfer hatları, TLE girişleri, kükürt ünitesi destek betonu",
+        "advantage": "Oluklu bacaklar yoğun betona tutunur ve termal çevrimlerde sökülmeye direnir; tabanca kaynağına uygundur"
+      },
+      "flatY": {
+        "type": "Düz Y-ankraj",
+        "bestFor": "Tavanlar, rejeneratör kubbeleri ve diğer tavan tipi veya kalın beton kaplamalar",
+        "advantage": "Kaynaktan sonra açılan düz uçlar tavanda güçlü tutunma sağlar"
+      },
+      "splitY": {
+        "type": "Yarık Y-ankraj",
+        "bestFor": "Fırın tabanları ve duvarları, kanallar ve reformer betonu",
+        "advantage": "Hafif ve yoğun betonlarda yaygın kullanılır; saplama ve tabanca kaynağına uygundur"
+      },
+      "h": {
+        "type": "Oluklu H-ankraj",
+        "bestFor": "Yüksek gerilimli bölgelerde yoğun beton",
+        "advantage": "Elle kaynak için tasarlanmıştır; oluklar yoğun betonlarda tutunmayı artırır"
+      },
+      "bullhorn": {
+        "type": "Oluklu bullhorn ankraj",
+        "bestFor": "Hafif ve orta yoğunlukta beton kullanılan fırın kutuları ve FCC gövdeleri",
+        "advantage": "Geniş tabanlı oluklu bacaklar; bazı versiyonlar tabanca kaynağına uygundur"
+      },
+      "fibre": {
+        "type": "Elyaf pimleri, dişli saplamalar ve pullar",
+        "bestFor": "Proses fırınları, reformerler ve krakerlerdeki seramik elyaf battaniye ve modül kaplamaları",
+        "advantage": "Hızlı kilitleme pullu kaynaklı pimler, dişli saplamalar ve en sıcak noktalar için seramik yüksük ve pullar"
+      },
+      "brick": {
+        "type": "Bağlama ankrajları ve tuğla destekleri",
+        "bestFor": "Fırınlarda, kükürt fırınlarında ve yakma ünitelerinde tuğla ve yalıtım tuğlası duvarlar",
+        "advantage": "Tuğla duvarları gövdeye bağlar ve ağırlıklarını taşır"
+      }
+    },
+    "alloyTitle": "Alaşım sıcaklık rehberi",
+    "alloyCols": {
+      "grade": "Alaşım",
+      "temp": "Ankraj ucunda yaklaşık azami sıcaklık",
+      "use": "Petrol ve gazda tipik kullanım"
+    },
+    "alloyUse": {
+      "304": "Bacalar, konveksiyon bölümleri, kükürt ünitesi konvertör ve kondenserleri, yalıtım destek tabakaları",
+      "309": "Şartnamede belirtildiğinde orta sıcaklıklar",
+      "310": "Yaklaşık 800 °C üzerinde olağan seçim: FCC üniteleri, fırın radyasyon bölümleri, reformer ve kraker servisi, kükürt ünitesi destek betonu",
+      "601": "Şartnamenin nikel alaşımı istediği istisnai oksitleyici noktalar; kükürtlü serviste varsayılan seçim değildir",
+      "253MA": "310'dan daha iyi oksidasyon ve sürünme direnci istenen sıcak, oksitleyici noktalar"
+    },
+    "alloyNote": "Yayımlanmış refrakter ankraj kılavuzlarına göre sürekli serviste ankraj ucundaki yaklaşık azami sıcaklıklar. Kaplama boyunca sıcaklık düştüğü için uç, sıcak yüzden çok daha soğuktur. Atmosfer de sıcaklık kadar önemlidir: kükürt bileşikleri, vanadyum külü ve indirgeyici koşullar, temiz ve oksitleyici serviste yeterli olacak bir alaşımı devre dışı bırakabilir. Şartname gerektirdiğinde 316, 321, 330 ve Alloy 800 de tedarik ediyoruz.",
+    "standardsTitle": "Petrol ve gazda refrakter ankraj standartları",
+    "standardsIntro": "Petrol ve gaz projeleri ankrajları az sayıda sektör ve şirket standardıyla tanımlar. Bize gönderdiğiniz şartnamedeki ankraj çizimlerine, malzemelere ve muayene gerekliliklerine göre üretiyoruz.",
+    "standards": [
+      {
+        "code": "API 936",
+        "text": "Refrakter uygulama kalite kontrolü: ankrajlar dahil monolitik refrakter kaplama ve malzemelerin muayenesi ve testi. API ayrıca refrakter müfettişlerini API 936'ya göre sertifikalandırır."
+      },
+      {
+        "code": "API 560",
+        "text": "Genel rafineri servisi için proses fırınları; fırın gövdelerinin refrakter ve ankraj gereklilikleri dahil."
+      },
+      {
+        "code": "Saudi Aramco SAES-N serisi",
+        "text": "Saudi Aramco'nun refrakter standartları: refrakter sistemleri için SAES-N-100, betonların ve aşırı erozyona dayanıklı kaplamaların uygulanması için diğer standartlar ve ankraj detayları için standart çizimler."
+      },
+      {
+        "code": "ADNOC standartları",
+        "text": "ADNOC tesisleri için refrakter sistemlerini ve ankraj malzemelerini tanımlayan ADNOC Grubu mühendislik standartları ve proje şartnameleri."
+      },
+      {
+        "code": "Shell DEP ve lisans veren şartnameleri",
+        "text": "Shell'in Design and Engineering Practices dokümanları ile FCC, reformer ve kükürt üniteleri için proses lisans verenlerinin şartnameleri, lisanslı ünitelerde ankraj tiplerini, düzenlerini ve malzemelerini belirler."
+      },
+      {
+        "code": "PIP RFIA1000",
+        "text": "Process Industry Practices: kaplama kalınlığına göre V, Y ve longhorn ankraj düzenleriyle refrakter ankraj ve aksesuar montaj detayları."
+      }
+    ],
+    "standardsNote": "Burada bir standardın anılması, onu yayımlayan şirketin onayı anlamına gelmez. İşletmeci ve yüklenici onayı proje bazında verilir.",
+    "accessoriesTitle": "Ürettiğimiz diğer fırın parçaları",
+    "accessories": {
+      "tubeSupports": "Boru destekleri, kılavuzlar ve kovanlar",
+      "counterWeights": "Fırın boruları için karşı ağırlık sistemleri",
+      "doors": "Gözetleme ve kontrol kapakları",
+      "gaskets": "Seramik elyaf contalar ve sızdırmazlık elemanları",
+      "pmi": "Alaşımlı parçaların PMI testi"
+    },
+    "whyUsTitle": "Rafineriler ve yükleniciler neden Santura ile çalışıyor",
+    "whyUs": [
+      {
+        "title": "1980'den beri ankraj üretimi",
+        "text": "Refrakter ankrajlar, kırk yılı aşkın süredir petrol ve gaz, petrokimya ve diğer yüksek sıcaklık tesisleri için ana ürünümüzdür."
+      },
+      {
+        "title": "Rafineri referansı",
+        "text": "2016'da Kuveyt'teki KNPC Grassroot Refinery projesinde beş fırının yalıtımı için refrakter ankraj tedarik ettik."
+      },
+      {
+        "title": "Tüm üniteler tek tedarikçiden",
+        "text": "Karbon çeliği, 304, 309, 310, 316, 321, 253MA ve nikel alaşımlarından beton ankrajları, elyaf pimleri ve saplamalar, bağlama ankrajları, tuğla destekleri ve fırın parçaları."
+      },
+      {
+        "title": "Şartnamenize göre üretim",
+        "text": "Proje çizimine göre ankraj yükseklikleri, bacak uzunlukları, uç açıları ve tabanlar; siklonlar ve nozullar için küçük yarıçaplı tasarımlar dahil."
+      },
+      {
+        "title": "Her parti için belge",
+        "text": "Orijinal EN 10204 3.1 sertifikaları, alaşımın PMI doğrulaması ve boyut kontrol raporları; üçüncü taraf muayenesine hazır."
+      }
+    ],
+    "allAnchors": "Tüm refrakter ankrajlar",
+    "relatedIndustry": "Çimento ve kireç tesisleri için refrakter ankrajlar",
+    "countriesTitle": "Hizmet verdiğimiz petrol ve gaz pazarları",
+    "countriesText": "Yerel rafineriler, gaz tesisleri, sevkiyat rotaları ve belgeler içeren ülke sayfaları:",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "FCC ünitesi refrakter kaplamalarında hangi ankraj tipleri kullanılır?",
+        "a": "Bileşene bağlıdır. Riser, reaktör, standpipe ve transfer hatlarındaki erozyon kaplamalarında oluklu V-ankrajlar veya hexmesh, yalıtım destek tabakalarında V-ankrajlar, rejeneratör kubbesi ve diğer tavan bölgelerinde Y-ankrajlar kullanılır. Siklonlarda kaplamalar ince ve yüzeyler çok kavisli olduğu için genellikle hexmesh tercih edilir. Ünitenin sıcak bölümleri için olağan alaşım AISI 310'dur; rejeneratör sıcaklığı yaklaşık 650–760 °C'dir ve afterburn sırasında daha yükselir."
+      },
+      {
+        "q": "Saudi Aramco ve ADNOC projelerinde refrakter ankrajlar için hangi standartlar geçerlidir?",
+        "a": "Saudi Aramco projeleri, refrakter sistemleri için SAES-N-100 ile başlayan SAES-N serisini ve ankraj detayları için Saudi Aramco standart çizimlerini izler. ADNOC tesisleri, ADNOC Grubu mühendislik standartlarını ve proje şartnamelerini izler. Her ikisi de genellikle uygulama kalite kontrolü için API 936 ile birlikte uygulanır. Ankrajları proje şartnamesinin çizim ve malzeme gerekliliklerine göre, EN 10204 3.1 sertifikaları ve PMI raporlarıyla üretiyoruz; tedarikçi onayı her proje için işletmeci veya yüklenici tarafından verilir."
+      },
+      {
+        "q": "AISI 310 neden rafinerilerde olağan ankraj alaşımıdır?",
+        "a": "AISI 310 (yaklaşık %25 krom ve %20 nikel), yaklaşık 927 °C ankraj ucu sıcaklığına kadar oksidasyona dayanır, termal çevrimlerde mukavemetini korur, saplama ve tabanca kaynak ekipmanıyla kolayca kaynaklanır ve makul fiyatlıdır. Bu nedenle yaklaşık 800 °C üzerinde olağan seçimdir; daha serin serviste AISI 304 kullanılır. Kükürtlü veya ağır fuel oil servisinde atmosfer sıcaklıktan daha belirleyici olabilir ve şartname farklı bir alaşım isteyebilir."
+      },
+      {
+        "q": "Rafineri proses fırınları nasıl ankrajlanır?",
+        "a": "Seramik elyaf battaniye, hızlı kilitleme pullu kaynaklı pimlerle; elyaf modüller ise saplamalar ve modülün kendi bağlantı elemanlarıyla tutulur. Beton kaplamalarda duvar ve tabanlarda V-ankrajlar, tavan ve diğer üst konumlarda Y-ankrajlar kullanılır. Tuğla duvarlar gövdeye bağlanır. Konveksiyon bölümleri ve bacalarda AISI 304, radyasyon bölümlerinde AISI 310 yaygındır. Fırınlar API 560'a göre inşa edilir ve ankraj yerleşimi gövdeyi aşırı ısıtmamalıdır."
+      },
+      {
+        "q": "Kükürt geri kazanım üniteleri için ankraj tedarik ediyor musunuz?",
+        "a": "Evet. Reaksiyon fırınında genellikle yalıtkan beton destek tabakası üzerinde tuğla sıcak yüz bulunur ve metal ankrajlar tuğlayı değil destek tabakasını tutar. Sıcaklıklar yaklaşık 1.100 °C'nin üzerindedir, oksijen zenginleştirmede daha da yükselir ve atmosfer hidrojen sülfür ile kükürt dioksit içerir; bu nedenle ankraj alaşımı lisans verenin veya işletmecinin şartnamesine göre seçilir. Yakma üniteleri, atık ısı kazanı kanalları, konvertörler ve kaplı borular, sıcaklığa göre AISI 304 veya 310'dan V ve Y-ankrajlar ve elyaf pimleri kullanır."
+      }
+    ],
+    "ctaTitle": "Bir bakım duruşu veya yeni ünite mi planlıyorsunuz?",
+    "ctaText": "Ankraj çizimlerinizi, kaplama şartnamenizi veya malzeme listenizi gönderin; malzeme, miktar, belgeler ve teslim süresiyle teklif verelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "steelPage": {
+    "metaTitle": "Demir ve Çelik için Refrakter Ankrajlar | Santura",
+    "metaDescription": "1980'den beri EAF tavanları, potalar, tandişler, yüksek fırın olukları, tav fırınları ve kok fırınları için V, Y ve oluklu refrakter ankrajlar. 25+ ülke.",
+    "navLabel": "Demir-çelik sektörü",
+    "breadcrumb": "Demir ve Çelik",
+    "eyebrow": "Sektörler · Demir ve Çelik",
+    "h1": "Çelik Üretimi için Refrakter Ankrajlar — Elektrik Ark Ocağı, Pota, Tandiş, Yüksek Fırın ve Kok Fırını",
+    "subheading": "Elektrik ark ocağı tavanları, potalar, tandişler, yüksek fırın olukları, tav fırınları ve kok fırını kapıları ankrajlı refrakter beton, püskürtme ve seramik elyaf kaplamalara dayanır. V, Y, oluklu ankrajları ve elyaf pimlerini çizimlerinize göre, EN 10204 3.1 sertifikaları ve PMI raporlarıyla üretiyor ve 1980'den beri 25'ten fazla ülkeye ihraç ediyoruz.",
+    "ctaHero": "Çelik tesisi ankrajları için teklif isteyin",
+    "whyTitle": "Çelik tesisleri neden refrakter ankraja ihtiyaç duyar",
+    "why": [
+      "Çelik üretimi, refrakter malzemeler için sanayideki en ağır servis koşullarından birini oluşturur. Elektrik ark ocakları yaklaşık 1.800 °C'ye ulaşır, sıvı çelik potalarda yaklaşık 1.550–1.700 °C'de taşınır ve her döküm kaplamaları yeniden ısıtıp soğutur. Çelik sektörü refrakterin en büyük tüketicisidir; entegre bir tesis veya mini çelikhane onlarca kaplı fırın, kap, oluk ve kanal işletir.",
+      "Her kaplama ankrajlanmaz. En sıcak çalışma kaplamalarının çoğu tuğladır ve kabın şekli, soğutma plakaları veya tuğla örgüsünün kendisiyle tutulur. Metal ankrajlar monolitik kaplamaları tutar: elektrik ark ocağı ve pota ocağı tavanlarındaki, baca gazı sistemlerindeki beton ve püskürtme kaplamalar, pota emniyet kaplamaları, tandiş kalıcı kaplamaları, yüksek fırın olukları ve sıcak hava hatları, tav fırınları ve kok fırını kapıları ile tav ve ısıl işlem fırınlarındaki seramik elyaf kaplamalar.",
+      "Bu kaplamaların çoğu sabit döngülerle yenilenir; bazı oluklarda birkaç haftadan fırın tavanlarında birkaç yıla kadar. Bu nedenle ankrajlar hem yeni tesisler hem de her planlı yeniden kaplama için alınır ve duruş başlamadan eksiksiz, çizime uygun ve malzeme belgeleriyle birlikte gelmelidir."
+    ],
+    "unitsTitle": "Bir çelik tesisinde ankrajların kullanıldığı yerler",
+    "unitsIntro": "Bölgelere göre tipik koşullar. Sıcaklıklar yaklaşık proses veya sıcak yüz sıcaklıklarıdır ve tasarıma ve işletmeye göre değişir; ankraj ucu sıcak yüzün gerisinde kalır ve çok daha soğuktur. Nihai ankraj tasarımı kaplama şartnamesine göre yapılır.",
+    "cols": {
+      "component": "Bileşen",
+      "temp": "Tipik sıcaklık",
+      "lining": "Kaplama",
+      "anchors": "Ankrajlar"
+    },
+    "units": [
+      {
+        "name": "Elektrik ark ocağı ve pota ocağı",
+        "intro": "Su soğutmalı paneller modern bir elektrik ark ocağının duvar ve tavanının büyük kısmını kaplar; bu nedenle ankrajlı refrakter, su soğutması yapılamayan bölgelerde yoğunlaşır: elektrotların çevresindeki tavan deltası, baca gazı sisteminin bazı kısımları ve kapı bölgesi. Pota ocakları da refrakter orta bölümlü benzer bir tavan kullanır.",
+        "rows": [
+          {
+            "component": "Elektrik ark ocağı tavan deltası (orta bölüm)",
+            "temp": "Ocak sıcaklıkları yaklaşık 1.800 °C'ye kadar; doğrudan ark radyasyonu ve sıçrama",
+            "lining": "Elektrot açıklıkları çevresinde yüksek aluminalı betondan prekast delta",
+            "anchors": "Prekast parçaya gömülü veya tavan çerçevesine kaynaklı V veya Y-ankrajlar; AISI 310, şartnameye göre 253MA"
+          },
+          {
+            "component": "Baca gazı sistemi: çöktürme odası, yanma odası ve kaplı kanal bölümleri",
+            "temp": "Yaklaşık 800–1.200 °C; tozlu gaz",
+            "lining": "Erozyona dayanıklı beton",
+            "anchors": "V veya oluklu V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Cüruf kapısı çevresi ve gövdenin diğer beton bölgeleri",
+            "temp": "Sıcak yüzde yaklaşık 1.000–1.400 °C",
+            "lining": "Tasarımın öngördüğü yerlerde beton veya püskürtme",
+            "anchors": "V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Pota ocağı tavan deltası",
+            "temp": "Ark radyasyonu ve pota cürufu sıçraması",
+            "lining": "Prekast beton orta bölüm",
+            "anchors": "Prekast parçada V veya Y-ankrajlar; AISI 310"
+          }
+        ],
+        "notes": [
+          "Taban ve alt gövde manyezit tuğla ve sıkıştırma masalarıyla kaplanır; bunlar tel ankrajlarla tutulmaz.",
+          "Yeni bir elektrik ark ocağı, tavan deltası, baca gazı sistemi ve yardımcı kaplamalar için eksiksiz bir ilk ankraj setine, ardından her yeniden kaplamada yedek setlere ihtiyaç duyar."
+        ]
+      },
+      {
+        "name": "Çelik potaları",
+        "intro": "Pota, sıvı çeliği ocaktan ikincil metalurji üzerinden sürekli döküme taşır. Kaplaması iki katmanlıdır: düzenli olarak yenilenen çalışma kaplaması ve gövdeyi çok daha uzun süre koruyan emniyet (kalıcı) kaplaması.",
+        "rows": [
+          {
+            "component": "Emniyet kaplaması",
+            "temp": "Çalışma kaplamasının arkasında; gövdede çok daha soğuk",
+            "lining": "Beton veya tuğla",
+            "anchors": "Emniyet kaplaması beton ise gövdeye kaynaklı V-ankrajlar onu tutar; AISI 304, şartnameye göre 310"
+          },
+          {
+            "component": "Çalışma kaplaması (gövde ve cüruf hattı)",
+            "temp": "Çelik ve cürufla temasta yaklaşık 1.550–1.700 °C",
+            "lining": "Manyezit-karbon veya alümina-manyezit-karbon tuğla",
+            "anchors": "Tel ankraj yok; tuğla kaplama kendini taşır ve ağızda tutulur"
+          },
+          {
+            "component": "Pota ağzı ve üst halka",
+            "temp": "Sıçrama ve cüruf teması",
+            "lining": "Beton veya prekast parçalar",
+            "anchors": "V-ankrajlar; AISI 304 veya 310"
+          },
+          {
+            "component": "Pota kapakları ve ön ısıtma davlumbazları",
+            "temp": "Ön ısıtmada yaklaşık 1.000–1.200 °C",
+            "lining": "Beton veya seramik elyaf",
+            "anchors": "Tavandaki beton için Y-ankrajlar, elyaf kaplamalar için elyaf pimleri; AISI 310"
+          }
+        ],
+        "notes": [
+          "Pota tabanındaki yuva taşları ve darbe plakaları yerine oturtulan prekast parçalardır; tel ankrajlarla tutulmaz.",
+          "Çalışma kaplaması defalarca yenilenirken emniyet kaplaması ve ankrajları yerinde kalır; bu yüzden emniyet kaplamasının ömrünü ankraj kalitesi belirler."
+        ]
+      },
+      {
+        "name": "Tandiş ve sürekli döküm",
+        "intro": "Tandiş, potadan gelen çeliği sürekli döküm kalıplarına dağıtır. Kalıcı kaplaması gövdeyi birçok döküm sekansı boyunca korur; ince bir çalışma kaplaması her kampanyada yenilenir.",
+        "rows": [
+          {
+            "component": "Kalıcı kaplama",
+            "temp": "Çalışma kaplamasının arkasında; gövdede çok daha soğuk",
+            "lining": "Beton, bazen tuğla",
+            "anchors": "Gövdeye kaynaklı V-ankrajlar; AISI 304, şartnameye göre 310"
+          },
+          {
+            "component": "Çalışma kaplaması",
+            "temp": "Çelikle temasta yaklaşık 1.500–1.550 °C",
+            "lining": "Püskürtülen veya kuru titreştirilen manyezit esaslı masa",
+            "anchors": "Ankraj yok; katman her kampanyadan sonra sökülür ve yenilenir"
+          },
+          {
+            "component": "Tandiş kapağı",
+            "temp": "Alt yüzde yaklaşık 800–1.200 °C",
+            "lining": "Beton veya seramik elyaf",
+            "anchors": "Tavandaki beton için Y-ankrajlar, diğer yerlerde V-ankrajlar; AISI 304 veya 310"
+          }
+        ],
+        "notes": [
+          "Pota akışının girdiği bölgedeki darbe plakaları tel ankrajlarla değil, yerine oturtularak konumlandırılır."
+        ]
+      },
+      {
+        "name": "Yüksek fırın döküm holü ve sıcak hava sistemi",
+        "intro": "Yüksek fırının şaftı, karnı ve haznesi, soğutma plakalarıyla (stave) soğutulan tuğla ve karbon kaplamalardır; tel ankraj kullanmaz. Ankrajlar döküm holünde ve fırın çevresindeki sıcak hava ve gaz sistemlerinde kullanılır.",
+        "rows": [
+          {
+            "component": "Ana oluk ve pik demir olukları",
+            "temp": "Yaklaşık 1.400–1.500 °C sıvı pik demir",
+            "lining": "Kalıcı kaplama üzerinde çelik oluk içinde yoğun beton",
+            "anchors": "Oluğa kaynaklı V veya oluklu V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Cüruf olukları ve oluk kapakları",
+            "temp": "Yaklaşık 1.300–1.500 °C cüruf; kapaklar akışın üzerinde",
+            "lining": "Yoğun beton",
+            "anchors": "V-ankrajlar; kapak alt yüzlerinde Y-ankrajlar; AISI 304 veya 310"
+          },
+          {
+            "component": "Sıcak hava sobaları, sıcak hava ana hattı ve çevre borusu",
+            "temp": "Sıcak hava yaklaşık 1.100–1.300 °C",
+            "lining": "Gövde tarafında beton veya püskürtme yalıtım katmanları olan tuğla sıcak yüz",
+            "anchors": "Beton katmanlarında V-ankrajlar; konuma göre AISI 304 veya 310"
+          },
+          {
+            "component": "Tepe gazı sistemi: çıkış boruları, iniş borusu ve toz tutucu",
+            "temp": "Yaklaşık 200–500 °C",
+            "lining": "Beton, çoğunlukla erozyona dayanıklı",
+            "anchors": "V-ankrajlar; AISI 304"
+          }
+        ],
+        "notes": [
+          "Oluk çalışma kaplamaları kısa aralıklarla onarılır veya yeniden dökülür; bu nedenle oluk ankrajları düzenli bir bakım alımıdır.",
+          "Soba ızgara örgüsü tuğladır ve ankraj içermez."
+        ]
+      },
+      {
+        "name": "Tav ve ısıl işlem fırınları",
+        "intro": "Yürüyen kirişli, itmeli ve döner tabanlı fırınlar slab, blum ve kütükleri haddeleme için yaklaşık 1.100–1.300 °C'ye ısıtır. Geniş duvarları ve tavanları seramik elyaf modüller veya refrakter betonla kaplanır.",
+        "rows": [
+          {
+            "component": "Tavan",
+            "temp": "Yaklaşık 1.200–1.350 °C",
+            "lining": "Seramik elyaf modüller veya askılı beton",
+            "anchors": "Elyaf için modül saplamaları; tavandaki beton için Y-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Yan duvarlar",
+            "temp": "Yaklaşık 1.100–1.300 °C",
+            "lining": "Seramik elyaf modüller veya beton",
+            "anchors": "Elyaf pimleri veya beton için V-ankrajlar; bölgeye göre AISI 304 veya 310"
+          },
+          {
+            "component": "Taban (yürüyen tabanlı fırınlar)",
+            "temp": "Yaklaşık 1.100–1.300 °C",
+            "lining": "Yoğun beton veya prekast bloklar",
+            "anchors": "V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Kızak ve taşıyıcı boru yalıtımı",
+            "temp": "Fırın atmosferi yaklaşık 1.100–1.300 °C; borular su soğutmalı",
+            "lining": "Boru çevresinde beton, seramik elyaf veya hazır yalıtım parçaları",
+            "anchors": "Boru yüzeyine kaynaklı ankrajlar; şartnameye göre AISI 304 veya 310"
+          },
+          {
+            "component": "Şarj ve boşaltma kapıları",
+            "temp": "Değişken",
+            "lining": "Beton veya seramik elyaf",
+            "anchors": "V-ankrajlar veya elyaf pimleri; AISI 304 veya 310"
+          }
+        ],
+        "notes": [
+          "Brülör blokları, brülör tasarımıyla sabitlenen prekast parçalardır.",
+          "Tavlama, normalizasyon ve diğer ısıl işlem fırınları, çukur fırınlar ve pota ön ısıtıcıları aynı elyaf ve beton ankraj sistemlerini kullanır."
+        ]
+      },
+      {
+        "name": "Kok fırınları",
+        "intro": "Kok fırını hücre duvarları silika tuğladır ve ankrajlanmaz. Ankrajlar bataryanın çevresindeki ekipmanlarda, özellikle fırın kapılarında kullanılır.",
+        "rows": [
+          {
+            "component": "Fırın kapısı kaplamaları",
+            "temp": "Hücre tarafında yaklaşık 1.000–1.100 °C; kapı her açıldığında soğur",
+            "lining": "Çelik kapı üzerinde beton tıkaç veya kaplama",
+            "anchors": "Betonu kapıya bağlayan V-ankrajlar; AISI 310"
+          },
+          {
+            "component": "Yükselen borular",
+            "temp": "Yaklaşık 400–800 °C",
+            "lining": "Beton veya tuğla",
+            "anchors": "Beton kaplamalar için V-ankrajlar; AISI 304"
+          },
+          {
+            "component": "Isı geri kazanımlı fırınların tünelleri ve kanalları",
+            "temp": "Yaklaşık 600–1.000 °C",
+            "lining": "Beton",
+            "anchors": "Duvarlarda V-ankrajlar, tavanlarda Y-ankrajlar; bölgeye göre AISI 304 veya 310"
+          }
+        ],
+        "notes": [
+          "Kapılar her şarj ve itmede açıldığı için kapı kaplamaları ağır termal çevrimlere maruz kalır; iyi ankrajlanmış bir kapı kaplaması onarımlar arasında daha uzun dayanır."
+        ]
+      }
+    ],
+    "notAnchoredTitle": "Tel ankrajların kullanılmadığı yerler",
+    "notAnchored": [
+      {
+        "title": "Yüksek fırın şaftı, karnı ve haznesi",
+        "text": "Bakır veya dökme demir stave'lerle tutulan ve soğutulan tuğla ve karbon kaplamalar."
+      },
+      {
+        "title": "BOF konvertörü",
+        "text": "Manyezit-karbon tuğla kaplama kabın şekliyle tutulur. Ankrajlı beton yalnızca bazı yardımcı bölgelerde bulunur."
+      },
+      {
+        "title": "Pota ve tandiş çalışma kaplamaları",
+        "text": "Kendini taşıyan veya her kampanyada yenilenen tuğla ya da püskürtme kaplamalar."
+      },
+      {
+        "title": "Kok hücre duvarları ve soba ızgara örgüsü",
+        "text": "Silika ve diğer refrakter tuğlalardan yapılmış örgü."
+      }
+    ],
+    "selectionTitle": "Ankraj tipinin seçimi",
+    "selectionCols": {
+      "type": "Ankraj tipi",
+      "product": "Ürün",
+      "bestFor": "En uygun olduğu yer",
+      "alloys": "Yaygın alaşımlar",
+      "advantage": "Neden kullanılır"
+    },
+    "selection": {
+      "v": {
+        "type": "V-ankraj",
+        "bestFor": "Pota ve tandiş emniyet kaplamaları, oluklar, kok fırını kapıları, tav fırını duvarları, baca gazı kanalları",
+        "advantage": "Çelik tesislerinde en yaygın beton ankrajıdır; basit, ekonomik ve hızlı kaynaklanır"
+      },
+      "corrugatedV": {
+        "type": "Oluklu yuvarlak V-ankraj",
+        "bestFor": "Elektrik ark ocağı baca gazı sistemleri, pik demir olukları ve diğer yoğun, erozyona dayanıklı betonlar",
+        "advantage": "Oluklu bacaklar yoğun betona tutunur ve termal çevrimlerde sökülmeye direnir; tabanca kaynağına uygundur"
+      },
+      "flatY": {
+        "type": "Düz Y-ankraj",
+        "bestFor": "Tav fırını tavanları, pota ve tandiş kapakları, oluk kapakları ve tavandaki diğer betonlar",
+        "advantage": "Kaynaktan sonra açılan düz uçlar tavanda ve kalın kaplamalarda güçlü tutunma sağlar"
+      },
+      "splitY": {
+        "type": "Yarık Y-ankraj",
+        "bestFor": "Fırın duvarları ve tabanları, tavan deltaları ve genel beton kaplamalar",
+        "advantage": "Hafif ve yoğun betonlarda yaygın kullanılır; saplama ve tabanca kaynağına uygundur"
+      },
+      "h": {
+        "type": "Oluklu H-ankraj",
+        "bestFor": "Elle kaynak yapılan yüksek gerilimli bölgelerde yoğun beton",
+        "advantage": "Elle kaynak için tasarlanmıştır; oluklar yoğun betonlarda tutunmayı artırır"
+      },
+      "fibre": {
+        "type": "Elyaf pimleri, dişli saplamalar ve pullar",
+        "bestFor": "Tav ve ısıl işlem fırınlarında, pota ön ısıtıcılarında ve kapaklarda seramik elyaf kaplamalar",
+        "advantage": "Pullu kaynaklı pimler, modüller için dişli saplamalar ve en sıcak noktalar için seramik yüksük ve pullar"
+      },
+      "brick": {
+        "type": "Tuğla zımbaları ve bağlama ankrajları",
+        "bestFor": "Tuğla emniyet ve yalıtım katmanları, fırın ve kanallardaki tuğla duvarlar",
+        "advantage": "Tuğla sıralarını yerinde tutar ve tuğla duvarları gövdeye bağlar"
+      }
+    },
+    "alloyTitle": "Alaşım sıcaklık rehberi",
+    "alloyCols": {
+      "grade": "Alaşım",
+      "temp": "Ankraj ucunda yaklaşık azami sıcaklık",
+      "use": "Çelik tesislerinde tipik kullanım"
+    },
+    "alloyUse": {
+      "304": "Pota ve tandiş emniyet kaplamaları, tepe gazı ve daha serin kanallar, yükselen borular, fırınların serin bölgeleri",
+      "309": "Şartnamede belirtildiğinde orta sıcaklıklar",
+      "310": "Yaklaşık 800 °C üzerinde olağan seçim: elektrik ark ocağı ve pota ocağı tavanları, baca gazı sistemleri, oluklar, tav fırınlarının sıcak bölgeleri, kok fırını kapıları",
+      "601": "Yalnızca şartnamenin nikel alaşımı istediği istisnai noktalar; çelik tesislerinde nadiren gerekir",
+      "253MA": "Bazı tavan deltaları gibi, 310'dan daha iyi oksidasyon ve sürünme direnci istenen sıcak noktalar"
+    },
+    "alloyNote": "Yayımlanmış refrakter ankraj kılavuzlarına göre sürekli serviste ankraj ucundaki yaklaşık azami sıcaklıklar. Kaplama boyunca sıcaklık düştüğü için uç, sıcak yüzden çok daha soğuktur. Çelik tesislerinde termal çevrimler de en yüksek sıcaklık kadar önemlidir; bu yüzden alaşım sınırının altında bir pay bırakarak çalışmalıdır. Şartname gerektirdiğinde 316, 321, 330 ve Alloy 800 de tedarik ediyoruz.",
+    "transitionTitle": "Avrupa'daki yeni elektrik ark ocakları",
+    "transitionIntro": "Dünya ham çelik üretimi 2025'te yaklaşık 1.849 milyon ton oldu ve elektrik ark ocağının payı %30,3'e yükseldi (worldsteel, World Steel in Figures 2026). Avrupa'da birçok çelik üreticisi yüksek fırınları elektrik ark ocaklarıyla değiştiriyor. Her proje bir tür refrakter talebini, yani yüksek fırın ve kok tesisi yeniden kaplamalarını sona erdirir ve bir diğerini başlatır: elektrik ark ocağı, pota ve ikincil metalurji kaplamaları.",
+    "transitionCols": {
+      "date": "Planlanan başlangıç",
+      "plant": "Tesis",
+      "change": "Değişiklik",
+      "demand": "Ankraj talebi"
+    },
+    "transition": [
+      {
+        "date": "2027'nin ilk yarısı",
+        "plant": "voestalpine Linz (Avusturya)",
+        "change": "Elektrik ark ocağı, yılda yaklaşık 1,6 milyon ton",
+        "demand": "Yeni elektrik ark ocağı, pota ve ikincil metalurji kaplamaları"
+      },
+      {
+        "date": "2027",
+        "plant": "voestalpine Donawitz (Avusturya)",
+        "change": "Elektrik ark ocağı, yılda yaklaşık 850.000 ton",
+        "demand": "Yeni elektrik ark ocağı ve pota kaplamaları"
+      },
+      {
+        "date": "2027'nin 2. çeyreği",
+        "plant": "SSAB Oxelösund (İsveç)",
+        "change": "Yüksek fırın ve kok tesisinin yerine yılda 1,2 milyon tonluk elektrik ark ocağı",
+        "demand": "Yeni elektrik ark ocağı ve pota kaplamaları; yüksek fırın ve kok fırını yeniden kaplamaları sona erer"
+      },
+      {
+        "date": "2027",
+        "plant": "Salzgitter (Almanya), SALCOS 1. aşama",
+        "change": "Doğrudan indirgeme tesisi ve yılda yaklaşık 1,9 milyon tonluk elektrik ark ocağı; sonraki aşamalar yaklaşık üç yıl ertelendi",
+        "demand": "Yeni elektrik ark ocağı, pota ve baca gazı sistemi kaplamaları"
+      },
+      {
+        "date": "2029 sonu",
+        "plant": "SSAB Luleå (İsveç)",
+        "change": "İki elektrik ark ocaklı mini çelikhane, yılda 2,5 milyon ton",
+        "demand": "Yeni elektrik ark ocağı ve pota kaplamaları; yüksek fırın yeniden kaplamaları sona erer"
+      }
+    ],
+    "transitionNote": "Tarihler şirketlerin açıklamalarına göredir ve Aralık 2026'da kontrol edilmiştir; değişebilir. Refrakter ankrajlar, AB Sınırda Karbon Düzenleme Mekanizması'nın (SKDM/CBAM) demir ve çelik ürünleri kapsamındaki KN 7318 ve 7326 pozisyonlarında sınıflandırılır.",
+    "accessoriesTitle": "Çelik tesisleri için diğer ürünler",
+    "accessories": {
+      "fibres": "Refrakter betonlar için çelik lifler",
+      "doors": "Gözetleme ve kontrol kapakları",
+      "gaskets": "Seramik elyaf contalar ve sızdırmazlık elemanları",
+      "pmi": "Alaşımlı parçaların PMI testi"
+    },
+    "whyUsTitle": "Çelik tesisleri ve refrakter firmaları neden Santura ile çalışıyor",
+    "whyUs": [
+      {
+        "title": "1980'den beri ankraj üretimi",
+        "text": "Refrakter ankrajlar, kırk yılı aşkın süredir çelik, çimento, petrol ve gaz ile diğer yüksek sıcaklık sektörleri için ana ürünümüzdür."
+      },
+      {
+        "title": "Tüm kaplamalar tek tedarikçiden",
+        "text": "Karbon çeliği, 304, 309, 310, 316, 321, 253MA ve nikel alaşımlarından beton ankrajları, elyaf pimleri, tuğla zımbaları, bağlama ankrajları ve çelik lifler."
+      },
+      {
+        "title": "Çiziminize göre üretim",
+        "text": "Pota gövdeleri, oluklar, tavan deltaları ve diğer özel geometriler için kaplama çizimine göre ankraj yükseklikleri, bacak uzunlukları, uç açıları ve tabanlar."
+      },
+      {
+        "title": "Her parti için belge",
+        "text": "Orijinal EN 10204 3.1 sertifikaları, alaşımın PMI doğrulaması ve boyut kontrol raporları; giriş muayenesine hazır."
+      },
+      {
+        "title": "Duruşa göre teslimat",
+        "text": "Miktarlar yeniden kaplama planından teyit edilir ve bölgelere göre paketlenir; ankrajlar fırın, pota veya oluk devreden çıkmadan sahada olur."
+      }
+    ],
+    "allAnchors": "Tüm refrakter ankrajlar",
+    "relatedCement": "Çimento ve kireç tesisleri için refrakter ankrajlar",
+    "relatedOilGas": "Petrol ve gaz için refrakter ankrajlar",
+    "countriesTitle": "Hizmet verdiğimiz çelik pazarları",
+    "countriesText": "Yerel çelik tesisleri, sevkiyat rotaları ve belgeler içeren ülke sayfaları:",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Elektrik ark ocağı kaplamalarında hangi ankraj tipleri kullanılır?",
+        "a": "Modern bir elektrik ark ocağının duvar ve tavanının büyük kısmı su soğutmalıdır; bu nedenle ankrajlı refrakter diğer bölgelerde yoğunlaşır. Elektrotlar çevresindeki tavan deltası genellikle AISI 310 veya şartnameye göre 253MA V ya da Y-ankrajlı, yüksek aluminalı betondan prekast bir parçadır. Çöktürme odası ve yanma odası gibi baca gazı sisteminin kaplı kısımları, erozyona dayanıklı beton için AISI 310 V veya oluklu V-ankrajlar kullanır. Taban ve alt gövde manyezit tuğla ve sıkıştırma masasından oluşur ve tel ankrajlarla tutulmaz."
+      },
+      {
+        "q": "Çelik potası kaplaması için hangi ankrajlar gerekir?",
+        "a": "Ankrajlar potanın çalışma kaplamasını değil, emniyet (kalıcı) kaplamasını tutar. Emniyet kaplaması beton ise gövdeye kaynaklı, genellikle AISI 304 V-ankrajlar onu çalışma kaplamasının birçok kampanyası boyunca yerinde tutar. Manyezit-karbon veya alümina-manyezit-karbon tuğladan çalışma kaplaması kendini taşır ve ağızda tutulur; bu yüzden tel ankraj kullanmaz. Pota ağızları ve üst halkalar betonları için V-ankrajlar, pota kapakları ve ön ısıtma davlumbazları ise Y-ankrajlar veya elyaf pimleri kullanır."
+      },
+      {
+        "q": "Yüksek fırınlarda refrakter ankraj kullanılır mı?",
+        "a": "Şaft, karın ve haznede kullanılmaz: tuğla ve karbon kaplamaları stave'lerle tutulur ve soğutulur. Ankrajlar fırının çevresinde kullanılır. Ana oluklar ve pik demir olukları çelik oluğa kaynaklı AISI 310 V veya oluklu V-ankrajlar kullanır ve çalışma kaplamaları kısa aralıklarla onarılır. Cüruf olukları, oluk kapakları, sıcak hava sobalarının beton katmanları, sıcak hava ana hattı, çevre borusu ve tepe gazı sistemi de sıcaklığa göre AISI 304 veya 310 V ve Y-ankrajlar kullanır."
+      },
+      {
+        "q": "Çelik üretiminde refrakter ankrajlar için hangi alaşımlar kullanılmalıdır?",
+        "a": "AISI 304, pota ve tandiş emniyet kaplamaları gibi bir çalışma kaplamasının arkasında korunan ankrajlar ve ankraj ucunda yaklaşık 750 °C'nin altındaki kanallar için uygundur. AISI 310 (yaklaşık %25 krom ve %20 nikel), yaklaşık 800 °C üzerinde; elektrik ark ocağı ve pota ocağı tavanları, baca gazı sistemleri, oluklar, tav fırınlarının sıcak bölgeleri ve kok fırını kapıları için olağan seçimdir ve yaklaşık 927 °C ankraj ucu sıcaklığına kadar oksidasyona dayanır. 253MA, daha yüksek oksidasyon ve sürünme direnci istenen yerlerde kullanılır. Çelik tesislerinde termal çevrimler ağırdır; bu yüzden seçilen alaşım sınırının altında pay bırakarak çalışmalıdır."
+      },
+      {
+        "q": "Avrupa'da elektrik ark ocaklarına geçiş ankraj talebini nasıl etkiliyor?",
+        "a": "Talebi ortadan kaldırmak yerine kaydırıyor. Linz ve Donawitz'de voestalpine, Oxelösund'da SSAB ve Salzgitter, 2027'de elektrik ark ocaklarını devreye almayı planlıyor; SSAB ayrıca 2029 sonuna kadar Luleå'da iki ocaklı bir mini çelikhane planlıyor. Her yeni elektrik ark ocağı tavan deltası, baca gazı sistemi, potalar ve yardımcı kaplamalar için ilk ankraj setine, ardından her yeniden kaplamada yedek setlere ihtiyaç duyarken yüksek fırın ve kok fırını yeniden kaplamaları sona erer. Elektrik ark ocağının dünya ham çelik üretimindeki payı 2025'te %30,3'e yükseldi."
+      }
+    ],
+    "ctaTitle": "Yeniden kaplama veya yeni bir fırın mı planlıyorsunuz?",
+    "ctaText": "Ankraj çizimlerinizi, kaplama şartnamenizi veya malzeme listenizi gönderin; malzeme, miktar, belgeler ve teslim süresiyle teklif verelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "powerPage": {
+    "metaTitle": "Enerji Santralleri için Refrakter Ankrajlar | Santura",
+    "metaDescription": "1980'den beri CFB kazanları, siklonlar, pulverize kömür ve biyokütle kazanları ve HRSG kanalları için boru duvarı, V, Y ve elyaf ankrajları. 25+ ülke.",
+    "navLabel": "Enerji üretim sektörü",
+    "breadcrumb": "Enerji Üretimi",
+    "eyebrow": "Sektörler · Enerji Üretimi",
+    "h1": "Enerji Üretimi için Refrakter Ankrajlar — CFB Kazanları, Pulverize Kömür, Biyokütle ve HRSG Kanalları",
+    "subheading": "Kazan boru duvarları, CFB siklonları ve döngü contaları (loop seal), brülör boğazları, ızgaralı ocaklar ve HRSG kanalları, ankrajlarla tutulan refrakter veya yalıtıma dayanır. Boru duvarı ankrajlarını, V ve Y ankrajları, oluklu ankrajları ve elyaf pimlerini çizimlerinize göre, EN 10204 3.1 sertifikaları ve PMI raporlarıyla üretiyor ve 1980'den beri 25'ten fazla ülkeye ihraç ediyoruz.",
+    "ctaHero": "Santral ankrajları için teklif isteyin",
+    "whyTitle": "Enerji santralleri neden refrakter ankraja ihtiyaç duyar",
+    "why": [
+      "Bir kazan büyük ölçüde su soğutmalı çeliktir; bu nedenle refrakter, boruların korunması gereken yerlerde veya hiç boru olmayan yerlerde kullanılır. Dolaşımlı akışkan yataklı (CFB) kazanlarda bu, geniş alanlar demektir: alt ocak, siklonlar, döngü contaları ve dönüş bacakları; hepsi hızlı bir yatak malzemesi akışına maruz kalır. Pulverize kömür kazanlarında brülör boğazları, açıklıklar, sızdırmazlık bölgeleri ve kanallar söz konusudur. Biyokütle ve atık yakıtlı kazanlar buna yakıttaki alkali ve klorun kimyasal etkisini ekler.",
+      "Birbirinden çok farklı iki ankraj sistemi kullanılır. Su soğutmalı boru duvarlarında ince bir refrakter tabakası, borulara ve membrana kaynaklı sık bir saplama veya şerit ankraj düzeniyle tutulur; bu kaynak, kazan yönetmeliğine tabi basınçlı parça işidir. Siklonlar, döngü contaları ve kanallar gibi soğutulmayan çelik gövdelerde ise kalın, iki katmanlı bir kaplama gövdeye kaynaklı V veya Y ankrajlarla tutulur. Kombine çevrim santralleri üçüncü bir sistem kullanır: HRSG kanallarında astar sacların arkasındaki seramik elyaf yalıtım, saplamalar ve pullarla tutulur.",
+      "Erozyon, termal çevrimler ve yakıt değişiklikleri bu kaplamaları düzenli aralıklarla aşındırır. Siklon, döngü contası ve brülör onarımları kazan duruşlarına planlanır; bu yüzden ankrajlar hem yeni kazanlar hem de her planlı duruş için alınır ve kazan devreden çıkmadan önce eksiksiz, çizime uygun ve malzeme belgeleriyle birlikte gelmelidir."
+    ],
+    "compareTitle": "CFB, pulverize kömür, biyokütle ve HRSG karşılaştırması",
+    "compareIntro": "Refrakterin nerede kullanıldığı ve onu neyin aşındırdığı kazan tipine bağlıdır. Sıcaklıklar yaklaşık gaz veya yatak sıcaklıklarıdır.",
+    "compareCols": {
+      "type": "Kazan tipi",
+      "temp": "Tipik sıcaklık",
+      "threat": "Kaplama için ana tehdit",
+      "linings": "Ankrajlı kaplamaların yeri",
+      "anchors": "Tipik ankraj"
+    },
+    "compare": [
+      {
+        "type": "Dolaşımlı akışkan yatak (CFB)",
+        "temp": "Yatak yaklaşık 850–900 °C",
+        "threat": "Dolaşan yatak malzemesinin erozyonu; termal çevrimler",
+        "linings": "Alt ocak boru duvarları, siklonlar, döngü contaları, dönüş bacakları, kanallar",
+        "anchors": "Boru duvarlarında saplama veya şerit ankrajlar; gövdelerde oluklu V, V ve Y ankrajlar"
+      },
+      {
+        "type": "Pulverize kömür (PC)",
+        "temp": "Ocak gazı 1.000 °C'nin oldukça üzerinde",
+        "threat": "Açıklıklarda alev, cüruf ve kül erozyonu",
+        "linings": "Brülör boğazları ve blokları, duvar açıklıkları, sızdırmazlıklar, kül bunkerleri, kanallar",
+        "anchors": "Açıklıklarda boru duvarı ankrajları; diğer yerlerde V ankrajlar ve elyaf pimleri"
+      },
+      {
+        "type": "Izgaralı biyokütle ve atıktan enerji kazanları",
+        "temp": "Atık yakmada en az 850 °C",
+        "threat": "Alkali ve klor etkisi, cüruflaşma, aşınma",
+        "linings": "Izgara yan duvarları, ilk geçiş boru duvarları, kemerler, kül bunkerleri",
+        "anchors": "Karolar için kesme bağlantıları; 310 veya daha yüksek alaşımlı V ve Y ankrajlar"
+      },
+      {
+        "type": "HRSG (kombine çevrim)",
+        "temp": "Gaz türbini egzozu yaklaşık 540–650 °C; ek yakmayla daha sıcak",
+        "threat": "Yük çevrimleri, yüksek gaz hızı",
+        "linings": "Giriş ve geçiş kanalları, ek yakma bölgesi, gövde",
+        "anchors": "Elyafı ve astar sacları tutan saplamalar, dişli saplamalar ve pullar"
+      }
+    ],
+    "unitsTitle": "Santral kazanlarında ankrajların kullanıldığı yerler",
+    "unitsIntro": "Bölgelere göre tipik koşullar. Sıcaklıklar yaklaşıktır ve tasarım, yakıt ve işletmeye göre değişir; ankraj ucu sıcak yüzün gerisinde kalır ve çok daha soğuk çalışır. Nihai ankraj tasarımı kazan ve kaplama şartnamesine göre yapılır.",
+    "cols": {
+      "component": "Bileşen",
+      "temp": "Tipik sıcaklık",
+      "lining": "Kaplama",
+      "anchors": "Ankrajlar"
+    },
+    "units": [
+      {
+        "name": "Dolaşımlı akışkan yataklı (CFB) kazanlar",
+        "intro": "CFB kazanları taş kömürü, linyit, petrokok veya biyokütleyi yaklaşık 850–900 °C'deki dolaşan katı parçacık yatağında yakar. Bu, emisyonları düşük tutar ama ocak, siklonlar ve dönüş sistemi boyunca büyük miktarda aşındırıcı parçacık taşır. Diğer kazan tiplerinin hepsinden daha fazla refrakter içerirler ve kaplama hasarının ana nedeni sıcaklık değil, erozyondur.",
+        "rows": [
+          {
+            "component": "Alt ocak (ikincil hava portlarının altı)",
+            "temp": "Yatak yaklaşık 850–900 °C; indirgeyici atmosfer",
+            "lining": "Boru duvarları üzerinde ince, yoğun ve erozyona dayanıklı beton veya plastik masa",
+            "anchors": "Kazan üreticisinin kaynak prosedürüne göre borulara ve membrana kaynaklı sık saplama veya şerit ankraj düzeni; alaşım kazan şartnamesine göre"
+          },
+          {
+            "component": "Siklon giriş kanalı ve çarpma duvarı",
+            "temp": "Yüksek katı yüküyle yaklaşık 850–950 °C",
+            "lining": "Yalıtım betonu üzerinde yoğun, erozyona dayanıklı beton",
+            "anchors": "Gövdede oluklu V veya oluklu H ankrajlar; AISI 310, şartnameye göre 253MA; betonda çelik lifler"
+          },
+          {
+            "component": "Siklon gövdesi, konisi ve tavanı",
+            "temp": "Yaklaşık 850–950 °C",
+            "lining": "Yalıtım betonu üzerinde yoğun, erozyona dayanıklı beton",
+            "anchors": "Duvarlarda ve konide V ankrajlar, tavanda Y ankrajlar; AISI 310"
+          },
+          {
+            "component": "Döngü contası ve dönüş bacağı",
+            "temp": "Yaklaşık 800–900 °C'de dönen katılar",
+            "lining": "Yalıtım betonu üzerinde yoğun beton",
+            "anchors": "Gövdede V veya Y ankrajlar; AISI 304 veya 310"
+          },
+          {
+            "component": "Ocak açıklıkları: yakıt besleme, ikincil hava portları, ilk ateşleme brülörleri",
+            "temp": "Yatak ve alev koşulları",
+            "lining": "Açıklıkların çevresinde yoğun beton veya plastik masa",
+            "anchors": "Boru açıklıklarında boru duvarı ankrajları, soğutulmayan kısımlarda V ankrajlar; AISI 310"
+          }
+        ],
+        "notes": [
+          "Bazı CFB tasarımları su veya buhar soğutmalı siklonlar kullanır. Bunlar, çelik gövde üzerindeki kalın kaplama yerine, alt ocak gibi ankrajlanan saplamalı borular üzerinde ince bir kaplama taşır.",
+          "Siklon ve döngü contası yeniden kaplamaları düzenli bir duruş işidir; bu nedenle CFB santralleri ankrajı yeni kazanların yanı sıra planlı duruşlar için de alır."
+        ]
+      },
+      {
+        "name": "Pulverize kömür kazanları",
+        "intro": "Pulverize kömür kazanları en yaygın kömür yakıtlı tasarımdır. Modern membran duvarlar az refrakter gerektirir; refrakter brülörlerde, duvar açıklıklarında, sızdırmazlık bölgelerinde ve kanallarda yoğunlaşır.",
+        "rows": [
+          {
+            "component": "Brülör boğazları ve brülör blokları",
+            "temp": "Alev teması",
+            "lining": "Yoğun beton veya plastik refrakter",
+            "anchors": "Boğazın bükülmüş borularla oluşturulduğu yerlerde boru duvarı ankrajları; brülörün soğutulmayan kısımlarında V ankrajlar; AISI 310"
+          },
+          {
+            "component": "Islak tabanlı (sıvı cüruflu) ve siklon ocaklı kazanların alt ocağı",
+            "temp": "Erimiş cüruf",
+            "lining": "Saplamalı borular üzerinde sıkıştırma masası",
+            "anchors": "Kazan üreticisinin şartnamesine göre borulara kaynaklı saplamalar"
+          },
+          {
+            "component": "Duvar geçişleri, penthouse ve tavan sızdırmazlıkları",
+            "temp": "Konuma göre değişir",
+            "lining": "Beton, plastik masa veya seramik elyaf sızdırmazlıklar",
+            "anchors": "V ankrajlar veya elyaf pimleri; AISI 304 veya 310"
+          },
+          {
+            "component": "Hava kutusu, hava ön ısıtıcı ve baca gazı kanalları",
+            "temp": "Çoğunlukla yaklaşık 400 °C'nin altında",
+            "lining": "İçten kaplanan yerlerde yalıtım betonu",
+            "anchors": "V ankrajlar veya yarıklı saplamalar; karbon çeliği veya AISI 304"
+          },
+          {
+            "component": "Kül bunkerleri",
+            "temp": "Sıcak kül",
+            "lining": "Aşınmaya dayanıklı beton",
+            "anchors": "V ankrajlar; AISI 304"
+          }
+        ],
+        "notes": [
+          "Membran duvarı olmayan eski kazanlar ve başka yakıtlara dönüştürülen kazanlar, modern membran duvarlı ünitelerden genellikle daha fazla refrakter gerektirir."
+        ]
+      },
+      {
+        "name": "Izgaralı biyokütle ve atıktan enerji kazanları",
+        "intro": "Izgaralı kazanlar odun yongası, pelet, tarımsal artık veya atık yakar. Küllerinde potasyum, sodyum ve klor yüksektir ve bunlar hem refrakteri hem de metali etkiler; bu nedenle kaplama malzemeleri ve ankraj alaşımları sıcaklığın yanı sıra kimyasal dayanıma göre seçilir.",
+        "rows": [
+          {
+            "component": "Izgara yan duvarları ve yanma odası",
+            "temp": "AB'de atık yakmada iki saniye boyunca en az 850 °C; çoğu zaman daha yüksek",
+            "lining": "Silisyum karbür beton veya tuğla",
+            "anchors": "V ankrajlar; şartnameye göre AISI 310, 253MA veya nikel alaşımları"
+          },
+          {
+            "component": "İlk geçiş boru duvarları",
+            "temp": "Korozif birikintili baca gazı",
+            "lining": "Borular üzerinde silisyum karbür karolar veya beton; bazı işletmeler bunun yerine alaşım kaplama kaynağı kullanır",
+            "anchors": "Karolar için kesme bağlantıları veya beton için boru duvarı ankrajları"
+          },
+          {
+            "component": "Ateşleme ve yanma sonu kemerleri, ocak tavanı",
+            "temp": "Ocak sıcaklığına yakın",
+            "lining": "Yoğun beton",
+            "anchors": "Y ankrajlar; AISI 310 veya üzeri"
+          },
+          {
+            "component": "Kül bunkerleri, oluklar ve kanallar",
+            "temp": "Daha düşük sıcaklık, aşındırıcı kül",
+            "lining": "Aşınmaya dayanıklı veya yalıtım betonu",
+            "anchors": "V ankrajlar; AISI 304"
+          }
+        ],
+        "notes": [
+          "Biyokütleden gelen alkaliler refrakterin gözeneklerine girer, bağı zayıflatır ve genleşme ile dökülmeye yol açar; daha sık ankraj düzenleri ve uygun alaşımlar kaplamanın yerinde kalmasına yardımcı olur.",
+          "Kömür kazanını biyokütleye dönüştürmek, refrakterin gözden geçirilmesini ve çoğu zaman alkaliye dayanıklı malzemeler ve yeni ankrajlarla yeniden kaplanmasını gerektirir."
+        ]
+      },
+      {
+        "name": "Kombine çevrim santrallerinde HRSG kanalları",
+        "intro": "Atık ısı kazanı (HRSG), gaz türbini egzozundaki ısıyı geri kazanır. Giriş kanalları ve gövdesi genellikle içten yalıtılır: yüzer astar sacların arkasında seramik elyaf battaniye bulunur ve astar, gövdeye kaynaklı saplamalar, pullar ve somunlarla tutulur; böylece serbestçe genleşebilir.",
+        "rows": [
+          {
+            "component": "Giriş ve geçiş kanalları",
+            "temp": "Gaz türbini egzozu yaklaşık 540–650 °C, yüksek hızda",
+            "lining": "Yüzer astar sacların arkasında seramik elyaf",
+            "anchors": "Saplamalar, dişli saplamalar, pullar ve somunlar; AISI 304 veya şartnameye göre"
+          },
+          {
+            "component": "Ek yakma (kanal brülörü) bölgesi",
+            "temp": "Ek yakmayla daha yüksek",
+            "lining": "Daha üst sınıf elyaf ve astar malzemeleri",
+            "anchors": "Daha yüksek alaşımlı saplamalar ve pullar, çoğu zaman AISI 310; şartnameye göre seramik yüksükler"
+          },
+          {
+            "component": "Isı eşanjörü modüllerini çevreleyen gövde duvarları ve tavan",
+            "temp": "Kazan boyunca düşer",
+            "lining": "Astar sacların arkasında seramik elyaf veya mineral yalıtım",
+            "anchors": "Saplamalar ve pullar; serin bölgelerde AISI 304 veya karbon çeliği"
+          },
+          {
+            "component": "Katalizör bölümleri, çıkış kanalı ve baca",
+            "temp": "Daha düşük sıcaklıklar",
+            "lining": "Astar sacların arkasında yalıtım",
+            "anchors": "Saplamalar ve pullar; karbon çeliği veya AISI 304"
+          }
+        ],
+        "notes": [
+          "Her gün devreye girip çıkan kombine çevrim santralleri astar sacları, saplamaları ve pulları tekrarlanan genleşme çevrimlerine maruz bırakır; bu nedenle saplama malzemesi ve kaynak kalitesi önemlidir.",
+          "Saplamaları, dişli saplamaları ve pulları astar çiziminize göre tedarik ediyoruz."
+        ]
+      }
+    ],
+    "tubeTitle": "Boru duvarları ve gövdeler farklı ankrajlanır",
+    "tube": [
+      {
+        "title": "Su soğutmalı boru duvarları",
+        "text": "CFB alt ocakları, brülör açıklıkları, sıvı cüruflu ocaklar ve ilk geçiş duvarları; borulara ve membrana kaynaklı sık bir saplama, şerit ankraj veya kesme bağlantısı düzeniyle tutulan ince bir kaplama taşır. Bu basınçlı parça kaynağıdır; ankraj, alaşım ve prosedür kazan üreticisinin şartnamesine uyar."
+      },
+      {
+        "title": "Soğutulmayan gövdeler ve kanallar",
+        "text": "Siklonlar, döngü contaları, dönüş bacakları, brülörler ve baca gazı kanalları; çelik gövdeye kaynaklı V, Y veya oluklu ankrajlarla tutulan kalın, genellikle iki katmanlı bir kaplama taşır. Burada ankraj alaşımı, ankraj ucundaki sıcaklığa göre seçilir."
+      }
+    ],
+    "selectionTitle": "Ankraj tipinin seçimi",
+    "selectionCols": {
+      "type": "Ankraj tipi",
+      "product": "Ürün",
+      "bestFor": "En uygun olduğu yer",
+      "alloys": "Yaygın alaşımlar",
+      "advantage": "Neden kullanılır"
+    },
+    "selection": {
+      "strip": {
+        "type": "Oluklu şerit ankraj",
+        "bestFor": "Boru duvarları: CFB alt ocağı, brülör açıklıkları ve diğer saplamalı bölgeler",
+        "advantage": "Kazan boru duvarlarına tabanca kaynağı için tasarlanmıştır; düz kesiti ağır, yoğun kaplamaları taşır"
+      },
+      "slit": {
+        "type": "Yarıklı saplama",
+        "bestFor": "Kanallarda, hava kutularında ve gövdelerde yalıtım ve hafif betonlar",
+        "advantage": "Rapid Arc kaynağı için düşük maliyetli saplama"
+      },
+      "shear": {
+        "type": "Kesme bağlantısı",
+        "bestFor": "Atık ve biyokütle kazanlarında boru duvarları üzerindeki silisyum karbür karolar",
+        "advantage": "Boru duvarlarının karo korumasında saplama kaynaklı taşıyıcı"
+      },
+      "corrugatedV": {
+        "type": "Oluklu yuvarlak V ankraj",
+        "bestFor": "CFB siklon girişleri ve çarpma duvarları, bağlantı kanalları ve diğer yüksek erozyon bölgeleri",
+        "advantage": "Oluklu bacaklar yoğun, erozyona dayanıklı betonu kavrar ve çevrimlerde sökülmeye direnir"
+      },
+      "v": {
+        "type": "V ankraj",
+        "bestFor": "Siklon gövdeleri ve konileri, döngü contaları, dönüş bacakları, brülörler, kül bunkerleri ve kanallar",
+        "advantage": "En yaygın gövde ankrajı; basit, ekonomik ve hızlı kaynaklanır"
+      },
+      "y": {
+        "type": "Y ankraj",
+        "bestFor": "Siklon tavanları, kemerler, kanal tavanları ve diğer tavan veya kalın kaplamalar",
+        "advantage": "Tavandaki betonu ve kalın kaplamaları güvenle tutar"
+      },
+      "h": {
+        "type": "Oluklu H ankraj",
+        "bestFor": "Elle kaynak yapılan yüksek gerilimli siklon bölgelerinde yoğun beton",
+        "advantage": "Elle kaynak için tasarlanmıştır; oluklar yoğun betonlarda tutunmayı artırır"
+      },
+      "fibre": {
+        "type": "Elyaf pimleri, dişli saplamalar ve pullar",
+        "bestFor": "HRSG kanal yalıtımı ve astar sacları, seramik elyaf sızdırmazlıklar ve kazan gövdeleri",
+        "advantage": "Elyafı ve astarları tutmak için pullu ve seramik yüksüklü kaynaklı veya cıvatalı saplamalar"
+      }
+    },
+    "alloyTitle": "Alaşım sıcaklık rehberi",
+    "alloyCols": {
+      "grade": "Alaşım",
+      "temp": "Ankraj ucunda yaklaşık azami sıcaklık",
+      "use": "Enerji santrallerinde tipik kullanım"
+    },
+    "alloyUse": {
+      "304": "HRSG saplamaları, kanallar, hava kutuları, kül bunkerleri, döngü contalarının arka katmanları",
+      "309": "Orta sıcaklıklar ve şartnamede belirtildiğinde yalnız kömür yakma",
+      "310": "CFB siklonları ve döngü contaları, brülör boğazları ve biyokütle ocaklarında olağan seçim",
+      "601": "Yalnızca şartnamenin nikel alaşımı istediği yerler, örneğin atık yakmadaki bazı ızgara bölgeleri",
+      "253MA": "Daha iyi oksidasyon ve sürünme direnci istenen siklon girişleri, çarpma duvarları ve biyokütle veya atık yakıtlı bölgeler"
+    },
+    "alloyNote": "Yayımlanmış refrakter ankraj kılavuzlarına göre sürekli serviste ankraj ucundaki yaklaşık azami sıcaklıklar. Kaplama boyunca sıcaklık düştüğü için uç, sıcak yüzden çok daha soğuktur. Yakıt seçimi etkiler: biyokütle ve atıktan türetilmiş yakıtlar genellikle 310, 253MA veya daha yükseğini gerektirir. Şartname gerektirdiğinde 316, 321, 330 ve Alloy 800 de tedarik ediyoruz.",
+    "marketTitle": "Polonya'da CFB kazanları ve Birleşik Krallık'ta biyokütle dönüşümleri",
+    "marketIntro": "2025'te dünyada 97,4 GW kömür kapasitesi devreye alındı; bu son on yılın en yüksek rakamıdır ve 78,1 GW'ı Çin'de, 10 GW'ı Hindistan'dadır (Global Energy Monitor, Boom and Bust Coal 2026). Avrupa'da talep mevcut kazanlardan gelir: düzenli siklon ve döngü contası yeniden kaplaması gereken CFB üniteleri ile biyokütleye dönüştürülmüş kömür üniteleri. Aşağıdaki santraller her iki durumun sektör örnekleridir.",
+    "marketCols": {
+      "plant": "Santral",
+      "boiler": "Kazanlar",
+      "detail": "Ayrıntı",
+      "demand": "Ankraj talebi"
+    },
+    "market": [
+      {
+        "plant": "Turów (Polonya)",
+        "boiler": "Altı linyit yakıtlı CFB ünitesi",
+        "detail": "CFB kazanlarıyla yeniden inşa edilen üç adet 235 MW ünite ve üç adet 261,6 MW Compact CFB ünitesi, Foster Wheeler tasarımı",
+        "demand": "Siklon, döngü contası ve alt ocak yeniden kaplamaları"
+      },
+      {
+        "plant": "Łagisza (Polonya)",
+        "boiler": "460 MWe CFB ünitesi",
+        "detail": "Dünyanın ilk süperkritik CFB kazanı, 2009'dan beri işletmede",
+        "demand": "Siklon, döngü contası ve alt ocak yeniden kaplamaları"
+      },
+      {
+        "plant": "Drax (Birleşik Krallık)",
+        "boiler": "Biyokütleye dönüştürülmüş dört pulverize kömür ünitesi",
+        "detail": "2013–2018 arasında kömürden dönüştürüldü, odun peletiyle yaklaşık 2,6 GW",
+        "demand": "Biyokütle yakma için brülör ve ocak refrakteri"
+      },
+      {
+        "plant": "Lynemouth (Birleşik Krallık)",
+        "boiler": "Eski 420 MW kömür santrali",
+        "detail": "2018'de tamamen biyokütleye dönüştürüldü",
+        "demand": "Biyokütle yakma için brülör ve ocak refrakteri"
+      }
+    ],
+    "marketNote": "Santraller, Aralık 2026'da kontrol edilen kamuya açık bilgilere dayanan sektör örnekleri olarak anılmıştır; Santura müşterisi olarak sunulmamaktadır. Refrakter ankrajlar, AB Sınırda Karbon Düzenleme Mekanizması'nın (SKDM/CBAM) demir ve çelik ürünleri kapsamındaki KN 7318 ve 7326 pozisyonlarında sınıflandırılır.",
+    "accessoriesTitle": "Enerji santralleri için diğer ürünler",
+    "accessories": {
+      "fibres": "Erozyona dayanıklı betonlar için çelik lifler",
+      "doors": "Gözetleme ve kontrol kapakları",
+      "gaskets": "Seramik elyaf contalar ve sızdırmazlık elemanları",
+      "pmi": "Alaşımlı parçaların PMI testi"
+    },
+    "whyUsTitle": "Kazan üreticileri ve santraller neden Santura ile çalışıyor",
+    "whyUs": [
+      {
+        "title": "1980'den beri ankraj",
+        "text": "Refrakter ankrajlar kırk yılı aşkın süredir enerji, çimento, çelik, petrol ve gaz ile diğer yüksek sıcaklık sektörleri için ana ürünümüzdür."
+      },
+      {
+        "title": "Boru duvarı ve gövde ankrajları",
+        "text": "Boru duvarları için şerit ankrajlar ve yarıklı saplamalar, karolar için kesme bağlantıları, gövdeler için V, Y ve oluklu ankrajlar ve HRSG kanalları için elyaf pimleri tek tedarikçiden."
+      },
+      {
+        "title": "Çiziminize göre üretim",
+        "text": "Kazan veya kaplama çizimine göre ankraj yükseklikleri, bacak uzunlukları, uç açıları ve tabanlar; belirli kazanlar için özel tasarımlar dahil."
+      },
+      {
+        "title": "Her parti için belge",
+        "text": "Orijinal EN 10204 3.1 sertifikaları, alaşımın PMI doğrulaması ve boyut kontrol raporları; giriş muayenesine hazır."
+      },
+      {
+        "title": "Duruşa göre teslimat",
+        "text": "Miktarlar duruş kapsamından teyit edilir ve bölgelere göre paketlenir; ankrajlar kazan devreden çıkmadan sahada olur."
+      }
+    ],
+    "allAnchors": "Tüm refrakter ankrajlar",
+    "relatedCement": "Çimento ve kireç tesisleri için refrakter ankrajlar",
+    "relatedOilGas": "Petrol ve gaz için refrakter ankrajlar",
+    "relatedSteel": "Demir ve çelik için refrakter ankrajlar",
+    "countriesTitle": "Hizmet verdiğimiz enerji pazarları",
+    "countriesText": "Yerel santraller, sevkiyat rotaları ve belgeler içeren ülke sayfaları:",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "CFB kazan siklonlarında hangi refrakter ankrajlar kullanılır?",
+        "a": "Çelik gövdeli bir siklonda kaplama, yalıtım katmanı üzerinde yoğun ve erozyona dayanıklı bir betondur ve gövdeye kaynaklı ankrajlarla tutulur. Giriş kanalı ve çarpma duvarı en yoğun parçacık darbesine maruz kalır ve genellikle AISI 310 veya şartnameye göre 253MA oluklu V ya da oluklu H ankrajlar kullanır; betonda çoğu zaman çelik lif bulunur. Gövde ve koni AISI 310 V ankrajlar, tavan ise tavan kaplaması için Y ankrajlar kullanır. Su veya buhar soğutmalı siklonlar farklıdır: borulara kaynaklı saplamalar üzerinde ince bir kaplama taşırlar."
+      },
+      {
+        "q": "HRSG kanal yalıtımında hangi ankrajlar kullanılır?",
+        "a": "HRSG giriş kanalları ve gövdeleri genellikle yüzer astar sacların arkasındaki seramik elyaf battaniyeyle içten yalıtılır. Gövdeye kaynaklı saplamalar yalıtımdan ve astardan geçer; pullar ve somunlar astarı tutarken genleşmesine izin verir. Saplamalar ana kanalda genellikle AISI 304'tür; ek yakmanın gaz sıcaklığını yükselttiği kanal brülörü bölgesinde AISI 310 gibi daha yüksek alaşımlar kullanılır. Seramik yüksükler şartname gerektirdiğinde kullanılır."
+      },
+      {
+        "q": "Boru duvarı ankrajları ile gövde ankrajları arasındaki fark nedir?",
+        "a": "CFB kazanının alt ocağı, brülör açıklıkları veya sıvı cüruflu ocaklar gibi su soğutmalı boru duvarlarında ince bir refrakter tabakası, borulara ve membrana kaynaklı sık bir saplama, şerit ankraj veya kesme bağlantısı düzeniyle tutulur. Bu basınçlı parça kaynağıdır ve kazan üreticisinin şartnamesine uyar. Siklonlar, döngü contaları ve kanallar gibi soğutulmayan gövdelerde ise kalın, iki katmanlı bir kaplama çelik gövdeye kaynaklı V, Y veya oluklu ankrajlarla tutulur ve alaşım ankraj ucu sıcaklığına göre seçilir."
+      },
+      {
+        "q": "Enerji santrallerinde refrakter ankrajlar için hangi alaşımlar kullanılmalıdır?",
+        "a": "AISI 304, ankraj ucunun yaklaşık 750 °C'nin altında kaldığı HRSG saplamaları, kanallar, hava kutuları ve kül bunkerleri için uygundur. AISI 310 (yaklaşık %25 krom ve %20 nikel), CFB siklonları ve döngü contaları, brülör boğazları ve biyokütle ocakları için olağan seçimdir ve ankraj ucunda yaklaşık 927 °C'ye kadar oksidasyona dayanır. 253MA, daha iyi oksidasyon ve sürünme direnci gerektiren siklon girişleri, çarpma duvarları ve biyokütle veya atık yakıtlı bölgelerde kullanılır. Yakıt da sıcaklık kadar önemlidir: biyokütle ve atıktan gelen alkali ve klor genellikle 310, 253MA veya bir nikel alaşımını gerektirir."
+      },
+      {
+        "q": "Kömür kazanlarının biyokütleye dönüştürülmesi için ankraj tedarik ediyor musunuz?",
+        "a": "Evet. Kömür kazanını biyokütleye dönüştürmek refrakterin karşılaştığı koşulları değiştirir: biyokütle külünde potasyum ve sodyum yüksektir; bunlar gözeneklere girer, bağı zayıflatır ve dökülmeye yol açar. Bu nedenle dönüşümler genellikle kaplamanın gözden geçirilmesini ve brülörler ile ocak bölgelerinin alkaliye dayanıklı malzemeler ve yeni ankrajlarla yeniden kaplanmasını içerir. Bu projeler için V, Y ve boru duvarı ankrajları ile elyaf pimlerini, kazan şartnamesinin yeni yakıt için belirlediği alaşımlarda, genellikle ocakta AISI 310 veya 253MA, serin kanallarda AISI 304 olarak üretiyoruz."
+      }
+    ],
+    "ctaTitle": "Kazan duruşu veya yeni ünite mi planlıyorsunuz?",
+    "ctaText": "Ankraj çizimlerinizi, kaplama şartnamenizi veya malzeme listenizi gönderin; malzeme, miktar, belgeler ve teslim süresiyle teklif verelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "wtePage": {
+    "metaTitle": "Atıktan Enerji Tesisleri için Refrakter Ankrajlar | Santura",
+    "metaDescription": "1980'den beri atıktan enerji ızgaralı kazanları, boru duvarları, döner fırınlar ve baca gazı kanalları için refrakter ankrajlar: V, Y, saplama. 25+ ülke.",
+    "navLabel": "Atıktan enerji sektörü",
+    "breadcrumb": "Atıktan Enerji",
+    "eyebrow": "Sektörler · Atıktan Enerji",
+    "h1": "Atıktan Enerji Tesisleri için Refrakter Ankrajlar — Izgaralı Kazanlar, Boru Duvarı Koruması ve Baca Gazı Sistemleri",
+    "subheading": "Atıktan enerji tesisleri enerji sektörünün en korozif yakıtını yakar. Izgara yan duvarları, ocak tavanları, birinci geçişteki boru duvarları, döner fırınlar ve baca gazı kanallarının tümü klor, kükürt ve alkali saldırısına dayanması gereken ankrajlarla tutulan refrakterlere bağlıdır. V, Y ve oluklu ankrajları, boru duvarı ankrajlarını, karo taşıyıcılarını ve elyaf saplamalarını çizimlerinize göre, EN 10204 3.1 sertifikaları ve PMI raporlarıyla üretiyor ve 1980'den beri 25'ten fazla ülkeye ihraç ediyoruz.",
+    "ctaHero": "Atıktan enerji ankrajları için teklif isteyin",
+    "whyTitle": "Atıktan enerji tesisleri neden refrakter ankrajlara ihtiyaç duyar",
+    "why": [
+      "Bir atıktan enerji tesisi karışık evsel veya ticari atığı hareketli bir ızgara üzerinde yakar ve ısıyı su borulu bir kazanda geri kazanır. AB kuralları, baca gazının son hava enjeksiyonundan sonra en az iki saniye boyunca 850 °C'nin üzerinde kalmasını, %1'den fazla halojenli organik madde içeren tehlikeli atık yakıldığında ise 1.100 °C'nin üzerinde kalmasını şart koşar. Bu nedenle ocak, kazanın birinci geçişi ve cüruf sistemleri aynı anda yüksek sıcaklığa, aşındırıcı küle ve cürufa maruz kalır.",
+      "Asıl sorun yakıttır. Atık; PVC gibi plastikler, tuz, kükürt, alkali metaller ve ağır metaller içerir ve bunlar hidrojen klorür, klorür ve sülfat birikintileri ile düşük erime noktalı tuzlar oluşturur. Bunlar kazan borularına ve refraktere aynı şekilde saldırır. Atık kazanları boru korozyonunu kontrol altında tutmak için buharı genellikle kömür santrallerinden daha düşük koşullarda, yaygın olarak yaklaşık 400 °C ve 40 bar'da üretir; alt ocak ve birinci geçiş ise refrakter veya kaynakla kaplama ile korunur.",
+      "Ankrajlar bu refrakteri yerinde tutar ve bir atık kazanında astarın arkasında korozif bir ortamda bulunur. Alaşım seçimi, ankraj düzeni ve kaynak kalitesi astarın ömrünü belirler. Çoğu tesis her planlı duruşta ocağın bir kısmını yeniler; bu yüzden ankrajlar yeni hatların yanı sıra her duruş için de satın alınır ve hat durmadan önce eksiksiz, çizime uygun ve malzeme belgeleriyle birlikte sahada olmalıdır."
+    ],
+    "corrosionTitle": "Klor ve kükürt atık kazanlarına neden saldırır",
+    "corrosion": [
+      {
+        "title": "Klor",
+        "text": "PVC'nin ağırlığının yarısından fazlası klordur ve atık ayrıca gıda ve diğer kaynaklardan gelen tuz içerir. Yanma, hidrojen klorür ile alkali ve ağır metal klorürleri açığa çıkarır; bunlar boru duvarlarında birikir ve refrakterin derz ve çatlaklarından geçerek arkasındaki ankrajlara ulaşır."
+      },
+      {
+        "title": "Kükürt",
+        "text": "Kükürt dioksit klorür birikintileriyle tepkimeye girerek sülfat oluşturur ve klor doğrudan boru yüzeyinde açığa çıkar. Gaz yolunun ilerisinde, kanalların ve astarların asit çiy noktasının altına düştüğü her yerde sülfürik ve hidroklorik asit yoğuşur."
+      },
+      {
+        "title": "Alkaliler ve ağır metaller",
+        "text": "Potasyum, sodyum, çinko ve kurşun düşük erime noktalı tuzlar ve yapışkan birikintiler oluşturur. Bunlar refraktere sızar, bağını zayıflatır ve genleşme ile dökülmeye yol açar; bu nedenle atıktan enerji astarları uygun malzemeler ve iyi tasarlanmış ankrajlama gerektirir."
+      }
+    ],
+    "protectTitle": "Atık kazanlarında boru duvarlarını korumanın üç yolu",
+    "protectIntro": "Bir atık kazanının alt ocağı ve birinci geçişi, çoğu zaman aynı kazanda birlikte kullanılan üç sistemden biriyle korunur. Bunlardan yalnızca ikisi ankraj kullanır.",
+    "protectCols": {
+      "system": "Sistem",
+      "where": "Kullanıldığı yer",
+      "how": "Çalışma şekli",
+      "anchoring": "Ankrajlama",
+      "supply": "Tedarik ettiklerimiz"
+    },
+    "protect": [
+      {
+        "system": "Silisyum karbür karolar",
+        "where": "Alt ocak ve birinci geçiş duvarları, Avrupa tesislerinde yaygın",
+        "how": "Boru duvarının önüne asılan nitrür bağlı silisyum karbür karolar; arkasında harç dolgusu veya havalandırmalı boşluk",
+        "anchoring": "Membran duvara kaynaklı saplamalar veya ankrajlar, karo tedarikçisinin tasarımına göre",
+        "supply": "Karoları taşımak için saplama kaynaklı bağlantı elemanları, karo tedarikçisinin çizimine göre üretilir. Karoları tedarik etmiyoruz."
+      },
+      {
+        "system": "Nikel alaşımı kaynak kaplama (Inconel 625)",
+        "where": "Alt ocak ve birinci geçiş duvarları, bazen kızdırıcı boruları",
+        "how": "Borulara ve membranlara doğrudan kaynaklanan korozyona dayanıklı nikel alaşımı tabaka",
+        "anchoring": "Yok: kaplama uygulandığı yerde refrakterin yerini alır",
+        "supply": "Bizim ürünümüz değildir. Kaplama astarlı alanı azaltır, ancak tavanlar, açıklıklar, ızgara duvarları ve kanallar astarlı kalır."
+      },
+      {
+        "system": "Boru duvarı ankrajları üzerinde dökülebilir refrakter",
+        "where": "Ocak duvarları ve tavanları, açıklıklar, dökülebilir tasarımlarda birinci geçiş",
+        "how": "Borulara ve membranlara kaynaklı sık ankraj düzeni üzerinde silisyum karbür veya alümina dökülebilir refrakter",
+        "anchoring": "Şerit ankrajlar, saplamalar, V ve Y ankrajlar",
+        "supply": "Ana ürünümüz, çiziminize ve alaşım şartnamenize göre"
+      }
+    ],
+    "unitsTitle": "Atıktan enerji tesislerinde ankrajların kullanıldığı yerler",
+    "unitsIntro": "Bölgeye göre tipik koşullar. Sıcaklıklar yaklaşıktır ve tasarıma, atığa ve işletmeye göre değişir; ankraj ucu sıcak yüzün arkasında kalır ve çok daha soğuk çalışır. Nihai ankraj tasarımı kazan, karo ve astar şartnamesine göre yapılır.",
+    "cols": {
+      "component": "Bileşen",
+      "temp": "Tipik koşullar",
+      "lining": "Astar",
+      "anchors": "Ankrajlar"
+    },
+    "units": [
+      {
+        "name": "Hareketli ızgaralı ocak ve birinci geçiş",
+        "intro": "Hareketli ızgarada yakma, atıktan enerjide baskın teknolojidir. Atık ızgara üzerinde kurutma, tutuşma, yanma ve son yanma bölgelerinden geçerken hava alttan ve üstten üflenir. Çevreleyen ocak duvarları, tavan ve kazanın birinci geçişi tesisteki refrakterin büyük kısmını taşır.",
+        "rows": [
+          {
+            "component": "Besleme hunisi boğazı ve şutu",
+            "temp": "Atıktan darbe ve aşınma; ocaktan gelen ısı",
+            "lining": "Aşınmaya dayanıklı yoğun dökülebilir refrakter veya aşınma plakaları",
+            "anchors": "V ankrajlar veya oluklu V ankrajlar; AISI 310"
+          },
+          {
+            "component": "Izgara yan duvarları",
+            "temp": "Yanan atık, cüruf ve ızgara kenarında aşınma",
+            "lining": "Silisyum karbür bloklar, tuğla veya dökülebilir refrakter; bazı tasarımlar hava veya su soğutmalı",
+            "anchors": "Dökülebilir bölgelerde V ankrajlar; şartnameye göre AISI 310, 253MA veya nikel alaşımları"
+          },
+          {
+            "component": "Ocak tavanı, ön duvar, tutuşma ve son yanma kemerleri",
+            "temp": "Yanan yataktan gelen ışınım ısısı; çoğu zaman tesisteki en sıcak refrakter",
+            "lining": "Yoğun dökülebilir veya silisyum karbür dökülebilir refrakter",
+            "anchors": "Tavan ve kemerlerde Y ankrajlar, duvarlarda V ankrajlar; AISI 310 veya 253MA"
+          },
+          {
+            "component": "Alt ocak ve birinci geçiş boru duvarları",
+            "temp": "850 °C veya üzerinde baca gazı, klorür birikintileriyle",
+            "lining": "Silisyum karbür karolar, silisyum karbür dökülebilir refrakter veya nikel alaşımı kaplama",
+            "anchors": "Karolar için bağlantı elemanları; dökülebilir refrakter için şerit ankrajlar veya saplamalar; kazan üreticisinin veya karo tedarikçisinin şartnamesine göre"
+          },
+          {
+            "component": "İkincil hava nozulları, yardımcı brülörler ve kapılar",
+            "temp": "Alev ve ocak koşulları",
+            "lining": "Açıklıkların çevresinde yoğun dökülebilir refrakter",
+            "anchors": "Boru açıklıklarında boru duvarı ankrajları, soğutulmayan kısımlarda V ankrajlar; AISI 310"
+          },
+          {
+            "component": "Taban külü boşaltıcı ve şutlar",
+            "temp": "Sıcak, ıslak ve aşındırıcı kül",
+            "lining": "Aşınmaya dayanıklı dökülebilir refrakter veya aşınma plakaları",
+            "anchors": "V ankrajlar; AISI 304 veya 310"
+          }
+        ],
+        "notes": [
+          "Korumanın birinci geçişte ne kadar yukarı uzanacağını kazan üreticisi, gaz sıcaklığına ve işletmede görülen korozyona göre belirler.",
+          "Ocak tavanları kritik bir konumdur: tavandaki dökülebilir refrakter çökerse ızgaranın üzerine düşer ve hattın durması gerekir."
+        ]
+      },
+      {
+        "name": "Kızdırıcılar ve konveksiyon geçişleri",
+        "intro": "Kızdırıcılar en sıcak boru metaline sahip oldukları için bir atık kazanında en şiddetli klorür korozyonuna maruz kalır. Tesisler bunu ılımlı buhar koşullarıyla, gazı kızdırıcılara daha soğuk ulaşması için boş ışınım geçişlerinden geçirerek ve boruların kendisini koruyarak kontrol eder.",
+        "rows": [
+          {
+            "component": "Boş ışınım geçişleri (ikinci ve üçüncü geçiş)",
+            "temp": "Gazın kızdırıcılara giderken soğuması",
+            "lining": "Çıplak boru duvarları; şartnameye göre alt kısımlarda karo, dökülebilir refrakter veya kaplama",
+            "anchors": "Astarlı yerlerde boru duvarı ankrajları veya bağlantı elemanları"
+          },
+          {
+            "component": "Kızdırıcı boru demetleri",
+            "temp": "Kazandaki en sıcak boru metali",
+            "lining": "Refrakter astarlı değildir: boru kalkanları, nikel alaşımı kaplama veya daha yüksek alaşımlı borularla korunur",
+            "anchors": "Yok"
+          },
+          {
+            "component": "Kızdırıcıların çevresindeki duvarlar, saptırıcılar ve destekler",
+            "temp": "Korozif küllü gaz",
+            "lining": "Şartnameye göre dökülebilir refrakter",
+            "anchors": "V ankrajlar; AISI 310"
+          },
+          {
+            "component": "Kazan tavanı, çatı katı contaları ve muayene kapıları",
+            "temp": "Konuma göre değişir",
+            "lining": "Dökülebilir refrakter veya seramik elyaf contalar",
+            "anchors": "V ankrajlar veya elyaf saplamaları; AISI 304 veya 310"
+          },
+          {
+            "component": "Ekonomizör ve kazan kül hunileri",
+            "temp": "Daha düşük sıcaklık, aşındırıcı uçucu kül",
+            "lining": "İçten astarlı yerlerde dökülebilir refrakter",
+            "anchors": "V ankrajlar; AISI 304"
+          }
+        ],
+        "notes": [
+          "Refrakter kızdırıcı borularını doğrudan korumaz; görevi kızdırıcıların öncesinde, ocakta ve birinci geçiştedir."
+        ]
+      },
+      {
+        "name": "Tehlikeli atıklar için döner fırınlar ve son yanma odaları",
+        "intro": "Tehlikeli ve endüstriyel atıklar çoğu zaman bir döner fırında ve ardından sabit bir son yanma odasında yakılır. Bu atıkların cürufu çok agresiftir ve astarlar ızgaralı tesislere göre daha hızlı aşınır.",
+        "rows": [
+          {
+            "component": "Fırın ön duvarı ve besleme bölgesi",
+            "temp": "Brülör alevi, soğuk beslemeden kaynaklanan termal şok",
+            "lining": "Yoğun dökülebilir refrakter",
+            "anchors": "Duvarlarda V, tavanda Y ankrajlar; AISI 310"
+          },
+          {
+            "component": "Fırın gövdesi",
+            "temp": "Erimiş cüruflu, 1.000 °C üzerinde sıcak bölge",
+            "lining": "Genellikle yüksek alüminalı veya krom-alüminalı tuğla; bazı tasarımlarda dökülebilir refrakter",
+            "anchors": "Yalnızca dökülebilir refrakter kullanılan yerlerde gövdede V ankrajlar; AISI 310 veya 253MA"
+          },
+          {
+            "component": "Fırın çıkışı ve burun halkası",
+            "temp": "Sabit odaya geçişte sıcak gaz ve cüruf",
+            "lining": "Yoğun dökülebilir refrakter",
+            "anchors": "V veya oluklu V ankrajlar; AISI 310 veya 253MA"
+          },
+          {
+            "component": "Son yanma odası",
+            "temp": "Halojenli atıklar için AB kuralının geçerli olduğu yerlerde en az 1.100 °C",
+            "lining": "Yoğun dökülebilir refrakter veya tuğla",
+            "anchors": "Duvarlarda V, tavanda Y ankrajlar; AISI 310 veya 253MA"
+          },
+          {
+            "component": "Cüruf boşaltma ve söndürme",
+            "temp": "Cüruf ve su",
+            "lining": "Aşınmaya dayanıklı dökülebilir refrakter",
+            "anchors": "V ankrajlar; AISI 304 veya 310"
+          }
+        ],
+        "notes": [
+          "Fırının dönüşü ankraj kaynaklarını sürekli yükler; bu yüzden kaynak kalitesi alaşım kadar önemlidir."
+        ]
+      },
+      {
+        "name": "Baca gazı arıtma ve kanallar",
+        "intro": "Kazandan sonra baca gazı toz giderme, asit gazı arıtma ve birçok tesiste katalitik NOx azaltımından geçer. Gaz daha soğuktur ancak hâlâ koroziftir ve ana risk asit yoğuşması olur.",
+        "rows": [
+          {
+            "component": "Kazan çıkışı ve ekonomizör kanalları",
+            "temp": "Orta sıcaklık, tozlu gaz",
+            "lining": "İçten astarlı yerlerde yalıtkan dökülebilir refrakter veya seramik elyaf",
+            "anchors": "V ankrajlar veya elyaf saplamaları; AISI 304"
+          },
+          {
+            "component": "SCR katalizör kanalları",
+            "temp": "Gaz, katalizörün çalışma aralığında tutulur",
+            "lining": "Seramik elyaf veya dış yalıtım",
+            "anchors": "Elyaf saplamaları, dişli saplamalar ve pullar; AISI 304"
+          },
+          {
+            "component": "Söndürme ve yıkayıcı giriş kanalları",
+            "temp": "Islak gaz, asit çiy noktasında veya altında",
+            "lining": "Aside dayanıklı astar",
+            "anchors": "V ankrajlar veya saplamalar; şartnameye göre AISI 316 veya üstü"
+          },
+          {
+            "component": "Torba filtre gövdeleri ve çıkış kanalları",
+            "temp": "Asit çiy noktasının üzerinde tutulur",
+            "lining": "Çoğunlukla dış yalıtım",
+            "anchors": "Yalıtım saplamaları ve pullar; karbon çeliği veya AISI 304"
+          },
+          {
+            "component": "Baca",
+            "temp": "Düşük sıcaklık, asidik yoğuşma",
+            "lining": "Kullanıldığı yerde aside dayanıklı astar",
+            "anchors": "Şartnameye göre AISI 316 veya üstü"
+          }
+        ],
+        "notes": [
+          "Asit çiy noktasının altında hidroklorik ve sülfürik asit kanal duvarlarında yoğuşur; iyi yalıtım ve aside dayanıklı ankraj alaşımları gövdeyi korur."
+        ]
+      }
+    ],
+    "selectionTitle": "Ankraj tipinin seçimi",
+    "selectionCols": {
+      "type": "Ankraj tipi",
+      "product": "Ürün",
+      "bestFor": "En uygun kullanım",
+      "alloys": "Yaygın alaşımlar",
+      "advantage": "Neden kullanılır"
+    },
+    "selection": {
+      "shear": {
+        "type": "Bağlantı elemanı",
+        "bestFor": "Alt ocak ve birinci geçiş boru duvarlarında silisyum karbür karoların taşınması",
+        "advantage": "Saplama kaynaklı karo taşıyıcısı, karo tedarikçisinin çizimine göre üretilir"
+      },
+      "strip": {
+        "type": "Oluklu şerit ankraj",
+        "bestFor": "Boru duvarlarında dökülebilir refrakter: alt ocak, birinci geçiş ve açıklıklar",
+        "advantage": "Kazan boru duvarlarına tabanca kaynağı için tasarlanmıştır; düz kesit ağır ve yoğun astarları taşır"
+      },
+      "v": {
+        "type": "V ankraj",
+        "bestFor": "Izgara yan duvarları, ocak duvarları, fırın uçları, son yanma odaları, kül hunileri ve kanallar",
+        "advantage": "En yaygın dökülebilir refrakter ankrajı; basit, ekonomik ve hızlı kaynaklanır"
+      },
+      "corrugatedV": {
+        "type": "Oluklu yuvarlak V ankraj",
+        "bestFor": "Besleme şutları, fırın burun halkaları ve diğer darbe veya yüksek erozyon bölgeleri",
+        "advantage": "Oluklu bacaklar yoğun dökülebilir refrakteri kavrar ve darbe ile termal çevrim altında sökülmeye direnir"
+      },
+      "y": {
+        "type": "Y ankraj",
+        "bestFor": "Ocak tavanları, tutuşma ve son yanma kemerleri, son yanma odası ve kanal tavanları",
+        "advantage": "Astar arızasının hattı durduracağı yerlerde tavan ve kalın dökülebilir refrakteri güvenle tutar"
+      },
+      "h": {
+        "type": "Oluklu H ankraj",
+        "bestFor": "Elle kaynak yapılan yüksek gerilimli ocak ve fırın bölgelerinde yoğun dökülebilir refrakter",
+        "advantage": "Elle kaynak için tasarlanmıştır; oluklar yoğun dökülebilirlerde tutunmayı artırır"
+      },
+      "fibre": {
+        "type": "Elyaf saplamaları, dişli saplamalar ve pullar",
+        "bestFor": "Seramik elyaf contalar, SCR kanalları, filtre gövdeleri ve kanal yalıtımı",
+        "advantage": "Elyaf ve yalıtımı tutmak için pullu ve seramik halkalı, kaynaklı veya cıvatalı saplamalar"
+      }
+    },
+    "alloyTitle": "Alaşım sıcaklık kılavuzu",
+    "alloyCols": {
+      "grade": "Alaşım",
+      "temp": "Yaklaşık maks. ankraj ucu sıcaklığı",
+      "use": "Atıktan enerji tesislerinde tipik kullanım"
+    },
+    "alloyUse": {
+      "304": "Ekonomizör ve filtre kanalları, kül hunileri ve yoğun klorür etkisi olmayan diğer bölgeler",
+      "309": "Şartnamede belirtildiğinde ara sıcaklıklar",
+      "310": "Ocak, birinci geçiş, döner fırın ve son yanma odası ankrajları için olağan asgari alaşım",
+      "601": "Şartnamenin nikel alaşımı istediği ızgara yan duvarları ve diğer şiddetli klorür bölgeleri",
+      "253MA": "310'dan daha iyi oksidasyon ve sürünme direnci gerektiren ocak tavanları, kemerler ve fırın bölgeleri"
+    },
+    "alloyNote": "Yayımlanmış refrakter ankrajlama kılavuzlarına göre, sürekli işletmede ankraj ucundaki yaklaşık azami sıcaklıklar. Atıktan enerji tesislerinde klorür saldırısı ankraj ömrünü çoğu zaman sıcaklıktan önce sınırlar; bu yüzden birçok şartname yalnızca sıcaklığın gerektireceğinden daha yüksek bir alaşım ister. Asit yoğuşma bölgeleri için 316, şartname gerektirdiğinde 321, 330 ve Alloy 800 de tedarik ediyoruz.",
+    "marketTitle": "Avrupa'da atıktan enerji",
+    "marketIntro": "Avrupa'da 2023 yılında 499 atıktan enerji tesisi bulunuyordu ve tehlikeli atık yakma tesisleri hariç 101 milyon ton artık atık işlendi (CEWEP). Tonaj bakımından en büyük pazarlar Almanya, Birleşik Krallık ve Fransa'dır; İsveç, Danimarka ve Hollanda atıklarının yüksek bir bölümünü bu şekilde işler. Her tesis düzenli duruşlarda ocağın ve kazanın bir kısmını yeniler.",
+    "marketCols": {
+      "country": "Ülke",
+      "plants": "Tesis",
+      "tonnes": "İşlenen milyon ton"
+    },
+    "marketNote": "Kaynak: CEWEP, Waste-to-Energy in Europe in 2023, CEWEP üyeleri ve ulusal kaynaklardan veriler; tehlikeli atık yakma tesisleri dahil değildir. Refrakter ankrajlar KN 7318 ve 7326 pozisyonlarında sınıflandırılır ve AB Sınırda Karbon Düzenleme Mekanizması (SKDM/CBAM) kapsamındaki demir ve çelik ürünleri arasındadır.",
+    "accessoriesTitle": "Atıktan enerji tesisleri için diğer ürünler",
+    "accessories": {
+      "fibres": "Dökülebilir refrakterler için çelik lifler",
+      "doors": "Gözetleme ve muayene kapıları",
+      "gaskets": "Seramik elyaf contalar ve sızdırmazlık elemanları",
+      "pmi": "Alaşımlı parçaların PMI testi"
+    },
+    "whyUsTitle": "Atıktan enerji işletmecileri ve refrakter yüklenicileri neden Santura ile çalışıyor",
+    "whyUs": [
+      {
+        "title": "1980'den beri ankraj",
+        "text": "Refrakter ankrajlar kırk yılı aşkın süredir ana ürünümüzdür; atıktan enerji, enerji, çimento, çelik, petrol ve gaz ve diğer yüksek sıcaklık sektörleri için."
+      },
+      {
+        "title": "Klorürlü ortam için alaşımlar",
+        "text": "304, 309, 310, 316, 321, 253MA, 330, Alloy 800 ve Inconel 601 ankrajlar; böylece alaşım yalnızca sıcaklığa değil korozyon koşullarına da göre seçilebilir."
+      },
+      {
+        "title": "Çiziminize göre üretim",
+        "text": "Kazan, karo veya astar çizimine göre ankraj yükseklikleri, bacak uzunlukları, uç açıları, karo taşıyıcıları ve tabanlar."
+      },
+      {
+        "title": "Her parti için belgeler",
+        "text": "Orijinal EN 10204 3.1 sertifikaları, alaşımın PMI doğrulaması ve boyut raporları, giriş kontrolüne hazır."
+      },
+      {
+        "title": "Duruşa göre teslimat",
+        "text": "Miktarlar duruş kapsamına göre teyit edilir ve bölgelere göre paketlenir; böylece ankrajlar hat durmadan önce sahada olur."
+      }
+    ],
+    "allAnchors": "Tüm refrakter ankrajlar",
+    "relatedCement": "Çimento ve kireç fabrikaları için refrakter ankrajlar",
+    "relatedOilGas": "Petrol ve gaz için refrakter ankrajlar",
+    "relatedSteel": "Demir ve çelik için refrakter ankrajlar",
+    "relatedPower": "Enerji üretimi için refrakter ankrajlar",
+    "countriesTitle": "Hizmet verdiğimiz atıktan enerji pazarları",
+    "countriesText": "Yerel tesisler, sevkiyat rotaları ve belgeler içeren ülke sayfaları:",
+    "faqTitle": "Sıkça sorulan sorular",
+    "faq": [
+      {
+        "q": "Atıktan enerji ızgaralı kazanlarında hangi refrakter ankrajlar kullanılır?",
+        "a": "Izgara yan duvarları ve ocak duvarlarında yoğun veya silisyum karbür dökülebilir refrakter içinde V ankrajlar kullanılır; bunlar genellikle AISI 310, 253MA veya klorür saldırısının şiddetli olduğu yerlerde nikel alaşımıdır. Ocak tavanı ile tutuşma ve son yanma kemerlerinde tavandaki dökülebilir refrakteri tutmak için Y ankrajlar kullanılır, çünkü tavan arızası refrakterin ızgaraya düşmesine yol açar. Alt ocak ve birinci geçiş boru duvarlarındaki dökülebilir refrakter, borulara ve membranlara kaynaklı şerit ankrajlar veya saplamalarla tutulur; silisyum karbür karolar ise bağlantı elemanları gibi saplama kaynaklı taşıyıcılara asılır. Kül hunileri ve kanallarda AISI 304 V ankrajlar kullanılır."
+      },
+      {
+        "q": "Atık kazanlarında korozyon neden bu kadar şiddetlidir?",
+        "a": "Atık, ağırlığının yarısından fazlası klor olan PVC'nin yanı sıra tuz, kükürt, alkali metaller ve ağır metaller içerir. Yanma bunları kazan borularına ve refraktere saldıran hidrojen klorüre, klorür ve sülfat birikintilerine ve düşük erime noktalı tuzlara dönüştürür; klorürler derzlerden geçerek ankrajlara ulaşır. Kükürt dioksit klorür birikintileriyle tepkimeye girdiğinde klor doğrudan boru yüzeyinde açığa çıkar. Bu nedenle atık kazanları genellikle kömür santrallerinden daha düşük buhar koşullarında, yaygın olarak yaklaşık 400 °C ve 40 bar'da çalışır ve ankraj alaşımları sıcaklığın yanı sıra korozyona göre de seçilir."
+      },
+      {
+        "q": "Silisyum karbür karo sistemleri ve Inconel 625 kaplama için ankraj tedarik ediyor musunuz?",
+        "a": "Silisyum karbür karo sistemleri için karoları taşıyan saplama kaynaklı bağlantı elemanlarını, karo tedarikçisinin çizimine göre tedarik ediyoruz; karolar ve sistem tasarımı karo tedarikçisinden gelir. Inconel 625 kaynak kaplama farklı bir teknolojidir: borulara doğrudan kaynaklanan ve uygulandığı yerde refrakterin yerini alan bir nikel alaşımı tabakasıdır; bu yüzden ankraj gerektirmez ve bizim ürünümüz değildir. Kaplama astarlı alanı azaltır, ancak ocak tavanları, ızgara yan duvarları, açıklıklar, fırın astarları ve kanallar yine de ankrajlı refrakter gerektirir."
+      },
+      {
+        "q": "Atıktan enerji tesislerinde ankrajlar için hangi alaşımlar önerilir?",
+        "a": "AISI 310, ocak, birinci geçiş, döner fırın ve son yanma odası ankrajları için olağan asgari alaşımdır. 253MA daha iyi oksidasyon ve sürünme direnci gerektiren ocak tavanlarında, kemerlerde ve fırın bölgelerinde kullanılır; Inconel 601 gibi nikel alaşımları ise şartnamenin ızgara yan duvarları gibi şiddetli klorür bölgelerinde istediği yerlerde kullanılır. AISI 304 yoğun klorür etkisi olmayan ekonomizör kanalları, filtre gövdeleri ve kül hunileri için uygundur; AISI 316 ise söndürme ve yıkayıcı kanalları ile bacalar gibi asidin yoğuşabileceği yerlerde kullanılır."
+      },
+      {
+        "q": "Tehlikeli atık yakan döner fırınlar için ankraj tedarik ediyor musunuz?",
+        "a": "Evet. Döner fırınlı yakma tesislerinde fırın gövdesi genellikle yüksek alüminalı veya krom-alüminalı tuğla ile astarlanır; fırın ön duvarı, besleme bölgesi, çıkış, burun halkası ve sabit son yanma odası ise ankrajlar üzerinde yoğun dökülebilir refrakterle astarlanır. Bu bölgeler için genellikle AISI 310 veya 253MA olarak V, oluklu V, Y ve oluklu H ankrajlar tedarik ediyoruz; gövdesinde dökülebilir refrakter kullanılan fırınlar için de. Fırının dönüşü ve agresif cüruf, kaynak kalitesini ve alaşım seçimini özellikle önemli kılar."
+      }
+    ],
+    "ctaTitle": "Bir duruş veya yeni bir atıktan enerji hattı mı planlıyorsunuz?",
+    "ctaText": "Ankraj çizimlerinizi, astar veya karo şartnamenizi ya da malzeme listenizi gönderin; malzeme, miktar, belge ve teslim süresi için teklif verelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "weightCalcPage": {
+    "metaTitle": "Refrakter Ankraj Ağırlık Hesaplayıcı | Santura",
+    "metaDescription": "16 alaşımda V, Y, bullhorn, H ve saplama ankrajları için ücretsiz ağırlık hesaplayıcı. Santura, 1980'den beri ankraj üreticisi, 25+ ülkeye ihracat.",
+    "navLabel": "Ankraj ağırlık hesaplayıcı",
+    "breadcrumb": "Ağırlık Hesaplayıcı",
+    "eyebrow": "Araçlar · Refrakter ankrajlar",
+    "h1": "Refrakter Ankraj Ağırlık Hesaplayıcı",
+    "subheading": "Metal refrakter ankrajların ağırlığını ankraj tipi, alaşım ve ölçülerden hesaplayın. Sonuçlar siz yazarken güncellenir; adet başına ve sipariş miktarınız için, metrik veya inç birimlerinde, V, Y, yarık Y, bullhorn, oluklu V, H ve saplama ankrajları için.",
+    "calc": {
+      "title": "Ağırlık hesaplayıcı",
+      "unitSystem": "Birim sistemi",
+      "metric": "Metrik (mm, kg)",
+      "imperial": "İnç (in, lb)",
+      "anchorType": "Ankraj tipi",
+      "alloy": "Alaşım",
+      "group": {
+        "carbon": "Karbon çeliği",
+        "stainless": "Paslanmaz çelikler",
+        "nickel": "Nikel alaşımları"
+      },
+      "carbonSteel": "Karbon çeliği (CS)",
+      "onRequest": "talep üzerine",
+      "quantity": "Miktar",
+      "pcs": "adet",
+      "wireDia": "Tel çapı",
+      "wireDiaHint": "Yaygın ölçüler: 5, 6, 8, 10 ve 12 mm",
+      "width": "Şerit genişliği",
+      "widthHint": "Yaygın genişlikler: 20, 25, 30 ve 40 mm",
+      "thickness": "Şerit kalınlığı",
+      "thicknessHint": "Yaygın kalınlıklar: 2, 3, 4, 5 ve 6 mm",
+      "armLength": "Kol uzunluğu",
+      "armLengthHint": "Refrakter içine gömülen her bir kolun uzunluğu",
+      "weldLeg": "Kaynak ayağı uzunluğu",
+      "weldLegHint": "Bükümün altında kalan ve gövdeye kaynaklanan uzunluk",
+      "legs": "Kol sayısı",
+      "legsOption": {
+        "1": "1 (saplama)",
+        "2": "2 (V tipi)",
+        "3": "3 (Y tipi)",
+        "4": "4 (H tipi veya bullhorn)"
+      },
+      "results": "Sonuçlar",
+      "unitWeight": "Ankraj başına ağırlık",
+      "totalWeight": "{qty} adet için toplam",
+      "wireLength": "Ankraj başına malzeme",
+      "volume": "Hacim",
+      "density": "Alaşım yoğunluğu",
+      "formulaLength": "kol × kol sayısı + kaynak ayağı",
+      "viewProduct": "{code} ürün sayfasını görüntüle",
+      "disclaimer": "Hesaplanan ağırlıklar teoriktir; nominal ölçülere ve yayımlanmış alaşım yoğunluklarına dayanır. Gerçek ağırlıklar büküm yarıçapı, oluk, kaynak dolgusu ve üretim toleranslarına göre yaklaşık ±%5 değişir. Kesin ağırlık ve fiyat için çiziminizle <link>Santura Engineering ile iletişime geçin</link>."
+    },
+    "types": {
+      "vRound": "V ankraj (yuvarlak tel)",
+      "yRound": "Y ankraj (yuvarlak tel)",
+      "yFlat": "Y ankraj (lama kesit)",
+      "splitY": "Yarık Y ankraj (lama kesit)",
+      "bullhorn": "Bullhorn ankraj (yuvarlak tel)",
+      "corrugatedV": "Oluklu V ankraj (yuvarlak tel)",
+      "hAnchor": "Oluklu H ankraj (lama kesit)",
+      "stud": "Saplama ankraj (yuvarlak çubuk)",
+      "customRound": "Özel, yuvarlak tel",
+      "customFlat": "Özel, lama kesit"
+    },
+    "noscript": "Bu hesaplayıcı JavaScript gerektirir. Lütfen etkinleştirin veya bizimle iletişime geçin; çiziminiz için ankraj ağırlıklarını gönderelim.",
+    "densityTitle": "Alaşım yoğunluğu ve sıcaklık referansı",
+    "densityIntro": "Yoğunluklar ASTM ve üretici veri sayfalarından alınmıştır. Sıcaklık sütunu, yayımlanmış refrakter ankraj kılavuzlarına göre sürekli çalışmada yaklaşık azami ankraj ucu sıcaklığını verir; uç, astarın sıcak yüzünden daha soğuktur.",
+    "densityCols": {
+      "grade": "Alaşım",
+      "uns": "UNS",
+      "gcm3": "Yoğunluk (g/cm³)",
+      "kgm3": "Yoğunluk (kg/m³)",
+      "lbin3": "Yoğunluk (lb/in³)",
+      "maxTemp": "Azami ankraj ucu sıcaklığı"
+    },
+    "densityNote": "Tire, burada kullanılan kılavuzda değer verilmediği anlamına gelir; koşullarınızdaki sınır için bize danışın. 253MA, üreticisinin havada azami çalışma sıcaklığıyla gösterilmiştir. Talep üzerine işaretli alaşımlar standart katalog malzemesi değildir ve siparişe göre tedarik edilir.",
+    "methodTitle": "Refrakter ankraj ağırlığı nasıl hesaplanır",
+    "methodIntro": "Metal bir refrakter ankrajın ağırlığı üç değere bağlıdır: tel veya şeridin kesiti, ankrajdaki toplam malzeme uzunluğu ve alaşımın yoğunluğu. Hesaplayıcı bu üçünü çarpar.",
+    "methodWireTitle": "Yuvarlak tel ankrajlar (V, Y, bullhorn, oluklu V)",
+    "methodWireText": "Yuvarlak telin kesiti π × (d/2)²'dir; d tel çapıdır. Malzeme uzunluğu, kol uzunluğu çarpı kol sayısı artı bükümün altındaki kaynak ayağıdır. Ağırlık = π × (d/2)² × (kol × kol sayısı + kaynak ayağı) × yoğunluk.",
+    "methodFlatTitle": "Lama kesitli ankrajlar (lama Y, yarık Y, H)",
+    "methodFlatText": "Şeritten kesilen veya şekillendirilen ankrajlarda kesit, genişlik çarpı kalınlıktır. Ağırlık = genişlik × kalınlık × (kol × kol sayısı + kaynak ayağı) × yoğunluk. Oluklar, bu düz uzunluk hesabının saymadığı az miktarda malzeme ekler.",
+    "methodStudTitle": "Saplama ankrajlar",
+    "methodStudText": "Saplama tek bir yuvarlak çubuktur; bu nedenle hesaplayıcı tek kol kullanır: ağırlık = π × (d/2)² × uzunluk × yoğunluk. Pullar, seramik halkalar ve kaynak yakaları dahil değildir.",
+    "methodExample": "Örnek: iki adet 75 mm kollu ve 30 mm kaynak ayaklı, 6 mm SS 304 telden bir V ankraj 180 mm tel kullanır, hacmi yaklaşık 5,09 cm³'tür ve yaklaşık 40 g ağırlığındadır. Aynı ankraj Inconel 601'de yaklaşık 41 g gelir.",
+    "typesTitle": "Hesaplayıcıdaki ankraj tipleri",
+    "typesIntro": "Her tip; çizimler, ölçüler ve mevcut alaşımlarla Santura ürün sayfasına bağlanır.",
+    "typeUse": {
+      "vRound": "Duvarlardaki tek katmanlı dökülebilir refrakter astarlar ve genel fırın işleri için en yaygın kullanılan ankraj.",
+      "yRound": "Daha kalın dökülebilir astarlarda ve tavan astarlarında daha iyi çekme direnci için üç kol.",
+      "yFlat": "Daha ağır dökülebilir astarlar ve tavanlar için lama kesitli Y ankraj.",
+      "splitY": "Daha geniş kaynak yüzeyi için tabanda yarık lama Y ankraj.",
+      "bullhorn": "Kalın ve ağır astarlar için oluklu kollu ağır ankraj.",
+      "corrugatedV": "Yoğun dökülebilir malzemede daha iyi tutunma için oluklu kollu yuvarlak tel V ankraj.",
+      "hAnchor": "Yoğun dökülebilir malzeme için oluklu lama H ankraj; elle kaynak için tasarlanmıştır.",
+      "stud": "Seramik elyaf battaniye, yalıtım ve hafif dökülebilir malzeme için yuvarlak saplamalar."
+    },
+    "relatedTitle": "İlgili kılavuzlar ve ürünler",
+    "related": {
+      "alloy": "Alaşım karşılaştırma kılavuzu",
+      "selection": "Ankraj seçim kılavuzu",
+      "anchors": "Tüm refrakter ankrajlar",
+      "fibres": "Dökülebilir malzemeler için çelik lifler",
+      "rfq": "Teklif isteyin"
+    },
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Refrakter ankrajın ağırlığı nasıl hesaplanır?",
+        "a": "Tel veya şeridin kesitini, ankrajdaki toplam malzeme uzunluğu ve alaşımın yoğunluğuyla çarpın. V ve Y tipleri gibi yuvarlak tel ankrajlar için formül ağırlık = π × (d/2)² × toplam uzunluk × yoğunluktur; toplam uzunluk, kol uzunluğu çarpı kol sayısı artı kaynak ayağıdır. Bu sayfadaki hesaplayıcı bunu tüm yaygın ankraj tipleri ve alaşımlar için yapar."
+      },
+      {
+        "q": "Refrakter ankrajlarda kullanılan SS 304'ün yoğunluğu nedir?",
+        "a": "SS 304'ün yoğunluğu 7,93 g/cm³, yani 7.930 kg/m³ veya 0,286 lb/in³'tür. Refrakter ankrajlar için en yaygın kullanılan alaşımdır; sürekli çalışmada yaklaşık azami ankraj ucu sıcaklığı 816 °C'dir (1.500 °F)."
+      },
+      {
+        "q": "Refrakter ankrajlar için en ağır alaşım hangisidir?",
+        "a": "Bu hesaplayıcıdaki alaşımlar arasında en yoğun olanlar Inconel 600 (8,47 g/cm³) ve Inconel 625'tir (8,44 g/cm³); aynı ankraj bunlarda SS 304'e (7,93 g/cm³) göre yaklaşık %7 ve %6 daha ağırdır. 253MA (7,80 g/cm³) ve SS 314 (7,72 g/cm³) listedeki en hafif paslanmaz çeliklerdir."
+      },
+      {
+        "q": "Bir V ankraj ne kadar ağırdır?",
+        "a": "İki adet 75 mm kollu ve 30 mm kaynak ayaklı, 6 mm SS 304 telden bir V ankraj 180 mm tel kullanır ve yaklaşık 40 g ağırlığındadır. Aynı şekilde 8 mm telden bir ankraj yaklaşık 72 g gelir. Ağırlık tel çapına, kol uzunluğuna, kaynak ayağına ve alaşıma bağlıdır; kesin ölçüleriniz için hesaplayıcıyı kullanın."
+      },
+      {
+        "q": "Teorik ve gerçek ankraj ağırlığı arasındaki fark nedir?",
+        "a": "Teorik ağırlık nominal ölçülerden ve alaşımın yayımlanmış yoğunluğundan hesaplanır. Gerçek ağırlık; üretim toleransları, büküm yarıçapı, oluklar ve tabandaki kaynak malzemesi nedeniyle yaklaşık ±%5 farklı olabilir. Satın alma ve nakliye için ağırlıkları üreticiyle doğrulayın."
+      }
+    ],
+    "ctaTitle": "Tam bir malzeme listesi için ankraj ağırlıklarına mı ihtiyacınız var?",
+    "ctaText": "Ankraj çizimlerinizi veya malzeme listenizi gönderin; ağırlıkları, alaşımları, miktarları, belgeleri ve teslim süresini teyit edelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "alloyGuidePage": {
+    "metaTitle": "Refrakter Ankraj Alaşım Karşılaştırması | Santura",
+    "metaDescription": "Refrakter ankrajlar için SS 304, 310S, 316, 321, 347, Incoloy 800, Inconel 601 ve 625'i karşılaştırın. Santura, 1980'den beri üretici, 25+ ülkeye ihracat.",
+    "navLabel": "Ankraj alaşım karşılaştırması",
+    "breadcrumb": "Alaşım Karşılaştırması",
+    "eyebrow": "Kılavuzlar · Refrakter ankrajlar",
+    "h1": "Refrakter Ankraj Alaşım Karşılaştırma Kılavuzu",
+    "subheading": "Metal refrakter ankrajlarda kullanılan dokuz alaşımın yan yana karşılaştırması. Astarınız için doğru alaşımı seçmek üzere kimyasal bileşimi, yoğunluğu, azami ankraj ucu sıcaklığını, korozyon direncini, göreli maliyeti ve tipik uygulamaları karşılaştırın.",
+    "tableTitle": "Ankraj alaşımlarını yan yana karşılaştırın",
+    "tableIntro": "Karşılaştırmak istediğiniz alaşımları seçin ve tabloda vurgulamak için bir özelliğe tıklayın. Küçük ekranlarda tablo yana kayar, özellik adları sabit kalır.",
+    "table": {
+      "filter": "Karşılaştırılacak alaşımlar",
+      "filterHint": "En az iki alaşım seçili kalmalıdır.",
+      "property": "Özellik",
+      "onRequest": "Talep üzerine",
+      "bal": "Kalan",
+      "costAria": "Göreli maliyet 5 üzerinden {n}",
+      "rows": {
+        "uns": "UNS numarası",
+        "cr": "Krom, %",
+        "ni": "Nikel, %",
+        "fe": "Demir, %",
+        "mo": "Molibden, %",
+        "c": "Karbon, % azami",
+        "other": "Diğer katkılar, %",
+        "density": "Yoğunluk, g/cm³",
+        "maxTemp": "Azami ankraj ucu sıcaklığı",
+        "corrosion": "Korozyon direnci",
+        "cost": "Göreli maliyet",
+        "applications": "Tipik ankraj uygulamaları"
+      },
+      "corrosion": {
+        "ss304": "İyi genel korozyon ve oksidasyon direnci",
+        "ss304l": "304 gibi, kaynak sonrası daha iyi korozyon direnci ile",
+        "ss310s": "Mükemmel oksidasyon ve tufal direnci",
+        "ss316": "İyi; klorür ve çukurcuk korozyonuna karşı daha dirençli",
+        "ss321": "İyi; hassaslaşmaya karşı stabilize",
+        "ss347": "İyi; hassaslaşmaya karşı stabilize",
+        "incoloy800": "İyi oksidasyon ve karbürizasyon direnci",
+        "inconel601": "Mükemmel oksidasyon ve sülfidasyon direnci",
+        "inconel625": "Her ortamda mükemmel korozyon direnci"
+      },
+      "applications": {
+        "ss304": "Ön ısıtıcılar, soğutucular, kazan gövdeleri ve daha serin fırın bölgeleri için genel amaçlı ankrajlar",
+        "ss304l": "Kaynak sonrası korozyonun önem taşıdığı kaynaklı ankraj grupları",
+        "ss310s": "Çimento fırınlarının, çelik tav fırınlarının, ateşli ısıtıcıların ve yakma tesislerinin sıcak bölgeleri",
+        "ss316": "Klorür veya asit yoğuşması olan kanallar, bacalar ve proses üniteleri",
+        "ss321": "Rafineri ısıtıcıları ve santral kanalları gibi döngüsel ısınan kaynaklı gruplar",
+        "ss347": "Daha yüksek sürünme dayanımı gereken enerji ve petrokimya tesislerindeki kaynaklı gruplar",
+        "incoloy800": "Petrokimya ısıtıcıları, reformerler ve diğer karbürleyici atmosferler",
+        "inconel601": "Çimento fırınları, çelik tesisi fırınları ve yakma tesislerinin en sıcak ankraj bölgeleri",
+        "inconel625": "Atıktan enerji tesislerinde olduğu gibi yüksek sıcaklıkla birleşen klorürler"
+      },
+      "note": "Bileşimler ağırlıkça %: paslanmaz çelikler için ASTM A240, nikel alaşımları için üretici veri sayfaları. Tek değerler azamidir. Azami ankraj ucu sıcaklıkları, yayımlanmış refrakter ankraj kılavuzlarına göre sürekli çalışma için yaklaşık sınırlardır; uç, sıcak yüzden daha soğuktur. Maliyet yalnızca görelidir. Talep üzerine işaretli alaşımlar standart katalog malzemesi değildir ve siparişe göre tedarik edilir."
+    },
+    "chooseTitle": "Refrakter ankrajlar için doğru alaşım nasıl seçilir",
+    "chooseIntro": "Astar tasarımcısının sıcak yüz sıcaklığından ve astar yapısından hesapladığı ankraj ucu sıcaklığından başlayın. Ardından atmosferi ve olası korozif yoğuşmayı kontrol edin ve her ikisini karşılayan en ekonomik alaşımı seçin.",
+    "byTempTitle": "Sıcaklığa göre",
+    "byTemp": [
+      "816 °C'ye (1.500 °F) kadar: SS 304 en ekonomik seçimdir; SS 304L kaynaklı gruplara, SS 316 klorürlü ortamlara, SS 321 veya SS 347 döngüsel çalışmaya, Incoloy 800 karbürleyici atmosferlere uygundur.",
+      "871 °C'ye (1.600 °F) kadar: SS 309S.",
+      "927 °C'ye (1.700 °F) kadar: SS 310S.",
+      "982 °C'ye (1.800 °F) kadar: Inconel 625.",
+      "1.093 °C'ye (2.000 °F) kadar: Inconel 601.",
+      "Karşılaştırma tablosunda yer almayan 253MA, üreticisi tarafından havada 1.150 °C'ye kadar kullanım için belirtilmiştir ve bazı oksitleyici koşullarda nikel alaşımlarına daha düşük maliyetli bir alternatif olarak kullanılır."
+    ],
+    "byEnvTitle": "Ortama göre",
+    "byEnv": [
+      "Genel oksitleyici atmosferler: SS 304 veya SS 304L.",
+      "Klorürler veya asit yoğuşması: SS 316 veya Inconel 625.",
+      "Sülfürleyici atmosferler: Inconel 601.",
+      "Karbürleyici atmosferler: Incoloy 800.",
+      "Korozyonla birleşen yüksek sıcaklık: Inconel 625."
+    ],
+    "byCostTitle": "Maliyete göre",
+    "byCost": [
+      "Çoğu uygulama: SS 304.",
+      "Daha yüksek sıcaklık veya daha iyi korozyon direnci: SS 310S veya SS 316.",
+      "Ağır koşullar: Inconel 601 veya Inconel 625."
+    ],
+    "profilesTitle": "Alaşım profilleri",
+    "profiles": {
+      "ss304": {
+        "text": "Refrakter ankrajlar için standart alaşım. SS 304, ostenitik paslanmaz çelikler arasında en düşük maliyetle yaklaşık 816 °C ankraj ucu sıcaklığına kadar iyi oksidasyon direnci sağlar ve karmaşık ankraj şekillerine kolayca biçimlendirilir.",
+        "points": [
+          "En ekonomik ostenitik alaşım",
+          "İyi şekillendirilebilirlik ve kaynaklanabilirlik",
+          "Ön ısıtıcılar, soğutucular, kazan gövdeleri ve daha serin fırın bölgeleri için"
+        ]
+      },
+      "ss304l": {
+        "text": "304'ün düşük karbonlu türü. %0,08 yerine %0,03 karbon sınırı, kaynak sonrası ısı tesiri altındaki bölgede hassaslaşmayı ve taneler arası korozyon riskini azaltır.",
+        "points": [
+          "Kaynak sonrası daha düşük korozyon riski",
+          "SS 304 ile aynı sıcaklık sınırı",
+          "Korozif yoğuşmaya maruz kaynaklı gruplar için"
+        ]
+      },
+      "ss310s": {
+        "text": "Yüksek sıcaklıklar için yüksek krom ve nikel içeren bir alaşım. %24–26 krom ve %19–22 nikel ile yaklaşık 927 °C ankraj ucu sıcaklığına kadar oksidasyona ve tufallanmaya dayanır.",
+        "points": [
+          "Sıcak bölgeler için alışılmış paslanmaz alaşım",
+          "Mükemmel tufal direnci",
+          "Çimento fırınları, çelik tav fırınları, ateşli ısıtıcılar ve yakma tesisleri için"
+        ]
+      },
+      "ss316": {
+        "text": "Molibden içeren (%2–3 Mo) ve klorürlere ve çukurcuk korozyonuna 304'ten daha dirençli bir alaşım. Sıcaklık sınırı 304 ile aynıdır; bu nedenle ısı için değil, korozyon için seçilir.",
+        "points": [
+          "SS 304'ten daha iyi klorür ve çukurcuk direnci",
+          "SS 304 ile aynı 816 °C sınırı",
+          "Kanallarda, bacalarda ve proses ünitelerinde asit yoğuşan yerlerde"
+        ]
+      },
+      "ss321": {
+        "text": "Titanla stabilize edilmiş bir alaşım. Titan karbonu bağlar; böylece kaynak sırasında veya yaklaşık 425–860 °C hassaslaşma aralığındaki çalışmada tane sınırlarında krom karbür oluşmaz.",
+        "points": [
+          "Döngüsel ısınmaya uygun",
+          "425–860 °C aralığında hassaslaşmaya dirençli",
+          "Rafineri ısıtıcıları ve santral kanallarındaki kaynaklı gruplar için"
+        ]
+      },
+      "ss347": {
+        "text": "Niyobyumla stabilize edilmiş bir alaşım; 321'e benzer ancak titan yerine niyobyumla stabilize edilmiştir ve yüksek sıcaklıkta daha iyi sürünme dayanımına sahiptir.",
+        "points": [
+          "SS 321'den daha iyi sürünme dayanımı",
+          "Hassaslaşmaya dirençli",
+          "Enerji ve petrokimya tesislerindeki kaynaklı gruplar için"
+        ]
+      },
+      "incoloy800": {
+        "text": "%30–35 nikel ve %19–23 krom içeren bir nikel-demir-krom alaşımı. Karbürizasyona ve oksidasyona dayanır ve uzun süreli yüksek sıcaklık çalışmasında kararlı yapısını korur.",
+        "points": [
+          "Mükemmel karbürizasyon direnci",
+          "İyi sürünme ve kopma özellikleri",
+          "Petrokimya ısıtıcıları, reformerler ve etilen kraking fırınları için"
+        ]
+      },
+      "inconel601": {
+        "text": "Çok yüksek sıcaklıkta oksidasyon direnci için alüminyum katkılı, yüksek nikelli (en az %58) bir alaşım. Yaklaşık 1.093 °C'lik ankraj ucu sınırı, bu karşılaştırmadaki alaşımlar arasında en yüksektir.",
+        "points": [
+          "Bu karşılaştırmadaki en yüksek ankraj ucu sınırı",
+          "Mükemmel sülfidasyon direnci",
+          "Çimento fırınları, çelik tesisi fırınları ve yakma tesislerinin en sıcak bölgeleri için"
+        ]
+      },
+      "inconel625": {
+        "text": "Buradaki alaşımlar arasında en iyi genel korozyon direncine sahip nikel-krom-molibden-niyobyum alaşımı. Yüksek dayanımı çukurcuk, aralık ve gerilmeli korozyon çatlamasına karşı dirençle birleştirir.",
+        "points": [
+          "Bu karşılaştırmadaki en iyi genel korozyon direnci",
+          "Klorür ve yüksek sıcaklığın birlikte olduğu koşullarda güçlü",
+          "Atıktan enerji tesisleri ve baca gazı kükürt giderme için"
+        ]
+      }
+    },
+    "industriesLabel": "Sektörler:",
+    "catalogueLink": "Bu alaşımdaki ankrajlar",
+    "onRequestLink": "Bu alaşımda ankraj isteyin",
+    "onRequestNote": "Talep üzerine tedarik edilir",
+    "relatedTitle": "İlgili araçlar ve kılavuzlar",
+    "related": {
+      "calculator": "Ankraj ağırlık hesaplayıcı",
+      "selection": "Ankraj seçim kılavuzu",
+      "anchors": "Tüm refrakter ankrajlar",
+      "rfq": "Teklif isteyin"
+    },
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Refrakter ankrajlar için en iyi alaşım hangisidir?",
+        "a": "SS 304, refrakter ankrajlar için en yaygın kullanılan alaşımdır ve yaklaşık 816 °C'ye (1.500 °F) kadar ankraj ucu sıcaklıklarına uygundur. Daha yüksek sıcaklıklar için yaklaşık 927 °C'ye kadar SS 310S ve yaklaşık 1.093 °C'ye kadar Inconel 601 kullanılır. Klorür veya asit yoğuşması varsa SS 316 veya Inconel 625 seçilir. En iyi alaşım, hem sıcaklığı hem atmosferi karşılayan en ekonomik alaşımdır."
+      },
+      {
+        "q": "SS 304 refrakter ankrajlar için azami sıcaklık nedir?",
+        "a": "Sürekli çalışmada SS 304 için yaklaşık azami ankraj ucu sıcaklığı 816 °C'dir (1.500 °F). Bunun üzerinde alaşım daha hızlı tufallanır ve dayanım kaybeder. Daha sıcak ankraj uçları için SS 310S (yaklaşık 927 °C), Inconel 625 (yaklaşık 982 °C) veya Inconel 601'i (yaklaşık 1.093 °C) değerlendirin."
+      },
+      {
+        "q": "Refrakter ankrajlarda SS 304 ile SS 310S arasındaki fark nedir?",
+        "a": "SS 310S, SS 304'ten daha fazla krom (%18–20'ye karşı %24–26) ve daha fazla nikel (%8–10,5'e karşı %19–22) içerir. Bu ona daha iyi oksidasyon direnci ve daha yüksek bir azami ankraj ucu sıcaklığı verir: 816 °C'ye karşı yaklaşık 927 °C. Daha pahalı olduğundan, çimento fırınları ve çelik tav fırınları gibi sıcaklığın gerektirdiği yerlerde kullanılır."
+      },
+      {
+        "q": "Paslanmaz çelik yerine ne zaman Inconel 601 ankraj kullanmalıyım?",
+        "a": "Ankraj ucu sıcaklığı SS 310S'nin yaklaşık 927 °C'lik sınırını aştığında veya paslanmaz çeliklere saldıran sülfürleyici atmosferlerde Inconel 601 kullanın. Tipik uygulamalar, çimento fırınlarının burun halkası ve brülör bölgesi gibi en sıcak bölgeleridir. Üreticisi tarafından havada 1.150 °C'ye kadar kullanım için belirtilen paslanmaz bir alaşım olan 253MA, bazı oksitleyici koşullarda daha düşük maliyetli bir alternatiftir; kararı astar tasarımcısının ısıl hesabı vermelidir."
+      },
+      {
+        "q": "Refrakter ankrajlar için SS 316, SS 304'ten daha mı iyidir?",
+        "a": "SS 316, %2–3 molibden içeriği sayesinde yalnızca klorür, asit yoğuşması veya çukurcuk korozyonu riski olan yerlerde SS 304'ten daha iyidir. Yüksek sıcaklıkta oksidasyon için her iki alaşımın sınırı yaklaşık 816 °C ile aynıdır. SS 316 daha pahalıdır; bu nedenle klorür veya asit korozyonu söz konusu değilse SS 304 tercih edilir."
+      }
+    ],
+    "ctaTitle": "Astarınız için hangi alaşımın gerektiğinden emin değil misiniz?",
+    "ctaText": "Sıcak yüz sıcaklığını, astar yapısını ve atmosferi gönderin; bir alaşım önerelim ve EN 10204 3.1 sertifikaları ve PMI raporlarıyla ankraj teklifi verelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "selectionGuidePage": {
+    "metaTitle": "Refrakter Ankraj Seçim Kılavuzu | Santura",
+    "metaDescription": "Uygulama, sıcaklık ve astara göre doğru refrakter ankrajı seçin: V, Y, H, bullhorn, saplama ve tuğla ankrajları. Santura, 1980'den beri, 25+ ülke.",
+    "navLabel": "Ankraj seçim kılavuzu",
+    "breadcrumb": "Ankraj Seçimi",
+    "eyebrow": "Kılavuzlar · Refrakter ankrajlar",
+    "h1": "Refrakter Ankraj Seçim Kılavuzu",
+    "subheading": "Uygulamanızla ilgili dört soruyu yanıtlayın; önerilen ankraj tipini, alaşımı, ankraj yüksekliğini ve aralığını öğrenin. Kılavuz; dökülebilir, iki katmanlı, seramik elyaf ve tuğla astarlar için V, Y, oluklu H, bullhorn, saplama, hareketli, boru duvarı ve tuğla ankrajlarını kapsar.",
+    "wizardTitle": "Doğru ankrajı bulun",
+    "wizard": {
+      "stepOf": "Soru {n} / {total}",
+      "back": "Geri",
+      "startOver": "Baştan başla",
+      "q": {
+        "app": "Hangi ekipman ankrajlanacak?",
+        "temp": "Azami sıcak yüz sıcaklığı nedir?",
+        "lining": "Refrakter astar tipi nedir?",
+        "thick": "Toplam astar kalınlığı nedir?"
+      },
+      "o": {
+        "app": {
+          "furnace": "Fırın (duvarlar ve tavan)",
+          "boiler": "Kazan veya ısı eşanjörü",
+          "ladle": "Pota, tandiş veya kap",
+          "duct": "Kanal, duman kanalı veya baca",
+          "rotaryKiln": "Döner fırın",
+          "fibre": "Seramik elyaf yalıtım"
+        },
+        "temp": {
+          "t800": "800 °C'ye kadar (1.472 °F)",
+          "t1000": "800–1.000 °C (1.472–1.832 °F)",
+          "t1200": "1.000–1.200 °C (1.832–2.192 °F)",
+          "t1400": "1.200–1.400 °C (2.192–2.552 °F)",
+          "t1400plus": "1.400 °C üzeri (2.552 °F)"
+        },
+        "lining": {
+          "castable": "Dökülebilir veya püskürtme malzeme (tek katman)",
+          "twoComponent": "Yalıtım katmanlı dökülebilir (iki katman)",
+          "plastic": "Plastik veya sıkıştırma malzemesi",
+          "fibre": "Seramik elyaf battaniye veya modüller",
+          "brick": "Tuğla astar"
+        },
+        "thick": {
+          "lt50": "50 mm'nin altında (2 in)",
+          "t50": "50–100 mm (2–4 in)",
+          "t100": "100–150 mm (4–6 in)",
+          "t150": "150–200 mm (6–8 in)",
+          "t200": "200–300 mm (8–12 in)",
+          "gt300": "300 mm'nin üzerinde (12 in)"
+        }
+      },
+      "resultTitle": "Önerilen ankraj sistemi",
+      "primary": "Birincil öneri",
+      "alternative": "Alternatif",
+      "whenToUse": "Ne zaman kullanılır:",
+      "alloy": "Alaşım",
+      "maxTip": "azami ankraj ucu yaklaşık {c} °C",
+      "height": "Ankraj yüksekliği",
+      "heightValue": "{t} mm astar için: {range} mm",
+      "heightThin": "Ucu sıcak yüzden en az 25 mm geride tutun; ince astarlar için bize danışın",
+      "spacing": "Aralık (kare düzen)",
+      "walls": "Duvarlar",
+      "roof": "Tavan",
+      "spacingValue": "{mm} mm, m² başına yaklaşık {n} ankraj",
+      "spacingNone": "standart tabloda yok; bize danışın",
+      "calcWeight": "Ankraj ağırlığını hesaplayın",
+      "notes": "Notlar",
+      "contact": "Teknik danışmanlık isteyin",
+      "types": {
+        "v": "V ankraj",
+        "y": "Y ankraj",
+        "h": "Oluklu H ankraj",
+        "bullhorn": "Bullhorn ankraj",
+        "stud": "Elyaf saplamaları ve dişli saplamalar",
+        "brick": "Tuğla zımbaları, konsolları ve pençeleri",
+        "tieBack": "Geri bağlama ankrajları",
+        "moveable": "Hareketli ankrajlar",
+        "strip": "Oluklu şerit ankrajlar"
+      },
+      "reasons": {
+        "tieBack": "bir tuğla duvarı çelik gövdeye geri bağlamak için.",
+        "moveable": "gövde hareketi ve ısıl çevrimlerin rijit ankrajlı bir astarı çatlatacağı yerlerde.",
+        "yMedium": "orta kalınlıktaki astarlar ve kap tavanları için.",
+        "yRoof": "kanal tavanlarında ve diğer baş üstü bölümlerde; üç kol astarı yerçekimine karşı tutar.",
+        "hDense": "ek mekanik kilitlenme gerektiren yoğun dökülebilir malzemede; elle kaynak için tasarlanmıştır.",
+        "bullhornThick": "çok kalın ve ağır astarlar için.",
+        "stripTube": "kazan boru duvarlarındaki dökülebilir malzeme için; borulara tabanca kaynağı için tasarlanmıştır."
+      },
+      "noteText": {
+        "tip1200": "Bu sıcak yüz sıcaklığında uç daha soğuk kaldığından genellikle SS 310S yeterlidir; hesaplanan uç sıcaklığı yaklaşık 927 °C'nin üzerindeyse Inconel 601 kullanın.",
+        "tipHigh": "Bu sıcak yüz sıcaklığında ankraj ucu sıcaklığı ısıl hesapla doğrulanmalıdır; Inconel 601 uçta yaklaşık 1.093 °C ile sınırlıdır.",
+        "fibre": "Saplamalar battaniye ve modülleri pul veya klipslerle tutar; saplama düzeni elyaf tedarikçisinin yerleşim planına ve battaniye ağırlığına göre belirlenir.",
+        "brick": "Tuğla ankraj tipi ve düzeni tuğla ölçüsüne ve duvar tasarımına göre belirlenir.",
+        "kiln": "Döner fırınlar genellikle en az SS 310S gerektirir. Genleşmeye izin vermek için ankraj uçları sıklıkla kaplanır; örneğin bitüm veya plastik başlıklarla.",
+        "ladle": "Pota ve kap gövdeleri orta sıcaklıkta çalışır; bu nedenle ankrajda genellikle SS 304 veya SS 310S yeterlidir.",
+        "duct": "Duvarlarda V, tavanlarda Y ankraj kullanın. Asit yoğuşabilecek yerlerde SS 316 seçin.",
+        "plastic": "Plastik ve sıkıştırma malzemeleri burada dökülebilir gibi ankrajlanır; ankraj tipini astar tedarikçisiyle teyit edin.",
+        "twoComponent": "Ankrajlar yalıtım katmanından geçer ve yoğun katmana %75–85 oranında girer.",
+        "roofY": "Tavanda ve diğer baş üstü bölümlerde Y ankraj kullanın.",
+        "boiler": "Gövde ve kasa astarları dökülebilir kurallarına uyar; boru duvarlarında kazan üreticisinin spesifikasyonuna göre borulara kaynaklı ankrajlar kullanılır.",
+        "alloy": "Alaşım, temkinli bir yaklaşımla sıcak yüz sıcaklığına göre belirlenmiştir; nihai seçim astar tasarımcısının ısıl hesabındaki ankraj ucu sıcaklığına göre yapılır.",
+        "consult": "Kesin spesifikasyonlar için teknik danışmanlık amacıyla astar tasarımınızı bize gönderin."
+      }
+    },
+    "typesTitle": "Bir bakışta ankraj tipleri",
+    "typesIntro": "Tüm Santura ankraj aileleri ve en uygun oldukları kullanım. Her kart; çizimler, ölçüler ve alaşımlarla ürün sayfalarına bağlanır.",
+    "typeCards": {
+      "v": {
+        "name": "V ankrajlar",
+        "text": "V şeklinde iki kollu yuvarlak tel ankraj. Duvarlardaki tek katmanlı dökülebilir malzeme ve genel fırın işleri için en yaygın kullanılan refrakter ankraj."
+      },
+      "yRound": {
+        "name": "Yuvarlak Y ankrajlar",
+        "text": "Gövde ve iki kollu yuvarlak tel ankraj. Daha kalın dökülebilir malzeme ve baş üstü astarlar için daha iyi çekme direnci."
+      },
+      "yFlat": {
+        "name": "Lama Y ankrajlar",
+        "text": "150 mm üzeri kalın dökülebilir malzeme, tavanlar ve iki katmanlı astarlar için lama kesitli Y ankrajlar."
+      },
+      "splitY": {
+        "name": "Yarık Y ankrajlar",
+        "text": "Ağır dökülebilir malzemede daha geniş kaynak yüzeyi için tabanda yarık lama Y ankraj."
+      },
+      "corrugatedV": {
+        "name": "Oluklu V ankrajlar",
+        "text": "Yoğun dökülebilir malzemeyi kavrayan ve darbe ile ısıl çevrimde çekilmeye dayanan oluklu kollu V ankraj."
+      },
+      "h": {
+        "name": "Oluklu H ankrajlar",
+        "text": "Ek mekanik kilitlenme gerektiren yoğun dökülebilir malzeme için oluklu lama ankraj; elle kaynak için tasarlanmıştır."
+      },
+      "bullhorn": {
+        "name": "Bullhorn ankrajlar",
+        "text": "Potalar ve kaplar gibi çok kalın ve ağır astarlar için oluklu kollu ağır ankraj."
+      },
+      "strip": {
+        "name": "Oluklu şerit ankrajlar",
+        "text": "Yoğun dökülebilir malzeme altında kazan boru duvarlarına tabanca kaynağı için lama şerit ankrajlar."
+      },
+      "moveable": {
+        "name": "Hareketli ankrajlar",
+        "text": "Gövde ile astar arasında harekete izin veren ankrajlar; döner fırınlar ve yoğun ısıl çevrimli ekipmanlar için."
+      },
+      "studs": {
+        "name": "Saplamalar",
+        "text": "Seramik elyaf battaniye, modüller, yalıtım ve hafif dökülebilir malzeme için elyaf saplamaları, dişli saplamalar ve yarık saplamalar."
+      },
+      "brick": {
+        "name": "Tuğla ankrajları",
+        "text": "Tuğla astarları kasaya sabitlemek için tuğla zımbaları, konsollar, pençeler, makas klipsleri ve geri bağlama ankrajları."
+      },
+      "other": {
+        "name": "Diğer ankrajlar",
+        "text": "Özel astar tasarımları için lama kesitli, çok amaçlı, çift pimli, vidalı ve çeşitli ankrajlar ile kayma bağlayıcıları."
+      }
+    },
+    "allAnchors": "Tüm refrakter ankrajlar",
+    "sizingTitle": "Ankraj boyutlandırma ve aralık",
+    "sizingIntro": "Ankraj yüksekliği ve aralığı, astarın ne kadar iyi tutulacağını belirler. Bunlar dökülebilir astarlar için standart kurallardır; astar tasarımcısı bunları malzemeye, ekipman şekline ve işletme koşullarına göre uyarlayabilir.",
+    "sizingRules": [
+      "Ankraj yüksekliği, ana astar kalınlığının %75–85'idir.",
+      "Ankraj ucu aşırı ısınmaması için sıcak yüzden en az 25 mm (1 in) geride olmalıdır.",
+      "175 mm'den (7 in) kalın astarlarda, astarın dış kısmının desteklenmesi için ucu sıcak yüzden en fazla 50 mm (2 in) geride tutun."
+    ],
+    "diagram": {
+      "hotFace": "Sıcak yüz",
+      "shell": "Çelik gövde",
+      "lining": "Astar kalınlığı",
+      "height": "Ankraj yüksekliği %75–85",
+      "tip": "Uç sıcak yüzden en az 25 mm geride"
+    },
+    "spacingTitle": "Önerilen ankraj aralıkları",
+    "spacingCols": {
+      "location": "Konum",
+      "thickness": "Astar kalınlığı",
+      "spacing": "Aralık",
+      "perM2": "m² başına ankraj"
+    },
+    "locations": {
+      "walls": "Duvarlar",
+      "roof": "Tavan",
+      "floor": "Taban"
+    },
+    "spacingNote": "Kare düzen; m² başına ankraj sayısı yuvarlanmıştır. Astar ankrajlara asılı olduğundan tavanlar duvarlardan daha sık aralık ister; tabanlarda daha geniş aralık kullanılabilir.",
+    "alloyTitle": "Alaşım seçimi",
+    "alloyIntro": "Alaşım, ankraj ucu sıcaklığına ve atmosfere göre seçilir. Sürekli çalışmada yaklaşık azami ankraj ucu sıcaklıkları:",
+    "alloyList": [
+      "816 °C'ye (1.500 °F) kadar: en ekonomik alaşım SS 304; klorür veya asit yoğuşması varsa SS 316.",
+      "927 °C'ye (1.700 °F) kadar: SS 310S.",
+      "1.093 °C'ye (2.000 °F) kadar: Inconel 601.",
+      "Yüksek sıcaklıkla birlikte klorürler: talep üzerine tedarik edilen Inconel 625."
+    ],
+    "alloyLink": "Tam alaşım karşılaştırması",
+    "relatedTitle": "İlgili araçlar ve sektörler",
+    "related": {
+      "calculator": "Ankraj ağırlık hesaplayıcı",
+      "alloy": "Alaşım karşılaştırma kılavuzu",
+      "fibres": "Dökülebilir malzemeler için çelik lifler",
+      "rfq": "Teklif isteyin"
+    },
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Doğru refrakter ankraj tipi nasıl seçilir?",
+        "a": "Dört etkene göre seçin: ekipman, azami sıcaklık, astar tipi ve astar kalınlığı. 150 mm'ye kadar tek katmanlı dökülebilir malzeme için V ankrajlar standart seçimdir. Daha kalın dökülebilir malzemede Y ankrajlar daha iyi destek verir. Oluklu H ankrajlar yoğun dökülebilir malzemeye, bullhorn ankrajlar potalar ve kaplardaki ağır astarlara uygundur; saplamalar seramik elyaf yalıtımı tutar, tuğla zımbaları ve pençeleri ise tuğla astarları ankrajlar."
+      },
+      {
+        "q": "V ankrajlar ile Y ankrajlar arasındaki fark nedir?",
+        "a": "V ankrajların V şeklinde bükülmüş iki kolu vardır ve standart dökülebilir astarlar için en yaygın tiptir. Y ankrajlarda bir gövde ve iki kol bulunur; bu daha iyi çekme direnci sağlar. Bu nedenle 150 mm üzeri astarlarda, tavanlarda ve diğer baş üstü bölümlerde ve iki katmanlı astarlarda tercih edilir."
+      },
+      {
+        "q": "Refrakter ankraj yüksekliği nasıl belirlenir?",
+        "a": "Ankraj yüksekliği, ana astar kalınlığının %75–85'i olmalıdır. Uç, aşırı ısınmaması için sıcak yüzden en az 25 mm (1 in) geride olmalıdır. 175 mm'den kalın astarlarda, astarın dış kısmının desteklenmesi için ucu sıcak yüzden en fazla 50 mm geride tutun."
+      },
+      {
+        "q": "Refrakter astarlar için hangi ankraj aralığı kullanılmalı?",
+        "a": "Aralık, astar kalınlığına ve konuma bağlıdır. Duvarlarda: 50–100 mm astar için 150 mm, 100–200 mm için 225 mm ve 200–300 mm için 300 mm. Tavanlar daha sık aralık ister: 100–200 mm astar için 175 mm, 200 mm üzeri için 250 mm. Tabanlarda kalınlığa göre 300 ile 500 mm arasında daha geniş aralık kullanılabilir."
+      },
+      {
+        "q": "Seramik elyaf yalıtım için en iyi ankraj tipi hangisidir?",
+        "a": "Seramik elyaf battaniye ve modüller için standart seçim saplamalardır. Gövdeye kaynaklanırlar, elyaf saplamalara geçirilir ve pul veya klipslerle tutturulur. Alaşım saplamadaki sıcaklığa bağlıdır: yaklaşık 816 °C'ye kadar SS 304, yaklaşık 927 °C'ye kadar SS 310S, bunun üzerinde Inconel 601."
+      }
+    ],
+    "ctaTitle": "Ankraj tasarımınızı kontrol etmemizi ister misiniz?",
+    "ctaText": "Astar tasarımını, sıcaklıkları ve çizimleri gönderin; ankraj tipi, alaşım ve düzen önerelim ve EN 10204 3.1 sertifikaları ve PMI raporlarıyla teklif verelim.",
+    "ctaRfq": "Teklif isteyin",
+    "ctaContact": "Ekibimizle iletişime geçin"
   },
   "swPage": {
     "metaTitle": "Refrakter Ankrajlar için Saplama Kaynağı Çözümleri | Santura Engineering",

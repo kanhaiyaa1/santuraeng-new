@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { PRODUCTS, productTitle } from '@/content/products';
+import { localizeProduct } from '@/content/product-i18n';
 import { COUNTRIES, contentFor, localized } from '@/content/countries';
 import { SERVICES } from '@/content/services';
 import { PRODUCT_CATEGORIES, categoryHref } from '@/content/product-categories';
@@ -65,7 +66,8 @@ async function buildSearchIndex(locale: string): Promise<SearchDoc[]> {
       t('productCategories'), t('productCategories', 'en'), t('services'), t('services', 'en'), t('meta')
     ]);
 
-  const productEntries: SearchDoc[] = PRODUCTS.map((p) => {
+  const productEntries: SearchDoc[] = PRODUCTS.map((en) => {
+    const p = localizeProduct(en, locale);
     const grades = new Set([...p.alloys.flatMap((a) => a.grades), ...p.alloyTable.map((r) => r.grade)]);
     const lining = products(`linings.${p.lining}`);
     const firstParagraph = p.description.find((b) => b.type === 'paragraph');
@@ -77,7 +79,7 @@ async function buildSearchIndex(locale: string): Promise<SearchDoc[]> {
       code: codeVariants(p.code),
       alloys: alloyTerms(grades),
       // The localised catalogue title ("Refrakter Ankrajlar…") lets a search for "anchor" in any language reach products.
-      keywords: [p.name, lining, productsEn(`linings.${p.lining}`), products('title'), p.material ?? ''].join(' '),
+      keywords: [p.name, en.name, lining, productsEn(`linings.${p.lining}`), products('title'), p.material ?? ''].join(' '),
       description: firstParagraph?.type === 'paragraph' ? firstParagraph.text : '',
       breadcrumb: [nav('home'), nav('products'), lining],
       related: [p.name, lining]
@@ -271,7 +273,106 @@ async function buildSearchIndex(locale: string): Promise<SearchDoc[]> {
     related: []
   }));
 
-  return [...productEntries, ...categoryEntries, ...serviceEntries, ...countryEntries, ...pageEntries];
+  const cement = await t('cementPage');
+  const cementEn = await t('cementPage', 'en');
+  const oilGas = await t('oilGasPage');
+  const oilGasEn = await t('oilGasPage', 'en');
+  const steel = await t('steelPage');
+  const steelEn = await t('steelPage', 'en');
+  const power = await t('powerPage');
+  const powerEn = await t('powerPage', 'en');
+  const wte = await t('wtePage');
+  const wteEn = await t('wtePage', 'en');
+  const calcPg = await t('weightCalcPage');
+  const calcPgEn = await t('weightCalcPage', 'en');
+  const alloyPg = await t('alloyGuidePage');
+  const alloyPgEn = await t('alloyGuidePage', 'en');
+  const selPg = await t('selectionGuidePage');
+  const selPgEn = await t('selectionGuidePage', 'en');
+  const industryEntries: SearchDoc[] = [
+    {
+      group: 'page',
+      title: cement('breadcrumb'),
+      subtitle: cement('eyebrow'),
+      href: '/industries/cement',
+      keywords: [cementEn('h1'), cement('h1'), 'cement lime kiln preheater cyclone calciner cooler tertiary air duct nose ring 310'].join(' '),
+      description: cement('metaDescription'),
+      breadcrumb: [nav('home')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: oilGas('breadcrumb'),
+      subtitle: oilGas('eyebrow'),
+      href: '/industries/oil-gas',
+      keywords: [oilGasEn('h1'), oilGas('h1'), 'oil gas refinery petrochemical FCC FCCU regenerator riser cyclone fired heater furnace SRU sulphur sulfur Claus reformer hydrogen ethylene cracker TLE API 936 API 560 Aramco SAES-N ADNOC 310'].join(' '),
+      description: oilGas('metaDescription'),
+      breadcrumb: [nav('home')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: steel('breadcrumb'),
+      subtitle: steel('eyebrow'),
+      href: '/industries/steel',
+      keywords: [steelEn('h1'), steel('h1'), 'iron steel steelmaking EAF electric arc furnace roof delta ladle furnace ladle tundish blast furnace trough runner casthouse hot blast stove coke oven door reheating furnace walking beam skid pipe DRI 310 253MA'].join(' '),
+      description: steel('metaDescription'),
+      breadcrumb: [nav('home')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: power('breadcrumb'),
+      subtitle: power('eyebrow'),
+      href: '/industries/power',
+      keywords: [powerEn('h1'), power('h1'), 'power plant boiler CFB CFBC circulating fluidised fluidized bed cyclone loop seal tube wall membrane wall stud pulverised pulverized coal burner throat biomass energy-from-waste waste-to-energy incinerator grate HRSG heat recovery steam generator duct liner 310 253MA'].join(' '),
+      description: power('metaDescription'),
+      breadcrumb: [nav('home')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: wte('breadcrumb'),
+      subtitle: wte('eyebrow'),
+      href: '/industries/waste-to-energy',
+      keywords: [wteEn('h1'), wte('h1'), 'waste-to-energy WtE energy-from-waste EfW incinerator incineration municipal solid waste grate boiler moving grate first pass superheater chloride chlorine corrosion silicon carbide SiC tiles Inconel 625 overlay rotary kiln hazardous waste post-combustion secondary combustion chamber flue gas SCR 310 253MA'].join(' '),
+      description: wte('metaDescription'),
+      breadcrumb: [nav('home')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: calcPg('h1'),
+      subtitle: calcPg('eyebrow'),
+      href: '/tools/anchor-weight-calculator',
+      keywords: [calcPgEn('h1'), calcPg('h1'), 'anchor weight calculator calculation kg lb grams per piece density wire diameter V anchor Y anchor bullhorn H anchor stud 304 310S Inconel 601 625 bill of materials freight'].join(' '),
+      description: calcPg('metaDescription'),
+      breadcrumb: [nav('home'), nav('refractoryAnchors')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: alloyPg('h1'),
+      subtitle: alloyPg('eyebrow'),
+      href: '/guides/alloy-comparison',
+      keywords: [alloyPgEn('h1'), alloyPg('h1'), 'alloy comparison chemical composition SS 304 304L 309 310 310S 316 321 347 Incoloy 800 Inconel 601 625 253MA maximum temperature anchor tip corrosion chloride sulphidation carburisation stainless nickel'].join(' '),
+      description: alloyPg('metaDescription'),
+      breadcrumb: [nav('home'), nav('refractoryAnchors')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: selPg('h1'),
+      subtitle: selPg('eyebrow'),
+      href: '/guides/anchor-selection',
+      keywords: [selPgEn('h1'), selPg('h1'), 'how to select choose refractory anchor type height spacing pattern per m2 castable gunning two component ceramic fibre brick lining V Y H bullhorn stud wizard'].join(' '),
+      description: selPg('metaDescription'),
+      breadcrumb: [nav('home'), nav('refractoryAnchors')],
+      related: []
+    }
+  ];
+
+  return [...productEntries, ...categoryEntries, ...serviceEntries, ...countryEntries, ...industryEntries, ...pageEntries];
 }
 
 const cache = new Map<string, Promise<SearchDoc[]>>();
