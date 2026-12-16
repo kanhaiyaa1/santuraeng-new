@@ -6,7 +6,7 @@ import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { btnPrimary } from '@/lib/ui';
 import { getLocalizedProduct } from '@/content/product-i18n';
-import { getCountry } from '@/content/countries';
+import { industryCountryList, sortCountries } from '@/lib/countryLinks';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 // Industry page (Phase 2, section D). Serves every country, so hreflang is plain language codes.
@@ -87,7 +87,7 @@ export default async function SteelIndustryPage({ params: { locale } }: Props) {
   const transition = t.raw('transition') as { date: string; plant: string; change: string; demand: string }[];
   const pageUrl = buildAlternates(PATH, locale).canonical;
   const rfqHref = '/rfq';
-  const countries = STEEL_COUNTRIES.map((slug) => getCountry(slug)).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const countries = sortCountries(industryCountryList('steel', STEEL_COUNTRIES), (c) => countryNames(`names.${c.code}`), locale);
 
   const jsonLd = [
     {

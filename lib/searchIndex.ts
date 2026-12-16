@@ -289,6 +289,8 @@ async function buildSearchIndex(locale: string): Promise<SearchDoc[]> {
   const alloyPgEn = await t('alloyGuidePage', 'en');
   const selPg = await t('selectionGuidePage');
   const selPgEn = await t('selectionGuidePage', 'en');
+  const ctyPg = await t('countriesPage');
+  const ctyPgEn = await t('countriesPage', 'en');
   const industryEntries: SearchDoc[] = [
     {
       group: 'page',
@@ -368,6 +370,16 @@ async function buildSearchIndex(locale: string): Promise<SearchDoc[]> {
       keywords: [selPgEn('h1'), selPg('h1'), 'how to select choose refractory anchor type height spacing pattern per m2 castable gunning two component ceramic fibre brick lining V Y H bullhorn stud wizard'].join(' '),
       description: selPg('metaDescription'),
       breadcrumb: [nav('home'), nav('refractoryAnchors')],
+      related: []
+    },
+    {
+      group: 'page',
+      title: ctyPg('h1'),
+      subtitle: ctyPg('eyebrow'),
+      href: '/countries',
+      keywords: [ctyPgEn('h1'), ctyPg('h1'), ctyPgEn('breadcrumb'), ctyPg('breadcrumb'), 'export markets countries we serve shipping destinations worldwide'].join(' '),
+      description: ctyPg('metaDescription'),
+      breadcrumb: [nav('home')],
       related: []
     }
   ];

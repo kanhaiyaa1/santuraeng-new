@@ -189,11 +189,25 @@
     "phone": "Teléfono",
     "hours": "Horario",
     "hoursValue": "Lun–Sáb 08:00–18:00 IST · Domingo cerrado",
-    "quickLinks": "Enlaces Rápidos",
     "cin": "CIN",
     "rights": "Todos los derechos reservados.",
     "company": "Empresa",
+    "industries": "Industrias",
+    "resources": "Guías y herramientas",
     "legal": "Legal"
+  },
+  "newsletter": {
+    "title": "Boletín",
+    "text": "Correos ocasionales de Santura Engineering sobre nuevos productos, guías técnicas y noticias de la empresa.",
+    "emailLabel": "Correo electrónico",
+    "placeholder": "Su correo electrónico",
+    "submit": "Suscribirse",
+    "submitting": "Suscribiendo…",
+    "consent": "Al suscribirse acepta recibir nuestro boletín. Puede darse de baja en cualquier momento.",
+    "privacyLink": "Política de privacidad",
+    "success": "Gracias por suscribirse.",
+    "duplicate": "Este correo electrónico ya está suscrito.",
+    "error": "Algo salió mal. Inténtelo de nuevo."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Horario",
     "mapTitle": "Ubicación",
     "mapIframeTitle": "Mapa: Santura Engineering, Darukhana, Bombay",
+    "mapStaticAlt": "Mapa con la ubicación de Santura Engineering en Quay Street, Darukhana, Bombay",
+    "mapNotice": "El mapa interactivo lo proporciona Google. Al cargarlo, su dirección IP se envía a Google, que puede instalar cookies.",
+    "mapPrivacyLink": "Política de privacidad",
+    "mapLoad": "Cargar Google Maps",
+    "mapContributors": "colaboradores",
     "openMap": "Abrir en Google Maps",
     "formTitle": "Enviar una consulta",
     "rfqNote": "¿Necesita el precio de un anclaje concreto? Para cotizaciones, utilice nuestro formulario de solicitud de cotización.",
@@ -572,7 +591,7 @@
         "body": [
           "Necesarias: una cookie de idioma (NEXT_LOCALE) recuerda el idioma elegido. No se usa para seguimiento.",
           "Analítica: Google Analytics 4 instala cookies como _ga para contar visitas y medir el uso del sitio. Solo se instalan si usted las acepta.",
-          "Mapas: el mapa de nuestra página de contacto lo proporciona Google Maps, que puede instalar sus propias cookies al cargarse.",
+          "Mapas: nuestra página de contacto muestra una imagen de mapa almacenada en nuestro propio servidor. El mapa interactivo de Google Maps solo se carga si usted hace clic para cargarlo; entonces Google recibe su dirección IP y puede instalar sus propias cookies.",
           "Puede eliminar o bloquear las cookies en la configuración de su navegador. Bloquear las cookies de analítica no afecta al funcionamiento del sitio."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Envíe el diseño del revestimiento, las temperaturas y los planos; le recomendaremos tipo de anclaje, aleación y patrón, y cotizaremos con certificados EN 10204 3.1 e informes PMI.",
     "ctaRfq": "Solicitar presupuesto",
     "ctaContact": "Contactar con nuestro equipo"
+  },
+  "countriesPage": {
+    "metaTitle": "Anclajes refractarios por país | Santura",
+    "metaDescription": "Santura Engineering fabrica anclajes refractarios desde 1980 y exporta a más de 25 países. Industrias, productos, envíos y documentos para su país.",
+    "navLabel": "Países que atendemos",
+    "breadcrumb": "Países",
+    "eyebrow": "Mercados de exportación",
+    "h1": "Países que atendemos",
+    "intro": "Fabricamos anclajes refractarios, pernos de anclaje y fibras de acero inoxidable en Bombay, India, y exportamos a más de 25 países. Cada página de país presenta las industrias que abastecemos allí, los productos recomendados, las rutas y tiempos de tránsito y los documentos de exportación que entregamos.",
+    "regions": {
+      "middleEast": "Oriente Medio",
+      "europe": "Europa",
+      "americas": "América"
+    },
+    "inLanguage": "También en {language}",
+    "viewPage": "Industrias, productos y envíos",
+    "allCountries": "Todos los países",
+    "ctaTitle": "¿Su país no aparece?",
+    "ctaText": "También enviamos a otros mercados. Envíenos su requerimiento y le confirmaremos la ruta, el tiempo de tránsito y los documentos para su destino.",
+    "productTitle": "Páginas de país con este producto",
+    "industryTitle": "Páginas de país sobre esta industria"
   },
   "swPage": {
     "metaTitle": "Soldadura de espárragos para anclajes refractarios | Santura Engineering",

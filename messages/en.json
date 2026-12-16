@@ -189,11 +189,25 @@
     "phone": "Phone",
     "hours": "Office Hours",
     "hoursValue": "Mon–Sat 08:00–18:00 IST · Sunday closed",
-    "quickLinks": "Quick Links",
     "cin": "CIN",
     "rights": "All rights reserved.",
     "company": "Company",
+    "industries": "Industries",
+    "resources": "Guides & tools",
     "legal": "Legal"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "Occasional emails from Santura Engineering about new products, technical guides and company news.",
+    "emailLabel": "Email address",
+    "placeholder": "Your email address",
+    "submit": "Subscribe",
+    "submitting": "Subscribing…",
+    "consent": "By subscribing you agree to receive our newsletter. You can unsubscribe at any time.",
+    "privacyLink": "Privacy Policy",
+    "success": "Thank you for subscribing.",
+    "duplicate": "This email address is already subscribed.",
+    "error": "Something went wrong. Please try again."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Office hours",
     "mapTitle": "Location",
     "mapIframeTitle": "Map of Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Map showing Santura Engineering on Quay Street, Darukhana, Mumbai",
+    "mapNotice": "The interactive map is provided by Google. Loading it sends your IP address to Google, which may set cookies.",
+    "mapPrivacyLink": "Privacy Policy",
+    "mapLoad": "Load Google Maps",
+    "mapContributors": "contributors",
     "openMap": "Open in Google Maps",
     "formTitle": "Send an enquiry",
     "rfqNote": "Need a price for a specific anchor? For quotations, use our dedicated RFQ form.",
@@ -572,7 +591,7 @@
         "body": [
           "Essential: a language cookie (NEXT_LOCALE) remembers the language you chose. It does not track you.",
           "Analytics: Google Analytics 4 sets cookies such as _ga to count visits and measure use of the site. These are set only if you accept them.",
-          "Maps: the map on our contact page is provided by Google Maps, which may set its own cookies when the map loads.",
+          "Maps: our contact page shows a map image stored on our own server. The interactive Google Maps map loads only if you click to load it; Google then receives your IP address and may set its own cookies.",
           "You can delete or block cookies in your browser settings. Blocking analytics cookies does not affect how the site works."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Send the lining design, temperatures and drawings, and we will recommend anchor type, alloy and pattern and quote with EN 10204 3.1 certificates and PMI reports.",
     "ctaRfq": "Request a quote",
     "ctaContact": "Contact our team"
+  },
+  "countriesPage": {
+    "metaTitle": "Refractory Anchor Supply by Country | Santura",
+    "metaDescription": "Santura Engineering, refractory anchor maker since 1980, exports to 25+ countries. Find industries, products, shipping and documents for your country.",
+    "navLabel": "Countries we serve",
+    "breadcrumb": "Countries",
+    "eyebrow": "Export markets",
+    "h1": "Countries We Serve",
+    "intro": "We manufacture refractory anchors, stud anchors and stainless steel fibres in Mumbai, India, and export to more than 25 countries. Each country page covers the industries we supply there, recommended products, shipping routes and transit times, and the export documents we provide.",
+    "regions": {
+      "middleEast": "Middle East",
+      "europe": "Europe",
+      "americas": "Americas"
+    },
+    "inLanguage": "Also in {language}",
+    "viewPage": "Industries, products and shipping",
+    "allCountries": "All countries",
+    "ctaTitle": "Your country is not listed?",
+    "ctaText": "We also ship to other markets. Send us your requirement and we will confirm the shipping route, transit time and documents for your destination.",
+    "productTitle": "Country pages featuring this product",
+    "industryTitle": "Country pages covering this industry"
   },
   "swPage": {
     "metaTitle": "Stud Welding Solutions for Refractory Anchors | Santura Engineering",

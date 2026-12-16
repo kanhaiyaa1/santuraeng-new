@@ -13,6 +13,7 @@ import ProductMegaMenu from '@/components/ProductMegaMenu';
 import ServicesDropdown from '@/components/ServicesDropdown';
 import MobileMenu from '@/components/MobileMenu';
 import { getSearchIndex, toClientIndex } from '@/lib/searchIndex';
+import { CLIENT_MESSAGE_PATHS, pickMessages } from '@/lib/clientMessages';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import Footer from '@/components/Footer';
 import 'flag-icons/css/flag-icons.min.css';
@@ -52,7 +53,8 @@ export default async function LocaleLayout({ children, params: { locale } }: Pro
 
   setRequestLocale(locale);
 
-  const messages = await getMessages();
+  // Only the namespaces client components use; server components read the full set directly.
+  const messages = pickMessages(await getMessages(), CLIENT_MESSAGE_PATHS);
   const t = await getTranslations({ locale, namespace: 'nav' });
   const searchIndex = toClientIndex(await getSearchIndex(locale));
   const dir = locale === 'ar' ? 'rtl' : 'ltr';

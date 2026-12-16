@@ -6,7 +6,7 @@ import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { btnPrimary } from '@/lib/ui';
 import { getLocalizedProduct } from '@/content/product-i18n';
-import { getCountry } from '@/content/countries';
+import { industryCountryList, sortCountries } from '@/lib/countryLinks';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 // Industry page (Phase 2, section D). Serves every country, so hreflang is plain language codes.
@@ -80,7 +80,7 @@ export default async function CementIndustryPage({ params: { locale } }: Props) 
   const whyUs = t.raw('whyUs') as { title: string; text: string }[];
   const pageUrl = buildAlternates(PATH, locale).canonical;
   const rfqHref = '/rfq';
-  const countries = CEMENT_COUNTRIES.map((slug) => getCountry(slug)).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const countries = sortCountries(industryCountryList('cement', CEMENT_COUNTRIES), (c) => countryNames(`names.${c.code}`), locale);
 
   const jsonLd = [
     {

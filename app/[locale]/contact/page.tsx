@@ -7,12 +7,15 @@ import { SITE } from '@/lib/site';
 import PageHeader from '@/components/PageHeader';
 import ContactForm from '@/components/ContactForm';
 import WhatsAppLink from '@/components/WhatsAppLink';
+import ConsentMap from '@/components/ConsentMap';
 import Image from 'next/image';
 import { PHOTOS } from '@/lib/photos';
 
 type Props = { params: { locale: string } };
 
 const MAP_QUERY = encodeURIComponent(`Santura Engineering, ${SITE.headOffice.lines.join(', ')}`);
+// Head office coordinates (from the old site's Google Maps embed); also the centre of the static map image.
+const MAP_CENTER = '18.975331,72.848109';
 
 export function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
   return pageMetadata(locale, 'contactPage', '/contact');
@@ -132,12 +135,30 @@ export default async function ContactPage({ params: { locale } }: Props) {
               {t('openMap')} →
             </a>
           </div>
-          <iframe
-            title={t('mapIframeTitle')}
-            src={`https://www.google.com/maps?q=${MAP_QUERY}&output=embed`}
-            className="mt-4 h-80 w-full rounded-lg border-0 sm:h-96"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
+          <ConsentMap
+            // ll + z=16 open at street level on the head office, matching the static preview
+            // (with z alone Google ignores the query and centres elsewhere).
+            embedSrc={`https://www.google.com/maps?q=${MAP_QUERY}&ll=${MAP_CENTER}&z=16&output=embed`}
+            iframeTitle={t('mapIframeTitle')}
+            image={{ src: '/images/company/santura-engineering-head-office-location-map.webp', alt: t('mapStaticAlt') }}
+            attribution={
+              <>
+                ©{' '}
+                <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline hover:text-brand-500">
+                  OpenStreetMap
+                </a>{' '}
+                {t('mapContributors')}
+              </>
+            }
+            notice={
+              <>
+                {t('mapNotice')}{' '}
+                <Link href="/privacy-policy" className="underline hover:text-brand-500">
+                  {t('mapPrivacyLink')}
+                </Link>
+              </>
+            }
+            buttonLabel={t('mapLoad')}
           />
         </div>
       </section>

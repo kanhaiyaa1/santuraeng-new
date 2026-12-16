@@ -189,11 +189,25 @@
     "phone": "Telefone",
     "hours": "Horário de Atendimento",
     "hoursValue": "Seg–Sáb 08:00–18:00 IST · Domingo fechado",
-    "quickLinks": "Links Rápidos",
     "cin": "CIN",
     "rights": "Todos os direitos reservados.",
     "company": "Empresa",
+    "industries": "Setores",
+    "resources": "Guias e ferramentas",
     "legal": "Jurídico"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "E-mails ocasionais da Santura Engineering sobre novos produtos, guias técnicos e notícias da empresa.",
+    "emailLabel": "Endereço de e-mail",
+    "placeholder": "Seu endereço de e-mail",
+    "submit": "Inscrever-se",
+    "submitting": "Inscrevendo…",
+    "consent": "Ao se inscrever, você concorda em receber nossa newsletter. Você pode cancelar a inscrição a qualquer momento.",
+    "privacyLink": "Política de Privacidade",
+    "success": "Obrigado por se inscrever.",
+    "duplicate": "Este e-mail já está inscrito.",
+    "error": "Algo deu errado. Tente novamente."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Horário de atendimento",
     "mapTitle": "Localização",
     "mapIframeTitle": "Mapa: Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Mapa com a localização da Santura Engineering na Quay Street, Darukhana, Mumbai",
+    "mapNotice": "O mapa interativo é fornecido pelo Google. Ao carregá-lo, seu endereço IP é enviado ao Google, que pode definir cookies.",
+    "mapPrivacyLink": "Política de Privacidade",
+    "mapLoad": "Carregar o Google Maps",
+    "mapContributors": "colaboradores",
     "openMap": "Abrir no Google Maps",
     "formTitle": "Enviar uma consulta",
     "rfqNote": "Precisa do preço de uma ancoragem específica? Para cotações, use nosso formulário de solicitação de cotação.",
@@ -572,7 +591,7 @@
         "body": [
           "Essenciais: um cookie de idioma (NEXT_LOCALE) guarda o idioma escolhido. Ele não é usado para rastreamento.",
           "Análise: o Google Analytics 4 define cookies como _ga para contar visitas e medir o uso do site. Eles só são definidos se você aceitar.",
-          "Mapas: o mapa da nossa página de contato é fornecido pelo Google Maps, que pode definir seus próprios cookies ao carregar.",
+          "Mapas: nossa página de contato mostra uma imagem de mapa armazenada em nosso próprio servidor. O mapa interativo do Google Maps só carrega se você clicar para carregá-lo; o Google então recebe seu endereço IP e pode definir seus próprios cookies.",
           "Você pode excluir ou bloquear cookies nas configurações do navegador. Bloquear os cookies de análise não afeta o funcionamento do site."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Envie o projeto do revestimento, as temperaturas e os desenhos; recomendaremos tipo de ancoragem, liga e malha, e cotaremos com certificados EN 10204 3.1 e relatórios PMI.",
     "ctaRfq": "Solicitar cotação",
     "ctaContact": "Fale com nossa equipe"
+  },
+  "countriesPage": {
+    "metaTitle": "Ancoragens refratárias por país | Santura",
+    "metaDescription": "A Santura Engineering fabrica ancoragens refratárias desde 1980 e exporta para mais de 25 países. Setores, produtos, frete e documentos para seu país.",
+    "navLabel": "Países que atendemos",
+    "breadcrumb": "Países",
+    "eyebrow": "Mercados de exportação",
+    "h1": "Países que atendemos",
+    "intro": "Fabricamos ancoragens refratárias, pinos de ancoragem e fibras de aço inoxidável em Mumbai, na Índia, e exportamos para mais de 25 países. Cada página de país mostra os setores que atendemos lá, os produtos recomendados, as rotas e prazos de trânsito e os documentos de exportação que fornecemos.",
+    "regions": {
+      "middleEast": "Oriente Médio",
+      "europe": "Europa",
+      "americas": "Américas"
+    },
+    "inLanguage": "Também em {language}",
+    "viewPage": "Setores, produtos e frete",
+    "allCountries": "Todos os países",
+    "ctaTitle": "Seu país não está na lista?",
+    "ctaText": "Também enviamos para outros mercados. Envie sua necessidade e confirmaremos a rota, o prazo de trânsito e os documentos para o seu destino.",
+    "productTitle": "Páginas de país com este produto",
+    "industryTitle": "Páginas de país sobre este setor"
   },
   "swPage": {
     "metaTitle": "Soldagem de pinos para ancoragens refratárias | Santura Engineering",

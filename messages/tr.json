@@ -189,11 +189,25 @@
     "phone": "Telefon",
     "hours": "Çalışma Saatleri",
     "hoursValue": "Pzt–Cmt 08:00–18:00 IST · Pazar kapalı",
-    "quickLinks": "Hızlı Bağlantılar",
     "cin": "CIN",
     "rights": "Tüm hakları saklıdır.",
     "company": "Şirket",
+    "industries": "Sektörler",
+    "resources": "Rehberler ve araçlar",
     "legal": "Yasal"
+  },
+  "newsletter": {
+    "title": "Bülten",
+    "text": "Santura Engineering’den yeni ürünler, teknik rehberler ve şirket haberleri hakkında ara sıra e-postalar.",
+    "emailLabel": "E-posta adresi",
+    "placeholder": "E-posta adresiniz",
+    "submit": "Abone ol",
+    "submitting": "Abone olunuyor…",
+    "consent": "Abone olarak bültenimizi almayı kabul edersiniz. Aboneliğinizi istediğiniz zaman iptal edebilirsiniz.",
+    "privacyLink": "Gizlilik Politikası",
+    "success": "Abone olduğunuz için teşekkürler.",
+    "duplicate": "Bu e-posta adresi zaten abone.",
+    "error": "Bir sorun oluştu. Lütfen tekrar deneyin."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Çalışma saatleri",
     "mapTitle": "Konum",
     "mapIframeTitle": "Harita: Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Santura Engineering’in Quay Street, Darukhana, Mumbai’deki konumunu gösteren harita",
+    "mapNotice": "Etkileşimli harita Google tarafından sağlanır. Yüklendiğinde IP adresiniz Google’a gönderilir ve Google çerez yerleştirebilir.",
+    "mapPrivacyLink": "Gizlilik Politikası",
+    "mapLoad": "Google Haritalar’ı yükle",
+    "mapContributors": "katkıda bulunanlar",
     "openMap": "Google Haritalar'da aç",
     "formTitle": "Talep gönderin",
     "rfqNote": "Belirli bir ankraj için fiyat mı gerekiyor? Teklifler için teklif talep formumuzu kullanın.",
@@ -572,7 +591,7 @@
         "body": [
           "Zorunlu: bir dil çerezi (NEXT_LOCALE) seçtiğiniz dili hatırlar. Takip amacıyla kullanılmaz.",
           "Analiz: Google Analytics 4, ziyaretleri saymak ve site kullanımını ölçmek için _ga gibi çerezler yerleştirir. Bunlar yalnızca kabul ederseniz yerleştirilir.",
-          "Haritalar: iletişim sayfamızdaki harita Google Haritalar tarafından sağlanır ve harita yüklenirken kendi çerezlerini yerleştirebilir.",
+          "Haritalar: iletişim sayfamız kendi sunucumuzda saklanan bir harita görseli gösterir. Etkileşimli Google Haritalar haritası yalnızca yüklemek için tıklarsanız yüklenir; bu durumda Google IP adresinizi alır ve kendi çerezlerini yerleştirebilir.",
           "Çerezleri tarayıcı ayarlarınızdan silebilir veya engelleyebilirsiniz. Analiz çerezlerini engellemek sitenin çalışmasını etkilemez."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Astar tasarımını, sıcaklıkları ve çizimleri gönderin; ankraj tipi, alaşım ve düzen önerelim ve EN 10204 3.1 sertifikaları ve PMI raporlarıyla teklif verelim.",
     "ctaRfq": "Teklif isteyin",
     "ctaContact": "Ekibimizle iletişime geçin"
+  },
+  "countriesPage": {
+    "metaTitle": "Ülkelere göre refrakter ankrajlar | Santura",
+    "metaDescription": "Santura Engineering 1980’den beri refrakter ankraj üretiyor ve 25’ten fazla ülkeye ihracat yapıyor. Ülkenize özel sektörler, ürünler, sevkiyat, belgeler.",
+    "navLabel": "Hizmet verdiğimiz ülkeler",
+    "breadcrumb": "Ülkeler",
+    "eyebrow": "İhracat pazarları",
+    "h1": "Hizmet Verdiğimiz Ülkeler",
+    "intro": "Refrakter ankrajları, saplama ankrajları ve paslanmaz çelik elyafları Hindistan’ın Mumbai kentinde üretiyor ve 25’ten fazla ülkeye ihraç ediyoruz. Her ülke sayfası, orada tedarik ettiğimiz sektörleri, önerilen ürünleri, sevkiyat rotalarını ve transit sürelerini ve sağladığımız ihracat belgelerini anlatır.",
+    "regions": {
+      "middleEast": "Orta Doğu",
+      "europe": "Avrupa",
+      "americas": "Amerika"
+    },
+    "inLanguage": "Ayrıca {language} dilinde",
+    "viewPage": "Sektörler, ürünler ve sevkiyat",
+    "allCountries": "Tüm ülkeler",
+    "ctaTitle": "Ülkeniz listede yok mu?",
+    "ctaText": "Başka pazarlara da sevkiyat yapıyoruz. Talebinizi gönderin; varış noktanız için rota, transit süresi ve belgeleri teyit edelim.",
+    "productTitle": "Bu ürünün yer aldığı ülke sayfaları",
+    "industryTitle": "Bu sektörü kapsayan ülke sayfaları"
   },
   "swPage": {
     "metaTitle": "Refrakter Ankrajlar için Saplama Kaynağı Çözümleri | Santura Engineering",

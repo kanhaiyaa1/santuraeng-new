@@ -67,21 +67,20 @@ export default function ServicesDropdown() {
         </svg>
       </button>
 
-      {open && (
-        // pt-3 bridges the gap to the panel so the hover isn't lost on the way down.
-        <div id={`${id}-panel`} className="absolute start-0 top-full z-50 pt-3">
-          <ul className="w-80 rounded-lg border border-line bg-white p-2 shadow-md">
-            {SERVICES.map((s) => (
-              <li key={s.slug}>
-                <Link href={`/services/${s.slug}`} className="group block rounded-md px-3 py-2 hover:bg-surface-alt">
-                  <span className="block text-sm font-semibold text-ink group-hover:text-brand-500">{t(`items.${s.slug}.name`)}</span>
-                  <span className="block text-xs leading-snug text-ink-muted">{t(`items.${s.slug}.description`)}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      {/* Always rendered (hidden while closed) so the service links are in the server HTML for crawlers.
+          pt-3 bridges the gap to the panel so the hover isn't lost on the way down. */}
+      <div id={`${id}-panel`} className={`absolute start-0 top-full z-50 pt-3 ${open ? '' : 'hidden'}`}>
+        <ul className="w-80 rounded-lg border border-line bg-white p-2 shadow-md">
+          {SERVICES.map((s) => (
+            <li key={s.slug}>
+              <Link href={`/services/${s.slug}`} className="group block rounded-md px-3 py-2 hover:bg-surface-alt">
+                <span className="block text-sm font-semibold text-ink group-hover:text-brand-500">{t(`items.${s.slug}.name`)}</span>
+                <span className="block text-xs leading-snug text-ink-muted">{t(`items.${s.slug}.description`)}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }

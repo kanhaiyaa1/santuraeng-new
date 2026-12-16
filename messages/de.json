@@ -189,11 +189,25 @@
     "phone": "Telefon",
     "hours": "Geschäftszeiten",
     "hoursValue": "Mo–Sa 08:00–18:00 IST · Sonntag geschlossen",
-    "quickLinks": "Schnellzugriff",
     "cin": "CIN",
     "rights": "Alle Rechte vorbehalten.",
     "company": "Unternehmen",
+    "industries": "Branchen",
+    "resources": "Leitfäden & Tools",
     "legal": "Rechtliches"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "Gelegentliche E-Mails von Santura Engineering zu neuen Produkten, technischen Leitfäden und Unternehmensnachrichten.",
+    "emailLabel": "E-Mail-Adresse",
+    "placeholder": "Ihre E-Mail-Adresse",
+    "submit": "Abonnieren",
+    "submitting": "Wird abonniert…",
+    "consent": "Mit dem Abonnement willigen Sie ein, unseren Newsletter zu erhalten. Sie können sich jederzeit abmelden.",
+    "privacyLink": "Datenschutzerklärung",
+    "success": "Vielen Dank für Ihr Abonnement.",
+    "duplicate": "Diese E-Mail-Adresse ist bereits angemeldet.",
+    "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Bürozeiten",
     "mapTitle": "Standort",
     "mapIframeTitle": "Karte: Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Karte mit dem Standort von Santura Engineering in der Quay Street, Darukhana, Mumbai",
+    "mapNotice": "Die interaktive Karte wird von Google bereitgestellt. Beim Laden wird Ihre IP-Adresse an Google übermittelt, und Google kann Cookies setzen.",
+    "mapPrivacyLink": "Datenschutzerklärung",
+    "mapLoad": "Google Maps laden",
+    "mapContributors": "Mitwirkende",
     "openMap": "In Google Maps öffnen",
     "formTitle": "Anfrage senden",
     "rfqNote": "Sie benötigen einen Preis für einen bestimmten Anker? Für Angebote nutzen Sie bitte unser eigenes Anfrageformular.",
@@ -572,7 +591,7 @@
         "body": [
           "Notwendig: Ein Sprach-Cookie (NEXT_LOCALE) speichert die von Ihnen gewählte Sprache. Es dient nicht der Verfolgung.",
           "Analyse: Google Analytics 4 setzt Cookies wie _ga, um Besuche zu zählen und die Nutzung der Website zu messen. Diese werden nur gesetzt, wenn Sie zustimmen.",
-          "Karten: Die Karte auf unserer Kontaktseite wird von Google Maps bereitgestellt, das beim Laden der Karte eigene Cookies setzen kann.",
+          "Karten: Unsere Kontaktseite zeigt ein Kartenbild, das auf unserem eigenen Server gespeichert ist. Die interaktive Karte von Google Maps wird nur geladen, wenn Sie sie per Klick laden; Google erhält dann Ihre IP-Adresse und kann eigene Cookies setzen.",
           "Sie können Cookies in Ihren Browsereinstellungen löschen oder blockieren. Das Blockieren von Analyse-Cookies beeinträchtigt die Funktion der Website nicht."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Senden Sie uns Auskleidungsplanung, Temperaturen und Zeichnungen; wir empfehlen Ankertyp, Legierung und Raster und bieten mit Zeugnissen nach EN 10204 3.1 und PMI-Berichten an.",
     "ctaRfq": "Angebot anfordern",
     "ctaContact": "Kontakt aufnehmen"
+  },
+  "countriesPage": {
+    "metaTitle": "Feuerfeste Anker nach Land | Santura",
+    "metaDescription": "Santura Engineering fertigt seit 1980 feuerfeste Anker und exportiert in über 25 Länder. Branchen, Produkte, Versand und Dokumente für Ihr Land.",
+    "navLabel": "Länder, die wir beliefern",
+    "breadcrumb": "Länder",
+    "eyebrow": "Exportmärkte",
+    "h1": "Länder, die wir beliefern",
+    "intro": "Wir fertigen feuerfeste Anker, Bolzenanker und Edelstahlfasern in Mumbai, Indien, und exportieren in mehr als 25 Länder. Jede Länderseite beschreibt die Branchen, die wir dort beliefern, empfohlene Produkte, Versandrouten und Transitzeiten sowie die Exportdokumente, die wir bereitstellen.",
+    "regions": {
+      "middleEast": "Naher Osten",
+      "europe": "Europa",
+      "americas": "Amerika"
+    },
+    "inLanguage": "Auch auf {language}",
+    "viewPage": "Branchen, Produkte und Versand",
+    "allCountries": "Alle Länder",
+    "ctaTitle": "Ihr Land ist nicht aufgeführt?",
+    "ctaText": "Wir liefern auch in weitere Märkte. Senden Sie uns Ihre Anfrage, und wir bestätigen Versandroute, Transitzeit und Dokumente für Ihr Zielland.",
+    "productTitle": "Länderseiten mit diesem Produkt",
+    "industryTitle": "Länderseiten zu dieser Branche"
   },
   "swPage": {
     "metaTitle": "Bolzenschweißen für Feuerfestanker | Santura Engineering",

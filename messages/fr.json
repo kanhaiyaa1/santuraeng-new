@@ -189,11 +189,25 @@
     "phone": "Téléphone",
     "hours": "Horaires",
     "hoursValue": "Lun–Sam 08h00–18h00 IST · Fermé le dimanche",
-    "quickLinks": "Liens Rapides",
     "cin": "CIN",
     "rights": "Tous droits réservés.",
     "company": "Entreprise",
+    "industries": "Secteurs",
+    "resources": "Guides et outils",
     "legal": "Mentions légales"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "Des e-mails occasionnels de Santura Engineering sur les nouveaux produits, les guides techniques et les actualités de l’entreprise.",
+    "emailLabel": "Adresse e-mail",
+    "placeholder": "Votre adresse e-mail",
+    "submit": "S’abonner",
+    "submitting": "Abonnement…",
+    "consent": "En vous abonnant, vous acceptez de recevoir notre newsletter. Vous pouvez vous désabonner à tout moment.",
+    "privacyLink": "Politique de confidentialité",
+    "success": "Merci pour votre abonnement.",
+    "duplicate": "Cette adresse e-mail est déjà abonnée.",
+    "error": "Une erreur est survenue. Veuillez réessayer."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Horaires",
     "mapTitle": "Localisation",
     "mapIframeTitle": "Carte : Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Carte indiquant Santura Engineering sur Quay Street, Darukhana, Mumbai",
+    "mapNotice": "La carte interactive est fournie par Google. Son chargement transmet votre adresse IP à Google, qui peut déposer des cookies.",
+    "mapPrivacyLink": "Politique de confidentialité",
+    "mapLoad": "Charger Google Maps",
+    "mapContributors": "contributeurs",
     "openMap": "Ouvrir dans Google Maps",
     "formTitle": "Envoyer une demande",
     "rfqNote": "Besoin d’un prix pour un ancrage précis ? Pour les devis, utilisez notre formulaire de demande de devis.",
@@ -572,7 +591,7 @@
         "body": [
           "Essentiels : un cookie de langue (NEXT_LOCALE) mémorise la langue choisie. Il ne sert pas au suivi.",
           "Mesure d’audience : Google Analytics 4 dépose des cookies tels que _ga pour compter les visites et mesurer l’utilisation du site. Ils ne sont déposés qu’avec votre accord.",
-          "Cartes : la carte de notre page contact est fournie par Google Maps, qui peut déposer ses propres cookies au chargement de la carte.",
+          "Cartes : notre page contact affiche une image de carte stockée sur notre propre serveur. La carte interactive Google Maps ne se charge que si vous cliquez pour la charger ; Google reçoit alors votre adresse IP et peut déposer ses propres cookies.",
           "Vous pouvez supprimer ou bloquer les cookies dans les réglages de votre navigateur. Bloquer les cookies de mesure d’audience n’affecte pas le fonctionnement du site."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Envoyez la conception du revêtement, les températures et les plans ; nous recommanderons type d'ancrage, alliage et maillage, et chiffrerons avec certificats EN 10204 3.1 et rapports PMI.",
     "ctaRfq": "Demander un devis",
     "ctaContact": "Contacter notre équipe"
+  },
+  "countriesPage": {
+    "metaTitle": "Ancrages réfractaires par pays | Santura",
+    "metaDescription": "Santura Engineering fabrique des ancrages réfractaires depuis 1980 et exporte dans plus de 25 pays. Secteurs, produits, expédition et documents par pays.",
+    "navLabel": "Pays desservis",
+    "breadcrumb": "Pays",
+    "eyebrow": "Marchés d'exportation",
+    "h1": "Pays desservis",
+    "intro": "Nous fabriquons des ancrages réfractaires, des goujons d'ancrage et des fibres en acier inoxydable à Mumbai, en Inde, et exportons dans plus de 25 pays. Chaque page pays présente les secteurs que nous y fournissons, les produits recommandés, les itinéraires et délais de transport, ainsi que les documents d'exportation que nous fournissons.",
+    "regions": {
+      "middleEast": "Moyen-Orient",
+      "europe": "Europe",
+      "americas": "Amériques"
+    },
+    "inLanguage": "Aussi en {language}",
+    "viewPage": "Secteurs, produits et expédition",
+    "allCountries": "Tous les pays",
+    "ctaTitle": "Votre pays n'est pas dans la liste ?",
+    "ctaText": "Nous expédions aussi vers d'autres marchés. Envoyez-nous votre besoin et nous confirmerons l'itinéraire, le délai de transport et les documents pour votre destination.",
+    "productTitle": "Pages pays présentant ce produit",
+    "industryTitle": "Pages pays couvrant ce secteur"
   },
   "swPage": {
     "metaTitle": "Soudage de goujons pour ancrages réfractaires | Santura Engineering",

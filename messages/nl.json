@@ -189,11 +189,25 @@
     "phone": "Telefoon",
     "hours": "Openingstijden",
     "hoursValue": "Ma–Za 08:00–18:00 IST · Zondag gesloten",
-    "quickLinks": "Snelle Links",
     "cin": "CIN",
     "rights": "Alle rechten voorbehouden.",
     "company": "Bedrijf",
+    "industries": "Sectoren",
+    "resources": "Gidsen en tools",
     "legal": "Juridisch"
+  },
+  "newsletter": {
+    "title": "Nieuwsbrief",
+    "text": "Af en toe e-mails van Santura Engineering over nieuwe producten, technische gidsen en bedrijfsnieuws.",
+    "emailLabel": "E-mailadres",
+    "placeholder": "Uw e-mailadres",
+    "submit": "Inschrijven",
+    "submitting": "Bezig met inschrijven…",
+    "consent": "Door in te schrijven stemt u ermee in onze nieuwsbrief te ontvangen. U kunt zich op elk moment uitschrijven.",
+    "privacyLink": "Privacybeleid",
+    "success": "Bedankt voor uw inschrijving.",
+    "duplicate": "Dit e-mailadres is al ingeschreven.",
+    "error": "Er is iets misgegaan. Probeer het opnieuw."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Openingstijden",
     "mapTitle": "Locatie",
     "mapIframeTitle": "Kaart: Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Kaart met de locatie van Santura Engineering aan Quay Street, Darukhana, Mumbai",
+    "mapNotice": "De interactieve kaart wordt geleverd door Google. Bij het laden wordt uw IP-adres naar Google gestuurd, dat cookies kan plaatsen.",
+    "mapPrivacyLink": "Privacybeleid",
+    "mapLoad": "Google Maps laden",
+    "mapContributors": "bijdragers",
     "openMap": "Openen in Google Maps",
     "formTitle": "Stuur een bericht",
     "rfqNote": "Een prijs nodig voor een specifiek anker? Gebruik voor offertes ons offerteaanvraagformulier.",
@@ -572,7 +591,7 @@
         "body": [
           "Noodzakelijk: een taalcookie (NEXT_LOCALE) onthoudt de gekozen taal. Het wordt niet gebruikt om u te volgen.",
           "Analyse: Google Analytics 4 plaatst cookies zoals _ga om bezoeken te tellen en het gebruik van de site te meten. Deze worden alleen geplaatst als u ze accepteert.",
-          "Kaarten: de kaart op onze contactpagina wordt geleverd door Google Maps, dat bij het laden eigen cookies kan plaatsen.",
+          "Kaarten: onze contactpagina toont een kaartafbeelding die op onze eigen server staat. De interactieve kaart van Google Maps wordt alleen geladen als u klikt om die te laden; Google ontvangt dan uw IP-adres en kan eigen cookies plaatsen.",
           "U kunt cookies verwijderen of blokkeren in uw browserinstellingen. Het blokkeren van analytische cookies heeft geen invloed op de werking van de site."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Stuur het bekledingsontwerp, de temperaturen en de tekeningen; wij adviseren ankertype, legering en patroon en offreren met EN 10204 3.1-certificaten en PMI-rapporten.",
     "ctaRfq": "Offerte aanvragen",
     "ctaContact": "Neem contact op"
+  },
+  "countriesPage": {
+    "metaTitle": "Vuurvaste ankers per land | Santura",
+    "metaDescription": "Santura Engineering maakt sinds 1980 vuurvaste ankers en exporteert naar meer dan 25 landen. Sectoren, producten, verzending en documenten per land.",
+    "navLabel": "Landen die wij beleveren",
+    "breadcrumb": "Landen",
+    "eyebrow": "Exportmarkten",
+    "h1": "Landen die wij beleveren",
+    "intro": "Wij maken vuurvaste ankers, lasbouten en roestvaststalen vezels in Mumbai, India, en exporteren naar meer dan 25 landen. Elke landenpagina beschrijft de sectoren die wij daar beleveren, aanbevolen producten, verzendroutes en transittijden, en de exportdocumenten die wij leveren.",
+    "regions": {
+      "middleEast": "Midden-Oosten",
+      "europe": "Europa",
+      "americas": "Amerika"
+    },
+    "inLanguage": "Ook in het {language}",
+    "viewPage": "Sectoren, producten en verzending",
+    "allCountries": "Alle landen",
+    "ctaTitle": "Staat uw land er niet bij?",
+    "ctaText": "Wij leveren ook aan andere markten. Stuur ons uw aanvraag en wij bevestigen de route, transittijd en documenten voor uw bestemming.",
+    "productTitle": "Landenpagina’s met dit product",
+    "industryTitle": "Landenpagina’s over deze sector"
   },
   "swPage": {
     "metaTitle": "Stiftlassen voor vuurvaste ankers | Santura Engineering",

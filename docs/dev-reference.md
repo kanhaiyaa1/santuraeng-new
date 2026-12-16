@@ -1431,7 +1431,7 @@ Max service temperature / density reference (from weight calculator):
 
 ## URL Map
 
-> Category pages (content/product-categories.ts) are live as noindex "Coming soon" placeholders; old-site product URLs above now redirect to their category slug.
+> Implemented 2026-12-16 in `redirects.mjs` (all 301, wired in `next.config.mjs`), which is the source of truth. It covers every old page that still returned content plus the old sitemap's URLs (148). Where a planned destination below was never built, the redirect goes to the nearest existing page instead (e.g. lining pages → `/refractory-anchors#…`, extra guides → `/guides/anchor-selection` or `/guides/alloy-comparison`, `/europe` → `/countries`, `/india` and `/about/why-santura` → `/about`, products without a page → `/products`). Rows marked `drop` get no redirect; `google0d0cee0266be8570.html` is served from `public/`.
 
 
 Locales: `en` (no prefix), `ar`, `de`, `tr`, `pt-BR`, `es`, `it`, `fr`, `pl`, `nl` → prefix `/{locale}` to every new path (e.g. `/products/sepl-07-v-anchors`, `/de/products/sepl-07-v-anchors`). Action `301` = permanent redirect from old URL; `drop` = no page (410).

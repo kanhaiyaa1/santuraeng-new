@@ -1,4 +1,5 @@
 import createNextIntlPlugin from 'next-intl/plugin';
+import { OLD_SITE, PLANNED_SLUGS } from './redirects.mjs';
 
 const withNextIntl = createNextIntlPlugin('./i18n/request.ts');
 
@@ -35,48 +36,27 @@ const MOVED_PHOTOS = {
   'products/general': ['industrial-refractory-anchor-santura.webp', 'industrial-steel-bent-anchor-rods-santura.webp']
 };
 
+const LOCALES = 'ar|de|tr|pt-BR|es|it|fr|pl|nl';
+
+/** All permanent redirects use 301 (Next's `permanent: true` would send 308). */
+const r301 = (source, destination) => ({ source, destination, statusCode: 301 });
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   async redirects() {
-    // Standard solution annealing is covered on the Bright Solution Annealing page.
     return [
-      { source: '/services/solution-annealing', destination: '/services/bright-solution-annealing', permanent: true },
-      {
-        source: '/:locale(ar|de|tr|pt-BR|es|it|fr|pl|nl)/services/solution-annealing',
-        destination: '/:locale/services/bright-solution-annealing',
-        permanent: true
-      },
-      // Old-site cement pages (dev-reference.md 301 map).
-      { source: '/refractory-anchors-cement-plants.html', destination: '/industries/cement', permanent: true },
-      { source: '/Boosting-UAE-Cement-Kiln-Thermal-Performance.html', destination: '/industries/cement', permanent: true },
-      // Old-site oil & gas page, plus the slug the dev-reference map planned for it.
-      { source: '/refractory-anchors-oil-gas-petrochemical.html', destination: '/industries/oil-gas', permanent: true },
-      { source: '/industries/oil-gas-petrochemical', destination: '/industries/oil-gas', permanent: true },
-      // Old-site steel page, plus the slug the dev-reference map planned for it.
-      { source: '/refractory-anchors-steel-iron-plants.html', destination: '/industries/steel', permanent: true },
-      { source: '/industries/steel-iron', destination: '/industries/steel', permanent: true },
-      // Old-site power page, plus the slug the dev-reference map planned for it.
-      { source: '/refractory-anchors-power-plants-boilers.html', destination: '/industries/power', permanent: true },
-      { source: '/industries/power-boilers', destination: '/industries/power', permanent: true },
-      // Old-site calculator and guides, plus the slugs the dev-reference map planned for them.
-      { source: '/refractory-anchor-weight-calculator.html', destination: '/tools/anchor-weight-calculator', permanent: true },
-      { source: '/how-to-select-refractory-anchors.html', destination: '/guides/anchor-selection', permanent: true },
-      { source: '/guides/how-to-select-refractory-anchors', destination: '/guides/anchor-selection', permanent: true },
-      { source: '/ss304-vs-ss310-vs-inconel-refractory-anchors.html', destination: '/guides/alloy-comparison', permanent: true },
-      { source: '/guides/ss304-vs-ss310-vs-inconel', destination: '/guides/alloy-comparison', permanent: true },
-      { source: '/Chemical-Composition.html', destination: '/guides/alloy-comparison', permanent: true },
-      { source: '/chemical-composition-of-refractory-anchors.html', destination: '/guides/alloy-comparison', permanent: true },
-      { source: '/guides/alloy-chemical-composition', destination: '/guides/alloy-comparison', permanent: true },
-      // Certificate PDFs moved out of the images folder (2026-11-26).
-      { source: '/images/certificates/:file*', destination: '/documents/certificates/:file*', permanent: true },
-      {
-        source: '/images/santura-engineering-factory-tarapur-boisar.jpg',
-        destination: '/images/company/santura-engineering-factory-tarapur-boisar.jpg',
-        permanent: true
-      },
-      ...Object.entries(MOVED_PHOTOS).flatMap(([dir, files]) =>
-        files.map((f) => ({ source: `/images/miscellaneous/${f}`, destination: `/images/${dir}/${f}`, permanent: true }))
-      )
+      // Old santuraeng.com pages and files (redirects.mjs). Listed first: the specific certificate
+      // PDFs there must win over the /images/certificates/* rule below.
+      ...OLD_SITE.map(([from, to]) => r301(from, to)),
+      // Slugs planned in docs/dev-reference.md but built under another name, in every locale.
+      ...PLANNED_SLUGS.flatMap(([from, to]) => [r301(from, to), r301(`/:locale(${LOCALES})${from}`, `/:locale${to}`)]),
+      // Standard solution annealing is covered on the Bright Solution Annealing page.
+      r301('/services/solution-annealing', '/services/bright-solution-annealing'),
+      r301(`/:locale(${LOCALES})/services/solution-annealing`, '/:locale/services/bright-solution-annealing'),
+      // Files moved within the new site on 2026-11-26.
+      r301('/images/certificates/:file*', '/documents/certificates/:file*'),
+      r301('/images/santura-engineering-factory-tarapur-boisar.jpg', '/images/company/santura-engineering-factory-tarapur-boisar.jpg'),
+      ...Object.entries(MOVED_PHOTOS).flatMap(([dir, files]) => files.map((f) => r301(`/images/miscellaneous/${f}`, `/images/${dir}/${f}`)))
     ];
   }
 };

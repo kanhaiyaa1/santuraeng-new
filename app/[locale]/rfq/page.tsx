@@ -1,6 +1,9 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { buildAlternates } from '@/lib/seo';
+import { buildAlternates, siteUrl } from '@/lib/seo';
+import { breadcrumbJsonLd } from '@/lib/page';
+import { SITE } from '@/lib/site';
+import { Link } from '@/i18n/navigation';
 import { PRODUCTS, productTitle } from '@/content/products';
 import { localizeProduct } from '@/content/product-i18n';
 import { getCountry } from '@/content/countries';
@@ -50,11 +53,42 @@ export default async function RfqPage({ params: { locale }, searchParams }: Prop
   const names = await getTranslations({ locale, namespace: 'countries' });
   const defaultCountry = country ? names(`names.${country.code}`) : '';
 
+  const nav = await getTranslations({ locale, namespace: 'nav' });
+  const productPage = await getTranslations({ locale, namespace: 'productPage' });
+  const pageUrl = buildAlternates('/rfq', locale).canonical;
+  // Describes the canonical /rfq page (query-string prefills share it), with the same breadcrumb as the bar below.
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: t('title'),
+      description: t('description'),
+      url: pageUrl,
+      inLanguage: locale,
+      publisher: { '@type': 'Organization', name: SITE.legalName, url: siteUrl }
+    },
+    await breadcrumbJsonLd(locale, '/rfq', nav('rfq'))
+  ];
+
   return (
-    <main className="mx-auto max-w-3xl px-6 py-16">
-      <h1 className="text-3xl font-bold tracking-tight text-ink">{t('title')}</h1>
-      <p className="mb-8 mt-4 text-ink-body">{t('intro')}</p>
-      <RfqForm defaultMessage={defaultMessage} defaultCountry={defaultCountry} />
+    <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <div className="border-b border-line bg-white">
+        <nav aria-label={productPage('breadcrumb')} className="mx-auto max-w-6xl px-6 py-3 text-sm text-ink-muted">
+          <ol className="flex flex-wrap items-center gap-2">
+            <li>
+              <Link href="/" className="hover:text-brand-500">{nav('home')}</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" className="font-medium text-ink">{nav('rfq')}</li>
+          </ol>
+        </nav>
+      </div>
+      <div className="mx-auto max-w-3xl px-6 py-16">
+        <h1 className="text-3xl font-bold tracking-tight text-ink">{t('title')}</h1>
+        <p className="mb-8 mt-4 text-ink-body">{t('intro')}</p>
+        <RfqForm defaultMessage={defaultMessage} defaultCountry={defaultCountry} />
+      </div>
     </main>
   );
 }

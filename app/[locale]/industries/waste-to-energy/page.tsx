@@ -6,7 +6,7 @@ import { buildAlternates, siteUrl } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { btnPrimary } from '@/lib/ui';
 import { getLocalizedProduct } from '@/content/product-i18n';
-import { getCountry } from '@/content/countries';
+import { industryCountryList, sortCountries } from '@/lib/countryLinks';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 // Industry page (Phase 2, section D). Serves every country, so hreflang is plain language codes.
@@ -103,7 +103,7 @@ export default async function WasteToEnergyIndustryPage({ params: { locale } }: 
   const num = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
   const pageUrl = buildAlternates(PATH, locale).canonical;
   const rfqHref = '/rfq';
-  const countries = WTE_COUNTRIES.map((slug) => getCountry(slug)).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const countries = sortCountries(industryCountryList('wte', WTE_COUNTRIES), (c) => countryNames(`names.${c.code}`), locale);
 
   const jsonLd = [
     {

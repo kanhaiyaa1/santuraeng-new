@@ -76,36 +76,35 @@ export default function ProductMegaMenu() {
         <Chevron open={open} />
       </button>
 
-      {open && (
-        <div id={`${id}-panel`} className="absolute inset-x-0 top-full border-b border-line bg-white shadow-md">
-          <div className="mx-auto grid max-w-6xl gap-8 px-6 py-8 lg:grid-cols-4">
-            <div className="rounded-lg border border-line border-s-4 border-s-brand-500 bg-surface-alt p-5 lg:col-span-1">
-              <p className="text-xs font-semibold uppercase tracking-wider text-brand-500">{t('featured')}</p>
-              <Link href={categoryHref(featured)} className="mt-2 block text-lg font-bold text-ink hover:text-brand-500">
-                {t(`items.${featured.slug}.name`)}
-              </Link>
-              <p className="mt-2 text-sm leading-relaxed text-ink-body">{t(`items.${featured.slug}.description`)}</p>
-              <Link href={categoryHref(featured)} className="mt-4 inline-block text-sm font-semibold text-brand-500 hover:text-brand-600">
-                {t('featuredCta')} →
-              </Link>
-            </div>
+      {/* Always rendered (hidden while closed) so the category links are in the server HTML for crawlers. */}
+      <div id={`${id}-panel`} className={`absolute inset-x-0 top-full border-b border-line bg-white shadow-md ${open ? '' : 'hidden'}`}>
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 py-8 lg:grid-cols-4">
+          <div className="rounded-lg border border-line border-s-4 border-s-brand-500 bg-surface-alt p-5 lg:col-span-1">
+            <p className="text-xs font-semibold uppercase tracking-wider text-brand-500">{t('featured')}</p>
+            <Link href={categoryHref(featured)} className="mt-2 block text-lg font-bold text-ink hover:text-brand-500">
+              {t(`items.${featured.slug}.name`)}
+            </Link>
+            <p className="mt-2 text-sm leading-relaxed text-ink-body">{t(`items.${featured.slug}.description`)}</p>
+            <Link href={categoryHref(featured)} className="mt-4 inline-block text-sm font-semibold text-brand-500 hover:text-brand-600">
+              {t('featuredCta')} →
+            </Link>
+          </div>
 
-            <div className="lg:col-span-3">
-              <p className="text-xs font-semibold uppercase tracking-wider text-ink-muted">{t('allCategories')}</p>
-              <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-1 lg:grid-cols-3">
-                {others.map((c) => (
-                  <li key={c.slug}>
-                    <Link href={categoryHref(c)} className="group block rounded-md px-2 py-2 hover:bg-surface-alt">
-                      <span className="block text-sm font-semibold text-ink group-hover:text-brand-500">{t(`items.${c.slug}.name`)}</span>
-                      <span className="block truncate text-xs text-ink-muted">{t(`items.${c.slug}.description`)}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <div className="lg:col-span-3">
+            <p className="text-xs font-semibold uppercase tracking-wider text-ink-muted">{t('allCategories')}</p>
+            <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-1 lg:grid-cols-3">
+              {others.map((c) => (
+                <li key={c.slug}>
+                  <Link href={categoryHref(c)} className="group block rounded-md px-2 py-2 hover:bg-surface-alt">
+                    <span className="block text-sm font-semibold text-ink group-hover:text-brand-500">{t(`items.${c.slug}.name`)}</span>
+                    <span className="block truncate text-xs text-ink-muted">{t(`items.${c.slug}.description`)}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 }

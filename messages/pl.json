@@ -189,11 +189,25 @@
     "phone": "Telefon",
     "hours": "Godziny Pracy",
     "hoursValue": "Pon–Sob 08:00–18:00 IST · Niedziela nieczynne",
-    "quickLinks": "Szybkie Linki",
     "cin": "CIN",
     "rights": "Wszelkie prawa zastrzeżone.",
     "company": "Firma",
+    "industries": "Branże",
+    "resources": "Poradniki i narzędzia",
     "legal": "Informacje prawne"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "Okazjonalne e-maile od Santura Engineering o nowych produktach, poradnikach technicznych i wiadomościach z firmy.",
+    "emailLabel": "Adres e-mail",
+    "placeholder": "Twój adres e-mail",
+    "submit": "Zapisz się",
+    "submitting": "Zapisywanie…",
+    "consent": "Zapisując się, wyrażasz zgodę na otrzymywanie naszego newslettera. Możesz zrezygnować w każdej chwili.",
+    "privacyLink": "Polityka prywatności",
+    "success": "Dziękujemy za zapisanie się.",
+    "duplicate": "Ten adres e-mail jest już zapisany.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Godziny pracy",
     "mapTitle": "Lokalizacja",
     "mapIframeTitle": "Mapa: Santura Engineering, Darukhana, Mumbaj",
+    "mapStaticAlt": "Mapa z lokalizacją Santura Engineering przy Quay Street, Darukhana, Mumbaj",
+    "mapNotice": "Interaktywną mapę dostarcza Google. Jej wczytanie przekazuje Twój adres IP do Google, które może zapisywać pliki cookie.",
+    "mapPrivacyLink": "Polityka prywatności",
+    "mapLoad": "Wczytaj Mapy Google",
+    "mapContributors": "współtwórcy",
     "openMap": "Otwórz w Mapach Google",
     "formTitle": "Wyślij zapytanie",
     "rfqNote": "Potrzebujesz ceny konkretnej kotwy? Do zapytań ofertowych służy nasz osobny formularz.",
@@ -572,7 +591,7 @@
         "body": [
           "Niezbędne: plik cookie języka (NEXT_LOCALE) zapamiętuje wybrany język. Nie służy do śledzenia.",
           "Analityczne: Google Analytics 4 zapisuje pliki cookie, takie jak _ga, aby liczyć wizyty i mierzyć korzystanie ze strony. Są zapisywane wyłącznie po wyrażeniu zgody.",
-          "Mapy: mapę na stronie kontaktowej dostarcza Google Maps, które przy wczytaniu mapy może zapisywać własne pliki cookie.",
+          "Mapy: strona kontaktowa pokazuje obraz mapy przechowywany na naszym serwerze. Interaktywna mapa Google Maps wczytuje się tylko wtedy, gdy klikniesz, aby ją wczytać; Google otrzymuje wtedy Twój adres IP i może zapisywać własne pliki cookie.",
           "Pliki cookie można usunąć lub zablokować w ustawieniach przeglądarki. Zablokowanie analitycznych plików cookie nie wpływa na działanie strony."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Prześlij projekt wyłożenia, temperatury i rysunki, a zarekomendujemy typ kotwy, stop i rozmieszczenie oraz przygotujemy ofertę z atestami EN 10204 3.1 i raportami PMI.",
     "ctaRfq": "Zapytanie ofertowe",
     "ctaContact": "Skontaktuj się z nami"
+  },
+  "countriesPage": {
+    "metaTitle": "Kotwy ogniotrwałe według kraju | Santura",
+    "metaDescription": "Santura Engineering produkuje kotwy ogniotrwałe od 1980 r. i eksportuje do ponad 25 krajów. Branże, produkty, wysyłka i dokumenty dla Twojego kraju.",
+    "navLabel": "Kraje, które obsługujemy",
+    "breadcrumb": "Kraje",
+    "eyebrow": "Rynki eksportowe",
+    "h1": "Kraje, które obsługujemy",
+    "intro": "Produkujemy kotwy ogniotrwałe, trzpienie kotwiące i włókna ze stali nierdzewnej w Mumbaju w Indiach i eksportujemy do ponad 25 krajów. Każda strona kraju opisuje branże, które tam zaopatrujemy, zalecane produkty, trasy i czasy transportu oraz dokumenty eksportowe, które zapewniamy.",
+    "regions": {
+      "middleEast": "Bliski Wschód",
+      "europe": "Europa",
+      "americas": "Ameryka"
+    },
+    "inLanguage": "Także w języku: {language}",
+    "viewPage": "Branże, produkty i wysyłka",
+    "allCountries": "Wszystkie kraje",
+    "ctaTitle": "Nie ma Twojego kraju na liście?",
+    "ctaText": "Wysyłamy także na inne rynki. Prześlij nam zapytanie, a potwierdzimy trasę, czas transportu i dokumenty dla Twojego miejsca docelowego.",
+    "productTitle": "Strony krajów z tym produktem",
+    "industryTitle": "Strony krajów dotyczące tej branży"
   },
   "swPage": {
     "metaTitle": "Zgrzewanie kołków dla kotew ogniotrwałych | Santura Engineering",

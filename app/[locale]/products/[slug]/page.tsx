@@ -15,6 +15,8 @@ import CategoryPlaceholder, { categoryMetadata } from '@/components/CategoryPlac
 import { PLACEHOLDER_CATEGORIES, getPlaceholderCategory } from '@/content/product-categories';
 import { btnPrimary } from '@/lib/ui';
 import WhatsAppLink from '@/components/WhatsAppLink';
+import CountryLinkList from '@/components/CountryLinkList';
+import { countriesForProduct } from '@/lib/countryLinks';
 
 type Props = { params: { locale: string; slug: string } };
 
@@ -79,6 +81,8 @@ export default async function ProductPage({ params: { locale, slug } }: Props) {
   const nav = await getTranslations({ locale, namespace: 'nav' });
   const categoryNames = await getTranslations({ locale, namespace: 'productCategories' });
   const common = await getTranslations({ locale, namespace: 'common' });
+  const countriesPage = await getTranslations({ locale, namespace: 'countriesPage' });
+  const markets = product.comingSoon ? [] : countriesForProduct(product.slug);
 
   const title = productTitle(product);
   const alt = await altFor(product, locale);
@@ -234,6 +238,13 @@ export default async function ProductPage({ params: { locale, slug } }: Props) {
               <WhatsAppLink>{common('whatsapp')}</WhatsAppLink>
             </div>
           </section>
+
+          {markets.length > 0 && (
+            <section className="mt-10" aria-labelledby="markets-title">
+              <h2 id="markets-title" className="text-xl font-bold text-ink">{countriesPage('productTitle')}</h2>
+              <CountryLinkList countries={markets} className="mt-4" />
+            </section>
+          )}
         </article>
 
         {related.length > 0 && (

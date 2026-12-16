@@ -189,11 +189,25 @@
     "phone": "Telefono",
     "hours": "Orari",
     "hoursValue": "Lun–Sab 08:00–18:00 IST · Domenica chiuso",
-    "quickLinks": "Link Rapidi",
     "cin": "CIN",
     "rights": "Tutti i diritti riservati.",
     "company": "Azienda",
+    "industries": "Settori",
+    "resources": "Guide e strumenti",
     "legal": "Note legali"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "E-mail occasionali di Santura Engineering su nuovi prodotti, guide tecniche e notizie aziendali.",
+    "emailLabel": "Indirizzo e-mail",
+    "placeholder": "Il vostro indirizzo e-mail",
+    "submit": "Iscriviti",
+    "submitting": "Iscrizione…",
+    "consent": "Iscrivendovi accettate di ricevere la nostra newsletter. Potete annullare l’iscrizione in qualsiasi momento.",
+    "privacyLink": "Informativa sulla privacy",
+    "success": "Grazie per l’iscrizione.",
+    "duplicate": "Questo indirizzo e-mail è già iscritto.",
+    "error": "Si è verificato un errore. Riprovate."
   },
   "products": {
     "meta": {
@@ -332,6 +346,11 @@
     "hoursTitle": "Orari",
     "mapTitle": "Dove siamo",
     "mapIframeTitle": "Mappa: Santura Engineering, Darukhana, Mumbai",
+    "mapStaticAlt": "Mappa con la sede di Santura Engineering in Quay Street, Darukhana, Mumbai",
+    "mapNotice": "La mappa interattiva è fornita da Google. Caricandola, il vostro indirizzo IP viene inviato a Google, che può impostare cookie.",
+    "mapPrivacyLink": "Informativa sulla privacy",
+    "mapLoad": "Carica Google Maps",
+    "mapContributors": "collaboratori",
     "openMap": "Apri in Google Maps",
     "formTitle": "Invia una richiesta",
     "rfqNote": "Vi serve il prezzo di un ancoraggio specifico? Per i preventivi usate il nostro modulo di richiesta preventivo.",
@@ -572,7 +591,7 @@
         "body": [
           "Necessari: un cookie di lingua (NEXT_LOCALE) memorizza la lingua scelta. Non serve a tracciarvi.",
           "Statistici: Google Analytics 4 imposta cookie come _ga per contare le visite e misurare l’uso del sito. Sono impostati solo se li accettate.",
-          "Mappe: la mappa della pagina contatti è fornita da Google Maps, che può impostare propri cookie al caricamento.",
+          "Mappe: la pagina contatti mostra un’immagine della mappa salvata sul nostro server. La mappa interattiva di Google Maps si carica solo se cliccate per caricarla; Google riceve allora il vostro indirizzo IP e può impostare propri cookie.",
           "Potete eliminare o bloccare i cookie dalle impostazioni del browser. Bloccare i cookie statistici non incide sul funzionamento del sito."
         ]
       },
@@ -3548,6 +3567,27 @@
     "ctaText": "Inviate il progetto del rivestimento, le temperature e i disegni; vi consiglieremo tipo di ancoraggio, lega e schema e quoteremo con certificati EN 10204 3.1 e rapporti PMI.",
     "ctaRfq": "Richiedi un preventivo",
     "ctaContact": "Contatta il nostro team"
+  },
+  "countriesPage": {
+    "metaTitle": "Ancoraggi refrattari per paese | Santura",
+    "metaDescription": "Santura Engineering produce ancoraggi refrattari dal 1980 ed esporta in oltre 25 paesi. Settori, prodotti, spedizioni e documenti per il vostro paese.",
+    "navLabel": "Paesi serviti",
+    "breadcrumb": "Paesi",
+    "eyebrow": "Mercati di esportazione",
+    "h1": "Paesi serviti",
+    "intro": "Produciamo ancoraggi refrattari, perni di ancoraggio e fibre d'acciaio inossidabile a Mumbai, in India, ed esportiamo in oltre 25 paesi. Ogni pagina paese descrive i settori che vi riforniamo, i prodotti consigliati, le rotte e i tempi di transito e i documenti di esportazione che forniamo.",
+    "regions": {
+      "middleEast": "Medio Oriente",
+      "europe": "Europa",
+      "americas": "Americhe"
+    },
+    "inLanguage": "Anche in {language}",
+    "viewPage": "Settori, prodotti e spedizioni",
+    "allCountries": "Tutti i paesi",
+    "ctaTitle": "Il vostro paese non è elencato?",
+    "ctaText": "Spediamo anche in altri mercati. Inviateci la vostra richiesta e confermeremo rotta, tempo di transito e documenti per la vostra destinazione.",
+    "productTitle": "Pagine paese con questo prodotto",
+    "industryTitle": "Pagine paese su questo settore"
   },
   "swPage": {
     "metaTitle": "Saldatura di prigionieri per ancoraggi refrattari | Santura Engineering",
